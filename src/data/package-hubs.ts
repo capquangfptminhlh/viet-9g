@@ -38,7 +38,7 @@ export const packageHubs: readonly PackageHub[] = [
     question: 'Khi nào nên chọn combo thoại và data?',
     checks: ["Xác định bạn thường gọi trong mạng Viettel hay sang mạng khác.", "Xem giới hạn từng cuộc gọi và tổng phút trong cả kỳ.", "So sánh phần data còn lại với lượng bạn thường dùng trong tháng."],
     guides: [["kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195", "Kiểm tra số phút gọi còn lại"], ["viettel-co-4g-nhung-khong-goi-duoc-sau-tat-2g", "Có 4G nhưng không gọi được"]],
-    matches: (pkg) => pkg.category === 'combo' && !pkg.code.toUpperCase().startsWith('5G'),
+    matches: (pkg) => pkg.category === 'combo' && (!pkg.code.toUpperCase().startsWith('5G') || pkg.benefits.some(b=>b.includes('ngoại mạng'))),
   },
   {
     slug: '5g',
@@ -47,7 +47,7 @@ export const packageHubs: readonly PackageHub[] = [
     question: 'Đăng ký gói 5G có đủ để dùng mạng 5G không?',
     checks: ["Kiểm tra điện thoại có hỗ trợ 5G và đã chọn đúng SIM dữ liệu.", "Xem chế độ mạng và kiểm tra vùng phủ sóng tại nơi sử dụng.", "Đối chiếu dung lượng, chu kỳ và ưu đãi thoại của gói trước khi đăng ký."],
     guides: [["sim-4g-viettel-co-dung-duoc-5g-khong", "SIM 4G có dùng được 5G không?"], ["loi-khong-dang-ky-duoc-mang-5g-viettel", "Xử lý khi không kết nối được 5G"]],
-    matches: (pkg) => pkg.code.toUpperCase().startsWith('5G'),
+    matches: (pkg) => pkg.code.toUpperCase().includes('5G'),
   },
   {
     slug: 'chu-ky-dai',

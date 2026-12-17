@@ -55,6 +55,7 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
               <a href="/goi-cuoc/combo" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói combo</a>
               <a href="/goi-cuoc/chu-ky-dai" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 hover:text-red-700">Chu kỳ dài</a>
             </nav>
+            {packages.length > 0 && <a href="#goi-cuoc" className="mt-4 inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white">So sánh {packages.length} gói cước</a>}
             {latestPosts[0] && (
               <div className="mt-5 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm" aria-label="Bài mới nhất">
                 <span className="font-bold text-slate-700">Bài mới nhất{latestPosts[0].dateLabel ? ` · ${latestPosts[0].dateLabel}` : ''}:</span>
@@ -67,10 +68,10 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
           </div>
         </section>
         {packages.length > 0 ? <>
-        <HeroCarousel packages={packages} onSelectPackage={selectPackage} />
+        <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
+        <HeroCarousel packages={packages.slice(0,6)} onSelectPackage={selectPackage} />
         <SmartRecommender packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} />
         <SimLookup packages={packages} onSelectPackage={selectPackage} />
-        <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
         </> : (
           <section id="goi-cuoc" className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
             <h2 className="text-xl font-bold">Làm sao biết số của mình đăng ký được gói nào?</h2>

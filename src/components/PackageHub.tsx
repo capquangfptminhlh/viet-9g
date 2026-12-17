@@ -12,7 +12,7 @@ const vnd = new Intl.NumberFormat('vi-VN', {
   maximumFractionDigits: 0,
 });
 
-const date = new Intl.DateTimeFormat('vi-VN');
+const date = new Intl.DateTimeFormat('vi-VN', {timeZone:'Asia/Ho_Chi_Minh'});
 
 export default function PackageHub({ hub, packages }: Props) {
   return (
@@ -41,7 +41,7 @@ export default function PackageHub({ hub, packages }: Props) {
               <th className="px-5 py-4 font-bold">Giá</th>
               <th className="px-5 py-4 font-bold">Chu kỳ</th>
               <th className="px-5 py-4 font-bold">Dung lượng</th>
-              <th className="px-5 py-4 font-bold">Hiệu lực thông tin</th>
+              <th className="px-5 py-4 font-bold">Ngày đối chiếu</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100">
@@ -53,7 +53,7 @@ export default function PackageHub({ hub, packages }: Props) {
                 <td className="px-5 py-4 text-slate-700">{vnd.format(pkg.priceVnd)}</td>
                 <td className="px-5 py-4 text-slate-700">{pkg.durationDays} ngày</td>
                 <td className="px-5 py-4 text-slate-700">{pkg.dataAllowance ?? pkg.dataPerDay}</td>
-                <td className="px-5 py-4 text-slate-700">{date.format(new Date(pkg.priceValidUntil))}</td>
+                <td className="px-5 py-4 text-slate-700">{date.format(new Date(pkg.updatedAt))}</td>
               </tr>
             ))}
           </tbody>

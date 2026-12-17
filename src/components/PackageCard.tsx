@@ -83,7 +83,7 @@ export default function PackageCard({ pkg, onOpenDetails }: PackageCardProps) {
 
         <div className={`p-3 rounded-lg ${theme.lightBg} border ${theme.border} flex items-center gap-3`}>
           <div className={`w-10 h-10 rounded-md shrink-0 flex items-center justify-center ${theme.text === 'text-[#6d28d9]' ? 'bg-[#6d28d9]' : 'bg-[#e60000]'}`}><Gift className="w-5 h-5 text-white" /></div>
-          <p className="text-[11px] text-gray-700 leading-snug line-clamp-3">{pkg.eligibility[0] ?? pkg.description}</p>
+          <p className="text-[11px] text-gray-700 leading-snug line-clamp-3">{pkg.eligibility[0] ?? 'Kiểm tra ưu đãi dành cho số của bạn trên My Viettel.'}</p>
         </div>
       </div>
 
@@ -92,7 +92,7 @@ export default function PackageCard({ pkg, onOpenDetails }: PackageCardProps) {
           Chi tiết <Info className="w-4 h-4" />
         </button>
 
-        <a
+        {registrationEligible ? <a
           href={smsRegistrationUri}
           aria-label={`Đăng ký ${pkg.name}: ${pkg.code} GB gửi 290`}
           onClick={() => trackConversion('click_register_sms_gb290', { package_id: pkg.id, package_code: pkg.code, price: pkg.priceVnd, name: pkg.name })}
@@ -100,9 +100,9 @@ export default function PackageCard({ pkg, onOpenDetails }: PackageCardProps) {
         >
           Đăng ký <ArrowRight className="w-4 h-4" />
           {registrationEligible && <span className="sr-only">Soạn tin đăng ký</span>}
-        </a>
+        </a> : <a href={'/goi-cuoc/'+pkg.id} className="min-h-[44px] flex items-center justify-center gap-1 rounded-lg bg-red-700 text-sm font-bold text-white">Xem gói <ArrowRight className="h-4 w-4" /></a>}
       </div>
-      <p className="px-4 pb-4 -mt-1 text-center text-[10px] leading-relaxed text-gray-500">Cú pháp trên nút đăng ký: {pkg.code} GB gửi 290.</p>
+      {registrationEligible && <p className="px-4 pb-4 -mt-1 text-center text-[10px] leading-relaxed text-gray-500">Cú pháp trên nút đăng ký: {pkg.code} GB gửi 290.</p>}
     </article>
   );
 }

@@ -31,7 +31,7 @@ export default function Header({ searchQuery = '', onSearchChange }: HeaderProps
           <div className="text-2xl font-black italic tracking-tight text-[#e60000]">TRACUU<span className="ml-1 rounded bg-[#e60000] px-1.5 py-0.5 text-[10px] not-italic text-white">goicuoc.com</span></div>
           <p className="mt-1 text-[10px] font-medium text-gray-500">Trang thông tin gói cước độc lập</p>
         </a>
-        {onSearchChange && <label className="relative flex-1">
+        {onSearchChange && <label className="relative order-3 w-full md:order-none md:flex-1">
           <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
           <input value={searchQuery} onChange={(event) => onSearchChange(event.target.value)} aria-label="Tìm gói cước" placeholder="Tìm gói cước" className="w-full rounded-full border border-gray-200 py-2.5 pl-10 pr-4 text-sm outline-none focus:border-[#e60000]" />
         </label>}

@@ -72,6 +72,7 @@ export function buildPackageCatalog(existing?: any) {
     generatedAt: existing?.generatedAt || '2026-08-02T00:00:00.000Z',
     sourceSnapshot: { path: 'src/data/packages.ts', sha256 },
     facts,
+    ...(existing?.releases ? { releases: existing.releases } : {}),
     packages: migrationSource.map((pkg) => {
       const previous = prior.get(pkg.id) || {};
       return {
