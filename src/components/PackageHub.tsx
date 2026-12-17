@@ -15,20 +15,23 @@ const vnd = new Intl.NumberFormat('vi-VN', {
 const date = new Intl.DateTimeFormat('vi-VN');
 
 export default function PackageHub({ hub, packages }: Props) {
-  if (packages.length === 0) {
-    return (
-      <section className="mx-auto max-w-5xl px-4 py-12">
-        <h1 className="text-3xl font-black text-slate-900">{hub.title}</h1>
-        <p className="mt-3 text-slate-600">Hiện chưa có gói nào đủ thông tin đã xác minh trong nhóm này.</p>
-      </section>
-    );
-  }
-
   return (
-    <section className="mx-auto max-w-5xl px-4 py-12">
+    <section className="mx-auto max-w-5xl px-4 py-10">
+      <nav aria-label="Đường dẫn" className="mb-5 flex flex-wrap gap-3 text-sm font-semibold text-red-700">
+        <a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/goi-cuoc">Gói cước</a>
+      </nav>
       <h1 className="text-3xl font-black text-slate-900">{hub.title}</h1>
-      <p className="mt-3 max-w-3xl text-slate-600">{hub.description}</p>
-
+      <h2 className="mt-6 text-xl font-bold">{hub.question}</h2>
+      <p className="mt-2 max-w-3xl leading-7 text-slate-700">{hub.description}</p>
+      <ol className="my-5 list-decimal space-y-2 pl-6 leading-7 marker:font-bold marker:text-red-700">
+        {hub.checks.map(item => <li key={item}>{item}</li>)}
+      </ol>
+      {packages.length === 0 ? (
+        <p className="rounded-xl border border-slate-200 bg-white p-5 leading-7">
+          Bảng giá nhóm này đang chờ xác minh. Để xem gói dành cho số của bạn, đăng nhập My Viettel hoặc
+          {' '}<a href="https://vietteltelecom.vn/" className="font-semibold text-red-700 underline">kiểm tra trên trang Viettel</a>.
+        </p>
+      ) : (
       <div className="mt-8 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
         <table className="min-w-full text-left text-sm">
           <caption className="sr-only">Bảng so sánh {hub.title}</caption>
@@ -56,7 +59,11 @@ export default function PackageHub({ hub, packages }: Props) {
           </tbody>
         </table>
       </div>
-      <p className="mt-4 text-sm text-slate-500">Mỗi gói chỉ hiển thị các trường có trong dữ liệu đã xác minh.</p>
+      )}
+      <h2 className="mt-9 text-xl font-bold">Hướng dẫn liên quan</h2>
+      <ul className="mt-3">
+        {hub.guides.map(([slug,label]) => <li key={slug}><a href={'/posts/'+slug} className="inline-flex min-h-12 items-center font-semibold text-red-700 underline underline-offset-4">{label}</a></li>)}
+      </ul>
     </section>
   );
 }
