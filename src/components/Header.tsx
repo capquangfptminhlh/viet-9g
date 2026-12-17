@@ -41,11 +41,22 @@ export default function Header({ searchQuery = '', onSearchChange }: HeaderProps
         </a>
       </div>
       <nav className="border-t border-gray-100" aria-label="Điều hướng gói cước">
-        <div className="mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-4">
+        <div className="mx-auto hidden max-w-7xl items-center gap-1 px-4 lg:flex">
           <a href="/" className="shrink-0 px-4 py-3 text-xs font-bold text-gray-600 hover:text-[#e60000]">Trang chủ</a>
           {categories.map(([id, label]) => <a key={id} href={id ? `/goi-cuoc/${id}` : '/goi-cuoc'} className="shrink-0 px-3 py-3 text-sm font-semibold text-gray-700 hover:text-red-700">{label}</a>)}
           <a href="/tin-tuc" className="ml-auto inline-flex shrink-0 items-center gap-1.5 px-4 py-3 text-xs font-bold text-gray-700 hover:text-[#e60000]"><BookOpen className="h-3.5 w-3.5" />Tin tức</a>
         </div>
+        <details className="group lg:hidden">
+          <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between bg-slate-50 px-4 text-sm font-semibold text-slate-800">
+            Danh mục gói cước
+            <span aria-hidden="true" className="text-lg text-red-700 group-open:rotate-180">⌄</span>
+          </summary>
+          <div className="grid grid-cols-2 gap-1 px-3 pb-2 text-sm font-semibold text-slate-800">
+            <a className="px-2 py-3" href="/">Trang chủ</a>
+            {categories.map(([id, label]) => <a className="px-2 py-3" key={id} href={id ? '/goi-cuoc/' + id : '/goi-cuoc'}>{label}</a>)}
+            <a className="px-2 py-3" href="/tin-tuc">Tin tức</a>
+          </div>
+        </details>
       </nav>
     </header>
   );

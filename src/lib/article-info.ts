@@ -36,7 +36,7 @@ export function articleInfo(entry:Entry) {
   const archive = entry.data.description?.startsWith('Thông tin được đối chiếu từ nguồn Viettel, cập nhật') ?? false;
   const subject = title.replace(/[.?!]+$/, '');
   const summary = guide?.answer ?? summaries[entry.slug] ?? (archive
-    ? subject + '. Đối chiếu với thông tin tại ngày viết và kiểm tra điều kiện trên My Viettel trước khi chọn gói.'
+    ? subject + '. Xem điều kiện tại ngày viết và kiểm tra lại ưu đãi trên My Viettel trước khi chọn gói.'
     : entry.data.description || subject + '. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.');
   const citations = new Set<string>();
   for (const m of body.matchAll(/(?<!!)\[[^\]\n]+\]\((https:\/\/[^\s)]+)\)/g)) {

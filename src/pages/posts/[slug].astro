@@ -172,7 +172,7 @@ const heroImage = getPostImage(entry.slug, displayTitle);
             </section>
           ) : (
             <>
-              {info.archive && <p class="archive-note">Thông tin lưu trữ theo ngày viết. Giá và ưu đãi bên dưới có thể đã thay đổi. Hãy kiểm tra trên My Viettel trước khi đăng ký.</p>}
+              {(info.archive || (!relatedPackageLinks.length && /(?:\d[.\d]*\s*(?:đồng|vnđ|đ)(?!\p{L})|\d\s*GB\s*\/)/iu.test(entry.body))) && <p class="archive-note">Thông tin lưu trữ theo ngày viết. Giá và ưu đãi bên dưới có thể đã thay đổi. Hãy kiểm tra trên My Viettel trước khi đăng ký.</p>}
               {sections.length >= 3 && (
                 <nav aria-label="Mục lục" class="article-toc">
                   <strong>Trong bài này</strong>

@@ -41,10 +41,10 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
         <section className="border-b border-slate-200 bg-white" aria-labelledby="home-primary-heading">
           <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-red-600">Tra cứu gói cước Viettel</p>
-            <h1 id="home-primary-heading" className="mt-2 max-w-4xl text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
+            <h1 id="home-primary-heading" className="mt-2 max-w-5xl text-balance text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
               Gói cước Viettel 4G/5G: tra cứu data, combo và gói mạng xã hội
             </h1>
-            <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-600 sm:text-base">
+            <p className="mt-3 max-w-4xl text-pretty text-sm leading-6 text-slate-600 sm:text-base">
               Nếu chủ yếu dùng Internet, hãy so sánh dung lượng mỗi ngày của gói data. Nếu thường gọi điện, hãy xem thêm số phút nội mạng và ngoại mạng trong gói combo. Trước khi đăng ký, kiểm tra ưu đãi dành cho số của bạn trên My Viettel.
             </p>
             <nav className="mt-5 flex flex-wrap gap-2" aria-label="Nhóm gói cước Viettel chính">
