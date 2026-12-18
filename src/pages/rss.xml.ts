@@ -1,5 +1,6 @@
 import { articleInfo } from '../lib/article-info';
 import { getCollection } from 'astro:content';
+import { isPrimaryGuide } from '../data/guide-redirects.mjs';
 import type { APIRoute } from 'astro';
 
 export const prerender = true;
@@ -16,7 +17,7 @@ function escapeXml(value: string): string {
 }
 
 export const GET: APIRoute = async () => {
-  const posts = await getCollection('posts');
+  const posts = (await getCollection('posts')).filter(isPrimaryGuide);
   const items = posts
     .slice()
     .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0))
