@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, Crown, Gift, Globe, Info, Zap } from 'lucide-react';
-import { buildSmsUri } from '../config/agent-code';
+import { buildSmsSyntax, buildSmsUri, SMS_NUMBER } from '../config/agent-code';
 import type { VerifiedPackage } from '../data/verified-package';
 import { trackConversion } from '../utils/tracking';
 
@@ -17,7 +17,9 @@ export function canRegisterPackage(pkg: Pick<VerifiedPackage, 'registration'>): 
 export default function PackageCard({ pkg, onOpenDetails }: PackageCardProps) {
   const dailyCost = Math.round(pkg.priceVnd / pkg.durationDays);
   const registrationEligible = canRegisterPackage(pkg);
+  // The dealer link composes a message independently of carrier-confirmed syntax.
   const smsRegistrationUri = buildSmsUri(pkg.code);
+  const dealerText = `${buildSmsSyntax(pkg.code)} gửi ${SMS_NUMBER}`;
 
   const getTheme = () => {
     if (pkg.category === 'social' || pkg.name.includes('MXH')) {
@@ -51,7 +53,7 @@ export default function PackageCard({ pkg, onOpenDetails }: PackageCardProps) {
         </div>
 
         <div className="text-center mb-5">
-          <h3 className="text-3xl sm:text-4xl font-black text-[#e60000] tracking-tight mb-2">{pkg.name}</h3>
+          <h3 className="text-3xl sm:text-4xl font-black text-[#e60000] tracking-tight mb-2"><a className="hover:underline" href={`/goi-cuoc/${pkg.id}`}>{pkg.name}</a></h3>
           <div className="flex items-baseline justify-center gap-1 mb-1">
             <span className="text-2xl sm:text-3xl font-black text-gray-900">{pkg.priceVnd.toLocaleString('vi-VN')}đ</span>
             <span className="text-xs text-gray-500 font-medium uppercase">/ {pkg.durationDays} ngày</span>
@@ -88,21 +90,23 @@ export default function PackageCard({ pkg, onOpenDetails }: PackageCardProps) {
       </div>
 
       <div className="p-4 pt-0 grid grid-cols-2 gap-3">
-        <button type="button" onClick={() => onOpenDetails(pkg)} className="min-h-[44px] flex items-center justify-center gap-1.5 bg-white border border-[#e60000] text-[#e60000] text-sm font-bold rounded-lg hover:bg-red-50 transition-colors">
+        <button type="button" onClick={() => onOpenDetails(pkg)} className="min-h-12 flex items-center justify-center gap-1.5 bg-white border border-[#e60000] text-[#e60000] text-sm font-bold rounded-lg hover:bg-red-50 transition-colors">
           Chi tiết <Info className="w-4 h-4" />
         </button>
 
-        {registrationEligible ? <a
+        <a
           href={smsRegistrationUri}
-          aria-label={`Đăng ký ${pkg.name}: ${pkg.code} GB gửi 290`}
+          aria-label={`Đăng ký qua đại lý, soạn ${dealerText}`}
           onClick={() => trackConversion('click_register_sms_gb290', { package_id: pkg.id, package_code: pkg.code, price: pkg.priceVnd, name: pkg.name })}
-          className="min-h-[44px] flex items-center justify-center gap-1.5 bg-[#e60000] text-white text-sm font-bold rounded-lg hover:bg-red-700 shadow-md transition-all active:scale-[0.98]"
+          className="min-h-12 flex items-center justify-center gap-1.5 bg-[#e60000] text-white text-sm font-bold rounded-lg hover:bg-red-700 shadow-md transition-all active:scale-[0.98]"
         >
           Đăng ký <ArrowRight className="w-4 h-4" />
           {registrationEligible && <span className="sr-only">Soạn tin đăng ký</span>}
-        </a> : <a href={'/goi-cuoc/'+pkg.id} className="min-h-[44px] flex items-center justify-center gap-1 rounded-lg bg-red-700 text-sm font-bold text-white">Xem gói <ArrowRight className="h-4 w-4" /></a>}
+        </a>
       </div>
-      {registrationEligible && <p className="px-4 pb-4 -mt-1 text-center text-[10px] leading-relaxed text-gray-500">Cú pháp trên nút đăng ký: {pkg.code} GB gửi 290.</p>}
+      <p className="px-4 pb-4 text-center text-sm text-gray-700">
+        SMS đại lý · <strong>{dealerText}</strong>
+      </p>
     </article>
   );
 }

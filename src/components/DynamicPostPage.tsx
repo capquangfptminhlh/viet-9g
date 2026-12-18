@@ -65,19 +65,20 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           </section>
         ) : null}
 
-        {page.registration && <section aria-labelledby="dang-ky-qua-website" className="space-y-3 rounded-xl border border-red-200 bg-red-50 p-5">
+        <section aria-labelledby="dang-ky-qua-website" className="space-y-3 rounded-xl border border-red-200 bg-red-50 p-5">
           <h2 id="dang-ky-qua-website" className="text-xl font-extrabold text-red-950">Đăng ký qua mã đại lý của website</h2>
           <p className="font-mono text-lg font-bold text-red-700">{affiliateSyntax} gửi {REGISTRATION_CHANNEL.smsNumber}</p>
           <a
             className="inline-flex min-h-12 w-full items-center justify-center rounded-xl bg-red-600 px-5 py-3 text-center text-base font-bold text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 sm:w-auto"
             href={affiliateSmsUri}
+              aria-label={`Đăng ký ${pkg.code} qua đại lý, soạn ${affiliateSyntax} gửi ${REGISTRATION_CHANNEL.smsNumber}`}
           >
             Đăng ký {pkg.code}
           </a>
           <p className="text-xs leading-5 text-red-900">
             Nút này chỉ soạn sẵn SMS theo mã đại lý {REGISTRATION_CHANNEL.agentCode} của TraCuuGoiCuoc.com. Viettel quyết định thuê bao có đủ điều kiện và kích hoạt gói hay không tại thời điểm gửi.
           </p>
-        </section>}
+        </section>
 
         {relatedPackages.length > 0 ? (
           <section aria-labelledby="goi-lien-quan" className="space-y-3 border-t border-gray-100 pt-5">
