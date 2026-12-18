@@ -27,7 +27,7 @@ export default function PackageGrid({
 
   const categories = [
     { label: 'Tất cả gói', value: 'all', icon: LayoutGrid, iconColor: 'text-red-500' },
-    { label: 'Gói HOT', value: 'hot', icon: Zap, iconColor: 'text-orange-500' },
+    { label: 'Gói 5G', value: '5g', icon: Zap, iconColor: 'text-orange-500' },
     { label: 'Siêu tốc Data', value: 'data', icon: Zap, iconColor: 'text-red-500' },
     { label: 'Gói MXH', value: 'social', icon: MonitorPlay, iconColor: 'text-blue-600' },
     { label: 'Combo thoại', value: 'combo', icon: Phone, iconColor: 'text-red-400' },
@@ -39,8 +39,8 @@ export default function PackageGrid({
 
     // 1. Category
     if (selectedCategory !== 'all') {
-      if (selectedCategory === 'hot') {
-        result = result.filter((p) => p.category === 'hot');
+      if (selectedCategory === '5g') {
+        result = result.filter((p) => p.code.includes('5G'));
       } else {
         result = result.filter((p) => p.category === selectedCategory);
       }
@@ -85,12 +85,15 @@ export default function PackageGrid({
   return (
     <section id="goi-cuoc" className="max-w-7xl mx-auto px-4 py-8 space-y-6">
       
-      {/* Sleek unified Filter Bar */}
+      <div>
+        <h2 className="text-2xl font-bold">So sánh {packages.length} gói cước Viettel</h2>
+        <p className="mt-2 text-sm leading-6 text-slate-600">Giá và chu kỳ dành cho thuê bao trả trước. Kiểm tra điều kiện riêng của số đang dùng trên My Viettel trước khi đăng ký.</p>
+      </div>
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-2 flex flex-col md:flex-row md:items-center justify-between gap-4">
         
         {/* Categories (Left) */}
-        <div className="flex items-center overflow-x-auto scrollbar-none gap-2">
-          {categories.map((cat, index) => {
+        <div className="flex flex-wrap items-center gap-1">
+          {categories.filter(cat => cat.value === 'all' || cat.value === '5g' || packages.some(p => p.category === cat.value)).map((cat, index) => {
             const Icon = cat.icon;
             const isActive = selectedCategory === cat.value;
             return (
@@ -117,10 +120,11 @@ export default function PackageGrid({
         </div>
 
         {/* Dropdowns (Right) */}
-        <div className="flex items-center gap-3 shrink-0 pl-2 md:border-l border-gray-100">
+        <div className="flex flex-wrap items-center gap-2 md:shrink-0 md:pl-2 md:border-l border-gray-100">
           <div className="relative bg-gray-50 rounded-lg px-3 py-2 flex items-center gap-2 border border-gray-200/60">
              <span className="text-xs text-gray-500 font-medium whitespace-nowrap">Lọc:</span>
              <select
+               aria-label="Lọc theo giá"
                value={filterType}
                onChange={(e) => setFilterType(e.target.value)}
                className="bg-transparent text-[13px] font-bold text-gray-800 focus:outline-none cursor-pointer appearance-none pr-4"
@@ -136,11 +140,12 @@ export default function PackageGrid({
           <div className="relative bg-gray-50 rounded-lg px-3 py-2 flex items-center gap-2 border border-gray-200/60">
              <span className="text-xs text-gray-500 font-medium whitespace-nowrap">Sắp xếp:</span>
              <select
+               aria-label="Sắp xếp gói cước"
                value={sortBy}
                onChange={(e) => setSortBy(e.target.value)}
                className="bg-transparent text-[13px] font-bold text-gray-800 focus:outline-none cursor-pointer appearance-none pr-4"
              >
-               <option value="popular">Phổ biến</option>
+               <option value="popular">Mặc định</option>
                <option value="price_asc">Giá tăng dần</option>
                <option value="price_desc">Giá giảm dần</option>
                <option value="data_desc">Data nhiều nhất</option>

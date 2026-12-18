@@ -35,7 +35,7 @@ export default function PackageModal({ pkg, onClose, defaultTab = 'details' }: P
             <p className="text-xs font-bold uppercase tracking-wider">Chi tiết gói cước</p>
             <h3 className="mt-2 text-2xl font-black">{pkg.name}</h3>
             <p className="mt-1 text-sm text-white/90">{pkg.priceVnd.toLocaleString('vi-VN')}đ / {pkg.durationDays} ngày</p>
-            <p className="mt-3 text-sm text-white/90">{pkg.description}</p>
+            <p className="mt-3 text-sm text-white/90">{pkg.dataPerDay ?? pkg.dataAllowance}</p>
           </div>
         </div>
         <div className="flex border-b border-gray-200 text-sm font-bold text-gray-500">
@@ -46,7 +46,8 @@ export default function PackageModal({ pkg, onClose, defaultTab = 'details' }: P
         <div className="flex-1 overflow-y-auto p-6">
           {activeTab === 'details' && <div className="space-y-6 text-sm text-gray-700">
             <div><h4 className="mb-3 font-bold text-gray-900">Quyền lợi được ghi nhận</h4><ul className="space-y-2">{pkg.benefits.map((benefit, index) => <li key={`${pkg.id}-benefit-${index}`}>{benefit}</li>)}</ul></div>
-            <div><h4 className="mb-3 font-bold text-gray-900">Điều kiện áp dụng</h4><ul className="space-y-2">{pkg.rules.map((rule, index) => <li key={`${pkg.id}-rule-${index}`}>{rule}</li>)}</ul></div>
+            <div><h4 className="mb-3 font-bold text-gray-900">Điều kiện áp dụng</h4>{!pkg.rules.length && <p>Kiểm tra điều kiện dành cho số của bạn trên My Viettel.</p>}<ul className="space-y-2">{pkg.rules.map((rule, index) => <li key={`${pkg.id}-rule-${index}`}>{rule}</li>)}</ul></div>
+            <a className="inline-flex min-h-12 items-center font-semibold text-red-700 underline" href={'/goi-cuoc/'+pkg.id}>Xem thông tin và nguồn Viettel</a>
           </div>}
           {registrationEligible && activeTab === 'sms' && <div className="space-y-5 text-center">
             <p className="text-sm font-bold text-gray-700">Cú pháp đã được xác minh cho gói này</p>

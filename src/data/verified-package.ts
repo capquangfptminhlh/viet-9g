@@ -1,4 +1,4 @@
-import { getCurrentFacts, getRenderablePackages } from './package-catalog-runtime';
+import { catalogAt, getCurrentFacts, getRenderablePackages } from './package-catalog-runtime';
 import type { CatalogFact, PackageCatalog, PackageRecord } from './package-catalog-runtime';
 import type { TelecomPackage } from '../types';
 
@@ -95,6 +95,7 @@ function toVerifiedPackage(pkg: PackageRecord, catalog: PackageCatalog, now: Dat
 
 /** Returns only packages accepted by Task 1's current, complete public-offer gate. */
 export function getVerifiedPackages(catalog: PackageCatalog, now = new Date()): VerifiedPackage[] {
+  catalog = catalogAt(catalog, now);
   return getRenderablePackages(catalog, now).flatMap((pkg) => {
     const verified = toVerifiedPackage(pkg, catalog, now);
     return verified ? [verified] : [];
