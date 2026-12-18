@@ -1,3 +1,4 @@
+import { articleInfo } from '../lib/article-info';
 import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
 
@@ -14,14 +15,6 @@ function escapeXml(value: string): string {
     .replace(/'/g, '&apos;');
 }
 
-function titleFromSlug(slug: string): string {
-  return slug
-    .split('-')
-    .filter(Boolean)
-    .map((part) => part.charAt(0).toLocaleUpperCase('vi-VN') + part.slice(1))
-    .join(' ');
-}
-
 export const GET: APIRoute = async () => {
   const posts = await getCollection('posts');
   const items = posts
@@ -29,8 +22,7 @@ export const GET: APIRoute = async () => {
     .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0))
     .map((post) => {
       const url = new URL(`/posts/${post.slug}`, SITE).href;
-      const title = post.data.title ?? titleFromSlug(post.slug);
-      const description = post.data.description ?? `Bài hướng dẫn ${title} trên TraCuuGoiCuoc.com.`;
+      const {title, summary:description} = articleInfo(post);
       const pubDate = post.data.date ? `<pubDate>${post.data.date.toUTCString()}</pubDate>` : '';
 
       return [
@@ -50,7 +42,7 @@ export const GET: APIRoute = async () => {
 <channel>
 <title>Tra Cứu Gói Cước Viettel</title>
 <link>${SITE}</link>
-<description>Thông tin gói cước và hướng dẫn Viettel có canonical hiện hành trên TraCuuGoiCuoc.com.</description>
+<description>Hướng dẫn tra cứu data, quản lý gói cước và sử dụng dịch vụ Viettel.</description>
 <language>vi-VN</language>
 <atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml" />
 ${items}

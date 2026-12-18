@@ -9,7 +9,7 @@ interface DynamicPostPageProps {
 }
 
 function formatDate(value: string): string {
-  return new Intl.DateTimeFormat('vi-VN', { dateStyle: 'long' }).format(new Date(value));
+  return new Intl.DateTimeFormat('vi-VN', { dateStyle: 'long', timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date(value));
 }
 
 export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
@@ -29,7 +29,7 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           <p className="text-sm leading-6 text-gray-700">
             Thông số dưới đây được đối chiếu với nguồn Viettel. Khả năng đăng ký của từng thuê bao có thể thay đổi tại thời điểm thực hiện.
           </p>
-          <p className="text-xs text-gray-500">Cập nhật: {formatDate(page.updatedAt)} · Giá trị đến: {formatDate(page.priceValidUntil)}</p>
+          <p className="text-xs text-gray-500">Đối chiếu ngày {formatDate(page.updatedAt)}</p>
         </header>
 
         <section aria-labelledby="thong-so-goi-cuoc" className="space-y-3">
@@ -51,12 +51,12 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           </ul>
         </section>
 
-        <section aria-labelledby="dieu-kien" className="space-y-3">
+        {page.eligibility.length > 0 && <section aria-labelledby="dieu-kien" className="space-y-3">
           <h2 id="dieu-kien" className="text-xl font-extrabold text-gray-900">Điều kiện cần lưu ý</h2>
           <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-gray-700">
             {page.eligibility.map((item) => <li key={item}>{item}</li>)}
           </ul>
-        </section>
+        </section>}
 
         {page.registration ? (
           <section aria-labelledby="cu-phap-nguon" className="space-y-3 rounded-xl border border-gray-200 bg-gray-50 p-5">
@@ -65,7 +65,7 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           </section>
         ) : null}
 
-        <section aria-labelledby="dang-ky-qua-website" className="space-y-3 rounded-xl border border-red-200 bg-red-50 p-5">
+        {page.registration && <section aria-labelledby="dang-ky-qua-website" className="space-y-3 rounded-xl border border-red-200 bg-red-50 p-5">
           <h2 id="dang-ky-qua-website" className="text-xl font-extrabold text-red-950">Đăng ký qua mã đại lý của website</h2>
           <p className="font-mono text-lg font-bold text-red-700">{affiliateSyntax} gửi {REGISTRATION_CHANNEL.smsNumber}</p>
           <a
@@ -77,7 +77,7 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           <p className="text-xs leading-5 text-red-900">
             Nút này chỉ soạn sẵn SMS theo mã đại lý {REGISTRATION_CHANNEL.agentCode} của TraCuuGoiCuoc.com. Viettel quyết định thuê bao có đủ điều kiện và kích hoạt gói hay không tại thời điểm gửi.
           </p>
-        </section>
+        </section>}
 
         {relatedPackages.length > 0 ? (
           <section aria-labelledby="goi-lien-quan" className="space-y-3 border-t border-gray-100 pt-5">

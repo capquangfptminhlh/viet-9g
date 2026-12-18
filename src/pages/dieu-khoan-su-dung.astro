@@ -3,8 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 ---
-<BaseLayout title="Điều khoản sử dụng | TraCuuGoiCuoc.com">
-  <Header client:load />
+<BaseLayout title="Điều khoản sử dụng" description="Phạm vi thông tin, trách nhiệm của người đọc và cách xác nhận điều kiện gói khi tham khảo dịch vụ trên TraCuuGoiCuoc.com.">
+  <Header />
   <main class="mx-auto my-8 max-w-4xl rounded-xl bg-white px-4 py-12 font-sans shadow-sm">
     <h1 class="mb-6 inline-block border-b-2 border-red-600 pb-2 text-3xl font-black text-gray-900">Điều khoản sử dụng</h1>
     <div class="space-y-6 leading-relaxed text-gray-700">
@@ -18,7 +18,7 @@ import Footer from '../components/Footer';
       </section>
       <section>
         <h2 class="mb-3 text-xl font-bold text-gray-900">3. Cú pháp và hướng dẫn</h2>
-        <p>Website chỉ hiển thị cú pháp đăng ký, kiểm tra hoặc hủy khi thông tin đó có fact nguồn xác minh phù hợp. Không suy diễn một cú pháp chung cho mọi gói cước.</p>
+        <p>Website chỉ hiển thị cú pháp đăng ký, kiểm tra hoặc hủy khi thông tin đó đã được đối chiếu với nguồn phù hợp. Không suy diễn một cú pháp chung cho mọi gói cước.</p>
       </section>
       <section>
         <h2 class="mb-3 text-xl font-bold text-gray-900">4. Miễn trừ trách nhiệm</h2>
@@ -26,5 +26,5 @@ import Footer from '../components/Footer';
       </section>
     </div>
   </main>
-  <Footer client:load />
+  <Footer />
 </BaseLayout>

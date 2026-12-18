@@ -62,8 +62,8 @@ After central Bootstrap PASS, read these local files before substantive project 
 ## Project-specific hard rules
 
 - Do not fabricate Viettel package facts, prices, benefits, eligibility, registration conditions, coverage, or quantitative claims. Use identified source-of-truth evidence; otherwise mark `UNKNOWN`, `UNVERIFIED`, or `HOLD`.
-- Production is hosted on Vercel. Do not change DNS/domain routing unless the user explicitly requests it.
-- Do not claim production deployment until the Vercel production deployment for the exact `main` commit is `READY` and the production path has been checked.
+- Per the owner instruction effective 2026-12-18, production for `www.tracuugoicuoc.com` is Cloudflare Pages project `viettel-4g-web` (Direct Upload, production branch `main`). Vercel is historical only; never deploy there or change DNS/domain routing or `viettel-4g-apex` as part of SEO maintenance.
+- Before merging or uploading, reconcile reviewed GitHub source with the currently deployed Cloudflare build, including December SEO/navigation/category changes; if the local migration source or `scripts/prepare-pages.mjs` is missing, HOLD rather than overwrite production with stale source. Build and run the approved prepare-pages script into a fresh output directory; upload only the `www` artifact. Confirm approved SHA, successful Pages production deployment, live HTTP 200 for the article and image, canonical, listing, sitemap, RSS and representative package URLs. Never infer deployment from a green CI run or an old Vercel preview.
 - Preserve the approved registration CTA contract: `MÃ_GÓI GB` sent to `290`. Do not change the affiliate code, destination, or bypass this flow without explicit user instruction and regression evidence.
 - Do not disable tests, K0, build, policy checks, or fail-closed behavior merely to obtain a green build.
 - Follow `anti-mock-rules.md` reporting states: VERIFIED / PARTIALLY VERIFIED / UNVERIFIED / BLOCKED; do not report "xong" while a required production check is still pending.

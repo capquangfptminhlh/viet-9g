@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header';
+import Footer from '../../components/Footer';
 import DynamicPostPage from '../../components/DynamicPostPage';
 import { getPackageRoutes } from '../../data/package-routes';
 
@@ -12,7 +14,7 @@ export async function getStaticPaths() {
 
 const { pkg } = Astro.props;
 const primaryData = pkg.dataAllowance ?? pkg.dataPerDay;
-const description = `Tra cứu gói ${pkg.code} Viettel: ${pkg.priceVnd.toLocaleString('vi-VN')}đ/${pkg.durationDays} ngày, ${primaryData}. Thông tin có nguồn Viettel và thời hạn hiệu lực.`;
+const description = `Tra cứu gói ${pkg.code} Viettel: ${pkg.priceVnd.toLocaleString('vi-VN')}đ/${pkg.durationDays} ngày, ${primaryData}. Đối chiếu ưu đãi và cách tính dung lượng trên trang Viettel trước khi chọn gói.`;
 ---
 <BaseLayout
   title={`Gói ${pkg.code} Viettel: giá, data, ưu đãi & điều kiện`}
@@ -21,5 +23,7 @@ const description = `Tra cứu gói ${pkg.code} Viettel: ${pkg.priceVnd.toLocale
   modifiedTime={pkg.updatedAt}
   citation={pkg.sourceUrl}
 >
+  <Header />
   <DynamicPostPage pkg={pkg} />
+  <Footer />
 </BaseLayout>

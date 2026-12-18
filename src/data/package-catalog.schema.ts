@@ -73,6 +73,10 @@ export const PackageCatalogSchema = z.object({
   sourceSnapshot: z.record(z.string(), z.unknown()).optional(),
   facts: z.array(CatalogFactSchema).default([]),
   packages: z.array(PackageSchema),
+  releases: z.array(z.object({
+    observedAt: isoDateTime,
+    packages: z.array(PackageSchema),
+  })).optional(),
 });
 
 export type CatalogFact = z.infer<typeof CatalogFactSchema>;

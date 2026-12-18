@@ -22,7 +22,7 @@ export function getPackagePageModel(pkg: VerifiedPackage): PackagePageModel {
     facts: [
       { label: 'Giá', value: `${pkg.priceVnd.toLocaleString('vi-VN')}đ / ${pkg.durationDays} ngày` },
       { label: 'Dung lượng', value: pkg.dataAllowance ?? pkg.dataPerDay! },
-      ...(pkg.dataPerDay ? [{ label: 'Ưu đãi mỗi ngày', value: pkg.dataPerDay }] : []),
+      ...(pkg.dataAllowance && pkg.dataPerDay ? [{ label: 'Ưu đãi mỗi ngày', value: pkg.dataPerDay }] : []),
     ],
     benefits: pkg.benefits,
     eligibility: pkg.eligibility,

@@ -48,7 +48,7 @@ export default function HeroCarousel({ packages, onSelectPackage }: HeroCarousel
               <span className="bg-white/20 px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-widest border border-white/30 backdrop-blur-sm">Thông tin gói đã xác minh</span>
             </div>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-black mb-3 tracking-tight uppercase">{pkg.name}</h2>
-            <p className="text-white/90 text-sm sm:text-base font-medium mb-6 leading-relaxed max-w-2xl">{pkg.description}</p>
+            <p className="text-white/90 text-sm sm:text-base font-medium mb-6 leading-relaxed max-w-2xl">{pkg.dataPerDay ?? pkg.dataAllowance} · {pkg.durationDays} ngày</p>
 
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
               {slide.features.map((feature, index) => (
@@ -74,14 +74,14 @@ export default function HeroCarousel({ packages, onSelectPackage }: HeroCarousel
                 {canRegisterPackage(pkg) && <button type="button" onClick={() => onSelectPackage(pkg.id)} className="px-6 py-3.5 bg-yellow-400 hover:bg-yellow-300 active:bg-yellow-500 text-red-900 font-black text-sm uppercase rounded-full shadow-lg transition-transform hover:scale-105 flex items-center gap-2">
                   ĐĂNG KÝ NGAY <ArrowRight className="w-4 h-4" />
                 </button>}
-                <span className="px-6 py-3.5 text-sm font-bold text-white/90">Thông tin tham khảo</span>
+                <a href={'/goi-cuoc/'+pkg.id} className="mb-10 inline-flex min-h-12 items-center rounded-full bg-white px-6 text-sm font-bold text-red-800 md:mb-0">Xem gói {pkg.code}</a>
               </div>
             </div>
           </div>
 
           {slides.length > 1 && <div className="absolute bottom-6 right-6 flex items-center gap-3 z-20">
-            <button type="button" onClick={() => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length)} className="w-10 h-10 rounded-full bg-black/20 hover:bg-black/40 backdrop-blur-sm border border-white/20 flex items-center justify-center transition-colors text-white"><ArrowLeft className="w-5 h-5" /></button>
-            <button type="button" onClick={() => setCurrentSlide((prev) => (prev + 1) % slides.length)} className="w-10 h-10 rounded-full bg-black/20 hover:bg-black/40 backdrop-blur-sm border border-white/20 flex items-center justify-center transition-colors text-white"><ArrowRight className="w-5 h-5" /></button>
+            <button type="button" aria-label="Gói trước" onClick={() => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length)} className="w-10 h-10 rounded-full bg-black/20 hover:bg-black/40 backdrop-blur-sm border border-white/20 flex items-center justify-center transition-colors text-white"><ArrowLeft className="w-5 h-5" /></button>
+            <button type="button" aria-label="Gói sau" onClick={() => setCurrentSlide((prev) => (prev + 1) % slides.length)} className="w-10 h-10 rounded-full bg-black/20 hover:bg-black/40 backdrop-blur-sm border border-white/20 flex items-center justify-center transition-colors text-white"><ArrowRight className="w-5 h-5" /></button>
           </div>}
         </div>
       </div>
