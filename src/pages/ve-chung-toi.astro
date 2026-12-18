@@ -3,8 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 ---
-<BaseLayout title="Về chúng tôi | TraCuuGoiCuoc.com">
-  <Header client:load />
+<BaseLayout title="Về TraCuuGoiCuoc.com" description="Tìm hiểu cách TraCuuGoiCuoc.com tổng hợp hướng dẫn sử dụng di động, đối chiếu nguồn và phân biệt thông tin tham khảo với xác nhận của nhà mạng.">
+  <Header />
   <main class="mx-auto my-8 max-w-4xl rounded-xl bg-white px-4 py-12 font-sans shadow-sm">
     <h1 class="mb-6 inline-block border-b-2 border-red-600 pb-2 text-3xl font-black text-gray-900">Về chúng tôi</h1>
     <div class="space-y-6 leading-relaxed text-gray-700">
@@ -14,7 +14,7 @@ import Footer from '../components/Footer';
       </section>
       <section>
         <h2 class="mb-3 text-xl font-bold text-red-700">Dữ liệu và khả năng đăng ký</h2>
-        <p>Thông tin chỉ được công khai khi có fact nguồn còn hiệu lực. Giá, ưu đãi, điều kiện và khả năng đăng ký của mỗi thuê bao do hệ thống Viettel xác nhận tại thời điểm thực hiện.</p>
+        <p>Thông tin chỉ được công khai khi nguồn xác minh còn hiệu lực. Giá, ưu đãi, điều kiện và khả năng đăng ký của mỗi thuê bao do hệ thống Viettel xác nhận tại thời điểm thực hiện.</p>
         <p class="mt-2">Cú pháp đăng ký chỉ xuất hiện ở trang gói khi có bằng chứng nguồn cho đúng cú pháp đó. Nếu chưa có, trang sẽ hướng dẫn người dùng kiểm tra trực tiếp với Viettel.</p>
       </section>
       <section>
@@ -23,5 +23,5 @@ import Footer from '../components/Footer';
       </section>
     </div>
   </main>
-  <Footer client:load />
+  <Footer />
 </BaseLayout>

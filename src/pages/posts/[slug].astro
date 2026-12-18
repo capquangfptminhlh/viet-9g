@@ -1,4 +1,6 @@
 ---
+import { articleInfo } from '../../lib/article-info';
+import ArticleBody from '../../components/ArticleBody.astro';
 import { getCollection } from 'astro:content';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -23,14 +25,14 @@ interface Props {
 
 const { entry } = Astro.props;
 // @ts-ignore
-const { Content } = await entry.render();
+const { Content, headings } = await entry.render();
+const sections = headings.filter((h: {depth:number}) => h.depth === 2);
+const info = articleInfo(entry);
+const updated = entry.data.updatedDate;
+const modified = updated instanceof Date && updated >= entry.data.date ? updated : undefined;
 const relatedPackageLinks = getGuidePackageLinks(entry.slug, getVerifiedPackages(loadPackageCatalog()));
 
-// Rút trích tiêu đề H1 từ markdown nếu có; nếu thiếu thì dùng title frontmatter trước khi fallback sang slug.
-const contentStr = entry.body || '';
-const titleMatch = contentStr.match(/^#\s+(.+)$/m);
-const hasContentH1 = Boolean(titleMatch || /<h1(?:\s|>)/i.test(contentStr));
-const displayTitle = titleMatch ? titleMatch[1] : (entry.data?.title || entry.slug.replace(/-/g, ' '));
+const displayTitle = info.title;
 const seoTitle = entry.data?.title || displayTitle;
 const publishedTime = entry.data?.date instanceof Date ? entry.data.date.toISOString() : undefined;
 
@@ -118,17 +120,19 @@ const heroImage = typeof declaredIllustration === 'string' &&
 ---
 <BaseLayout
   title={`${seoTitle} | TraCuuGoiCuoc.com`}
-  description={entry.data?.description}
+  description={info.summary}
+  modifiedTime={modified?.toISOString()}
+  citation={info.citations}
   image={heroImage}
   canonical={`/posts/${entry.slug}`}
   pageType="article"
   publishedTime={publishedTime}
 >
-  <Header client:load />
+  <Header />
   
-  <div class="bg-[#f8fafc] min-h-screen py-8 pt-24 font-sans">
+  <main class="bg-[#f8fafc] min-h-screen py-6 font-sans">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <nav class="flex items-center gap-2 text-xs font-semibold text-gray-500 uppercase tracking-wider mb-6">
+      <nav aria-label="Đường dẫn" class="flex flex-wrap items-center gap-2 text-xs font-semibold text-gray-500 uppercase tracking-wider mb-6">
         <a href="/" class="hover:text-red-600 transition-colors">Trang chủ</a>
         <span>/</span>
         <a href="/tin-tuc" class="hover:text-red-600 transition-colors">Tin tức & Hướng dẫn</a>
@@ -140,22 +144,53 @@ const heroImage = typeof declaredIllustration === 'string' &&
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-full bg-red-600 text-white font-black text-sm flex items-center justify-center italic shadow-sm">5G</div>
             <div>
-              <p class="text-xs font-extrabold text-gray-900 uppercase">TraCuuGoiCuoc.com</p>
-              <p class="text-[11px] text-gray-500">Nội dung tham khảo theo nguồn được dẫn</p>
+              <p class="text-xs font-extrabold text-gray-900"><a href="/ve-chung-toi">TraCuuGoiCuoc.com</a></p>
+              <p class="text-[11px] text-gray-500">{publishedTime ? <time datetime={publishedTime}>Đăng ngày {entry.data.date.toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})}</time> : 'Hướng dẫn tham khảo'}
+                {modified && <time datetime={modified.toISOString()}> · Cập nhật {modified.toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})}</time>}</p>
             </div>
           </div>
           <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-red-50 text-red-600 border border-red-100">Nội dung tham khảo</span>
         </div>
         <div class="mb-8 rounded-2xl overflow-hidden shadow-md border border-gray-200 relative">
-          <img src={heroImage} alt={displayTitle} class="block w-full h-auto object-contain" loading="eager" />
+          <img src={heroImage} alt={displayTitle} class="block w-full h-auto object-contain" loading="eager" fetchpriority="high" />
           <div class="bg-slate-900 px-4 py-3 sm:px-6 text-white">
             <span class="inline-block bg-red-600 text-white text-[10px] sm:text-xs font-extrabold px-2.5 py-0.5 rounded uppercase tracking-wider mb-1">Hướng dẫn Viettel</span>
             <p class="text-xs sm:text-sm text-gray-200 font-medium truncate">Hình minh họa: {displayTitle}</p>
           </div>
         </div>
         <article class="viettel-post-content">
-          {!hasContentH1 && <h1>{displayTitle}</h1>}
-          <Content />
+          <h1>{displayTitle}</h1>
+          {info.guide ? (
+            <section>
+              <p>{info.guide.answer}</p>
+              <h2>Các bước kiểm tra</h2>
+              <ol>{info.guide.steps.map(step => <li>{step}</li>)}</ol>
+              <p>Tra cứu thêm tại <a href="https://vietteltelecom.vn/">Viettel Telecom</a> hoặc xem <a href="/goi-cuoc/data">hướng dẫn so sánh các gói data</a>.</p>
+            </section>
+          ) : info.incomplete ? (
+            <section>
+              <h2>Có thể ứng data ngay khi hết tiền không?</h2>
+              <p>Khả năng ứng data phụ thuộc vào thuê bao. Trang này chưa xác minh được cú pháp hiện hành cho số của bạn. Hãy kết nối Wi-Fi và mở My Viettel để kiểm tra dịch vụ trước khi xác nhận.</p>
+              <ol>
+                <li>Chọn đúng số điện thoại và <a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại">kiểm tra dung lượng còn lại</a>.</li>
+                <li>Nếu có đề nghị ứng, đọc kỹ lượng data, thời hạn, phí và cách hoàn ứng. Nếu thiếu thông tin, hãy hỏi <a href="https://vietteltelecom.vn/">Viettel</a>.</li>
+                <li>Nếu không có đề nghị, kiểm tra <a href="/posts/doi-diem-viettel-plus-sang-data">khả năng đổi điểm lấy data</a> hoặc nạp tiền trước khi chọn gói.</li>
+              </ol>
+            </section>
+          ) : (
+            <>
+              {(info.archive || (!relatedPackageLinks.length && /(?:\d[.\d]*\s*(?:đồng|vnđ|đ)(?!\p{L})|\d\s*GB\s*\/)/iu.test(entry.body))) && <p class="archive-note">Thông tin lưu trữ theo ngày viết. Giá và ưu đãi bên dưới có thể đã thay đổi. Hãy kiểm tra trên My Viettel trước khi đăng ký.</p>}
+              {sections.length >= 3 && (
+                <nav aria-label="Mục lục" class="article-toc">
+                  <strong>Trong bài này</strong>
+                  <ul>{sections.map((section: {slug:string; text:string}) => (
+                    <li><a href={'#'+section.slug}>{section.text}</a></li>
+                  ))}</ul>
+                </nav>
+              )}
+              <ArticleBody><Content /></ArticleBody>
+            </>
+          )}
         </article>
         {relatedPackageLinks.length > 0 && (
           <aside class="mt-10 rounded-2xl border border-red-100 bg-red-50 p-6" aria-label="Gói cước liên quan">
@@ -171,8 +206,8 @@ const heroImage = typeof declaredIllustration === 'string' &&
           <div class="relative z-10 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
             <div>
               <span class="text-xs font-bold uppercase tracking-widest bg-white/20 px-2.5 py-1 rounded-full">Danh mục gói cước</span>
-              <h3 class="text-xl sm:text-2xl font-black mt-2">Bạn cần so sánh các gói có thông tin còn hiệu lực?</h3>
-              <p class="text-sm text-red-100 mt-1">Xem các gói có fact nguồn, giá trị và điều kiện được hiển thị rõ trên từng trang.</p>
+              <h3 class="text-xl sm:text-2xl font-black mt-2">Bạn cần data, phút gọi hay cả hai?</h3>
+              <p class="text-sm text-red-100 mt-1">Xem cách đối chiếu dung lượng, chu kỳ và các điều kiện áp dụng cho thuê bao của bạn.</p>
             </div>
             <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full sm:w-auto">
               <a href="/goi-cuoc" class="inline-flex items-center justify-center px-6 py-3 rounded-full text-sm font-extrabold bg-white text-red-600 hover:bg-red-50 transition-colors shadow-md min-h-[48px]">Xem danh mục gói →</a>
@@ -185,6 +220,6 @@ const heroImage = typeof declaredIllustration === 'string' &&
         </div>
       </div>
     </div>
-  </div>
-  <Footer client:load />
+  </main>
+  <Footer />
 </BaseLayout>

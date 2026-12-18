@@ -1,5 +1,7 @@
 ---
 import PackageHub from '../../components/PackageHub';
+import Header from '../../components/Header';
+import Footer from '../../components/Footer';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPackageHub, getPackageHubPaths, groupPackagesForHub } from '../../data/package-hubs';
 import { getPackageRoutes } from '../../data/package-routes';
@@ -30,9 +32,11 @@ const itemListJsonLd = {
   title={hub.title}
   description={hub.description}
   canonical={`/goi-cuoc/${hub.slug}`}
-  jsonLd={itemListJsonLd}
+  jsonLd={packages.length ? itemListJsonLd : undefined}
 >
+  <Header />
   <main>
     <PackageHub hub={hub} packages={packages} />
   </main>
+  <Footer />
 </BaseLayout>

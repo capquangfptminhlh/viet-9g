@@ -1,0 +1,14 @@
+---
+import { getPackageRoutes } from '../data/package-routes';
+import { loadPackageCatalog } from '../data/package-catalog';
+import { resolveGuideLink } from '../lib/guide-links';
+
+const catalog = loadPackageCatalog();
+const current = new Set(getPackageRoutes(catalog).map(p => p.id.toLowerCase()));
+const raw = await Astro.slots.render('default');
+// Only normalize the site's own compiled Markdown links and image paths.
+// The template places the heading before the table of contents.
+const html = raw.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, '').replace(/(<(?:a|img)\b[^>]*?\s(?:href|src)=")([^"]+)"/gi,
+  (_whole, attr, url) => attr + resolveGuideLink(url, current) + '"');
+---
+<Fragment set:html={html} />

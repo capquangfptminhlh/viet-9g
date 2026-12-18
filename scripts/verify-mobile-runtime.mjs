@@ -16,9 +16,11 @@ const records = [];
 async function verify(path, ctas, imageRequired, expectedImage = null) {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
   try {
-    const response = await page.goto(origin + path, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    const response = await page.goto(origin + path, { waitUntil: 'load', timeout: 60000 });
     assert(response?.ok(), 'HOLD: page did not respond HTTP 2xx: ' + path + ' (HTTP ' + response?.status() + ')');
     await page.locator('h1').first().waitFor({ state: 'visible', timeout: 20000 });
+    // Measure after the stylesheet, hero and web fonts have settled at this viewport.
+    await page.evaluate(async () => { await document.fonts.ready; });
     const observed = await page.evaluate(({ctaSpecs, requireImage}) => {
       const a = Array.from(document.querySelectorAll('a'));
       const actions = ctaSpecs.map(spec => {

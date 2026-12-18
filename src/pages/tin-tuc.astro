@@ -1,4 +1,5 @@
 ---
+import { articleInfo } from '../lib/article-info';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header';
@@ -78,24 +79,10 @@ function getPostImage(slug: string, title: string) {
 }
 
 // Chuẩn bị danh sách bài viết với tiêu đề, tóm tắt và ảnh thumbnail rút trích từ nội dung markdown
-type FormattedPost = { slug: string; title: string; excerpt: string; image: string };
-const formattedPosts: FormattedPost[] = posts.map((post: { slug: string; body?: string }) => {
-  const content = post.body || '';
-  const titleMatch = content.match(/^#\s+(.+)$/m);
-  const title = titleMatch ? titleMatch[1] : post.slug.replace(/-/g, ' ');
-  
-  // Rút trích đoạn văn đầu tiên (không phải heading hoặc quote) để làm mô tả
-  const lines = content.split('\n');
-  let excerpt = 'Hướng dẫn chi tiết cú pháp đăng ký, tra cứu và sử dụng ưu đãi dịch vụ di động Viettel mới nhất năm 2026.';
-  for (const line of lines) {
-    const trimmed = line.trim();
-    if (trimmed && !trimmed.startsWith('#') && !trimmed.startsWith('---') && !trimmed.startsWith('*') && trimmed.length > 30) {
-      excerpt = trimmed.replace(/\*\*/g, '').slice(0, 160) + '...';
-      break;
-    }
-  }
-
-  const declaredImage = (post as unknown as { data?: { image?: string } }).data?.image;
+const formattedPosts = posts.map((post) => {
+  const { title, summary } = articleInfo(post);
+  const content = post.body ?? '';
+  const declaredImage = post.data.image;
   const verifiedDeclared = declaredImage &&
     /^\/images\/editorial\/[a-z0-9-]+\.svg$/.test(declaredImage) &&
     existsSync(join(process.cwd(), 'public', declaredImage.slice(1)))
@@ -107,30 +94,25 @@ const formattedPosts: FormattedPost[] = posts.map((post: { slug: string; body?: 
     ? originalImage
     : getPostImage(post.slug, title);
 
-  return {
-    slug: post.slug,
-    title,
-    excerpt,
-    image
-  };
+  return { slug: post.slug, title, excerpt: summary, date: post.data.date, image };
 });
 
 ---
-<BaseLayout title="Tin Tức & Hướng Dẫn Đăng Ký Gói Cước Viettel 2026 | tracuugoicuoc.com">
-  <Header client:load />
+<BaseLayout title="Hướng dẫn Viettel – Data, eSIM, roaming và cuộc gọi" description="Tìm cách tra cứu tài khoản, quản lý gói data, dùng eSIM, chuyển vùng quốc tế và xử lý sự cố kết nối trên điện thoại dùng SIM Viettel.">
+  <Header />
   
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 pt-24 min-h-screen font-sans">
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 min-h-screen font-sans">
     {/* Header banner */}
     <div class="bg-gradient-to-r from-red-600 to-red-700 rounded-2xl shadow-xl p-6 sm:p-10 text-white mb-10">
       <div class="max-w-3xl">
         <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">
-          Kênh Kiến Thức & AEO/SEO
+          TraCuuGoiCuoc.com
         </span>
         <h1 class="text-3xl sm:text-4xl font-black uppercase tracking-tight leading-tight">
           Tin Tức & Hướng Dẫn Viettel
         </h1>
         <p class="text-red-100 text-sm sm:text-base mt-3 leading-relaxed">
-          Tổng hợp đầy đủ cách đăng ký, hủy gói cước, tra cứu lưu lượng Data 4G/5G và giải đáp thắc mắc liên quan đến dịch vụ di động Viettel chính thức.
+          Tìm câu trả lời về tài khoản, gói data, eSIM và chuyển vùng. Mỗi hướng dẫn phản ánh thông tin tại thời điểm viết.
         </p>
       </div>
     </div>
@@ -148,7 +130,7 @@ const formattedPosts: FormattedPost[] = posts.map((post: { slug: string; body?: 
                 loading="lazy"
               />
               <span class="absolute top-3 left-3 bg-red-600/90 text-white text-[10px] font-bold px-2.5 py-1 rounded uppercase tracking-wider shadow-sm">
-                Viettel 2026
+                Viettel
               </span>
             </a>
 
@@ -176,7 +158,7 @@ const formattedPosts: FormattedPost[] = posts.map((post: { slug: string; body?: 
               Đọc chi tiết
               <span aria-hidden="true">→</span>
             </a>
-            <span class="text-xs text-gray-400 font-medium">Miễn phí SMS 290</span>
+            <span class="text-xs text-gray-400 font-medium">{item.date && <time datetime={item.date.toISOString()}>{item.date.toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})}</time>}</span>
           </div>
         </article>
       ))}
@@ -185,7 +167,7 @@ const formattedPosts: FormattedPost[] = posts.map((post: { slug: string; body?: 
     {/* Call to action footer box */}
     <div class="mt-12 bg-red-50 border border-red-200 rounded-2xl p-6 text-center">
       <h3 class="text-lg font-bold text-red-800">Cần tư vấn chọn gói cước phù hợp nhất?</h3>
-      <p class="text-sm text-red-700 mt-1">Liên hệ ngay tổng đài chăm sóc khách hàng Viettel 1800.8098 (Miễn phí).</p>
+      <p class="text-sm text-red-700 mt-1">Kiểm tra ưu đãi dành cho số của bạn trên My Viettel.</p>
       <div class="mt-4">
         <a href="/" class="inline-flex items-center justify-center px-6 py-3 rounded-full text-sm font-bold bg-red-600 text-white hover:bg-red-700 shadow-md transition-colors min-h-[48px]">
           ← Về trang tra cứu gói cước
@@ -194,5 +176,5 @@ const formattedPosts: FormattedPost[] = posts.map((post: { slug: string; body?: 
     </div>
   </main>
 
-  <Footer client:load />
+  <Footer />
 </BaseLayout>
