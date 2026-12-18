@@ -1,6 +1,6 @@
 ---
 title: "Bật 5G Viettel trên Xiaomi, OPPO và Huawei: tìm đúng mục cài đặt"
-description: "Xiaomi, OPPO và Huawei đặt tùy chọn 5G ở các vị trí khác nhau. Xem đường dẫn theo hướng dẫn Viettel ngày 13/11/2026 và các bước kiểm tra an toàn."
+description: "Xiaomi, OPPO và Huawei đặt tùy chọn 5G ở các vị trí khác nhau. Xem đường dẫn theo hướng dẫn Viettel ngày 13/11/2025 và các bước kiểm tra an toàn."
 date: 2026-11-19
 image: "/images/editorial/bat-5g-viettel-xiaomi-oppo-huawei.svg"
 ---
@@ -9,7 +9,7 @@ image: "/images/editorial/bat-5g-viettel-xiaomi-oppo-huawei.svg"
 
 Bạn đang dùng SIM hoặc eSIM Viettel trên điện thoại Android, thấy máy có ghi hỗ trợ 5G nhưng không biết bật ở đâu? Một lỗi rất dễ gặp là áp dụng đường dẫn cài đặt của hãng này cho hãng khác. Trên Xiaomi, OPPO và Huawei, tên menu có thể khác nhau, ngay cả khi mục tiêu đều là **chọn chế độ mạng có 5G**.
 
-**Trả lời nhanh:** trong hướng dẫn do Viettel công bố ngày **13/11/2026**, Xiaomi đi qua **Mạng di động → SIM Viettel → Loại mạng ưu tiên**; OPPO vào **Mạng di động → SIM 1 hoặc SIM 2 → Kiểu mạng ưu tiên**; còn Huawei cần chú ý **SIM nào được đặt làm dữ liệu di động mặc định** trước khi tìm chế độ mạng. Các bước bên dưới diễn giải lại theo từng tình huống để bạn tránh chỉnh nhầm SIM.
+**Trả lời nhanh:** trong hướng dẫn do Viettel công bố ngày **13/11/2025**, Xiaomi đi qua **Mạng di động → SIM Viettel → Loại mạng ưu tiên**; OPPO vào **Mạng di động → SIM 1 hoặc SIM 2 → Kiểu mạng ưu tiên**; còn Huawei cần chú ý **SIM nào được đặt làm dữ liệu di động mặc định** trước khi tìm chế độ mạng. Các bước bên dưới diễn giải lại theo từng tình huống để bạn tránh chỉnh nhầm SIM.
 
 ## Trước khi bật 5G: kiểm tra đúng SIM đang dùng dữ liệu
 
@@ -90,7 +90,7 @@ Không. Việc hiển thị 5G và tốc độ trải nghiệm là hai vấn đ�
 
 ## Nguồn và thời điểm đối chiếu
 
-- **Viettel Telecom, ngày 13/11/2026:** [Hướng dẫn mới nhất cách bật mạng 5G Viettel cho điện thoại smartphone](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-moi-nhat-cach-bat-mang-5g-viettel-cho-dien-thoai-smartphone/16290128).
-- **Ngày biên tập và đối chiếu:** 19/11/2026. Đường dẫn menu được diễn giải từ hướng dẫn chính thức; tên hiển thị có thể thay đổi theo phiên bản phần mềm và mẫu máy.
+- **Viettel Telecom, ngày 13/11/2025:** [Hướng dẫn mới nhất cách bật mạng 5G Viettel cho điện thoại smartphone](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-moi-nhat-cach-bat-mang-5g-viettel-cho-dien-thoai-smartphone/16290128).
+- **Ngày biên tập:** 19/11/2026. **Đối chiếu lại nguồn Viettel:** 18/12/2026. Đường dẫn menu được diễn giải từ hướng dẫn chính thức; tên hiển thị có thể thay đổi theo phiên bản phần mềm và mẫu máy.
 
 *Đây là bài hướng dẫn độc lập nhằm giúp tìm đúng cài đặt. Không sử dụng ảnh chụp giao diện có bản quyền của Viettel; hình minh họa đi kèm do ban biên tập tự thiết kế.*
