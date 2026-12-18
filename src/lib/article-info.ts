@@ -1,7 +1,7 @@
 interface Entry {
   slug: string;
   body?: string;
-  data: { title?: string; description?: string; date?: Date };
+  data: { title?: string; description?: string; date?: Date; updatedDate?: Date };
 }
 
 const guides: Record<string, {title: string; answer: string; steps: string[]}> = {
@@ -46,5 +46,5 @@ export function articleInfo(entry:Entry) {
         && !url.username && !url.password && url.pathname !== '/') citations.add(url.href);
     } catch { /* malformed Markdown link */ }
   }
-  return {title, summary, guide, archive: archive || (!entry.data.date && /(?:2024|2025|[0-9]đ|[0-9] đồng)/i.test(body)), incomplete, citations: guide || incomplete ? [] : [...citations]};
+  return {title, summary, guide, archive: archive || (!entry.data.date && !entry.data.updatedDate && /(?:2024|2025|[0-9]đ|[0-9] đồng)/i.test(body)), incomplete, citations: guide || incomplete ? [] : [...citations]};
 }

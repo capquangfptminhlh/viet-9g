@@ -67,18 +67,6 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
             )}
           </div>
         </section>
-        {packages.length > 0 ? <>
-        <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
-        <HeroCarousel packages={packages.slice(0,6)} onSelectPackage={selectPackage} />
-        <SmartRecommender packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} />
-        <SimLookup packages={packages} onSelectPackage={selectPackage} />
-        </> : (
-          <section id="goi-cuoc" className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
-            <h2 className="text-xl font-bold">Làm sao biết số của mình đăng ký được gói nào?</h2>
-            <p className="mt-2 max-w-3xl leading-7 text-slate-700">Mở My Viettel bằng số cần tra cứu, xem các gói dành cho thuê bao và đối chiếu giá, chu kỳ cùng điều kiện gia hạn. Bảng giá trên trang đang chờ xác minh lại.</p>
-            <a className="mt-3 inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white" href="https://vietteltelecom.vn/">Tra cứu tại Viettel</a>
-          </section>
-        )}
         <section className="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8" aria-labelledby="support-guides-heading">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
             <h2 id="support-guides-heading" className="text-lg font-black text-slate-950">Hướng dẫn tra cứu và quản lý gói</h2>
@@ -92,6 +80,18 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
             </div>
           </div>
         </section>
+        {packages.length > 0 ? <>
+        <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
+        <HeroCarousel packages={packages.slice(0,6)} onSelectPackage={selectPackage} />
+        <SmartRecommender packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} />
+        <SimLookup packages={packages} onSelectPackage={selectPackage} />
+        </> : (
+          <section id="goi-cuoc" className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
+            <h2 className="text-xl font-bold">Làm sao biết số của mình đăng ký được gói nào?</h2>
+            <p className="mt-2 max-w-3xl leading-7 text-slate-700">Mở My Viettel bằng số cần tra cứu, xem các gói dành cho thuê bao và đối chiếu giá, chu kỳ cùng điều kiện gia hạn. Bảng giá trên trang đang chờ xác minh lại.</p>
+            <a className="mt-3 inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white" href="https://vietteltelecom.vn/">Tra cứu tại Viettel</a>
+          </section>
+        )}
         <FaqAccordion />
       </main>
       <Footer />

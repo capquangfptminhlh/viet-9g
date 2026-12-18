@@ -1,4 +1,5 @@
 // Run from the root of the Astro project after its checks and build.
+import { guideRedirects } from '../src/data/guide-redirects.mjs';
 import assert from 'node:assert/strict';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve, sep } from 'node:path';
@@ -28,6 +29,12 @@ for (const entry of readdirSync('dist', {recursive:true, withFileTypes:true})) {
 }
 assert(files.has('index.html') && files.has('404.html'));
 const rules = new Map();
+for (const [from, to] of Object.entries(guideRedirects)) {
+  const source = '/posts/' + from;
+  const target = '/posts/' + to;
+  assert(!files.has(source.slice(1) + '.html') && files.has(target.slice(1) + '.html'), 'Invalid guide redirect ' + source);
+  for (const path of [source, source + '/']) rules.set(path, target + ' 308');
+}
 // The previous host redirects to this absent detail page. Keep its old
 // redirect intact, with a temporary fallback only while the page is missing.
 if (!files.has('goi-cuoc/sd70.html')) {
@@ -56,4 +63,4 @@ writeFileSync(join(website, '_headers'), 'https://:project.pages.dev/*\n  X-Robo
 mkdirSync(apex, {recursive:true});
 writeFileSync(join(apex, '_redirects'), '/* https://www.tracuugoicuoc.com/:splat 308\n');
 writeFileSync(join(apex, '404.html'), '<!doctype html><meta charset="utf-8"><title>Tra cứu gói cước</title><a href="https://www.tracuugoicuoc.com/">Tra cứu gói cước</a>');
-console.log({canonical:slugs.length, files:files.size, redirects:conf.redirects.length, out});
+console.log({canonical:slugs.length, files:files.size, redirects:rules.size, out});
