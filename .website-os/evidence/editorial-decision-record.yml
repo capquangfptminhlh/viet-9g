@@ -1,33 +1,19 @@
 version: 1
-decision: PASS
 scope: ARTICLE_MAINTENANCE
-observation_date: "2026-11-18"
-primary_keyword: "iPhone Viettel không thấy Cuộc gọi Wi-Fi"
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/iphone-viettel-khong-thay-cuoc-goi-wifi-calling
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: so sánh 5G135N và 5G150N Viettel
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-goi-5g135n-va-5g150n-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/iphone-viettel-wifi-calling-check.svg
+image_path: /images/5g-compare.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: https://github.com/capquangfptminhlh/viet-9g/actions/runs/44282755978
-mobile_template:
-  verified_viewport: 390x844
-  verified_source_run: https://github.com/capquangfptminhlh/viet-9g/actions/runs/44282755978
-  reused_template_unchanged: true
-  new_article_viewport_result: PASS
-  new_article_ci_run: https://github.com/capquangfptminhlh/viet-9g/actions/runs/44287620833
-  new_article_built_preview_checked_at: "2026-11-18T10:41:24Z"
-  observed_viewport: 390x844
-  document_width_px: 390
-  hero_loaded: true
-  hero_natural_width_px: 1200
-  package_list_cta_height_px: 48
-  article_list_cta_height_px: 48
-  hotline_cta_height_px: 48
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/38-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -36,20 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-  - https://support.apple.com/vi-vn/108066
-  - https://support.apple.com/vi-vn/109324
-  - https://shop.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-mang-5g-cham-hieu-qua/16939076
-  - https://viettelstore.vn/tin-tuc/wi-fi-calling-la-gi-cach-kich-hoat-wi-fi-calling-tren-android-va-ios
-seo_research:
-  serp_checked_at: "2026-11-18"
-  existing_repository_post_inventory_checked: true
-  existing_intent_owner: "VoLTE and 5G connectivity guides own separate jobs"
-  new_canonical_owner_row: .website-os/evidence/url-ownership-map.csv
-  keyword_intent_row: .website-os/evidence/keyword-intent-map.csv
-  gsc_90_day_baseline: UNKNOWN
-  query_volume: UNKNOWN
-  editorial_lane: routine_informational_no_price_no_promotion
-  seo_alpha_experiment: false
-  google_core_update_active: true
-  owner_direct_instruction: "Publish one new test article today in this conversation"
-reason: "Article source-review PASS using dated Apple/Viettel sources, independent K0 intent owner, actual preview HTML and Chromium 390x844 measurements from GitHub Actions run 44287620833. Central private engine, merge decision, deployment and live URL must still be checked separately."
+- https://098.viettel.vn/tin-tuc/chi-tiet/nhan-ma-mua-ve-som-chuong-trinh-2026-lck-team-roadshow-drx-homefront-presented-by-tv360/10415260
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+- https://www.viettel.vn/vx/di-dong/sim-so?tab=simData
+reason: Giá và dung lượng theo bảng chọn SIM data trả trước ngày 20/12. Kiểm tra điều kiện cho SIM đang dùng.
+intent_review: So sánh hai mã có đuôi N theo bảng chọn SIM.
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: d69e1a14511ece9a9cd35e869d63f5a6d9976daa2d17ce4238762bde3f9d2ee0
+markdown_sha256: 93d26f5d0926b8438f42d5454715afb3c651628a0e4b1a8861f4e8a5542f9247
+production_publication_status: PENDING_LIVE_CHECK

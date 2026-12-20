@@ -1,3 +1,5 @@
+> **Bản thảo đang chờ duyệt (HOLD).** Phân biệt hướng dẫn SIM dữ liệu trong nước với hướng dẫn chuyển vùng. Các ghi chú bên dưới phản ánh thời điểm nghiên cứu. Khi phát hành, đọc lại trạng thái GitHub và nguồn hiện hành.
+
 # Hồ sơ nghiên cứu — 20/12/2026, 07h (VN)
 
 Status HOLD; docs-only, no runtime or production file. Base #151 exact cb89d64e609506fde6d793c909c0bd9626fa61a9. Current main older; do not deploy it.
@@ -12,5 +14,5 @@ Status HOLD; docs-only, no runtime or production file. Base #151 exact cb89d64e6
 
 ## Gates and technical evidence
 Central main resolved 6d0b7c7c4d8458746f552704ce8d6fe517d9c847; manifest v1.4.0. Retrieved mandatory documents and lab handbook plus engine policy; full read/attestation and central verifier not certified; no engine PASS. K0 existing architecture PASS only, expansion pending. Local AGENTS, pointer, anti-mock, original request, K0 and ownership map retrieved. Owner release approval and reviews not verified; #149 and #151 review arrays empty. #149 exact head CI Quality success 50218335316, central failure 50218335632; #151 head quality success 50222333490. Do not merge.
-GSC summary attempted and returned payment_required; direct browser access requires originating context. No new impressions/clicks/CTR/position/indexing. Sitemap/robots/article live URL not accessible via web reader; no HTTP status inferred. Homepage and data hub have visible HTML links to package pages; status in Google unknown. Search dashboard December core update complete Dec 18, dashboard shows January 2027 incident active/information since Dec 16; don't draw causal conclusions. No DNS, Vercel, CTA or third-party AI changes.
-Required before promotion: complete current bootstrap/checker, canonical body inventory and K0 decision, human review/owner approval, approved Cloudflare base, exact-head CI, build and mobile HTML/SVG checks, Pages verified deployment and live URL/asset/canonical/sitemap. 
+Search Console chưa có dữ liệu mới được xác minh.
+Required before promotion: complete current bootstrap/checker, canonical body inventory and K0 decision, human review/owner approval, approved Cloudflare base, exact-head CI, build and mobile HTML/SVG checks, Pages verified deployment and live URL/asset/canonical/sitemap.

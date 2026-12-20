@@ -3,6 +3,13 @@ import { articleInfo } from '../../src/lib/article-info';
 import { resolveGuideLink } from '../../src/lib/guide-links';
 
 describe('Guide metadata and navigation', () => {
+  it('accepts the government newspaper by exact hostname only', () => {
+    const urls = ['https://baochinhphu.vn/article.htm', 'https://fakebaochinhphu.vn/post',
+      'https://baochinhphu.vn.example.org/post', 'https://user@baochinhphu.vn/post',
+      'https://other.baochinhphu.vn/post', 'https://baochinhphu.vn/'];
+    const body = urls.map(url => '[Nguồn](' + url + ')').join('\n');
+    expect(articleInfo({slug:'news', body, data:{}}).citations).toEqual([urls[0]]);
+  });
   it('keeps live detail links and routes missing ones to their group', () => {
     const path = '/goi-cuoc/sd70?ref=guide#help';
     expect(resolveGuideLink(path, new Set(['sd70']))).toBe(path);

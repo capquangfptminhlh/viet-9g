@@ -19,7 +19,6 @@ V160B,V160B | gói V160B | V160B giá bao nhiêu | đăng ký V160B,COMMERCIAL,p
 MXH100,MXH100 | gói MXH100 | MXH100 giá bao nhiêu | đăng ký MXH100,COMMERCIAL,pkg-mxh100,https://www.tracuugoicuoc.com/goi-cuoc/mxh100/,RETAINED
 MXH120,MXH120 | gói MXH120 | MXH120 giá bao nhiêu | đăng ký MXH120,COMMERCIAL,pkg-mxh120,https://www.tracuugoicuoc.com/goi-cuoc/mxh120/,RETAINED
 MXH150,MXH150 | gói MXH150 | MXH150 giá bao nhiêu | đăng ký MXH150,COMMERCIAL,pkg-mxh150,https://www.tracuugoicuoc.com/goi-cuoc/mxh150/,RETAINED
-kiểm tra dung lượng Viettel,kiểm tra dung lượng Viettel | kiểm tra data Viettel | kiểm tra gói đang dùng,SUPPORT,data-check,https://www.tracuugoicuoc.com/posts/cach-huy-gia-han-4g-viettel/,RETAINED
 eSIM 5G Viettel,eSIM Viettel | kích hoạt eSIM Viettel QR | eSIM có dùng 5G Viettel không,INFORMATIONAL,esim-5g,https://www.tracuugoicuoc.com/posts/esim-5g-kich-hoat-quet-qr/,RETAINED
 hủy MXH120,hủy MXH120 | cách hủy gói MXH120 | hủy gia hạn MXH120,SUPPORT,mxh120-cancel,https://www.tracuugoicuoc.com/posts/cach-huy-goi-mxh120/,RETAINED
 Data Roaming Viettel,Data Roaming Viettel | bật roaming Viettel iPhone | bật roaming Viettel Android,SUPPORT,roaming-setup,https://www.tracuugoicuoc.com/posts/data-roaming-viettel-iphone-android/,RETAINED
@@ -51,3 +50,40 @@ gói Viettel 7 ngày,gói Viettel 7 ngày | gói 4G Viettel 7 ngày,COMMERCIAL,d
 gói Viettel 1 năm,gói Viettel 1 năm | gói data Viettel 12 tháng,COMMERCIAL,duration,https://www.tracuugoicuoc.com/goi-cuoc/12-thang/,HOLD
 5GIP200 Viettel,5GIP200 Viettel | goi 5GIP200 | 5GIP200 iPhone,COMMERCIAL_ENTITY,pkg-5gip200,https://www.tracuugoicuoc.com/posts/5gip200-viettel-iphone/,RETAINED
 iPhone Viettel không thấy Cuộc gọi Wi-Fi,iPhone Viettel không có Wi-Fi Calling | không bật được Wi-Fi Calling Viettel iPhone | vì sao iPhone không thấy cuộc gọi Wi-Fi,SUPPORT,iphone-wifi-calling,https://www.tracuugoicuoc.com/posts/iphone-viettel-khong-thay-cuoc-goi-wifi-calling/,RETAINED
+hủy gia hạn gói Viettel,hủy gia hạn gói Viettel | ngừng gia hạn Viettel,SUPPORT,stop-renewal,https://www.tracuugoicuoc.com/posts/cach-huy-gia-han-4g-viettel/,RETAINED
+kiểm tra dung lượng 4G Viettel còn lại,kiểm tra dung lượng 4G Viettel còn lại,SUPPORT,guide-cu-phap-kiem-tra-dung-luong-data-4g-viettel-con-lai,https://www.tracuugoicuoc.com/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại,RETAINED
+đổi điểm Viettel++ sang data,đổi điểm Viettel++ sang data,SUPPORT,guide-doi-diem-viettel-plus-sang-data,https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data,RETAINED
+ưu đãi Be khi mua eSIM Viettel trên Tammi,ưu đãi Be khi mua eSIM Viettel trên Tammi,INFORMATIONAL,guide-mua-esim-viettel-tammi-tang-uu-dai-be,https://www.tracuugoicuoc.com/posts/mua-esim-viettel-tammi-tang-uu-dai-be,RETAINED
+kiểm tra số điện thoại Viettel đang dùng,kiểm tra số điện thoại Viettel đang dùng,SUPPORT,guide-cach-kiem-tra-so-dien-thoai-viettel-dang-dung,https://www.tracuugoicuoc.com/posts/cach-kiem-tra-so-dien-thoai-viettel-dang-dung,RETAINED
+phí đổi eSIM Viettel,phí đổi eSIM Viettel,INFORMATIONAL,guide-phi-esim-viettel-2026,https://www.tracuugoicuoc.com/posts/phi-esim-viettel-2026,RETAINED
+voucher Viettel++ Hộ Linh Tráng Sĩ,voucher Viettel++ Hộ Linh Tráng Sĩ,INFORMATIONAL,guide-viettel-plus-ho-linh-trang-si-voucher-xem-phim,https://www.tracuugoicuoc.com/posts/viettel-plus-ho-linh-trang-si-voucher-xem-phim,RETAINED
+5G SA Viettel là gì,5G SA Viettel là gì,INFORMATIONAL,guide-5g-sa-viettel-la-gi,https://www.tracuugoicuoc.com/posts/5g-sa-viettel-la-gi,RETAINED
+roaming Viettel có mạng nhưng không gọi được,roaming Viettel có mạng nhưng không gọi được,SUPPORT,guide-bat-volte-khi-roaming-viettel,https://www.tracuugoicuoc.com/posts/bat-volte-khi-roaming-viettel,RETAINED
+chặn tin nhắn lừa đảo iMessage và RCS,chặn tin nhắn lừa đảo iMessage và RCS,SUPPORT,guide-chan-tin-nhan-lua-dao-imessage-rcs,https://www.tracuugoicuoc.com/posts/chan-tin-nhan-lua-dao-imessage-rcs,RETAINED
+chuyển trả trước sang trả sau Viettel online,chuyển trả trước sang trả sau Viettel online,SUPPORT,guide-chuyen-tra-truoc-sang-tra-sau-viettel-online,https://www.tracuugoicuoc.com/posts/chuyen-tra-truoc-sang-tra-sau-viettel-online,RETAINED
+đăng ký 4G Viettel 1 ngày,đăng ký 4G Viettel 1 ngày,SUPPORT,guide-cach-dang-ky-4g-viettel-1-ngay-sieu-toc-gia-re,https://www.tracuugoicuoc.com/posts/cách-đăng-ký-4g-viettel-1-ngày-siêu-tốc-giá-rẻ,RETAINED
+lỗi soạn tin V120B GB gửi 290,lỗi soạn tin V120B GB gửi 290,SUPPORT,guide-dang-ky-goi-v120b,https://www.tracuugoicuoc.com/posts/dang-ky-goi-v120b,RETAINED
+lỗi đăng ký SD135 Viettel,lỗi đăng ký SD135 Viettel,SUPPORT,guide-dang-ky-sd135-viettel,https://www.tracuugoicuoc.com/posts/dang-ky-sd135-viettel,RETAINED
+đổi eSIM Viettel có mất danh bạ không,đổi eSIM Viettel có mất danh bạ không,SUPPORT,guide-doi-esim-viettel-co-mat-danh-ba-khong,https://www.tracuugoicuoc.com/posts/doi-esim-viettel-co-mat-danh-ba-khong,RETAINED
+đổi SIM 4G Viettel trên My Viettel,đổi SIM 4G Viettel trên My Viettel,SUPPORT,guide-doi-sim-4g-viettel-tren-my-viettel,https://www.tracuugoicuoc.com/posts/doi-sim-4g-viettel-tren-my-viettel,RETAINED
+phát Wi-Fi từ eSIM Viettel,phát Wi-Fi từ eSIM Viettel,SUPPORT,guide-esim-viettel-co-phat-wifi-hotspot,https://www.tracuugoicuoc.com/posts/esim-viettel-co-phat-wifi-hotspot,RETAINED
+đổi eSIM Viettel có yếu sóng không,đổi eSIM Viettel có yếu sóng không,SUPPORT,guide-esim-viettel-yeu-song-khong-gui-duoc-sms,https://www.tracuugoicuoc.com/posts/esim-viettel-yeu-song-khong-gui-duoc-sms,RETAINED
+gói 5G150E cho eSIM Viettel,gói 5G150E cho eSIM Viettel,INFORMATIONAL,guide-goi-5g150e-viettel-esim,https://www.tracuugoicuoc.com/posts/goi-5g150e-viettel-esim,RETAINED
+gói DRE Viettel nhận OTP ở nước ngoài,gói DRE Viettel nhận OTP ở nước ngoài,INFORMATIONAL,guide-goi-dre-viettel-roaming-nhan-otp,https://www.tracuugoicuoc.com/posts/goi-dre-viettel-roaming-nhan-otp,RETAINED
+gói 4G Viettel cho học sinh sinh viên,gói 4G Viettel cho học sinh sinh viên,INFORMATIONAL,guide-goi-4g-viettel-re-nhat-cho-hoc-sinh-sinh-vien,https://www.tracuugoicuoc.com/posts/gói-4g-viettel-rẻ-nhất-cho-học-sinh-sinh-viên,RETAINED
+mở khóa SIM iPhone 16e Viettel,mở khóa SIM iPhone 16e Viettel,INFORMATIONAL,guide-iphone-16e-viettel-sim-lock-mo-khoa,https://www.tracuugoicuoc.com/posts/iphone-16e-viettel-sim-lock-mo-khoa,RETAINED
+mua SIM Viettel online chọn số,mua SIM Viettel online chọn số,SUPPORT,guide-mua-sim-viettel-online-chon-so,https://www.tracuugoicuoc.com/posts/mua-sim-viettel-online-chon-so,RETAINED
+nạp thẻ cào Viettel bằng mã thẻ,nạp thẻ cào Viettel bằng mã thẻ,SUPPORT,guide-nap-the-cao-viettel-bang-ma-the,https://www.tracuugoicuoc.com/posts/nap-the-cao-viettel-bang-ma-the,RETAINED
+nạp tiền Viettel trả trước online,nạp tiền Viettel trả trước online,SUPPORT,guide-nap-tien-viettel-tra-truoc-online,https://www.tracuugoicuoc.com/posts/nap-tien-viettel-tra-truoc-online,RETAINED
+quên mật khẩu tài khoản Viettel,quên mật khẩu tài khoản Viettel,SUPPORT,guide-quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp,https://www.tracuugoicuoc.com/posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp,RETAINED
+thanh toán cước trả sau Viettel online,thanh toán cước trả sau Viettel online,SUPPORT,guide-thanh-toan-cuoc-tra-sau-viettel-online,https://www.tracuugoicuoc.com/posts/thanh-toan-cuoc-tra-sau-viettel-online,RETAINED
+tra cứu hóa đơn điện tử Viettel,tra cứu hóa đơn điện tử Viettel,SUPPORT,guide-tra-cuu-hoa-don-dien-tu-viettel,https://www.tracuugoicuoc.com/posts/tra-cuu-hoa-don-dien-tu-viettel,RETAINED
+gói Viettel kèm YouTube Premium,gói Viettel kèm YouTube Premium,INFORMATIONAL,guide-yt150-yt200-viettel-youtube-premium,https://www.tracuugoicuoc.com/posts/yt150-yt200-viettel-youtube-premium,RETAINED
+không đăng ký được MXH100,không đăng ký được MXH100,SUPPORT,guide-dang-ky-mxh100-viettel,https://www.tracuugoicuoc.com/posts/đăng-ký-mxh100-viettel,RETAINED
+không đăng ký được MXH120,không đăng ký được MXH120,SUPPORT,guide-dang-ky-mxh120-viettel,https://www.tracuugoicuoc.com/posts/đăng-ký-mxh120-viettel,RETAINED
+không đăng ký được MXH150,không đăng ký được MXH150,SUPPORT,guide-dang-ky-mxh150-viettel,https://www.tracuugoicuoc.com/posts/đăng-ký-mxh150-viettel,RETAINED
+thuê bao không đủ điều kiện V120B,thuê bao không đủ điều kiện V120B,SUPPORT,guide-dang-ky-v120b-viettel,https://www.tracuugoicuoc.com/posts/đăng-ký-v120b-viettel,RETAINED
+không đăng ký được V90B,không đăng ký được V90B,SUPPORT,guide-dang-ky-v90b-viettel,https://www.tracuugoicuoc.com/posts/đăng-ký-v90b-viettel,RETAINED
+5G135N Viettel chơi Liên Quân,5G135N Viettel chơi Liên Quân,INFORMATIONAL,guide-huong-dan-dang-ky-5g135n-choi-lien-quan,https://www.tracuugoicuoc.com/posts/huong-dan-dang-ky-5g135n-choi-lien-quan,RETAINED
+so sánh 5G135 và 5G150 Viettel,so sánh 5G135 và 5G150 Viettel,COMPARISON,guide-so-sanh-5g135-va-5g150-viettel,https://www.tracuugoicuoc.com/posts/so-sanh-5g135-va-5g150-viettel,RETAINED
+so sánh 5G135N và 5G150N Viettel,so sánh 5G135N và 5G150N Viettel,COMPARISON,guide-so-sanh-goi-5g135n-va-5g150n-viettel,https://www.tracuugoicuoc.com/posts/so-sanh-goi-5g135n-va-5g150n-viettel,RETAINED

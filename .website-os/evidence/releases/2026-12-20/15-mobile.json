@@ -1,0 +1,30 @@
+{
+  "path": "/posts/esim-viettel-yeu-song-khong-gui-duoc-sms",
+  "article_sha256": "f1da5ce747300df93e825dab0233e74e6f985e67e35f18cca658867d927d2390",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1200,
+      "alt": "Đổi sang eSIM Viettel có yếu sóng không? Khi nào SMS không gửi được",
+      "h1": "Đổi sang eSIM Viettel có yếu sóng không? Khi nào SMS không gửi được",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1200,
+      "alt": "Đổi sang eSIM Viettel có yếu sóng không? Khi nào SMS không gửi được",
+      "h1": "Đổi sang eSIM Viettel có yếu sóng không? Khi nào SMS không gửi được",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

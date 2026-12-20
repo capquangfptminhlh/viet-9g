@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/bat-volte-khi-roaming-viettel
+primary_intent: SUPPORT
+primary_keyword: roaming Viettel có mạng nhưng không gọi được
+intent_review: Chỉ xử lý có data nhưng mất thoại khi roaming.
+reason: Hướng dẫn PDF nêu HDCALL gửi 191 và điều kiện thiết bị, mạng đối tác tùy điểm đến.
+source_references:
+- https://international.viettel.vn/uploads/ckfinder/files/5_HD%20su%20dung%20VOLTE%20Roaming_hinh%20anh.pdf#page=1
+image_path: /images/volte-viettel-android.svg
+markdown_sha256: aef4e5b66e116deadd3d3879af7ac84a417590a2347faafa7514be77f93317d1

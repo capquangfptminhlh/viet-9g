@@ -8,13 +8,13 @@ tags: ["Viettel", "V90B", "đăng ký không được", "hỗ trợ"]
 
 # Đăng ký V90B không được? Cách kiểm tra cú pháp và điều kiện
 
-**Nếu V90B không đăng ký được, hãy kiểm tra nguyên nhân trước khi gửi lại.** Bài này chỉ xử lý troubleshooting; thông tin thương mại và quyền lợi của gói được giữ tại [trang V90B](/goi-cuoc/v90b/).
+**Nếu V90B không đăng ký được, hãy kiểm tra nguyên nhân trước khi gửi lại.** Nếu bạn cần một gói thay thế, hãy [so sánh các gói data kèm phút gọi](/goi-cuoc/v90b/).
 
 ## Cú pháp website
 
 > **V90B GB** gửi **290**
 
-Đây là luồng CTA được khóa của website.
+`GB` là mã đại lý của website. Hãy đối chiếu nội dung này với tin nhắn bạn đã gửi.
 
 ## Kiểm tra theo thứ tự
 
@@ -32,17 +32,17 @@ Không suy diễn rằng tất cả thuê bao đều đăng ký được V90B. N
 
 ### Trạng thái SIM và tài khoản
 
-Nếu SMS báo thiếu điều kiện hoặc trạng thái dịch vụ chưa phù hợp, xử lý đúng thông báo đó trước khi thử lại. Bài này không tự kết luận số dư hay trạng thái gói của từng thuê bao.
+Nếu Viettel báo thuê bao chưa đủ điều kiện hoặc dịch vụ đang bị hạn chế, xử lý theo nội dung thông báo trước khi thử lại.
 
 ### SMS phản hồi
 
 Hãy giữ nguyên văn tin nhắn trả về. Đây là bằng chứng tốt nhất để phân loại lỗi.
 
-## FAQ
+## Câu hỏi thường gặp
 
-### Xem giá/data/quyền lợi V90B ở đâu?
+### Xem giá và ưu đãi V90B ở đâu?
 
-Tại [landing V90B](/goi-cuoc/v90b/).
+Hãy kiểm tra giá và ưu đãi áp dụng cho số của bạn trên ứng dụng Viettel. Bạn cũng có thể tham khảo [các gói combo](/goi-cuoc/v90b/) để so sánh.
 
 ### Website dùng cú pháp gì?
 
@@ -54,4 +54,11 @@ Không. Nên xác định nguyên nhân trước.
 
 ## Kết luận
 
-Landing `/goi-cuoc/v90b/` là canonical owner cho intent gói V90B; bài này được giữ như trang hỗ trợ lỗi đăng ký. Cách phân vai này giảm cannibalization và loại bỏ các claim cũ không còn đủ evidence.
+Nếu tin nhắn đã đúng mã V90B nhưng bạn chưa rõ lý do bị từ chối, hãy giữ lại phản hồi để nhờ Viettel kiểm tra tình trạng thuê bao.
+
+Bảng gói trả trước năm 2025 bên dưới chỉ giúp đối chiếu mã từng được Viettel công bố. Hãy kiểm tra ưu đãi cho số của bạn trên Viettel Tammi. Cú pháp có mã GB gửi 290 thuộc kênh đại lý của website.
+
+## Nguồn tham khảo
+
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)
+- [Viettel hướng dẫn kiểm tra các gói thuê bao có thể đăng ký](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672)

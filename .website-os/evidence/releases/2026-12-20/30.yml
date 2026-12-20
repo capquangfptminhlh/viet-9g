@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói Viettel kèm YouTube Premium
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/yt150-yt200-viettel-youtube-premium
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-4g-social-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/30-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://baochinhphu.vn/nha-mang-bat-tay-big-tech-mo-rong-dich-vu-so-co-ban-quyen-102261004172950042.htm
+- https://banquyen.gov.vn/nha-mang-ban-goi-5g-kem-dich-vu-ban-quyen-948082339547148054.html
+reason: Đối chiếu YT150, YT200 với hai bản tin tháng 10. Chưa kích hoạt YouTube Premium.
+intent_review: 'YT150 và YT200 Viettel: gói 5G kèm YouTube Premium có gì?'
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: d2ae7b5a9dadbab606818a741f51a247f02fe843e8ad88703b3836f34b705358
+markdown_sha256: d65ecc56be11f3c1dca41cddfe2e2e45feae12dad913c9609a963e0dacb17f69
+production_publication_status: PENDING_LIVE_CHECK

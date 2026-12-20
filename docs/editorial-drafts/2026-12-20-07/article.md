@@ -33,18 +33,18 @@ Với Xiaomi, OPPO hoặc Huawei, tìm từ khóa “SIM” hoặc “dữ liệ
 
 ## 3. Xác nhận gói trên đúng số Viettel
 
-Dùng Wi-Fi tin cậy để mở My Viettel và đăng nhập bằng số có gói. Kiểm tra tên gói, dung lượng còn lại và hạn dùng. Viettel cũng cung cấp chức năng tra cứu trên cổng hỗ trợ chính thức. Nếu gói vẫn còn, không vội đăng ký lại.
+Dùng Wi-Fi tin cậy để mở Viettel Tammi và đăng nhập bằng số có gói. Kiểm tra tên gói, dung lượng còn lại và hạn dùng. Viettel cũng cung cấp chức năng tra cứu trên cổng hỗ trợ chính thức. Nếu gói vẫn còn, không vội đăng ký lại.
 
 Ví dụ: bạn dùng SIM A cho cuộc gọi công việc và SIM B là Viettel có gói SD90. Chọn B cho data, giữ A làm số gọi nếu máy cho phép. [Trang thông tin SD90](/goi-cuoc/sd90) giúp đối chiếu gói, nhưng trạng thái gói trên SIM B mới là căn cứ để sử dụng. Không giả định SIM A được hưởng ưu đãi của B.
 
-Nếu chưa có gói phù hợp, xem [danh mục gói data Viettel](/goi-cuoc/data) rồi kiểm tra điều kiện dành cho số của bạn trên My Viettel. Không cần mua gói chỉ để thử đường mạng.
+Nếu chưa có gói phù hợp, xem [danh mục gói data Viettel](/goi-cuoc/data) rồi kiểm tra điều kiện dành cho số của bạn trên Viettel Tammi. Không cần mua gói chỉ để thử đường mạng.
 
 ## 4. Thử kết nối với lượng dữ liệu nhỏ
 
-1. Ghi lại dung lượng trên My Viettel khi đang có Wi-Fi.
+1. Ghi lại dung lượng trên Viettel Tammi khi đang có Wi-Fi.
 2. Đảm bảo gói còn data, đã chọn đúng SIM, rồi tắt Wi-Fi trong chốc lát.
 3. Mở một trang chữ nhẹ chưa tải trước đó. Không dùng bài kiểm tra tốc độ hoặc tải video để chẩn đoán bước đầu.
-4. Bật lại Wi-Fi; kiểm tra cấu hình SIM và lưu lượng trên My Viettel. Số liệu có thể cập nhật không đồng thời, nên một lần thử nhỏ chưa đủ để kết luận cước.
+4. Bật lại Wi-Fi; kiểm tra cấu hình SIM và lưu lượng trên Viettel Tammi. Số liệu có thể cập nhật không đồng thời, nên một lần thử nhỏ chưa đủ để kết luận cước.
 5. Nếu vẫn không kết nối được, kiểm tra chế độ máy bay, sóng, và trạng thái gói. Liên hệ Viettel nếu thuê bao bị chặn hoặc không xác định được nguyên nhân. Không xóa eSIM, đặt lại toàn bộ thiết bị hay mua thêm gói chỉ vì thử một lần thất bại.
 
 | Triệu chứng | Nên kiểm tra trước |

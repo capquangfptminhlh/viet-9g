@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-16e-viettel-sim-lock-mo-khoa
+primary_intent: INFORMATIONAL
+primary_keyword: mở khóa SIM iPhone 16e Viettel
+intent_review: iPhone 16e Viettel SIM lock là gì? Điều kiện mở khóa sau cam kết
+reason: Đối chiếu PDF khóa mạng iPhone 16e, tách điều kiện trả trước và trả sau theo hợp đồng.
+source_references:
+- https://media.vietteltelecom.vn/upload/ckfinder/files/CT%20Viettel%20tr%E1%BB%A3%20gi%C3%A1%20iPhone%2016e%20khi%20mua%20c%C3%B9ng%20g%C3%B3i%205G%20Viettel.pdf#page=6
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 271b78805740329d4159516a55333e350e862de94ef0cfb75644435a0dfbc40e

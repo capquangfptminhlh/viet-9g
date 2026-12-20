@@ -10,11 +10,11 @@ tags: ["Viettel", "MXH100", "đăng ký không được", "hỗ trợ"]
 
 **Nếu bạn đã gửi đăng ký MXH100 nhưng hệ thống không chấp nhận, đừng gửi lặp lại nhiều lần.** Hãy kiểm tra lần lượt mã gói, cú pháp, trạng thái thuê bao và nội dung SMS phản hồi rồi mới thử lại.
 
-Trang này chỉ xử lý **intent hỗ trợ khi đăng ký MXH100 gặp lỗi**. Giá, dung lượng, chu kỳ và quyền lợi hiện hành thuộc [trang gói MXH100](/goi-cuoc/mxh100/), là URL chính cho intent thương mại/entity MXH100.
+Nếu cần chọn gói khác trong lúc kiểm tra điều kiện của MXH100, bạn có thể tham khảo [nhóm gói mạng xã hội](/goi-cuoc/mxh100/).
 
 ## Cú pháp đăng ký trên website
 
-Luồng đăng ký được khóa của website là:
+Khi kiểm tra tin đã gửi qua kênh đại lý, hãy đối chiếu cả nội dung và số nhận.
 
 > **MXH100 GB** gửi **290**
 
@@ -28,7 +28,7 @@ Tên gói phải là `MXH100`. Không thêm dấu tiếng Việt, ký tự lạ 
 
 ### 2. Kiểm tra đúng cú pháp
 
-Với luồng của website, nội dung SMS là `MXH100 GB` và đầu số nhận là `290`. Nếu điện thoại không mở đúng nội dung, quay lại [trang MXH100](/goi-cuoc/mxh100/) và bấm lại nút đăng ký.
+Tin nhắn qua đại lý có nội dung `MXH100 GB` và số nhận `290`. Nếu mã hiển thị khác, đừng gửi vội. Kiểm tra lại tên gói trong [danh mục gói mạng xã hội](/goi-cuoc/mxh100/) và trên ứng dụng Viettel.
 
 ### 3. Kiểm tra điều kiện thuê bao
 
@@ -53,7 +53,7 @@ SMS từ hệ thống là bằng chứng quan trọng nhất để phân biệt 
 
 ### Xem thông tin đầy đủ của MXH100 ở đâu?
 
-Xem tại [landing MXH100](/goi-cuoc/mxh100/). Trang đó là owner cho giá, quyền lợi, chu kỳ và CTA đăng ký; bài này chỉ xử lý lỗi đăng ký.
+Kiểm tra giá, chu kỳ và ưu đãi dành cho số của bạn trên ứng dụng Viettel. Bạn cũng có thể [xem các gói mạng xã hội](/goi-cuoc/mxh100/) để so sánh.
 
 ### Có nên gửi SMS đăng ký nhiều lần liên tiếp không?
 
@@ -61,8 +61,15 @@ Không. Nếu hệ thống đã trả về lỗi, nên xử lý đúng nguyên n
 
 ### Website có đổi mã đăng ký không?
 
-Luồng hiện tại của website giữ cú pháp **MÃ_GÓI GB gửi 290**. Với MXH100 là **MXH100 GB gửi 290**.
+Mẫu tin qua đại lý là **MÃ_GÓI GB gửi 290**. Với MXH100, hãy đối chiếu tin đã gửi với **MXH100 GB gửi 290**.
 
 ## Kết luận
 
-Khi đăng ký MXH100 không thành công, ưu tiên xác định **cú pháp hay điều kiện thuê bao**. Thông tin thương mại được tập trung ở landing MXH100; URL này chỉ giữ vai trò hỗ trợ troubleshooting để tránh hai trang cùng cạnh tranh một intent.
+Nếu tin nhắn đã đúng mà Viettel báo thuê bao không đủ điều kiện, việc sửa khoảng trắng hoặc gửi thêm cùng tin nhắn sẽ không giải quyết được nguyên nhân. Hãy kiểm tra các gói dành cho số của bạn.
+
+Bảng gói trả trước năm 2025 bên dưới chỉ giúp đối chiếu mã từng được Viettel công bố. Hãy kiểm tra ưu đãi cho số của bạn trên Viettel Tammi. Cú pháp có mã GB gửi 290 thuộc kênh đại lý của website.
+
+## Nguồn tham khảo
+
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)
+- [Viettel hướng dẫn kiểm tra các gói thuê bao có thể đăng ký](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672)

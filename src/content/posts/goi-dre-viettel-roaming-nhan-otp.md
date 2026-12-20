@@ -8,9 +8,13 @@ date: 2026-08-28
 
 Nếu bạn sống, học tập hoặc làm việc ở nước ngoài trong thời gian dài, nhu cầu thường không phải lúc nào cũng là dùng nhiều data. Nhiều người chỉ cần **duy trì roaming để nhận OTP, đăng nhập tài khoản và giữ số Viettel hoạt động ổn định**. Với nhu cầu đó, nhóm gói DRE của Viettel là một lựa chọn cần biết.
 
-> **Trả lời nhanh:** Trong hướng dẫn chính thức của Viettel về xác thực SIM ở nước ngoài, nhà mạng liệt kê ba gói data roaming tự động gia hạn: **DRE20, DRE50 và DRE100**. Các gói có chu kỳ 30 ngày, áp dụng tại 171 quốc gia/vùng lãnh thổ theo tài liệu được kiểm tra, với mức data tương ứng 50MB, 200MB và 500MB. Viettel đồng thời nhấn mạnh người ở nước ngoài cần bảo đảm roaming hoạt động để nhận SMS/OTP và duy trì truy cập các dịch vụ liên kết với số thuê bao.
+> **Trả lời nhanh:** Trong hướng dẫn chính thức của Viettel về xác thực SIM ở nước ngoài, nhà mạng liệt kê ba gói data roaming tự động gia hạn: **DRE20, DRE50 và DRE100**. Các gói có chu kỳ 30 ngày, với mức data tương ứng 50MB, 200MB và 500MB. Viettel đồng thời nhấn mạnh người ở nước ngoài cần bảo đảm roaming hoạt động để nhận SMS/OTP và duy trì truy cập các dịch vụ liên kết với số thuê bao.
 
 Bài này tập trung vào **gói DRE và bài toán duy trì roaming/OTP dài hạn**. Nếu bạn đang bị chặn do chưa xác thực thông tin, xem hướng dẫn riêng [xác thực SIM Viettel ở nước ngoài](/posts/xac-thuc-sim-viettel-o-nuoc-ngoai/). Nếu mục tiêu là chọn gói cho chuyến đi Lào, xem [roaming Viettel đi Lào](/posts/roaming-viettel-di-lao/).
+
+## Kiểm tra nước đến trước khi đăng ký
+
+Hai tài liệu của Viettel ghi phạm vi khác nhau. Bài giới thiệu DRE nêu 158 quốc gia và vùng lãnh thổ, còn hướng dẫn xác thực SIM ở nước ngoài nêu 171. Hãy kiểm tra quốc gia, mạng đối tác và mã DRE trên kênh roaming của Viettel trước chuyến đi. Không nên dựa vào số lượng quốc gia để kết luận gói dùng được ở nơi bạn đến.
 
 ## DRE20, DRE50 và DRE100 là gì?
 
@@ -18,9 +22,9 @@ Theo tài liệu Viettel về hỗ trợ thuê bao đang ở nước ngoài, DRE
 
 | Gói | Giá cước | Data | Chu kỳ | Phạm vi áp dụng theo nguồn Viettel |
 |---|---:|---:|---:|---|
-| DRE20 | 20.000đ | 50MB | 30 ngày | 171 quốc gia/vùng lãnh thổ |
-| DRE50 | 50.000đ | 200MB | 30 ngày | 171 quốc gia/vùng lãnh thổ |
-| DRE100 | 100.000đ | 500MB | 30 ngày | 171 quốc gia/vùng lãnh thổ |
+| DRE20 | 20.000đ | 50MB | 30 ngày | Tra theo điểm đến |
+| DRE50 | 50.000đ | 200MB | 30 ngày | Tra theo điểm đến |
+| DRE100 | 100.000đ | 500MB | 30 ngày | Tra theo điểm đến |
 
 Viettel lưu ý thông tin gói roaming có thể thay đổi theo từng thời điểm. Vì vậy trước khi đăng ký hoặc gia hạn, bạn nên kiểm tra lại trên cổng chuyển vùng quốc tế chính thức hoặc qua kênh chăm sóc khách hàng Viettel.
 
@@ -93,3 +97,6 @@ Nếu data roaming có nhưng gọi thoại gặp lỗi, xem [cách bật VoLTE 
 - Viettel Telecom — **Thông báo thuê bao Viettel bị chặn do chưa xác thực thông tin**, 18/06/2026: bổ sung hướng dẫn về roaming, khả năng nhận OTP và các kênh hỗ trợ khi khách hàng ở nước ngoài.
 
 Thông tin roaming, giá, data và phạm vi áp dụng có thể thay đổi theo thời điểm. Trước khi đăng ký, hãy xác minh lại trên kênh chính thức Viettel; bài này không thay thế bảng giá roaming hiện hành của nhà mạng.
+
+- [Viettel giới thiệu gói DRE để giữ số và nhận OTP ở nước ngoài](https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/giu-so-dien-thoai-duy-tri-nhan-otp-khi-ra-nuoc-ngoai-voi-goi-roaming-dre-viettel/10001728)
+- [Viettel hướng dẫn xác thực SIM ở nước ngoài và giới thiệu phạm vi DRE](https://www.vietteltelecom.vn/tin-tuc/chi-tiet/cung-viettel-roaming-xac-thuc-sim-chinh-chu-tai-nuoc-ngoai/16655608)
