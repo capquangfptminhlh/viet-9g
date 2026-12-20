@@ -4,16 +4,14 @@ Viettel Telecom hiện vẫn liệt kê **Nạp thẻ cào** như một tiện �
 
 > **Trả lời nhanh:** nếu bạn đã có mã thẻ cào Viettel, hãy dùng tiện ích **Nạp thẻ cào** hoặc thao tác nạp thẻ mà Viettel hiển thị trên kênh chính thức tại thời điểm thực hiện. Kiểm tra kỹ mã thẻ, số thuê bao và trạng thái giao dịch trước khi thử lại nhiều lần.
 
-**Meta description:** Cách nạp thẻ cào Viettel bằng mã thẻ và phân biệt với nạp tiền online: kiểm tra mã thẻ, số thuê bao, lỗi nhập sai và kênh Viettel chính thức.
-
 ## Nạp thẻ cào Viettel khác nạp tiền online thế nào?
 
-Đây là hai user job gần nhau nhưng không giống nhau:
+Chọn cách nạp theo thông tin bạn đang có.
 
 - **Nạp thẻ cào:** bạn đã có thẻ cào hoặc mã thẻ và muốn đưa giá trị của mã đó vào thuê bao.
 - **Nạp tiền online:** bạn bắt đầu từ số điện thoại cần nạp và tiếp tục thanh toán trên cổng điện tử.
 
-Nếu bạn không có mã thẻ cào mà muốn nạp trực tiếp bằng số điện thoại, xem owner riêng [nạp tiền Viettel trả trước online](/posts/nap-tien-viettel-tra-truoc-online/).
+Nếu chỉ có số điện thoại và muốn nạp trực tiếp, xem hướng dẫn [nạp tiền Viettel trả trước online](/posts/nap-tien-viettel-tra-truoc-online/).
 
 ## Cách nạp thẻ cào Viettel an toàn
 
@@ -25,7 +23,7 @@ Trước khi nhập, kiểm tra mã thẻ còn nguyên vẹn, không bị thiế
 
 Cổng Viettel Telecom hiện vẫn liệt kê **Nạp thẻ cào** trong nhóm tiện ích thanh toán. Khi thao tác trên website/app, hãy kiểm tra tên miền hoặc ứng dụng chính thức trước khi nhập mã.
 
-Bài này không tự gán một cú pháp USSD cố định vì giao diện và phương thức hỗ trợ có thể thay đổi. Hãy ưu tiên đúng hướng dẫn Viettel đang hiển thị tại thời điểm bạn thực hiện.
+Hãy ưu tiên đúng hướng dẫn Viettel đang hiển thị tại thời điểm bạn thực hiện.
 
 ### 3. Nhập mã thẻ thật chính xác
 
@@ -33,7 +31,7 @@ Các chuỗi số dài rất dễ nhập nhầm. Nên đối chiếu từng nhó
 
 ### 4. Kiểm tra lại tài khoản sau khi nạp
 
-Sau khi hệ thống báo giao dịch hoàn tất, bạn có thể kiểm tra số dư theo owner [cách kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/). Đây là bước read-back thực tế để biết giá trị đã được ghi nhận hay chưa.
+Sau khi nhận thông báo giao dịch thành công, hãy [kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/) để biết số tiền đã được ghi nhận hay chưa.
 
 ## Nếu nạp thẻ cào Viettel báo lỗi thì nên kiểm tra gì?
 
@@ -58,13 +56,13 @@ Nếu mục tiêu của bạn là nạp tiền qua cổng điện tử chứ kh�
 
 ## Nạp thẻ cào có phải là thanh toán cước trả sau không?
 
-Không nên xem hai intent này là một. Thuê bao trả sau có luồng xử lý cước riêng. Nếu bạn cần tra nợ cước hoặc thanh toán cước trả sau, xem [thanh toán cước trả sau Viettel online](/posts/thanh-toan-cuoc-tra-sau-viettel-online/).
+Nếu dùng thuê bao trả sau, hãy xem cách kiểm tra số tiền còn nợ và [thanh toán cước trả sau Viettel online](/posts/thanh-toan-cuoc-tra-sau-viettel-online/).
 
 ## Câu hỏi thường gặp
 
 ### Tôi có mã thẻ Viettel thì nên vào mục nào?
 
-Viettel hiện liệt kê **Nạp thẻ cào** như một tiện ích thanh toán riêng. Đây là owner phù hợp khi đầu vào của bạn là một mã thẻ đã có.
+Khi đã có mã thẻ, bạn chọn mục **Nạp thẻ cào** trên kênh thanh toán của Viettel.
 
 ### Tôi chỉ có số điện thoại, không có mã thẻ thì sao?
 
@@ -74,13 +72,7 @@ Dùng luồng [nạp tiền Viettel trả trước online](/posts/nap-tien-viett
 
 Xem [cách kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/) để xác minh số dư sau giao dịch.
 
-### Bài này có cung cấp cú pháp nạp thẻ cố định không?
+## Nguồn tham khảo
 
-Không. Vì bài chỉ dùng những gì đã được xác minh từ nguồn Viettel hiện hành, mình không đóng đinh một cú pháp nếu chưa có first-party evidence đủ mới trong run này.
-
-## Nguồn kiểm chứng
-
-- Viettel Telecom, cổng dịch vụ chính thức — nhóm **Tiện ích thanh toán** hiện liệt kê riêng **Thanh toán cước/Nạp tiền**, **Tra cứu Hóa đơn điện tử** và **Nạp thẻ cào**; quan sát ngày 21/08/2026.
-- Viettel Telecom, cổng dịch vụ Di động — cùng hệ thống tiếp tục hiển thị **Nạp thẻ cào** là tiện ích chính thức; quan sát ngày 21/08/2026.
-
-**Cập nhật:** 21/08/2026.
+- [Viettel giải thích sự khác nhau giữa mã thẻ cào và số sê-ri](https://shop.viettel.vn/tin-tuc/chi-tiet/nap-the-cao-bang-so-seri-qua-my-viettel-co-duoc-khong/17640668)
+- [Cổng nạp tiền trả trước và thanh toán trả sau của Viettel](https://www.viettel.vn/vx/pay)

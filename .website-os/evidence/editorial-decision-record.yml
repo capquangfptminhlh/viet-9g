@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: mua SIM Viettel online chọn số
+primary_keyword: nạp thẻ cào Viettel bằng mã thẻ
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/mua-sim-viettel-online-chon-so
+canonical_url: https://www.tracuugoicuoc.com/posts/nap-the-cao-viettel-bang-ma-the
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/22-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/23-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.vietteltelecom.vn/tin-tuc/tin-dich-vu/tra-cuu-sim-so-dep-viettel-gia-re-tren-kenh-so-de-dang-tien-loi/19734836
-- https://hub.vietteltelecom.vn/vx/di-dong/sim-so
-reason: Chỉ hướng dẫn chọn số và đọc đơn hàng, chưa đăng ký thay chủ SIM.
-intent_review: 'Mua SIM Viettel online: cách chọn số và đăng ký chính chủ'
+- https://shop.viettel.vn/tin-tuc/chi-tiet/nap-the-cao-bang-so-seri-qua-my-viettel-co-duoc-khong/17640668
+- https://www.viettel.vn/vx/pay
+reason: Phân biệt mã nạp và số sê-ri. Không nạp thử.
+intent_review: Mã thẻ cào, khác với nạp tiền qua cổng trực tuyến.
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: b0315fee5c39ef4f986367f444780e9ffe3c322f28c76cff9ae248dab3d64069
-markdown_sha256: affea862a6975101db401a2c4e68183da2e1d33a13c0dfc824168cfc4bc0f708
+article_sha256: d14916b2cec5dd23217ea43807d9c7cdbf1527344cc8ff734489e0c40b6b4bcc
+markdown_sha256: 697748e3c26254aae225d42d65bc13271710dce9ea74b57edc7a54734153d8cf
 production_publication_status: PENDING_LIVE_CHECK
