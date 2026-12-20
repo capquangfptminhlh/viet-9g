@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói Viettel livestream bán hàng
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-viettel-livestream-ban-hang
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-viettel-livestream-ban-hang.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/10-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G160
+- https://www.viettel.vn/vx/di-dong/goi-data/5GMAX200
+reason: Đo tải lên và thời lượng buổi bán hàng, tách khỏi xem video trực tuyến.
+intent_review: Livestream bán hàng
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 31e0547e9e3a669ca9fb3b53884e159b55402470680f9a96522d5582e04fe649
+markdown_sha256: 31634f0af3ea620c4c6ef8f2c84482c887310f40d4d23a0172326aaeb2d5e483
+production_publication_status: PENDING_LIVE_CHECK
