@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-data-viettel-phat-wifi-cho-laptop",
+  "article_sha256": "08155fc172c49dab76d7886876a6c3f937a1a459bdbeb37b636083f0a6722882",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Phát Wi-Fi Viettel cho laptop cần bao nhiêu GB mỗi ngày?",
+      "src": "/images/guides/goi-data-viettel-phat-wifi-cho-laptop.svg",
+      "h1": "Phát Wi-Fi Viettel cho laptop cần bao nhiêu GB mỗi ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Phát Wi-Fi Viettel cho laptop cần bao nhiêu GB mỗi ngày?",
+      "src": "/images/guides/goi-data-viettel-phat-wifi-cho-laptop.svg",
+      "h1": "Phát Wi-Fi Viettel cho laptop cần bao nhiêu GB mỗi ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
