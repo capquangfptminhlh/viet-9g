@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: kiểm tra dung lượng 4G Viettel còn lại
+primary_keyword: đổi điểm Viettel++ sang data
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/c%C3%BA-ph%C3%A1p-ki%E1%BB%83m-tra-dung-l%C6%B0%E1%BB%A3ng-data-4g-viettel-c%C3%B2n-l%E1%BA%A1i
+canonical_url: https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/viettel-check-balance-banner.jpg
+image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: cf1-mobile.json
+mobile_evidence_ref: cf11-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://098.viettel.vn/tin-tuc/chi-tiet/bat-mi-4-cach-kiem-tra-thong-tin-luu-luong-goi-cuoc-viettel/12831304/
-- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
-reason: Bổ sung cú pháp tra dung lượng và ví dụ về hạn mức ngày.
-intent_review: Tra số dư data, tách khỏi hủy gia hạn.
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tinh-nang-doi-diem-tren-098-da-duoc-nang-cap-len-viettel-tammi/18325064
+- https://media.vietteltelecom.vn/upload/ckfinder/files/PL1_The%20le%20chuong%20trinh%20Viettel%2B%2B%20nam%202026.pdf#page=11
+reason: Sửa kênh đổi điểm và giải thích hai thời hạn.
+intent_review: Chọn data theo thời hạn khi đổi điểm.
 scope_note: Cloudflare Pages single-article release; preview and production checks are recorded separately.
-article_sha256: 38bd70bd526ebedbb65ab1145d2c3b3acad44db92dd06b8b6b2e0aa17d874e28
-markdown_sha256: ec43493d77652c605664bbc93c8e7cd5471807fcb64bcd9b4ce6a1cbe3fd3f1f
+article_sha256: 194fbe1126b04a5a68913e291b37c9052ed9a4003435d5ea2786c85e63606e86
+markdown_sha256: 00d5c7a3dfb16b81dc9308f5427cfbf590f366dc3ef95032f7d8f9bb1ac82c99
 production_publication_status: PENDING_LIVE_CHECK
