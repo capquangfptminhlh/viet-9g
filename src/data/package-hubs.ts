@@ -6,6 +6,9 @@ export interface PackageHub {
   slug: PackageHubSlug;
   title: string;
   description: string;
+  question: string;
+  checks: string[];
+  guides: [string, string][];
   matches: (pkg: VerifiedPackage) => boolean;
 }
 
@@ -13,31 +16,46 @@ export const packageHubs: readonly PackageHub[] = [
   {
     slug: 'data',
     title: 'Gói data Viettel',
-    description: 'So sánh các gói data có thông tin ưu đãi đã được xác minh.',
+    description: 'Gói cấp data mỗi ngày phù hợp nếu bạn dùng mạng đều đặn. Gói cấp một lần cho cả kỳ linh hoạt hơn khi bạn chỉ cần nhiều dữ liệu vào một vài ngày.',
+    question: 'Gói data tính theo ngày hay cả chu kỳ?',
+    checks: ["Xem dung lượng được cấp mỗi ngày hay dùng chung trong cả kỳ.", "Đối chiếu thời điểm cấp lại và điều gì xảy ra khi dùng hết data.", "Kiểm tra gói đang dùng trước khi mua thêm để tránh trùng ưu đãi."],
+    guides: [["cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại", "Kiểm tra data còn lại"], ["kiem-tra-toc-do-mang-my-viettel", "Đo tốc độ mạng bằng My Viettel"]],
     matches: (pkg) => pkg.category === 'data',
   },
   {
     slug: 'mang-xa-hoi',
     title: 'Gói mạng xã hội Viettel',
-    description: 'So sánh các gói mạng xã hội có thông tin ưu đãi đã được xác minh.',
+    description: 'Hãy đối chiếu tên ứng dụng và loại hoạt động được ưu đãi. Khi mở một đường dẫn ra ngoài ứng dụng, bạn có thể phải dùng dung lượng thông thường.',
+    question: 'Gói mạng xã hội có bao gồm mọi truy cập không?',
+    checks: ["Tách hạn mức dùng cho ứng dụng khỏi data dùng cho các trang khác.", "Kiểm tra điều kiện khi xem video, gọi qua mạng hoặc mở liên kết ngoài.", "Nếu đang có một gói khác, xem hai ưu đãi có dùng cùng lúc được không."],
+    guides: [["huy-gia-han-mxh100-dai-han-viettel", "Kiểm tra gia hạn MXH100 dài hạn"], ["tv360-viettel-co-ton-data-4g-5g-khong", "Xem TV360 có trừ data không?"]],
     matches: (pkg) => pkg.category === 'social',
   },
   {
     slug: 'combo',
     title: 'Gói combo Viettel',
-    description: 'So sánh các gói combo có thông tin ưu đãi đã được xác minh.',
-    matches: (pkg) => pkg.category === 'combo' && !pkg.code.toUpperCase().startsWith('5G'),
+    description: 'Nếu vừa truy cập mạng vừa gọi điện thường xuyên, hãy so sánh riêng data, phút gọi nội mạng và phút gọi ngoại mạng. Tổng số phút có thể không áp dụng cho mọi cuộc gọi.',
+    question: 'Khi nào nên chọn combo thoại và data?',
+    checks: ["Xác định bạn thường gọi trong mạng Viettel hay sang mạng khác.", "Xem giới hạn từng cuộc gọi và tổng phút trong cả kỳ.", "So sánh phần data còn lại với lượng bạn thường dùng trong tháng."],
+    guides: [["kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195", "Kiểm tra số phút gọi còn lại"], ["viettel-co-4g-nhung-khong-goi-duoc-sau-tat-2g", "Có 4G nhưng không gọi được"]],
+    matches: (pkg) => pkg.category === 'combo' && (!pkg.code.toUpperCase().startsWith('5G') || pkg.benefits.some(b=>b.includes('ngoại mạng'))),
   },
   {
     slug: '5g',
     title: 'Gói 5G Viettel',
-    description: 'So sánh các gói có mã gói 5G và thông tin ưu đãi đã được xác minh.',
-    matches: (pkg) => pkg.code.toUpperCase().startsWith('5G'),
+    description: 'Chỉ chọn gói cước chưa đủ để đảm bảo kết nối 5G. Bạn cần kiểm tra thiết bị, SIM đang dùng để truy cập mạng, cài đặt di động và vùng phủ sóng.',
+    question: 'Đăng ký gói 5G có đủ để dùng mạng 5G không?',
+    checks: ["Kiểm tra điện thoại có hỗ trợ 5G và đã chọn đúng SIM dữ liệu.", "Xem chế độ mạng và kiểm tra vùng phủ sóng tại nơi sử dụng.", "Đối chiếu dung lượng, chu kỳ và ưu đãi thoại của gói trước khi đăng ký."],
+    guides: [["sim-4g-viettel-co-dung-duoc-5g-khong", "SIM 4G có dùng được 5G không?"], ["loi-khong-dang-ky-duoc-mang-5g-viettel", "Xử lý khi không kết nối được 5G"]],
+    matches: (pkg) => pkg.code.toUpperCase().includes('5G'),
   },
   {
     slug: 'chu-ky-dai',
     title: 'Gói chu kỳ dài Viettel',
-    description: 'So sánh các gói chu kỳ dài có thông tin ưu đãi đã được xác minh.',
+    description: 'Chia tổng số tiền trả trước cho số chu kỳ để biết chi phí trung bình mỗi kỳ. Chỉ nên so sánh trực tiếp khi các kỳ có cùng số ngày và quyền lợi tương đương.',
+    question: 'Làm sao so sánh chi phí gói nhiều chu kỳ?',
+    checks: ["Xác định số tiền cần trả ngay và tổng số ngày sử dụng.", "Kiểm tra thời điểm cấp lại data trong từng chu kỳ.", "Đọc kỹ điều kiện gia hạn, hủy và quyền lợi còn lại khi thay đổi gói."],
+    guides: [["cach-huy-gia-han-4g-viettel", "Phân biệt hủy gói và dừng gia hạn"], ["cach-kiem-tra-tai-khoan-chinh", "Kiểm tra số dư trước khi đăng ký"]],
     matches: (pkg) => pkg.category === 'long_term',
   },
 ];

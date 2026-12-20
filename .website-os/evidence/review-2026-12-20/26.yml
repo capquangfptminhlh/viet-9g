@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp
+primary_intent: SUPPORT
+primary_keyword: quên mật khẩu tài khoản Viettel
+intent_review: 'Quên mật khẩu tài khoản Viettel: cách đặt lại bằng OTP'
+reason: Biểu mẫu đặt lại mật khẩu có OTP và yêu cầu từ 8 ký tự. Không gửi OTP.
+source_references:
+- https://www.vietteltelecom.vn/quen-mat-khau
+image_path: /images/viettel-check-balance-banner.jpg
+markdown_sha256: 05dd570e90ed6e2abaecaf69c3c9dc6ae731fb2607b53a5409208899d8f177fa

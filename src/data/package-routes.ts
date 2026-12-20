@@ -1,3 +1,4 @@
+import { catalogAt } from './package-catalog-runtime';
 import { loadPackageCatalog } from './package-catalog';
 import type { PackageCatalog, PackageRecord } from './package-catalog';
 import { getVerifiedPackages, type VerifiedPackage } from './verified-package';
@@ -18,6 +19,7 @@ export function getPackageRoutes(catalog: PackageCatalog = loadPackageCatalog(),
 
 /** Legacy records are intentionally metadata-only: no price, benefits, or registration CTA is exposed. */
 export function getLegacyPackageRoutes(catalog: PackageCatalog = loadPackageCatalog(), now = new Date()): LegacyPackageRoute[] {
+  catalog = catalogAt(catalog, now);
   const verifiedIds = new Set(getVerifiedPackages(catalog, now).map((pkg) => pkg.id));
   return catalog.packages
     .filter((pkg) => !verifiedIds.has(pkg.id))

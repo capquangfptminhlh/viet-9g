@@ -1,10 +1,8 @@
-# 5G135 và 5G150 Viettel: chênh 15.000đ, nên chọn gói nào?
+# 5G135 và 5G150 Viettel khác nhau thế nào theo bảng giá tháng 4/2025?
 
-Nếu đang cân nhắc giữa **5G135 và 5G150 Viettel**, điểm khác biệt đáng chú ý nhất không nằm ở chữ “5G” mà ở lượng data tốc độ cao mỗi ngày. Theo dữ liệu Viettel đã được kiểm chứng trong catalog của website, **5G135 có giá 135.000đ/30 ngày với 4GB/ngày (120GB/chu kỳ)**, còn **5G150 có giá 150.000đ/30 ngày với 6GB/ngày (180GB/chu kỳ)**. Chênh 15.000đ cho thêm 2GB mỗi ngày, tương đương thêm 60GB trong một chu kỳ 30 ngày.
+Theo bảng giá Viettel công bố ngày 03/04/2025, **5G135 có 4GB/ngày với giá 135.000đ/30 ngày**. Gói **5G150 có 6GB/ngày với giá 150.000đ/30 ngày**. Mức chênh 15.000đ tương ứng với 2GB thêm mỗi ngày, tối đa 60GB trong 30 ngày.
 
-> **Trả lời nhanh:** nếu mức dùng thường xuyên dưới khoảng 4GB/ngày, 5G135 tiết kiệm hơn. Nếu bạn thường xem video, livestream, họp trực tuyến hoặc phát hotspot và có khả năng vượt 4GB trong nhiều ngày, 5G150 tạo vùng đệm data lớn hơn với mức chênh 15.000đ/30 ngày.
-
-Thông tin gói cước có thể thay đổi theo chính sách và điều kiện thuê bao. Trước khi đăng ký, hãy kiểm tra ưu đãi thực tế được Viettel hiển thị cho chính số thuê bao của bạn.
+Nếu thuê bao của bạn vẫn có hai lựa chọn này với cùng điều kiện, hãy xem lại mức sử dụng trong vài ngày gần nhất. Dùng dưới 4GB mỗi ngày thì 5G135 tiết kiệm hơn. Nếu bạn thường xuyên dùng quá 4GB để xem video hoặc phát Wi-Fi, 5G150 có thể phù hợp hơn. Kiểm tra giá và ưu đãi đang hiển thị trên Viettel Tammi trước khi đăng ký.
 
 ## So sánh nhanh 5G135 và 5G150
 
@@ -18,7 +16,7 @@ Thông tin gói cước có thể thay đổi theo chính sách và điều ki�
 | Chênh lệch giá | — | +15.000đ |
 | Chênh lệch data | — | +2GB/ngày, +60GB/30 ngày |
 
-Nguồn dữ liệu gốc được website đối chiếu từ nội dung Viettel và lưu trong fact catalog với thời điểm kiểm tra tháng 8/2026. Các con số trên là dữ kiện đã xác minh; bài viết không suy diễn thêm điều kiện đăng ký khi chưa có nguồn chính thức đủ rõ.
+Các mức trên dùng để so sánh tại thời điểm công bố. Hãy kiểm tra giá và điều kiện mới trên Viettel Tammi trước khi chọn.
 
 ## 15.000đ thêm được gì?
 
@@ -114,11 +112,10 @@ Không nên coi là cùng một gói. Đây là hai mã khác nhau. Khi so sánh
 
 ## Kết luận
 
-**5G135 tối ưu hơn cho người muốn giữ chi phí thấp và phần lớn ngày dùng không quá 4GB data di động. 5G150 phù hợp hơn với người dùng data nặng vì chỉ tăng 15.000đ nhưng hạn mức tăng từ 4GB lên 6GB/ngày.**
+**Nếu số của bạn vẫn được áp dụng đúng mức giá và dung lượng nêu trong bảng 2025, 5G135 phù hợp hơn cho người muốn giữ chi phí thấp và phần lớn ngày dùng không quá 4GB data di động. 5G150 phù hợp hơn với người dùng data nặng vì chỉ tăng 15.000đ nhưng hạn mức tăng từ 4GB lên 6GB/ngày.**
 
 Góc quan trọng nhất không phải “gói nào nhiều GB nhất”, mà là **hạn mức ngày nào khớp với hành vi sử dụng thực tế của bạn**. Trước khi đăng ký, hãy kiểm tra quyền lợi và khả năng áp dụng trên chính thuê bao để tránh dùng thông tin của một mã gói hoặc nhóm thuê bao khác.
 
-## Nguồn tham chiếu
+## Nguồn tham khảo
 
-- Viettel Telecom: dữ liệu gói trả trước được website kiểm tra và lưu trong fact catalog, nguồn gốc `098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500`.
-- Fact catalog nội bộ: `data/package-catalog.v1.json`, retrieved 02–09/08/2026, có thời hạn freshness cho các fact gói cước.
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)

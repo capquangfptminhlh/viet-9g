@@ -59,7 +59,7 @@ Nếu muốn tiết kiệm GB, hãy kiểm tra cả chế độ dữ liệu và 
 
 ## Tự so sánh trước khi quyết định
 
-Thử 5G Tự động và LTE trong hai khoảng thời gian tương đương, cùng vị trí và tác vụ. Ghi mức pin đầu/cuối, dung lượng tiêu thụ và cảm nhận kết nối. Không so sánh ngày xem video nhiều với ngày chỉ nhắn tin rồi quy toàn bộ khác biệt cho 5G. Nếu chủ yếu gặp vấn đề tốc độ, dùng hướng dẫn riêng [đo tốc độ mạng bằng My Viettel](/posts/kiem-tra-toc-do-mang-my-viettel).
+Thử 5G Tự động và LTE trong hai khoảng thời gian tương đương, cùng vị trí và tác vụ. Ghi mức pin đầu/cuối, dung lượng tiêu thụ và cảm nhận kết nối. Không so sánh ngày xem video nhiều với ngày chỉ nhắn tin rồi quy toàn bộ khác biệt cho 5G. Nếu chủ yếu gặp vấn đề tốc độ, dùng hướng dẫn riêng [đo tốc độ mạng bằng Viettel Tammi](/posts/kiem-tra-toc-do-mang-my-viettel).
 
 ## Câu hỏi thường gặp
 

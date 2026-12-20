@@ -142,14 +142,37 @@ export function parsePackageCatalog(input: unknown): PackageCatalog {
       }
     }
   }
+  // Each release is a complete, independently validated set of public offers.
+  // Never fill gaps in a new release with values from a previous snapshot.
+  let last = generated;
+  for (const release of catalog.releases ?? []) {
+    const observed = Date.parse(release.observedAt);
+    if (observed <= last) throw new Error('Catalog release dates must increase');
+    last = observed;
+    parsePackageCatalog({ ...catalog, releases: undefined, generatedAt: release.observedAt,
+      packages: release.packages, facts: [] });
+    for (const pkg of release.packages) {
+      if (!pkg.facts.length || pkg.facts.some(f => Date.parse(f.retrievedAt) > observed ||
+        Date.parse(f.effectiveAt) > observed || Date.parse(f.expiresAt) <= observed)) {
+        throw new Error('Invalid release evidence for ' + pkg.code);
+      }
+    }
+  }
   return catalog;
 }
 
+export function catalogAt(catalog: PackageCatalog, now = new Date()): PackageCatalog {
+  const release = catalog.releases?.slice().reverse().find(row => Date.parse(row.observedAt) <= now.getTime());
+  return release ? { ...catalog, releases: undefined, generatedAt: release.observedAt,
+    packages: release.packages, facts: [] } : catalog;
+}
+
 export function getPackageById(catalog: PackageCatalog, id: string): PackageRecord | undefined {
-  return catalog.packages.find((pkg) => pkg.id === id.toLowerCase() || pkg.code.toLowerCase() === id.toLowerCase());
+  return (catalogAt(catalog).packages.find((pkg) => pkg.id === id.toLowerCase() || pkg.code.toLowerCase() === id.toLowerCase())) ?? catalog.packages.find((pkg) => pkg.id === id.toLowerCase() || pkg.code.toLowerCase() === id.toLowerCase());
 }
 
 export function getRenderablePackages(catalog: PackageCatalog, now = new Date()): PackageRecord[] {
+  catalog = catalogAt(catalog, now);
   return catalog.packages.flatMap((pkg) => {
     if (!['active', 'eligibility_required'].includes(pkg.status)) return [];
     const currentFacts = getCurrentFacts(pkg, catalog, now);

@@ -41,7 +41,7 @@ Nếu ở Nhật và Internet vẫn chạy nhưng cuộc gọi lỗi, kiểm tra
 5. cập nhật hệ điều hành/carrier settings chính thức;
 6. bật/tắt chế độ máy bay hoặc khởi động lại rồi thử một cuộc gọi thực tế.
 
-Nếu **không có mạng hoặc không có Internet** tại Nhật, đó là search job khác: dùng checklist [4G/5G, Data Roaming và APN cho roaming Nhật](/posts/viettel-roaming-nhat-ban-khong-co-mang/) thay vì chỉ tập trung vào VoLTE.
+Nếu **không có mạng hoặc không có Internet** tại Nhật, hãy kiểm tra [4G/5G, Data Roaming và APN cho roaming Nhật](/posts/viettel-roaming-nhat-ban-khong-co-mang/) thay vì chỉ tập trung vào VoLTE.
 
 ## Cách bật VoLTE roaming Viettel trên iPhone
 
@@ -126,3 +126,5 @@ Nếu bạn đang chuẩn bị chuyến đi Lào và cần chọn gói thay vì 
 - Viettel Telecom — **Đi Nhật Bản Không Có Mạng? Hướng Dẫn Bật 4G/5G Và Roaming Viettel Chi Tiết**, 14/04/2026: nguồn chính thức nêu 4G/5G, Data Roaming, VoLTE và cập nhật phần mềm khi roaming tại Nhật.
 
 Thông tin roaming và khả năng tương thích có thể thay đổi theo mạng đối tác, quốc gia, thiết bị và thời điểm. Nếu máy vẫn không gọi được sau khi kiểm tra cấu hình, hãy xác minh trạng thái thuê bao và hướng dẫn hiện hành trực tiếp với Viettel thay vì tiếp tục đổi cài đặt ngẫu nhiên.
+
+- [Hướng dẫn bật VoLTE khi chuyển vùng của Viettel (PDF)](https://international.viettel.vn/uploads/ckfinder/files/5_HD%20su%20dung%20VOLTE%20Roaming_hinh%20anh.pdf#page=1)

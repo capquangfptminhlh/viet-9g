@@ -4,8 +4,6 @@ Nếu bạn chuẩn bị đổi từ SIM vật lý sang eSIM Viettel và lo **m�
 
 > **Trả lời nhanh:** theo hướng dẫn Viettel ngày 30/06/2026, **danh bạ lưu trên SIM vật lý cũ sẽ không tự động chuyển sang eSIM**. Vì vậy, trước khi đổi, hãy sao lưu hoặc đồng bộ danh bạ sang tài khoản Google, iCloud hoặc bộ nhớ thiết bị. Sau khi eSIM được kích hoạt thành công, SIM vật lý cũ bị vô hiệu hóa.
 
-**Meta description:** Đổi eSIM Viettel có mất danh bạ không? Hướng dẫn kiểm tra nơi lưu liên hệ, sao lưu trước khi đổi eSIM và xử lý sau khi SIM vật lý bị vô hiệu hóa.
-
 ## Vì sao đổi eSIM có thể khiến bạn tưởng là mất danh bạ?
 
 Danh bạ không phải lúc nào cũng được lưu trong cùng một nơi. Một số liên hệ có thể nằm trên SIM vật lý, một số nằm trong bộ nhớ máy, Google Contacts hoặc iCloud.
@@ -72,3 +70,7 @@ Viettel cho biết các gói 4G/5G đang sử dụng được bảo lưu sau chu
 - Viettel Telecom, **“Hướng dẫn chi tiết 5 bước đổi eSIM trên Viettel Tammi cực đơn giản”**, ngày 30/06/2026. Nguồn này xác nhận quy trình chuyển đổi, việc SIM vật lý cũ bị vô hiệu hóa, gói 4G/5G được bảo lưu và danh bạ lưu trên SIM vật lý không tự chuyển sang eSIM.
 
 **Cập nhật:** 18/08/2026.
+
+- [Viettel hướng dẫn chuyển sang eSIM trên Tammi và giải đáp thắc mắc](https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972)
+- [Apple hướng dẫn nhập danh bạ từ SIM vào iPhone](https://support.apple.com/vi-vn/109325)
+- [Google hướng dẫn nhập danh bạ từ SIM trên Android](https://support.google.com/contacts/answer/15147365?co=GENIE.Platform%3DAndroid&hl=vi-VN)

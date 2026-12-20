@@ -6,7 +6,9 @@ const postsCollection = defineCollection({
     title: z.string().optional(),
     description: z.string().optional(),
     date: z.date().optional(),
-  }),
+    pubDate: z.coerce.date().optional(),
+    updatedDate: z.coerce.date().optional(),
+  }).transform(data => ({ ...data, date: data.date ?? data.pubDate })),
 });
 
 export const collections = {

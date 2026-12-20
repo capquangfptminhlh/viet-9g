@@ -8,9 +8,9 @@ tags: ["Viettel", "V120B", "SMS 290", "hỗ trợ"]
 
 # SMS V120B GB gửi 290 không mở hoặc gửi sai? Cách kiểm tra trên điện thoại
 
-**Trang này chỉ xử lý lỗi thao tác SMS của V120B trên điện thoại**, không sở hữu intent giá/gói cước và cũng không thay bài troubleshooting điều kiện thuê bao.
+**Nếu nút đăng ký V120B không mở tin nhắn, hãy kiểm tra ứng dụng SMS trên điện thoại.** Khi tin nhắn đã mở, kiểm tra số nhận, nội dung và SIM dùng để gửi.
 
-Thông tin thương mại thuộc [trang V120B](/goi-cuoc/v120b). Nếu SMS đã gửi đúng nhưng Viettel từ chối đăng ký, xem bài [đăng ký V120B không được](/posts/đăng-ký-v120b-viettel).
+Bạn có thể xem thông tin gói trên [danh mục gói combo](/goi-cuoc/v120b). Nếu đã gửi đúng cú pháp nhưng Viettel từ chối đăng ký, hãy xem hướng dẫn [đăng ký V120B không được](/posts/đăng-ký-v120b-viettel).
 
 ## Nội dung SMS đúng của website
 
@@ -22,7 +22,7 @@ Nếu nút đăng ký hoạt động đúng, điện thoại sẽ mở ứng d�
 
 Một số trình duyệt hoặc thiết bị có thể yêu cầu bạn cho phép mở ứng dụng nhắn tin. Hãy thử:
 
-1. Mở [trang V120B](/goi-cuoc/v120b) trực tiếp trên điện thoại.
+1. Mở [danh mục gói combo](/goi-cuoc/v120b) trực tiếp trên điện thoại.
 2. Bấm **Đăng ký** lại.
 3. Nếu trình duyệt hỏi quyền mở ứng dụng SMS, chọn cho phép.
 4. Kiểm tra người nhận là `290` và nội dung là `V120B GB` trước khi gửi.
@@ -35,23 +35,21 @@ Không gửi nếu mã gói hoặc mã đại lý bị thay đổi. Với websit
 
 `V120B GB`
 
-Nếu thấy nội dung khác, quay lại landing V120B và thử lại thay vì tự sửa theo phỏng đoán.
+Nếu nội dung bị thay đổi, hãy dừng lại và đối chiếu với hướng dẫn của kênh bạn đang dùng.
 
 ## Đã gửi nhưng không nhận phản hồi
 
 Hãy chờ phản hồi hệ thống trong một khoảng hợp lý và kiểm tra ứng dụng SMS có gửi thành công hay không. Nếu tin nhắn không được gửi ở cấp thiết bị, đây là lỗi thao tác/SMS chứ chưa phải bằng chứng rằng V120B không áp dụng cho thuê bao.
 
-Nếu SMS đã gửi thành công và Viettel trả thông báo từ chối, chuyển sang bài [kiểm tra lỗi đăng ký V120B](/posts/đăng-ký-v120b-viettel) để xử lý đúng intent.
+Khi tin đã gửi thành công nhưng Viettel từ chối yêu cầu, hãy [kiểm tra lỗi đăng ký V120B](/posts/đăng-ký-v120b-viettel).
 
-## Vì sao V120B có ba URL khác nhau trên site?
+## Nên kiểm tra gì trước khi thử lại?
 
-- `/goi-cuoc/v120b`: owner cho **entity/commercial intent**.
-- `/posts/đăng-ký-v120b-viettel`: owner cho **registration troubleshooting**.
-- URL hiện tại: owner cho **SMS/deep-link troubleshooting**.
+- Nếu tin còn trong ô soạn thảo, hãy kiểm tra lại người nhận và nội dung.
+- Nếu điện thoại báo gửi thất bại, hãy kiểm tra SIM và sóng di động.
+- Nếu đã gửi được, hãy kiểm tra phản hồi và trạng thái gói trên Viettel Tammi.
 
-Ba trang chỉ được giữ khi phục vụ ba user job khác nhau; không lặp lại toàn bộ bảng giá/quyền lợi giữa các trang.
-
-## FAQ
+## Câu hỏi thường gặp
 
 ### Cú pháp website là gì?
 
@@ -63,8 +61,15 @@ Xem [đăng ký V120B không được](/posts/đăng-ký-v120b-viettel).
 
 ### Nếu muốn xem giá và quyền lợi V120B?
 
-Xem [landing V120B](/goi-cuoc/v120b).
+Xem [các gói combo](/goi-cuoc/v120b) và đối chiếu các gói đang được cung cấp cho số của bạn trên Viettel Tammi.
 
 ## Kết luận
 
-URL này được retarget thành **troubleshooting kỹ thuật SMS**. Nó không còn cạnh tranh trực tiếp với landing V120B hoặc bài xử lý điều kiện thuê bao, đồng thời giữ nguyên hợp đồng đăng ký `V120B GB → 290`.
+Khi đăng ký qua đại lý, hãy kiểm tra đúng nội dung và đầu số `V120B GB → 290`. Chỉ sử dụng ưu đãi sau khi có xác nhận kích hoạt.
+
+Bảng gói trả trước năm 2025 bên dưới chỉ giúp đối chiếu mã từng được Viettel công bố. Hãy kiểm tra ưu đãi cho số của bạn trên Viettel Tammi. Cú pháp có mã GB gửi 290 thuộc kênh đại lý của website.
+
+## Nguồn tham khảo
+
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)
+- [Viettel hướng dẫn kiểm tra các gói thuê bao có thể đăng ký](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672)

@@ -90,3 +90,26 @@
   }
 }
 
+
+/* The article text is emitted as static HTML, including headings and tables. */
+.viettel-post-content { line-height:1.8; overflow-wrap:anywhere; color:#26384c; }
+.viettel-post-content h1, .viettel-post-content h2, .viettel-post-content h3 {
+  font-weight:800; line-height:1.3; color:#0f2036; text-wrap:balance; scroll-margin-top:1.5rem;
+}
+.viettel-post-content h1 {font-size:clamp(1.6rem,4.1vw,2.35rem); margin:1rem 0}
+.viettel-post-content h2 {font-size:clamp(1.25rem,3vw,1.55rem); margin:2rem 0 .8rem}
+.viettel-post-content h3 {font-size:1.1rem;margin:1.5rem 0 .6rem}
+.viettel-post-content :is(p, ul, ol, blockquote, table) { margin:1em 0; }
+.viettel-post-content ul {list-style:disc;padding-inline-start:1.3rem}
+.viettel-post-content ol {list-style:decimal;padding-inline-start:1.3rem}
+.viettel-post-content li+li { margin-top:.45em }
+.viettel-post-content a { color:#aa1431;text-decoration:underline;text-underline-offset:.2em }
+.viettel-post-content :is(blockquote,.archive-note) { background:#fff6f5;border-left:3px solid #cf1434;padding:.35rem 1rem }
+.viettel-post-content table { display:block; overflow-x:auto; font-size:.95rem }
+.viettel-post-content :is(td,th) { border:1px solid #d9dfeb; padding:.6rem .8rem; min-width:7rem }
+.viettel-post-content th { background:#eff4f9 }
+.viettel-post-content pre { overflow-x:auto; }
+.article-toc { padding:1rem 1.3rem; background:#f6f8fb; border-radius:.75rem; font-size:.95rem }
+.article-toc ul { margin-bottom:0; }
+.article-toc li a { display:inline-block; padding:.2rem 0; color:#144f70 }
+@media(max-width:640px){.viettel-post-content{font-size:1rem}.viettel-post-content h1{font-size:1.5rem}}
