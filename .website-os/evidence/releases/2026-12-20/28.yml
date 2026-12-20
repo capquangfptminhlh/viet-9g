@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: tra cứu hóa đơn điện tử Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-cuu-hoa-don-dien-tu-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-check-balance-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/28-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.vietteltelecom.vn/index.php/tra-cuu-hoa-don-dien-tu
+reason: Giới hạn ở hóa đơn dịch vụ, đối chiếu loại thuê bao, mã xác thực và ngày lập.
+intent_review: 'Tra cứu hóa đơn điện tử Viettel: số điện thoại, mã xác thực và ngày lập hóa đơn'
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: 677b4858161c606a542cf331feb244f75f9e2a48966753a6ac8305446f3f0500
+markdown_sha256: fddb67856f4361e27debf5f8f16348f0652e4c1b7d171ffa6bf4482eff0f645d
+production_publication_status: PENDING_LIVE_CHECK
