@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: gói 5G150E cho eSIM Viettel
+primary_keyword: gói DRE Viettel nhận OTP ở nước ngoài
 primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/goi-5g150e-viettel-esim
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-dre-viettel-roaming-nhan-otp
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/blogger/topic-b1-esim-5g-tuong-thich-4435b941a4f9.svg
+image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/17-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/18-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/hoa-mang-esim-tan-huong-5g-sieu-toc-voi-uu-dai-len-den-200gb-data-thang/19892340
-- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/viettel-giam-toi-hon-50-phi-chuyen-doi-esim-uu-dai-cao-hon-tren-ung-dung-viettel-tammi/17076372
-reason: Đối chiếu 30, 90 và 180 ngày. Không khẳng định SIM cũ đủ điều kiện.
-intent_review: 'Gói 5G150E Viettel cho eSIM: giá, chu kỳ và cách đăng ký 2026'
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/giu-so-dien-thoai-duy-tri-nhan-otp-khi-ra-nuoc-ngoai-voi-goi-roaming-dre-viettel/10001728
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/cung-viettel-roaming-xac-thuc-sim-chinh-chu-tai-nuoc-ngoai/16655608
+reason: Giữ hai phạm vi theo hai nguồn riêng, không suy ra vùng phủ thực tế.
+intent_review: Gói DRE Viettel là gì? Cách duy trì roaming và nhận OTP ở nước ngoài
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: 26e90760c685bc90de840e8456b6f46004a454dd3e850b5c74656e8aa8ba2f05
-markdown_sha256: 26bb771a7cfbd91e6abf304ee6600aa0101c806188c52e85f9fa7586294d23dd
+article_sha256: efa9ed79bc7f0f575905c953eacfbb0582cfe7db869300835b1be0f8ac26fce9
+markdown_sha256: ea8037ffae682245ced3262ad0930402f02dd9c8d2eb64e21bdf90e9a09b3e6d
 production_publication_status: PENDING_LIVE_CHECK
