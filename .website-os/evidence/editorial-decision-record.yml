@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: nên mua gói Viettel 6 tháng hay 12 tháng
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/chon-goi-viettel-30-180-360-ngay
+primary_keyword: gói Viettel cho tài xế giao hàng
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-viettel-cho-tai-xe-giao-hang
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/chon-goi-viettel-30-180-360-ngay.svg
+image_path: /images/guides/goi-viettel-cho-tai-xe-giao-hang.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/04-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/05-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD90
-- https://www.viettel.vn/vx/di-dong/goi-data/6SD90
-- https://www.viettel.vn/vx/di-dong/goi-data/12SD90
-reason: So sánh khoản trả trước theo kỳ và số ngày dùng với ba mã cụ thể, khác bảng giá một năm.
-intent_review: Duy trì SIM lâu dài
+- https://www.viettel.vn/goi-data
+- https://www.viettel.vn/vx/di-dong/goi-data/5G29
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+reason: Lập ngân sách bản đồ, cuộc gọi và ảnh trong một ca giao hàng, khác trang đăng ký combo.
+intent_review: Tài xế giao hàng thời vụ
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 65af43bd9bae16980234868375a85f08fcc655756c74f78fdb18fa58d557fb66
-markdown_sha256: ac4df488558497c4d5bee4af7ff99259bbf780f024290d9af6fbead26f86fdba
+article_sha256: 1ad9e534596366d2fdbc76c2fe34245c5f494db2c17dc5740fd25f4b3fb34cf8
+markdown_sha256: 5a898c4e7d12229be9ec747a28d8968c144d6ceeea1ee048ffafe03f2e0a97f8
 production_publication_status: PENDING_LIVE_CHECK
