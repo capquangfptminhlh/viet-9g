@@ -1,0 +1,30 @@
+{
+  "path": "/posts/doi-sim-4g-viettel-tren-my-viettel",
+  "article_sha256": "f4ee44fd8b35d3b786fe49ab25882cfafc1e669171092dbe1c0c21ee07424a52",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1376,
+      "alt": "Đổi SIM 4G Viettel và giữ số đang dùng",
+      "h1": "Đổi SIM 4G Viettel và giữ số đang dùng",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1376,
+      "alt": "Đổi SIM 4G Viettel và giữ số đang dùng",
+      "h1": "Đổi SIM 4G Viettel và giữ số đang dùng",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
