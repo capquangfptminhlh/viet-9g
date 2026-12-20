@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: 5G135N Viettel chơi Liên Quân
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/huong-dan-dang-ky-5g135n-choi-lien-quan
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-check-balance-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/36-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/nhan-ma-mua-ve-som-chuong-trinh-2026-lck-team-roadshow-drx-homefront-presented-by-tv360/10415260
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+- https://www.viettel.vn/vx/di-dong/sim-so?tab=simData
+reason: Giá và dung lượng theo bảng chọn SIM data trả trước ngày 20/12. Kiểm tra điều kiện cho SIM đang dùng.
+intent_review: Kiểm tra hạn mức chơi game với 5G135N.
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: 203a388b7d0379fde430ff5e8f100819d85ca8bf00138343e0cebf027bd16fdc
+markdown_sha256: 29a3e44e0cfaa5127f2450ed141bb031222078c12bae96a102fd3218a0c4a571
+production_publication_status: PENDING_LIVE_CHECK
