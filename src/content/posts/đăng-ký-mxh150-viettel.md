@@ -10,15 +10,15 @@ tags: ["Viettel", "MXH150", "đăng ký không được", "hỗ trợ"]
 
 **Nếu MXH150 không đăng ký được, hãy dừng gửi lặp lại và đọc chính xác SMS phản hồi.** Phần lớn trường hợp cần phân biệt giữa lỗi nhập cú pháp và việc thuê bao chưa đáp ứng điều kiện áp dụng tại thời điểm đăng ký.
 
-Bài này chỉ sở hữu **intent troubleshooting MXH150**. Thông tin giá, dung lượng, chu kỳ, quyền lợi và CTA chính được giữ tại [trang MXH150](/goi-cuoc/mxh150/) để tránh cannibalization.
+Khi MXH150 không áp dụng cho thuê bao của bạn, hãy [xem các lựa chọn cho nhu cầu dùng mạng xã hội](/goi-cuoc/mxh150/) và kiểm tra điều kiện trên ứng dụng Viettel.
 
 ## Cú pháp của website
 
 > **MXH150 GB** gửi **290**
 
-Nếu bấm nút đăng ký trên điện thoại, website sẽ dùng đúng hợp đồng đăng ký `MÃ_GÓI GB → 290`.
+Nút đăng ký qua đại lý trên điện thoại soạn tin theo mẫu **MÃ_GÓI GB gửi 290**. Kiểm tra tên gói trước khi gửi.
 
-## Checklist xử lý
+## Cần kiểm tra những gì?
 
 ### Đúng mã gói chưa?
 
@@ -26,11 +26,11 @@ Mã là `MXH150`. Không thêm ký tự khác vào tên gói.
 
 ### Đúng kênh và cú pháp chưa?
 
-Nếu đăng ký qua website này, dùng `MXH150 GB` gửi `290`. Nếu dùng My Viettel hoặc một kênh chính thức khác, làm theo hướng dẫn hiển thị trên kênh đó.
+Nếu đăng ký qua website này, dùng `MXH150 GB` gửi `290`. Nếu dùng Viettel Tammi hoặc một kênh chính thức khác, làm theo hướng dẫn hiển thị trên kênh đó.
 
 ### Thuê bao có được áp dụng không?
 
-Không suy diễn rằng mọi SIM Viettel đều có cùng danh sách gói. Khi SMS báo không thuộc đối tượng, cần kiểm tra trực tiếp các gói khả dụng cho chính thuê bao.
+Danh sách gói có thể khác nhau giữa các thuê bao. Nếu tin nhắn báo không thuộc đối tượng, hãy kiểm tra những gói Viettel đang đề xuất cho số của bạn.
 
 ### Trạng thái thuê bao có bình thường không?
 
@@ -40,9 +40,9 @@ Nếu SIM đang bị hạn chế dịch vụ, thiếu điều kiện thanh toán
 
 Hãy giữ nguyên nội dung phản hồi để xác định nguyên nhân. Không nên dựa vào bài viết cũ hoặc cú pháp truyền miệng khi hệ thống đã trả thông báo cụ thể.
 
-## Khi nào cần xem landing MXH150?
+## Xem giá và điều kiện của MXH150 ở đâu?
 
-Khi bạn muốn biết thông tin hiện hành của gói, hãy dùng [landing MXH150](/goi-cuoc/mxh150/). Trang này cố ý không lặp lại toàn bộ thông tin gói nhằm giữ một canonical owner rõ ràng cho intent thương mại.
+Đăng nhập ứng dụng Viettel bằng số muốn đăng ký để xem giá, chu kỳ và ưu đãi. Bạn có thể tham khảo [các gói mạng xã hội](/goi-cuoc/mxh150/) nếu cần tìm lựa chọn khác.
 
 ## Câu hỏi thường gặp
 
@@ -60,4 +60,11 @@ Kiểm tra danh sách gói được đề xuất cho chính thuê bao trên kên
 
 ## Kết luận
 
-URL này được giữ như một bài **hỗ trợ lỗi đăng ký MXH150**, còn `/goi-cuoc/mxh150/` là owner cho intent gói cước/đăng ký thương mại. Cách tách này giúp người dùng đi đúng luồng và giảm cạnh tranh nội bộ giữa hai URL.
+Nếu đã kiểm tra đúng mã MXH150 và số nhận nhưng vẫn gặp lỗi, hãy giữ lại phản hồi của Viettel và hỏi bộ phận hỗ trợ về điều kiện của chính thuê bao đang dùng.
+
+Bảng gói trả trước năm 2025 bên dưới chỉ giúp đối chiếu mã từng được Viettel công bố. Hãy kiểm tra ưu đãi cho số của bạn trên Viettel Tammi. Cú pháp có mã GB gửi 290 thuộc kênh đại lý của website.
+
+## Nguồn tham khảo
+
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)
+- [Viettel hướng dẫn kiểm tra các gói thuê bao có thể đăng ký](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672)
