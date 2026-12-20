@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/5g-sa-viettel-la-gi
+primary_intent: INFORMATIONAL
+primary_keyword: 5G SA Viettel là gì
+intent_review: 5G SA Viettel là gì? Khác 5G NSA thế nào và có cần đổi SIM không?
+reason: Mốc 19/08/2024 có trong bài kỹ thuật của Viettel. Phân biệt SA với NSA.
+source_references:
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/toc-do-mang-5g-nhanh-den-muc-do-nao/16860196
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 75d19c7cbbc020efe84745b25c7bf23cf71d52070ab8722a6db208daa96d3003
