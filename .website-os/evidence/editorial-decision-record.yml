@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: đăng ký 4G Viettel 1 ngày
+primary_keyword: lỗi soạn tin V120B GB gửi 290
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/c%C3%A1ch-%C4%91%C4%83ng-k%C3%BD-4g-viettel-1-ng%C3%A0y-si%C3%AAu-t%E1%BB%91c-gi%C3%A1-r%E1%BA%BB
+canonical_url: https://www.tracuugoicuoc.com/posts/dang-ky-goi-v120b
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/viettel-4g-speed-banner.jpg
+image_path: /images/viettel-check-balance-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/07-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/09-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G10
-- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
-- https://www.viettel.vn/vx/di-dong/goi-data/ST5K
-reason: Đã đối chiếu thời hạn, giá và gia hạn của ST5K và 5G10.
-intent_review: Giờ hết hạn trong ngày, không tạo thêm trang danh mục một ngày.
+- https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
+reason: Kiểm tra cú pháp đại lý và phản hồi từ chối, bảng 2025 chỉ xác nhận mã từng được công bố. Không kết luận khả năng đăng ký theo số.
+intent_review: Lỗi mở và soạn SMS, khác với thuê bao V120B bị từ chối.
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: 34169fea5974418838ccb9eff37dfb5edee14cc27f69445832c07590a21b102a
-markdown_sha256: 34ae488b2afac2a46e40d3e85b0cbd879d489f7f7749e3b240f77c5be98d07b2
+article_sha256: 3604c99b5e14465e10764d5ae3d53d0e8967503077a75ed9daf73705d6feaa10
+markdown_sha256: e607f3119f571ea14acbbeaf35eba8f5351611cc372b46bd695a661e175e5067
 production_publication_status: PENDING_LIVE_CHECK
