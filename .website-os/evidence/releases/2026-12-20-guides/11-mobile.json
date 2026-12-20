@@ -1,0 +1,32 @@
+{
+  "path": "/posts/camera-4g-viettel-tinh-data-tai-clip-chuyen-dong",
+  "article_sha256": "2f62634f46c0fb4dffc12b9e5f9dc4b5a30d5f63e0ee73f2230065292363b027",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Camera 4G chỉ tải clip khi có chuyển động tốn bao nhiêu data?",
+      "src": "/images/guides/camera-4g-viettel-tinh-data-tai-clip-chuyen-dong.svg",
+      "h1": "Camera 4G chỉ tải clip khi có chuyển động tốn bao nhiêu data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Camera 4G chỉ tải clip khi có chuyển động tốn bao nhiêu data?",
+      "src": "/images/guides/camera-4g-viettel-tinh-data-tai-clip-chuyen-dong.svg",
+      "h1": "Camera 4G chỉ tải clip khi có chuyển động tốn bao nhiêu data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
