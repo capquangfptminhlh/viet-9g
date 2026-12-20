@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: gói 4G Viettel cho học sinh sinh viên
+primary_keyword: mở khóa SIM iPhone 16e Viettel
 primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/g%C3%B3i-4g-viettel-r%E1%BA%BB-nh%E1%BA%A5t-cho-h%E1%BB%8Dc-sinh-sinh-vi%C3%AAn
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-16e-viettel-sim-lock-mo-khoa
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/19-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/20-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/109323
-- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
-reason: Thay bảng ưu đãi cũ bằng cách ước tính nhu cầu.
-intent_review: Ước tính nhu cầu theo lịch học, không mở trang ưu đãi sinh viên mới.
+- https://media.vietteltelecom.vn/upload/ckfinder/files/CT%20Viettel%20tr%E1%BB%A3%20gi%C3%A1%20iPhone%2016e%20khi%20mua%20c%C3%B9ng%20g%C3%B3i%205G%20Viettel.pdf#page=6
+reason: Đối chiếu PDF khóa mạng iPhone 16e, tách điều kiện trả trước và trả sau theo hợp đồng.
+intent_review: iPhone 16e Viettel SIM lock là gì? Điều kiện mở khóa sau cam kết
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: 5468eb228f803985d9d63ff72acf1ec16f8c4ade6f2eec242a40def1bb53f4f4
-markdown_sha256: ee2b5555ce093474937385e13bec1657f1ee551f038792e803d9210ab9c8d86d
+article_sha256: 8ddd9fc2d527050bf9ce9cf81bbe0c06a8426afc8ff38a8f4849407e52a36156
+markdown_sha256: 271b78805740329d4159516a55333e350e862de94ef0cfb75644435a0dfbc40e
 production_publication_status: PENDING_LIVE_CHECK
