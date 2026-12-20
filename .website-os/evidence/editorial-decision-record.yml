@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: không đăng ký được MXH120
+primary_keyword: không đăng ký được MXH150
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh120-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh150-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-check-balance-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/32-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/33-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -27,6 +27,6 @@ source_references:
 reason: Kiểm tra cú pháp đại lý và phản hồi từ chối, bảng 2025 chỉ xác nhận mã từng được công bố. Không kết luận khả năng đăng ký theo số.
 intent_review: Xử lý lỗi đăng ký theo từng mã, tách khỏi trang mua và hủy gói.
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: 55c9c51fc715500e4a9444e0ed0df5525a48b0ffbbcaa1540ca753ec23fc4d76
-markdown_sha256: 516f5118632b87c3b154d89ffa0aa2443afb214ed08da563fbd35798970f053a
+article_sha256: a0fddfdf2f908bd9292dce6e62707cc5fe84a281cd31c8995c4dd6cddd1cf43a
+markdown_sha256: e4a0bb9bfffea4227fc4187720f501ff319eca28f9d7f96c2d286ceb2a7f8f4d
 production_publication_status: PENDING_LIVE_CHECK
