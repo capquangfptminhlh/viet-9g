@@ -10,7 +10,7 @@ date: 2026-08-28
 
 > **Trả lời nhanh:** eSIM không làm mất chức năng hotspot. Nếu eSIM Viettel đang vào được 4G/5G trên điện thoại, bạn có thể bật Personal Hotspot/Điểm truy cập cá nhân để chia sẻ mạng cho laptop, máy tính bảng hoặc điện thoại khác. Nếu thiết bị khác kết nối được Wi-Fi nhưng không có Internet, hãy kiểm tra data còn hoạt động, cấu hình mạng di động và giới hạn của thiết bị trước khi xử lý sâu hơn.
 
-Bài này chỉ sở hữu intent **eSIM + phát Wi-Fi/hotspot**. Nếu bạn đang cần kiểm tra điện thoại có hỗ trợ eSIM hay không, xem [cách kiểm tra iPhone có hỗ trợ eSIM Viettel](/posts/kiem-tra-iphone-co-ho-tro-esim-viettel/) hoặc [cách kiểm tra Android có hỗ trợ eSIM Viettel](/posts/kiem-tra-android-co-ho-tro-esim-viettel/).
+Trước khi cài eSIM để chia sẻ mạng, hãy xem [cách kiểm tra iPhone có hỗ trợ eSIM Viettel](/posts/kiem-tra-iphone-co-ho-tro-esim-viettel/) hoặc [cách kiểm tra Android có hỗ trợ eSIM Viettel](/posts/kiem-tra-android-co-ho-tro-esim-viettel/) tùy theo điện thoại của bạn.
 
 ## Vì sao eSIM vẫn phát Wi-Fi được?
 
@@ -99,6 +99,10 @@ Thiết bị nhận sử dụng kết nối data do điện thoại phát cung c
 ## Nguồn kiểm chứng
 
 - Viettel — **Giải đáp: eSIM có phát Wi-Fi được không? Cách chia sẻ mạng đơn giản**, 01/02/2026: xác nhận eSIM có thể phát Wi-Fi, có chức năng sử dụng data tương tự SIM vật lý và hướng dẫn chia sẻ mạng.
-- Viettel — **eSIM 5G Viettel: Lợi ích, thiết bị hỗ trợ và cách kích hoạt**, 01/02/2026: dùng để xác nhận bản chất eSIM và khả năng sử dụng data 4G/5G, đồng thời phân biệt intent hotspot với intent kích hoạt/khả năng tương thích thiết bị.
+- Viettel — **eSIM 5G Viettel: Lợi ích, thiết bị hỗ trợ và cách kích hoạt**, 01/02/2026. Bài viết giải thích cách eSIM sử dụng dữ liệu 4G và 5G.
 
 Thông tin menu cài đặt có thể thay đổi theo phiên bản iOS/Android và hãng điện thoại. Nếu cần xử lý lỗi thuê bao hoặc data, ưu tiên kiểm tra trực tiếp trên kênh hỗ trợ chính thức Viettel.
+
+- [Viettel giải thích cách chia sẻ kết nối khi dùng eSIM](https://www.vietteltelecom.vn/tin-tuc/chi-tiet/giai-dap-esim-co-phat-wi-fi-duoc-khong-cach-chia-se-mang-don-gian/10594300)
+- [Apple hướng dẫn khắc phục lỗi Điểm truy cập cá nhân](https://support.apple.com/vi-vn/119837)
+- [Google hướng dẫn phát Wi-Fi trên Android](https://support.google.com/android/answer/9059108?hl=vi)
