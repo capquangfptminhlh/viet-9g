@@ -1,0 +1,17 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/doi-esim-viettel-co-mat-danh-ba-khong
+primary_intent: SUPPORT
+primary_keyword: đổi eSIM Viettel có mất danh bạ không
+intent_review: Chuyển danh bạ, tách khỏi quy trình đổi eSIM.
+reason: Đối chiếu sao lưu trên SIM vật lý theo Viettel, Apple và Google Contacts.
+source_references:
+- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972
+- https://support.apple.com/vi-vn/109325
+- https://support.google.com/contacts/answer/15147365?co=GENIE.Platform%3DAndroid&hl=vi-VN
+image_path: /images/blogger/topic-b1-esim-5g-tuong-thich-4435b941a4f9.svg
+markdown_sha256: 29e024331596a91cefdec33a82db2c79d9e52af5a7dd3e75689a9d753d684976

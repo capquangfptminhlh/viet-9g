@@ -1,3 +1,5 @@
+> **Bản thảo đang chờ duyệt (HOLD).** Kiểm tra trực tiếp giá, gia hạn và điều kiện kích hoạt trên TV360. Chưa dùng giá từ đoạn trích tìm kiếm. Các ghi chú bên dưới phản ánh thời điểm nghiên cứu. Khi phát hành, đọc lại trạng thái GitHub và nguồn hiện hành.
+
 # Hồ sơ nghiên cứu — 18/12/2026, lượt 20h
 
 **HOLD / research draft only**. Không phải nội dung indexable. Nguồn trung tâm seo-web/main SHA 6d0b7c7c4d8458746f552704ce8d6fe517d9c847; manifest 1.4.0. Đã truy xuất 14 mandatory documents + lab handbook, policy engine và verifier. Chưa chạy verifier/hashes/central engine; không sửa attestation PASS. K0 retained baseline đọc từ #151 cb89d64e609506fde6d793c909c0bd9626fa61a9; không phê duyệt tự động URL mở rộng.
@@ -19,7 +21,7 @@ Sitemap live HTTP 200 qua truy xuất trực tiếp 18/12; không thấy slug TV
 - Viettel Telecom 16/12/2026: https://www.vietteltelecom.vn/tin-tuc/chi-tiet/ra-mat-goi-tv360-vip-youtube-tich-hop-youtube-premium-tiet-kiem-len-toi-20-tien-phong-giai-tri-da-nen-tang/10962484 — chu kỳ, quyền lợi, mua/kích hoạt, tổng đài.
 - TV360 https://tv360.vn/buy-package — kết quả tìm kiếm có giá từ 129.000đ, mở trực tiếp chỉ hiển thị shell mua gói. Giá theo phương thức, điều kiện thuê bao, gia hạn riêng, trường hợp hội viên đã tồn tại: chưa xác minh đầy đủ; kiểm tra chính sách gói chính thức và màn hình mua trước khi release. Không sử dụng giá 149.000đ từ bên thứ ba.
 - Google https://status.search.google.com/ ngày 18/12: December 2026 core update Closed; January 2027 core update ghi Active nhưng chi tiết là preannouncement, scheduled January 2027. Không suy diễn rollout đã bắt đầu, không đánh giá causal ranking trong biến động.
-- GSC Wizard list_sites payment_required; browser direct thiếu originating context; KPI UNKNOWN, mốc cũ không thay dữ liệu mới.
+Search Console chưa có dữ liệu mới được xác minh.
 
 ## QA/release
-SVG gốc 1200x630, không ảnh nguồn hoặc giả screenshot; bản thảo dùng link ảnh tương đối. Chưa kiểm tra render mobile, build, HTML cuối, nguồn giá chi tiết, K0 promotion hoặc central engine. Chưa xác minh owner approval/human reviews; #149, #151, #153 hiện 0 reviews. Không triển khai. Chỉ lưu ngoài src/content/public. Khi đủ điều kiện tích hợp với nhánh Cloudflare hiện hành, kiểm tra lại #151, #152, #149 và release riêng đúng SHA, tránh ghi đè. 
+SVG gốc 1200x630, không ảnh nguồn hoặc giả screenshot; bản thảo dùng link ảnh tương đối. Chưa kiểm tra render mobile, build, HTML cuối, nguồn giá chi tiết, K0 promotion hoặc central engine. Chưa xác minh owner approval/human reviews; #149, #151, #153 hiện 0 reviews. Không triển khai. Chỉ lưu ngoài src/content/public. Khi đủ điều kiện tích hợp với nhánh Cloudflare hiện hành, kiểm tra lại #151, #152, #149 và release riêng đúng SHA, tránh ghi đè.

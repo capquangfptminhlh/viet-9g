@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: kiểm tra số điện thoại Viettel đang dùng
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/cach-kiem-tra-so-dien-thoai-viettel-dang-dung
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-check-balance-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/04-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/4-cach-kiem-tra-thong-tin-sim-viettel-online-nhanh-chinh-xac/12403664
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Bỏ cam kết có kết quả trong 3 giây và các mã chưa xác nhận.
+intent_review: Tìm số đang dùng, tách khỏi xác minh chủ SIM.
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: a34876ee38763194708eb25b026d2a42351778e297b51a04367097ca6fffe550
+markdown_sha256: bdee6b029068a5fc5a264eb7b2b3790d80fe82e3cfe52f2425fb126f0257cba7
+production_publication_status: PENDING_LIVE_CHECK

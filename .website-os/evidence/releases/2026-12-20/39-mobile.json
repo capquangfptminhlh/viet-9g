@@ -1,0 +1,30 @@
+{
+  "path": "/posts/viettel-plus-ho-linh-trang-si-voucher-xem-phim",
+  "article_sha256": "7456d996ad219bb65a71ceed9bf140799f14035d145b7058af51c937844f3316",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1376,
+      "alt": "Viettel++ đã kết thúc đợt tặng voucher Hộ Linh Tráng Sĩ",
+      "h1": "Viettel++ đã kết thúc đợt tặng voucher Hộ Linh Tráng Sĩ",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1376,
+      "alt": "Viettel++ đã kết thúc đợt tặng voucher Hộ Linh Tráng Sĩ",
+      "h1": "Viettel++ đã kết thúc đợt tặng voucher Hộ Linh Tráng Sĩ",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

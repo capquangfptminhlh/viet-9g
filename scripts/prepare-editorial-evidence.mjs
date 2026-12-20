@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 
 const root = process.cwd();
 const evidence = readFileSync(join(root, '.website-os/evidence/editorial-decision-record.yml'), 'utf8');
@@ -13,9 +13,10 @@ function field(name) {
   return value.replace(/^["']|["']$/g, '');
 }
 const canonical = new URL(field('canonical_url'));
-const slug = canonical.pathname.split('/').filter(Boolean).at(-1);
+const slug = decodeURIComponent(canonical.pathname.split('/').filter(Boolean).at(-1));
+assert(/^[\p{L}\p{M}\p{N}_-]+$/u.test(slug), 'Invalid editorial slug');
 const imagePath = field('image_path');
-assert(imagePath.startsWith('/images/'), 'Editorial image must be an original local image');
+assert(/^\/images\/(?:[\p{L}\p{M}\p{N}_-]+\/)*[\p{L}\p{M}\p{N}_-]+\.(?:svg|jpg|jpeg|webp|png|avif)$/iu.test(imagePath), 'Editorial image must be an original local image');
 const out = join(root, '.website-os/out/editorial-artifact');
 mkdirSync(join(out, 'images'), { recursive: true });
 function firstExisting(candidates) {
@@ -41,6 +42,7 @@ const sources = [
 ];
 const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex');
 const provenance = sources.map(([source, target]) => {
+  mkdirSync(dirname(target), { recursive: true });
   copyFileSync(source, target);
   assert.equal(sha256(source), sha256(target), 'Evidence copy differs from actual build');
   return { source: source.slice(root.length + 1), target: target.slice(root.length + 1), sha256: sha256(source) };
