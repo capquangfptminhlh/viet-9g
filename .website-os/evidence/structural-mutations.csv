@@ -1,0 +1,13 @@
+id,structure,selection,reason
+A,Name query > area index > task and plan > checks,SHORTLIST,Works with or without scripting
+B,Command > scoped choices > actions,SHORTLIST,Fast for repeat visitors
+C,Need > province > code > summary,SHORTLIST,Useful for newcomers
+D,Old list >< new list > details,SHORTLIST,Useful for address changes
+E,Letter > glossary > region > guide,SHORTLIST,Useful for browsing
+F,Map > marker > offers,REJECT,Maps could imply unsupported coverage
+G,Offer grid > area labels,REJECT,Repeats package catalog
+H,Chronological timeline > merger record,REJECT,Dates distract from current province
+I,Location prompt > nearest shop,REJECT,No verified shop inventory or location need
+J,Chat > geographic recommendation,REJECT,Unnecessary exchange of personal data
+K,Plan matrix by region > choose,REJECT,Implies unsupported eligibility
+L,Carousel > region slides,REJECT,Long traversal hides destinations

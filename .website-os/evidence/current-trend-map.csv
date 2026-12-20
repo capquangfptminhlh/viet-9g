@@ -1,0 +1,5 @@
+source,signal,relevance,adoption,caveat
+R1 R4,Native search controls,Old names arrive in several spellings,Search plus anchors,"Design decision, no popularity claim"
+R2,Progressive disclosure,34 province links compete with input on small screens,Openable directory in narrow composition,Primary search remains visible
+R3,Status separate from list,Many possible matches,Announce count only,Confirm with screen reader on final build
+R5 R6,Language-aware type,Dense accents,Adjust leading and avoid truncation,Verify fallback

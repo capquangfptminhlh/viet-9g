@@ -1,0 +1,12 @@
+decision: PASS
+observed_at: '2026-12-20T09:31:56+00:00'
+scope: Structural review of /tra-cuu-dia-phuong only. Existing prototype evaluated before integration. No
+  publication authority.
+central_commit: 6d0b7c7c4d8458746f552704ce8d6fe517d9c847
+reviewer_type: AI structural analysis
+source_count: 6
+reason: Live readings R1–R6 support the field, index disclosure, separate count and language-aware text. Reject
+  a map-first service estimator because names alone cannot prove coverage.
+limitations:
+- This is an assessment of an existing candidate, not a claim that research preceded its original creation.
+- Human sign-off, live QA and release are outside this decision.

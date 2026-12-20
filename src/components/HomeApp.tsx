@@ -72,6 +72,8 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
             <h2 id="support-guides-heading" className="text-lg font-black text-slate-950">Hướng dẫn tra cứu và quản lý gói</h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">Số dư tài khoản, dung lượng còn lại và thời hạn gói là ba thông tin khác nhau. Chọn mục bạn cần kiểm tra.</p>
             <div className="mt-4 flex flex-wrap gap-3">
+              <a href="/tin-tuc#hoi-dap" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Hỏi đáp về gói cước và SIM</a>
+              <a href="/tra-cuu-dia-phuong" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tìm địa phương và kiểm tra mã gói</a>
               <a href="/posts/cach-kiem-tra-tai-khoan-chinh" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Kiểm tra tài khoản Viettel</a>
               <a href="/posts/cach-huy-goi-mxh120" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Cách hủy gói MXH120</a>
               <a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra dung lượng data</a>

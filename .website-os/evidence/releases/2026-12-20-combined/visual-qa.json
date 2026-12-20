@@ -1,0 +1,1168 @@
+{
+  "decision": "PASS",
+  "scope": "LOCAL_VISUAL_QA_ONLY",
+  "browser": "Microsoft Edge headless, static files, external requests blocked",
+  "observed_at": "2026-12-20T16:58:33+07:00",
+  "runs": [
+    {
+      "path": "/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai",
+      "width": 390,
+      "html_sha256": "5d5ebe5a0ce6cb08efac95783193523352fcca1bf49bc880ca66e1821bc7c04e",
+      "captures": [
+        {
+          "file": "01-390-top.png",
+          "sha256": "fe8ed8dc264cf26ac58ca4751e7300522731c2eb950c2bf78cd2b0acadf7ade7"
+        },
+        {
+          "file": "01-390-actions.png",
+          "sha256": "81f4ac47e734c22ea7d4c272740465fa1ba13fb13de2ef6c50ee0ec43850e032"
+        }
+      ],
+      "title": "Cách tra cứu gói cước Viettel theo số điện thoại của bạn",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-cuoc-data-la-gi",
+      "width": 390,
+      "html_sha256": "a8dacf37c3d2c4375efd0dbc48ebd4ab6af60e080cc0d070ea0f4074a0cb9c5d",
+      "captures": [
+        {
+          "file": "02-390-top.png",
+          "sha256": "5e04c68e4832b1aebe8b7b0c1be082a01ab1a3b8bd7daa97053203f668dc0956"
+        }
+      ],
+      "title": "Gói cước data là gì? Cách đọc số GB, hạn dùng và phút gọi",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-phat-wifi-cho-laptop",
+      "width": 390,
+      "html_sha256": "08c6c8c1b94b074707e6cef162acb27a17f25c0b3c51bba48bd19f56ff356bca",
+      "captures": [
+        {
+          "file": "03-390-top.png",
+          "sha256": "338f8d2466e64f672f59a579481ca50f69c45e523579889ae7d2d782bc905332"
+        }
+      ],
+      "title": "Phát Wi-Fi Viettel cho laptop cần bao nhiêu GB mỗi ngày?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/chon-goi-viettel-30-180-360-ngay",
+      "width": 390,
+      "html_sha256": "88ff833d63ec9e7308571231b62a17c447d32cf3fd2ae6b5cedc48222cc587f5",
+      "captures": [
+        {
+          "file": "04-390-top.png",
+          "sha256": "2cc17d009d99d9f48e737738ccf7fe840305030983d25aea1754342e84937ca4"
+        }
+      ],
+      "title": "Nên dùng gói Viettel 30, 180 hay 360 ngày nếu cần 1,5 GB/ngày?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-cho-tai-xe-giao-hang",
+      "width": 390,
+      "html_sha256": "af972df193ebe772539d950b19613b1a68c60235fe03f1e4babdcaa72a80371b",
+      "captures": [
+        {
+          "file": "05-390-top.png",
+          "sha256": "f5009492bff69e346dfead1fb023be5e754751c05de7ea1849add5e001e8c6ad"
+        }
+      ],
+      "title": "Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-du-phong-khi-mat-mang",
+      "width": 390,
+      "html_sha256": "3d1c26d9057daabaefeaf548e652afb795954330f01512b242afd58b10c90e3b",
+      "captures": [
+        {
+          "file": "06-390-top.png",
+          "sha256": "44c33e0e9f22ff78768128f40453c107bafee9bdfb1c0746aefa97aff2aaff4c"
+        }
+      ],
+      "title": "Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-hoc-online-theo-so-tiet",
+      "width": 390,
+      "html_sha256": "ef84431a67155472d84099f7632646476140d318c6b01e47c65a975a37775a5c",
+      "captures": [
+        {
+          "file": "07-390-top.png",
+          "sha256": "cd920614252251e0bc37a3610e3f998a148cbbb2748a5146093711e853cd9401"
+        }
+      ],
+      "title": "Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-goi-video-cho-gia-dinh",
+      "width": 390,
+      "html_sha256": "417ebfd79ea645ed54fba4909721c2d95afe4ac1b9581148fa6e34e91eef29c7",
+      "captures": [
+        {
+          "file": "08-390-top.png",
+          "sha256": "26abfc7115f2e04150ee31a9ff99732d108fca305f43f6316d978dc4776bb737"
+        }
+      ],
+      "title": "Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong",
+      "width": 390,
+      "html_sha256": "64ddddbb12a666a3dc5dc8394c730a6f5a0cd4a9f07f412ac310c70ec2599c3a",
+      "captures": [
+        {
+          "file": "09-390-top.png",
+          "sha256": "4a7c78ac5f084e10fb214753bc6889f13d19aac9457bd6a4bce4f3401f42a1d8"
+        },
+        {
+          "file": "09-390-actions.png",
+          "sha256": "e4c560f7adebe259178b180c98ce127a4eb4b65ebdc9cc2e31cc3a3e4babe231"
+        }
+      ],
+      "title": "Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-livestream-ban-hang",
+      "width": 390,
+      "html_sha256": "7fb46f51caaf0aced00a05b35ab73e7a6981dede30d47277b91a98b411dd022f",
+      "captures": [
+        {
+          "file": "10-390-top.png",
+          "sha256": "09e47aaaeee721399b514fad72471c66a60352d399449833b5354a90942c9aba"
+        }
+      ],
+      "title": "Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/camera-4g-viettel-tinh-data-tai-clip-chuyen-dong",
+      "width": 390,
+      "html_sha256": "e1c63019027b10b4e7890cb5d6fcb65235f67bb17e0e3f050840fbcd3627d508",
+      "captures": [
+        {
+          "file": "11-390-top.png",
+          "sha256": "3bf8b2c7c4fc24bdb74f935217f4890aaf929ad17f235b257c6dcbaf013d3484"
+        }
+      ],
+      "title": "Camera 4G chỉ tải clip khi có chuyển động tốn bao nhiêu data?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh",
+      "width": 390,
+      "html_sha256": "704136e9ffc1d6fc014c88f254ac16e72072e92f4a55186b500478480f2c15d5",
+      "captures": [
+        {
+          "file": "12-390-top.png",
+          "sha256": "da2992a77596ae183bac2adb0cbb4f8a371fdebd0bcf7b49456e1f970d3653fa"
+        }
+      ],
+      "title": "Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-du-lich-trong-nuoc",
+      "width": 390,
+      "html_sha256": "60d2a429fb118f2277540e9433e7edb6a57af8b4e70ae988775a20bcd73801d6",
+      "captures": [
+        {
+          "file": "13-390-top.png",
+          "sha256": "8fc0a90bf29d83f39af9c8ee68552fa8607078604ad28d061ecc3a83e3704a1d"
+        }
+      ],
+      "title": "Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-di-cong-trinh",
+      "width": 390,
+      "html_sha256": "57e3a928080ebaa39fac0c25f6f8d61107108531d4696feab566a4f44cd6597e",
+      "captures": [
+        {
+          "file": "14-390-top.png",
+          "sha256": "653ab9dea6285d9885593ed702ced014c1e02b171e448096612456e9bd3a183a"
+        }
+      ],
+      "title": "Đi công trình, chọn gói Viettel nào để gửi ảnh và bản vẽ?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming",
+      "width": 390,
+      "html_sha256": "d8528b6666f02fca4345a90d2bf0b16ea0c543194524c308b2a7bd436600bf07",
+      "captures": [
+        {
+          "file": "15-390-top.png",
+          "sha256": "bfbfe4ccb9291710be0eb824f7f602ed7b1f0d82b32d139d0a471bc1eb2faa69"
+        },
+        {
+          "file": "15-390-actions.png",
+          "sha256": "ebbcf57da0d54e197efb6d4abd21139a035c69f8a057f3c07b27504d768b0f31"
+        }
+      ],
+      "title": "Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        306,
+        172.125
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 101,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/tra-cuu-dia-phuong",
+      "width": 390,
+      "html_sha256": "66b7589a41827f48ca0812e5eb53378b27165e2ca1d18e4542b07da5192ea259",
+      "captures": [
+        {
+          "file": "16-390-top.png",
+          "sha256": "2287858633b897186aae1c299e1e5904f33d4d2cf5f688ce6d4eca5f04b81821"
+        },
+        {
+          "file": "16-390-lookup.png",
+          "sha256": "f005281b1e551be9c7fd2be43072c91c0640c20d7d75d1ba64d270739acb8fba"
+        },
+        {
+          "file": "16-390-province.png",
+          "sha256": "daf3041249c3a3f49d3ebd61356f50ddb06e734a10669539797e1e0c032d5169"
+        }
+      ],
+      "title": "Chọn gói Viettel\ntheo nơi bạn dùng mạng",
+      "title_inside_viewport": true,
+      "page_width": 390,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "selected_sd150": true,
+      "guides": 34,
+      "guides_overflow": 0,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai",
+      "width": 1280,
+      "html_sha256": "5d5ebe5a0ce6cb08efac95783193523352fcca1bf49bc880ca66e1821bc7c04e",
+      "captures": [
+        {
+          "file": "01-1280-top.png",
+          "sha256": "830aab50ff992513f3a83b5cc727dd23a3d0193b1af117aa3f57ead26a2c95bc"
+        },
+        {
+          "file": "01-1280-actions.png",
+          "sha256": "766be3795f32860b511bf80256f9138b1bc5f2d03363ed2894255d1fd1ed46d2"
+        }
+      ],
+      "title": "Cách tra cứu gói cước Viettel theo số điện thoại của bạn",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-cuoc-data-la-gi",
+      "width": 1280,
+      "html_sha256": "a8dacf37c3d2c4375efd0dbc48ebd4ab6af60e080cc0d070ea0f4074a0cb9c5d",
+      "captures": [
+        {
+          "file": "02-1280-top.png",
+          "sha256": "590e05a28a5e28dfb352cf6a4ee8f3488fc35e395aaf608f2f647cecb7a273e8"
+        }
+      ],
+      "title": "Gói cước data là gì? Cách đọc số GB, hạn dùng và phút gọi",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-phat-wifi-cho-laptop",
+      "width": 1280,
+      "html_sha256": "08c6c8c1b94b074707e6cef162acb27a17f25c0b3c51bba48bd19f56ff356bca",
+      "captures": [
+        {
+          "file": "03-1280-top.png",
+          "sha256": "947b75978fd1dc6d45a018645cbe63152d9c351827b9fd85647d5a0eada40804"
+        }
+      ],
+      "title": "Phát Wi-Fi Viettel cho laptop cần bao nhiêu GB mỗi ngày?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/chon-goi-viettel-30-180-360-ngay",
+      "width": 1280,
+      "html_sha256": "88ff833d63ec9e7308571231b62a17c447d32cf3fd2ae6b5cedc48222cc587f5",
+      "captures": [
+        {
+          "file": "04-1280-top.png",
+          "sha256": "85df996666c72d280e0694e6e4dee2904c5811d9405eaa4c23120ea2aab30ad5"
+        }
+      ],
+      "title": "Nên dùng gói Viettel 30, 180 hay 360 ngày nếu cần 1,5 GB/ngày?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-cho-tai-xe-giao-hang",
+      "width": 1280,
+      "html_sha256": "af972df193ebe772539d950b19613b1a68c60235fe03f1e4babdcaa72a80371b",
+      "captures": [
+        {
+          "file": "05-1280-top.png",
+          "sha256": "5977a9a548d24cbf596e6f9cc9fa1bb90370d45b35f81b453276208faf836823"
+        }
+      ],
+      "title": "Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-du-phong-khi-mat-mang",
+      "width": 1280,
+      "html_sha256": "3d1c26d9057daabaefeaf548e652afb795954330f01512b242afd58b10c90e3b",
+      "captures": [
+        {
+          "file": "06-1280-top.png",
+          "sha256": "029d90ca9ab1006a895c80db957f342793552c5adf0f6307f7bef9403496f72e"
+        }
+      ],
+      "title": "Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-hoc-online-theo-so-tiet",
+      "width": 1280,
+      "html_sha256": "ef84431a67155472d84099f7632646476140d318c6b01e47c65a975a37775a5c",
+      "captures": [
+        {
+          "file": "07-1280-top.png",
+          "sha256": "7cbe4d9ef9809c23d44d8de2d4decbc7e6581cd5e7bc682f00f2f54db93a3a0d"
+        }
+      ],
+      "title": "Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-goi-video-cho-gia-dinh",
+      "width": 1280,
+      "html_sha256": "417ebfd79ea645ed54fba4909721c2d95afe4ac1b9581148fa6e34e91eef29c7",
+      "captures": [
+        {
+          "file": "08-1280-top.png",
+          "sha256": "a157085b9ff23cd3cbf1960920a21e8f6ef32c02929c2bfc014822ddadc8e79e"
+        }
+      ],
+      "title": "Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong",
+      "width": 1280,
+      "html_sha256": "64ddddbb12a666a3dc5dc8394c730a6f5a0cd4a9f07f412ac310c70ec2599c3a",
+      "captures": [
+        {
+          "file": "09-1280-top.png",
+          "sha256": "3961dce27248e380e091addb8375686c3957fd1f04874e96ea9284be17e5d928"
+        },
+        {
+          "file": "09-1280-actions.png",
+          "sha256": "df2686e9d2884ad3cad74921c408ceadaea71132e08d99628da53b3eb6052314"
+        }
+      ],
+      "title": "Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-viettel-livestream-ban-hang",
+      "width": 1280,
+      "html_sha256": "7fb46f51caaf0aced00a05b35ab73e7a6981dede30d47277b91a98b411dd022f",
+      "captures": [
+        {
+          "file": "10-1280-top.png",
+          "sha256": "1384b0fec41297225d37f7836a3ae566c4c3b5ca7ca0da878b00361c9507252d"
+        }
+      ],
+      "title": "Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/camera-4g-viettel-tinh-data-tai-clip-chuyen-dong",
+      "width": 1280,
+      "html_sha256": "e1c63019027b10b4e7890cb5d6fcb65235f67bb17e0e3f050840fbcd3627d508",
+      "captures": [
+        {
+          "file": "11-1280-top.png",
+          "sha256": "195daf783c36fca7322d324cf5b4ab353d3a5b7cec5fbaffe72fb9b28cf35893"
+        }
+      ],
+      "title": "Camera 4G chỉ tải clip khi có chuyển động tốn bao nhiêu data?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh",
+      "width": 1280,
+      "html_sha256": "704136e9ffc1d6fc014c88f254ac16e72072e92f4a55186b500478480f2c15d5",
+      "captures": [
+        {
+          "file": "12-1280-top.png",
+          "sha256": "0465afaddf63c6b47513079112fde1b05adebb3ff8f75013947f59f93ac62426"
+        }
+      ],
+      "title": "Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-du-lich-trong-nuoc",
+      "width": 1280,
+      "html_sha256": "60d2a429fb118f2277540e9433e7edb6a57af8b4e70ae988775a20bcd73801d6",
+      "captures": [
+        {
+          "file": "13-1280-top.png",
+          "sha256": "d6cba5ebe4c5ff1517f8a1ac299b9e4163da0f7d281b02a7ece1c4db82e53c9d"
+        }
+      ],
+      "title": "Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/goi-data-viettel-di-cong-trinh",
+      "width": 1280,
+      "html_sha256": "57e3a928080ebaa39fac0c25f6f8d61107108531d4696feab566a4f44cd6597e",
+      "captures": [
+        {
+          "file": "14-1280-top.png",
+          "sha256": "6cd6a721b11fe5e7dd3d84e31433fe901cc7a87eb5880844a1bc904d035f8dd7"
+        }
+      ],
+      "title": "Đi công trình, chọn gói Viettel nào để gửi ảnh và bản vẽ?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/posts/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming",
+      "width": 1280,
+      "html_sha256": "d8528b6666f02fca4345a90d2bf0b16ea0c543194524c308b2a7bd436600bf07",
+      "captures": [
+        {
+          "file": "15-1280-top.png",
+          "sha256": "1bd4b1405920d3178936af38ed8fab8d9311f5614cb8f4269982977e17b233b5"
+        },
+        {
+          "file": "15-1280-actions.png",
+          "sha256": "b404de32e2bb5d2d643d10850d8e79a407660ab58b000abe1bfd8be33cbca59a"
+        }
+      ],
+      "title": "Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "title_match": true,
+      "image": [
+        1280,
+        720
+      ],
+      "image_rect": [
+        732,
+        411.75
+      ],
+      "image_inside": true,
+      "image_to_h1_gap": 105,
+      "action_heights": [
+        48,
+        48,
+        48
+      ],
+      "actions_inside": true,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    },
+    {
+      "path": "/tra-cuu-dia-phuong",
+      "width": 1280,
+      "html_sha256": "66b7589a41827f48ca0812e5eb53378b27165e2ca1d18e4542b07da5192ea259",
+      "captures": [
+        {
+          "file": "16-1280-top.png",
+          "sha256": "262b120ca65f47712f67f6a14ab6cb73f2360464f2775e136a6a2d660b6f5a29"
+        },
+        {
+          "file": "16-1280-lookup.png",
+          "sha256": "ed0ea46a64b0d8e03bed0cea9d819c370d9dcfcb4753e45effbfedf4231ab3fb"
+        },
+        {
+          "file": "16-1280-province.png",
+          "sha256": "69d7af93a5df80d38d25ce2af6f52a708092fc0d39a7fb9bef20b1d1b3dab77c"
+        }
+      ],
+      "title": "Chọn gói Viettel\ntheo nơi bạn dùng mạng",
+      "title_inside_viewport": true,
+      "page_width": 1280,
+      "invalid_chars": false,
+      "clipped_blocks": [],
+      "selected_sd150": true,
+      "guides": 34,
+      "guides_overflow": 0,
+      "js_errors": [],
+      "visual_qa": "PASS"
+    }
+  ],
+  "browser_version": "159.0.4402.72",
+  "reviewed_at": "2026-12-20T16:59:27+07:00",
+  "reviewer_type": "AI screenshot review and browser measurements",
+  "human_approval": "NOT_RECORDED",
+  "demo_approval": "NOT_ASSESSED",
+  "release_authorization": "NONE",
+  "screenshots_directory": "kw-visual-165716",
+  "summary": {
+    "screenshots_reviewed": 42,
+    "pages": 16,
+    "viewport_runs": 32,
+    "widths": [
+      390,
+      1280
+    ],
+    "height": 844,
+    "blocking_layout_issues_observed": 0
+  },
+  "findings": [
+    "All article H1 strings matched the requested titles and fit their containers. No image overlap or broken Vietnamese characters observed.",
+    "Three guide actions per viewport were at least 48 CSS px high and did not overlap. Screenshots sampled their placement for articles 1, 9 and 15 at both widths.",
+    "The Hà Giang query selected Tuyên Quang and SD150. All 34 expanded summaries fit horizontally. The Tuyên Quang guide received an additional screenshot check."
+  ],
+  "limitations": [
+    "Desktop H1 appears below the first 844 px because the hero image precedes it. H1 geometry was measured in DOM.",
+    "Long breadcrumb labels and mobile illustration captions use ellipses. Some mobile diagram annotations are small. Full H1 text is available below the illustration.",
+    "Viewport captures and targeted DOM checks only. No comprehensive full-page copy review, physical device, screen reader, production or cross-browser test. No approved visual reference was supplied for a demo comparison."
+  ]
+}

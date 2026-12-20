@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói Viettel cho người đi làm có Wi-Fi ở nhà và văn phòng
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-combined/09-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/ST5K
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://support.apple.com/vi-vn/109323
+- https://support.google.com/pixelphone/answer/2819524?hl=vi
+reason: Tính theo ngày di chuyển giữa hai điểm có Wi-Fi, khác danh sách gói cho văn phòng.
+intent_review: Chỉ cần 4G trên đường đi làm ba ngày mỗi tuần thì mua gói ngày hay gói tháng?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 64ddddbb12a666a3dc5dc8394c730a6f5a0cd4a9f07f412ac310c70ec2599c3a
+markdown_sha256: 3922c5c1beeafbe6dabd1811f5861f5d4760bdb6c8a02545fbc9fba58abf1b72
+production_publication_status: PENDING_LIVE_CHECK

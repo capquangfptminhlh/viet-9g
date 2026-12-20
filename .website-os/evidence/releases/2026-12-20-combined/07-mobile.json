@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-viettel-hoc-online-theo-so-tiet",
+  "article_sha256": "ef84431a67155472d84099f7632646476140d318c6b01e47c65a975a37775a5c",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?",
+      "src": "/images/guides/goi-viettel-hoc-online-theo-so-tiet.svg",
+      "h1": "Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?",
+      "src": "/images/guides/goi-viettel-hoc-online-theo-so-tiet.svg",
+      "h1": "Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

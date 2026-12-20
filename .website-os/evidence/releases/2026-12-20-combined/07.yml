@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: học online bằng 4G Viettel cần bao nhiêu GB
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-viettel-hoc-online-theo-so-tiet
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-viettel-hoc-online-theo-so-tiet.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-combined/07-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+reason: Tính dung lượng theo số tiết, bật camera và chia sẻ màn hình. Không phải ưu đãi sinh viên.
+intent_review: Lớp học trực tuyến
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: ef84431a67155472d84099f7632646476140d318c6b01e47c65a975a37775a5c
+markdown_sha256: c39b52a502f37df5c5a8477cda0e1a756302161e719413cec0f9d967f8bf43c3
+production_publication_status: PENDING_LIVE_CHECK

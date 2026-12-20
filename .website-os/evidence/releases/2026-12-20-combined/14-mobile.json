@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-data-viettel-di-cong-trinh",
+  "article_sha256": "57e3a928080ebaa39fac0c25f6f8d61107108531d4696feab566a4f44cd6597e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đi công trình, chọn gói Viettel nào để gửi ảnh và bản vẽ?",
+      "src": "/images/guides/goi-data-viettel-di-cong-trinh.svg",
+      "h1": "Đi công trình, chọn gói Viettel nào để gửi ảnh và bản vẽ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đi công trình, chọn gói Viettel nào để gửi ảnh và bản vẽ?",
+      "src": "/images/guides/goi-data-viettel-di-cong-trinh.svg",
+      "h1": "Đi công trình, chọn gói Viettel nào để gửi ảnh và bản vẽ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

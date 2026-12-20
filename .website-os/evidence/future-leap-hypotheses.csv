@@ -1,0 +1,6 @@
+id,user_value,novelty,feasibility,performance_risk,accessibility_risk,validation,fallback
+A,Resolve a historical name before checking a plan or need,"Couple a local match with optional plan and coverage, shop or eSIM checklist",Existing 34 sections and at most 38 verified plans from one catalog,Avoid a province by plan DOM matrix,"Announce selections, no auto-navigation","Try Q2 and SD120, then clear place. No claim of eligibility or coverage. Test expired catalog",Independent index and official carrier link
+B,Fewer taps for repeat visits,Edit one token independently,In-memory parser,Ranking overhead,Keyboard focus loss,Replace a term and preserve other choices,Standard search
+C,Reduce decision burden,Start with task and skip unrelated steps,Three small fieldsets,Avoid repeated server trips,Unexpected skipped steps,Test backtracking across all three tasks,Show all fields
+D,Understand historic boundaries,Pair old and modern text with uncertainty notice,Already normalized IDs,Large highlighted lists,Highlight alone is ambiguous,Read a split area without promising exact wards,Plain old/new labels
+E,Handle difficult spellings,Group Vietnamese initial variants without stripping visible accents,Precomputed headings,Index density,Crowded targets,"Test D, Đ, Đắk Lắk and keyboard return",Browse all letters

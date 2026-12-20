@@ -1,0 +1,577 @@
+[
+  {
+    "label": "Chọn gói",
+    "items": [
+      {
+        "id": 1,
+        "q": "Chưa biết mã gói thì nên chọn theo tiêu chí nào trước?",
+        "a": "Hãy xác định thời gian cần dùng, rồi lọc theo ngân sách ở bảng so sánh. Xem gói nào đáp ứng lượng data bạn cần vào ngày bận nhất.",
+        "path": "/"
+      },
+      {
+        "id": 2,
+        "q": "Tôi muốn xem các gói Viettel theo thời hạn thì tìm ở đâu?",
+        "a": "Trong bảng “Giá và dung lượng các gói Viettel theo thời hạn”, chọn thời gian cần dùng rồi bấm mã gói để xem điều kiện đăng ký.",
+        "path": "/goi-cuoc"
+      },
+      {
+        "id": 3,
+        "q": "Tôi chủ yếu dùng mạng vào cuối tuần thì nên chọn data theo ngày hay cả kỳ?",
+        "a": "Gói cấp data cho cả kỳ linh hoạt hơn khi bạn dùng dồn vào cuối tuần. Với gói cấp theo ngày, hãy so hạn mức với nhu cầu ngày cao điểm.",
+        "path": "/goi-cuoc/data"
+      },
+      {
+        "id": 4,
+        "q": "Tôi gọi điện nhiều thì nên so gói combo thế nào?",
+        "a": "Xem lịch sử cuộc gọi để biết bạn thường gọi nội mạng hay ngoại mạng. So riêng số phút từng loại và giới hạn cho mỗi cuộc gọi dài.",
+        "path": "/goi-cuoc/combo"
+      },
+      {
+        "id": 5,
+        "q": "Điện thoại chỉ hỗ trợ 4G thì mua gói 5G có lên được 5G không?",
+        "a": "Không. Để kết nối 5G, máy phải hỗ trợ 5G. Nếu vẫn muốn mua gói, hãy kiểm tra điều kiện đăng ký và phần data dùng được trên 4G.",
+        "path": "/goi-cuoc/5g"
+      },
+      {
+        "id": 6,
+        "q": "Mở liên kết trong ứng dụng mạng xã hội có bị trừ data chung không?",
+        "a": "Có thể, nếu liên kết dẫn đến nội dung ngoài phạm vi của gói. Hãy kiểm tra cả trường hợp trang web mở bên trong ứng dụng.",
+        "path": "/goi-cuoc/mang-xa-hoi"
+      },
+      {
+        "id": 7,
+        "q": "Tôi đăng ký SD90 giữa tháng thì xem ngày gia hạn ở đâu?",
+        "a": "Tìm mốc hết hạn trong tin nhắn kích hoạt SD90. Mở chi tiết gói trên ứng dụng Viettel để kiểm tra trạng thái tự gia hạn và kỳ tiếp theo.",
+        "path": "/posts/b4-review-06-a"
+      },
+      {
+        "id": 8,
+        "q": "SIM vừa kích hoạt thì làm sao biết mình được đăng ký gói nào?",
+        "a": "Đăng nhập ứng dụng Viettel bằng số mới kích hoạt. Mở gói dành cho số đó và kiểm tra điều kiện về ngày kích hoạt SIM cùng hạn đăng ký.",
+        "path": "/posts/cach-dang-ky-mang-viettel-cho-sim-moi-kich-hoat"
+      },
+      {
+        "id": 9,
+        "q": "Đăng ký gói ngày vào buổi tối thì sáng mai còn dùng được không?",
+        "a": "Nếu gói chỉ dùng đến hết ngày đăng ký thì sáng hôm sau sẽ không còn hiệu lực. Hãy kiểm tra giờ hết hạn trước khi mua.",
+        "path": "/posts/cách-đăng-ký-4g-viettel-1-ngày-siêu-tốc-giá-rẻ"
+      },
+      {
+        "id": 44,
+        "q": "Vì sao điện thoại báo tôi dùng nhiều data hơn ứng dụng Viettel?",
+        "a": "Kiểm tra bộ đếm trên máy và Viettel Tammi có đang tính cùng SIM, cùng khoảng thời gian hay không. Phân biệt dung lượng đã dùng với phần còn lại, rồi xem riêng data dùng chung và data dành cho từng ứng dụng. Nếu vẫn lệch, ghi lại thời điểm đối chiếu để nhờ Viettel kiểm tra.",
+        "path": "/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại"
+      },
+      {
+        "id": 46,
+        "q": "Có thể cộng dung lượng MyBox vào data dùng mỗi ngày của 5G135 không?",
+        "a": "Không. Dung lượng MyBox là chỗ lưu tệp trên đám mây. Khi tính lượng Internet di động có thể dùng, hãy xem riêng dòng data mỗi ngày trong thông tin gói trên thuê bao.",
+        "path": "/posts/so-sanh-5g135-va-5g150-viettel"
+      },
+      {
+        "id": 47,
+        "q": "5G160 và 5G160B có cùng số phút gọi không?",
+        "a": "Kiểm tra cả chữ B ở cuối mã gói trên màn hình đăng ký. Mở chi tiết từng mã được phép đăng ký trên SIM và so riêng mục gọi nội mạng, ngoại mạng cùng giới hạn mỗi cuộc gọi. Nếu thiếu thông tin thoại, hãy hỏi Viettel trước khi chọn.",
+        "path": "/goi-cuoc/5g160"
+      },
+      {
+        "id": 48,
+        "q": "Đăng ký SD120 trả sau vào cuối tháng thì cước kỳ đầu tính thế nào?",
+        "a": "Xem phần điều kiện dành cho thuê bao trả sau của SD120 và kiểm tra ngày bắt đầu tính cước. Nếu chưa thấy cách tính kỳ đầu, hỏi Viettel số tiền sẽ ghi trên hóa đơn đầu tiên trước khi xác nhận đăng ký.",
+        "path": "/goi-cuoc/sd120"
+      },
+      {
+        "id": 49,
+        "q": "Gói miễn data cho một ứng dụng có cho phép dùng Internet không giới hạn không?",
+        "a": "Chưa thể kết luận như vậy. Hãy xem hoạt động nào trong ứng dụng được miễn data, phần dung lượng chung còn bao nhiêu và điều gì xảy ra khi dùng hết. Kiểm tra cả giới hạn tốc độ nếu gói có quy định riêng.",
+        "path": "/goi-cuoc/mang-xa-hoi"
+      },
+      {
+        "id": 50,
+        "q": "Dùng thuê bao trả sau, tôi xem phút gọi nội mạng và ngoại mạng còn lại ở đâu?",
+        "a": "Dùng hướng dẫn tra cứu phút gọi dành cho thuê bao trả sau. Đọc riêng từng dòng nội mạng và ngoại mạng trong phản hồi. Nếu chỉ thấy tổng số phút, hỏi Viettel cách phân bổ cho từng loại cuộc gọi của gói đang dùng.",
+        "path": "/posts/kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195"
+      }
+    ]
+  },
+  {
+    "label": "Đăng ký và thanh toán",
+    "items": [
+      {
+        "id": 10,
+        "q": "Vì sao tin nhắn đăng ký soạn sẵn khác ví dụ trên trang Viettel?",
+        "a": "Đăng ký trực tiếp và qua đại lý có thể dùng cú pháp khác nhau. Kiểm tra mã gói, nội dung và nơi nhận theo hướng dẫn của đúng kênh bạn chọn.",
+        "path": "/posts/b2-complete-04"
+      },
+      {
+        "id": 11,
+        "q": "Tôi muốn dùng hết kỳ này rồi dừng gói thì làm thế nào?",
+        "a": "Tìm lựa chọn dừng gia hạn trong chi tiết gói. Chỉ xác nhận khi thông báo cho biết bạn vẫn dùng được đến hết kỳ.",
+        "path": "/posts/cach-huy-gia-han-4g-viettel"
+      },
+      {
+        "id": 12,
+        "q": "Làm sao biết số dư nào có thể dùng để thanh toán gói?",
+        "a": "Xem riêng số dư chính và số dư khuyến mãi trên ứng dụng Viettel. Chỉ tính khoản khuyến mãi nếu điều kiện thanh toán của gói cho phép.",
+        "path": "/posts/cach-kiem-tra-tai-khoan-chinh"
+      },
+      {
+        "id": 13,
+        "q": "Máy dùng nhiều SIM thì xem data còn lại của đúng số bằng cách nào?",
+        "a": "Trong cài đặt, xem SIM nào đang dùng dữ liệu di động. Chọn đúng số đó trên ứng dụng Viettel và xem dung lượng còn lại trong chi tiết gói.",
+        "path": "/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại"
+      },
+      {
+        "id": 14,
+        "q": "Đã gửi tin đăng ký mà chưa có phản hồi, tôi có nên gửi lại?",
+        "a": "Khoan gửi lại. Kiểm tra SIM đã gửi tin và danh sách gói đang dùng. Nếu đã bị trừ tiền mà chưa có gói, báo thời điểm gửi cho Viettel để tra soát.",
+        "path": "/posts/loi-dang-ky-4g-viettel-khong-thanh-cong-va-cach-khac-phuc"
+      },
+      {
+        "id": 15,
+        "q": "Ngân hàng đã trừ tiền nhưng ứng dụng vẫn báo còn nợ cước, tôi nên làm gì?",
+        "a": "Đối chiếu biên nhận với mục nợ cước của đúng thuê bao, tránh nhầm với cước tạm tính. Nếu chưa khớp, dùng mã giao dịch để yêu cầu tra soát trước khi thanh toán lại.",
+        "path": "/posts/thanh-toan-cuoc-tra-sau-viettel-online"
+      },
+      {
+        "id": 45,
+        "q": "Tôi vừa nạp tiền nhầm số Viettel, giờ cần làm gì?",
+        "a": "Giữ biên nhận, ghi lại mã giao dịch, thời điểm nạp và số nhận trên màn hình xác nhận. Liên hệ ngay kênh hỗ trợ chính thức của nơi bạn đã nạp tiền để yêu cầu tra soát. Khả năng xử lý phụ thuộc vào kết quả kiểm tra giao dịch.",
+        "path": "/posts/nap-tien-viettel-tra-truoc-online"
+      },
+      {
+        "id": 51,
+        "q": "Tôi muốn giữ số và chuyển từ trả trước sang trả sau ngay trên điện thoại, được không?",
+        "a": "Mở Viettel Tammi, chọn đúng số và xem có mục chuyển sang trả sau hay không. Nếu có, kiểm tra thông tin chủ thuê bao, cách xử lý số dư, các khoản còn phải thanh toán và kỳ cước đầu tiên trước khi xác nhận hợp đồng.",
+        "path": "/posts/chuyen-tra-truoc-sang-tra-sau-viettel-online"
+      },
+      {
+        "id": 52,
+        "q": "Hết tiền mà chưa thấy lời mời ứng data thì làm sao?",
+        "a": "Kết nối Wi-Fi rồi mở ứng dụng Viettel để kiểm tra đúng thuê bao và phần data còn lại. Nếu số của bạn chưa có đề nghị ứng, xem có thể đổi điểm lấy data hoặc nạp thêm tiền hay không.",
+        "path": "/posts/cách-ứng-data-4g-viettel-khi-hết-tiền"
+      },
+      {
+        "id": 53,
+        "q": "Đổi điểm Viettel++ lấy data ở đâu và xem hạn dùng thế nào?",
+        "a": "Chọn đúng số trong Viettel Tammi, mở Viettel++ và chọn phần đổi điểm lấy data. Xem riêng hạn của điểm hiện có và hạn dùng của data sau khi đổi. Kiểm tra lịch sử đổi điểm trước khi thực hiện lại nếu chưa thấy data.",
+        "path": "/posts/doi-diem-viettel-plus-sang-data"
+      },
+      {
+        "id": 54,
+        "q": "Nạp thẻ cào Viettel thì nhập mã dưới lớp bạc hay số sê-ri?",
+        "a": "Dùng mã nạp dưới lớp bạc ở mục “Nạp thẻ cào”. Giữ lại thẻ để đối chiếu số sê-ri khi cần hỗ trợ và tránh gửi ảnh để lộ mã nạp.",
+        "path": "/posts/nap-the-cao-viettel-bang-ma-the"
+      },
+      {
+        "id": 55,
+        "q": "Nạp tiền trực tuyến cho SIM trả trước của người khác cần kiểm tra gì?",
+        "a": "Chọn dịch vụ di động trả trước rồi nhập số người nhận. Trên màn hình xác nhận, đối chiếu số điện thoại, nhà mạng và số tiền với người nhận trước khi thanh toán.",
+        "path": "/posts/nap-tien-viettel-tra-truoc-online"
+      },
+      {
+        "id": 56,
+        "q": "Vì sao tìm hóa đơn Viettel theo ngày thanh toán lại không thấy?",
+        "a": "Ngày lập hóa đơn có thể khác ngày bạn thanh toán. Trên cổng hóa đơn điện tử Viettel, chọn đúng loại dịch vụ, dùng số liên hệ của hợp đồng và tra theo khoảng ngày lập ghi trên thông báo cước.",
+        "path": "/posts/tra-cuu-hoa-don-dien-tu-viettel"
+      },
+      {
+        "id": 57,
+        "q": "Tôi đã gửi yêu cầu chuyển mạng giữ số sang Viettel, xem tiến độ ở đâu?",
+        "a": "Trên cổng chuyển mạng giữ số của Viettel, chọn mục tra cứu tiến độ yêu cầu. Nhập số đang chuyển mạng rồi tự xác thực bằng OTP để xem trạng thái hồ sơ. Nếu hồ sơ đang được xử lý, hãy ghi lại trạng thái khi liên hệ hỗ trợ.",
+        "path": "/posts/tra-cuu-tien-do-chuyen-mang-giu-so-viettel"
+      },
+      {
+        "id": 82,
+        "q": "Hóa đơn cước di động ghi sai thông tin thì đề nghị sửa ở đâu?",
+        "a": "Tra lại hóa đơn trên cổng hóa đơn điện tử của Viettel, chọn đúng dịch vụ và kỳ lập hóa đơn. Liên hệ bộ phận hỗ trợ của Viettel để hỏi cách điều chỉnh chứng từ đã phát hành và cách cập nhật hồ sơ cho kỳ sau.",
+        "path": "/posts/tra-cuu-hoa-don-dien-tu-viettel"
+      },
+      {
+        "id": 85,
+        "q": "Gói FB30 gia hạn thất bại vì thiếu tiền thì có cần đăng ký lại?",
+        "a": "Đọc tin nhắn báo gia hạn thất bại và kiểm tra gói còn trong thời gian được khôi phục hay đã dừng. Nếu trạng thái chưa rõ, hãy hỏi Viettel trước khi đăng ký lại để tránh lặp giao dịch.",
+        "path": "/posts/khoi-phuc-goi-fb30-viettel"
+      }
+    ]
+  },
+  {
+    "label": "SIM, eSIM và thiết bị",
+    "items": [
+      {
+        "id": 16,
+        "q": "Làm thế nào để giữ danh bạ khi đổi SIM vật lý sang eSIM?",
+        "a": "Kiểm tra nơi lưu liên hệ trong Danh bạ. Nhập các số còn trên SIM vào máy hoặc tài khoản đồng bộ, rồi tìm lại vài liên hệ trước khi tháo SIM.",
+        "path": "/posts/doi-esim-viettel-co-mat-danh-ba-khong"
+      },
+      {
+        "id": 17,
+        "q": "Tôi có thể dùng SIM vật lý để gọi và eSIM để vào mạng không?",
+        "a": "Nếu máy hỗ trợ dùng đồng thời cả hai, hãy chọn SIM vật lý để gọi mặc định và eSIM cho dữ liệu di động. Kiểm tra thêm tùy chọn tự chuyển dữ liệu.",
+        "path": "/posts/dung-esim-va-sim-vat-ly-viettel-cung-luc"
+      },
+      {
+        "id": 18,
+        "q": "Khởi động máy xong thấy hỏi mã PIN của eSIM thì nhập mã nào?",
+        "a": "Đọc kỹ xem máy hỏi PIN của SIM hay mật mã mở màn hình. Nếu quên PIN của SIM, đừng đoán mã. Hãy liên hệ Viettel để được hướng dẫn.",
+        "path": "/posts/esim-viettel-bi-khoa-pin-cach-xu-ly"
+      },
+      {
+        "id": 19,
+        "q": "eSIM yêu cầu mã PUK, tôi phải làm gì?",
+        "a": "Dừng nhập mã và liên hệ kênh hỗ trợ chính thức của Viettel để xác minh thuê bao. Chỉ cung cấp số sê-ri eSIM qua kênh này khi được yêu cầu.",
+        "path": "/posts/esim-viettel-bi-khoa-puk-cach-xu-ly"
+      },
+      {
+        "id": 20,
+        "q": "Đổi điện thoại có thể quét lại mã QR eSIM cũ không?",
+        "a": "Đừng xóa eSIM trên máy cũ vội. Hỏi Viettel cách chuyển sang máy mới vì bạn có thể cần mã QR mới hoặc quy trình kích hoạt khác.",
+        "path": "/posts/esim-viettel-doi-may-quet-lai-qr"
+      },
+      {
+        "id": 21,
+        "q": "iPhone có EID thì đã chắc dùng được eSIM Viettel chưa?",
+        "a": "EID chưa cho biết máy có khóa mạng hay không. Vào Cài đặt → Cài đặt chung → Giới thiệu và kiểm tra trạng thái khóa nhà mạng (Carrier Lock).",
+        "path": "/posts/kiem-tra-iphone-co-ho-tro-esim-viettel"
+      },
+      {
+        "id": 22,
+        "q": "Tôi xóa nhầm eSIM nhưng vẫn dùng điện thoại cũ, có cài lại được không?",
+        "a": "Bạn có thể quét lại mã QR còn hiệu lực trên chính điện thoại đó. Nếu mã hết hạn hoặc bị mất, hãy yêu cầu Viettel hỗ trợ cấp lại.",
+        "path": "/posts/lo-xoa-esim-viettel-quet-lai-qr"
+      },
+      {
+        "id": 23,
+        "q": "Muốn đặt lại mạng trên iPhone để sửa lỗi 5G, có cần xóa eSIM không?",
+        "a": "Không cần xóa eSIM. Trong mục Đặt lại, chọn “Đặt lại cài đặt mạng” và kiểm tra tên thao tác để tránh chọn nhầm “Xóa tất cả eSIM”.",
+        "path": "/posts/reset-cai-dat-mang-iphone-esim-viettel"
+      },
+      {
+        "id": 58,
+        "q": "Apple Watch Series 12 có dùng chung số Viettel với iPhone được không?",
+        "a": "Kiểm tra đồng hồ có phải bản GPS + Cellular và đối chiếu mã máy với danh sách thiết bị được hỗ trợ tại Việt Nam. Sau đó, xác nhận thuê bao trên iPhone có thể đăng ký MultiSIM cho đồng hồ hay không.",
+        "path": "/posts/dang-ky-multisim-viettel"
+      },
+      {
+        "id": 59,
+        "q": "Tôi đang dùng SIM vật lý, đổi sang eSIM trên Viettel Tammi thế nào?",
+        "a": "Kiểm tra điện thoại hỗ trợ eSIM và sao lưu danh bạ trên SIM. Mở mục MyViettel trong Tammi, chọn đúng số và tìm chức năng đổi eSIM. Làm theo yêu cầu xác thực rồi xem thông báo kết quả trong ứng dụng trước khi thử lại.",
+        "path": "/posts/doi-esim-viettel-tren-my-viettel"
+      },
+      {
+        "id": 60,
+        "q": "Tôi có thể đổi SIM cũ sang SIM 4G và nhận SIM mới tại nhà không?",
+        "a": "Trong Viettel Tammi, chọn đúng số và tìm mục đổi SIM vật lý giữ số. Nếu có lựa chọn giao tận nơi, kiểm tra địa chỉ được hỗ trợ, giấy tờ của người nhận và thời điểm SIM cũ ngừng hoạt động. Nếu chưa thấy tùy chọn này, hỏi Viettel về cách nhận SIM tại địa phương.",
+        "path": "/posts/doi-sim-4g-viettel-tren-my-viettel"
+      },
+      {
+        "id": 61,
+        "q": "Không thấy thông báo cài eSIM trên iPhone, tôi có cần quét mã QR?",
+        "a": "Mở Cài đặt, chọn Di động rồi xem đường dây Viettel đã xuất hiện chưa. Nếu chưa, kiểm tra hướng dẫn đi kèm yêu cầu cấp eSIM để biết nhà mạng kích hoạt trực tiếp hay cấp mã QR.",
+        "path": "/posts/esim-5g-kich-hoat-quet-qr"
+      },
+      {
+        "id": 62,
+        "q": "Đổi sang eSIM xong, máy hay mất sóng thì kiểm tra gì trước?",
+        "a": "Kiểm tra đường dây Viettel đã bật và eSIM đã kích hoạt xong. So sánh sóng trên cùng điện thoại tại nơi bạn vẫn dùng trước khi đổi SIM, rồi thử ở nơi khác để khoanh vùng sự cố.",
+        "path": "/posts/esim-viettel-yeu-song-khong-gui-duoc-sms"
+      },
+      {
+        "id": 63,
+        "q": "Làm sao biết iPhone của tôi dùng đồng thời được hai eSIM?",
+        "a": "Xem tên và mã máy trong phần Giới thiệu, rồi tra mục SIM kép của đúng phiên bản trên trang Apple. Chú ý số đường dây có thể bật cùng lúc vì danh sách eSIM đã lưu chưa cho biết điều này.",
+        "path": "/posts/iphone-dung-2-esim-viettel-cung-luc"
+      },
+      {
+        "id": 64,
+        "q": "Android không có mục thêm eSIM, làm sao xác định máy có hỗ trợ?",
+        "a": "Vào Cài đặt, mở phần Giới thiệu điện thoại và ghi lại mã kiểu máy. Đối chiếu mã này cùng thị trường phân phối với thông số eSIM trên trang hỗ trợ của hãng.",
+        "path": "/posts/kiem-tra-android-co-ho-tro-esim-viettel"
+      },
+      {
+        "id": 65,
+        "q": "Đổi SIM vật lý sang eSIM và cấp lại eSIM có cùng phí không?",
+        "a": "Chọn đúng giao dịch và kênh bạn định sử dụng, rồi xem khoản phí hiển thị trước khi xác nhận. Tách phí đổi hoặc cấp lại SIM khỏi cước gói đi kèm khi so sánh.",
+        "path": "/posts/phi-esim-viettel-2026"
+      },
+      {
+        "id": 83,
+        "q": "Bán điện thoại cũ có eSIM, làm sao giữ lại số Viettel?",
+        "a": "Kiểm tra cách chuyển eSIM sang máy mới với Viettel trước khi xóa máy cũ. Thử gọi và nhận tin trên máy mới rồi làm theo hướng dẫn bàn giao thiết bị của hãng để xóa dữ liệu và hồ sơ eSIM trên máy bán.",
+        "path": "/posts/esim-viettel-doi-may-quet-lai-qr"
+      },
+      {
+        "id": 84,
+        "q": "Mất đồng hồ dùng MultiSIM, tôi có thể khóa riêng SIM phụ không?",
+        "a": "Liên hệ Viettel ngay để yêu cầu kiểm tra đường dây gắn với đồng hồ bị mất. Hỏi rõ có thể khóa riêng SIM phụ không và xác nhận số chính có bị ảnh hưởng trước khi chọn thao tác khóa.",
+        "path": "/posts/dang-ky-multisim-viettel"
+      }
+    ]
+  },
+  {
+    "label": "Sóng, gọi và nhắn tin",
+    "items": [
+      {
+        "id": 24,
+        "q": "Khi đo tốc độ mạng, chỉ số ping cho biết điều gì?",
+        "a": "Ping đo thời gian tín hiệu đi đến máy chủ và quay về. Khi đo trên cùng máy chủ, ping thấp hơn thường cho thấy phản hồi nhanh hơn.",
+        "path": "/posts/cach-do-toc-do-4g-5g-viettel"
+      },
+      {
+        "id": 25,
+        "q": "Máy vẫn có sóng nhưng không vào được mạng, có nên sửa APN ngay không?",
+        "a": "Kiểm tra dữ liệu di động đã bật cho đúng SIM và gói còn dung lượng. Nếu vẫn mất kết nối, đối chiếu APN của SIM với hướng dẫn Viettel trước khi chỉnh.",
+        "path": "/posts/cai-apn-viettel-4g-5g-v-internet"
+      },
+      {
+        "id": 26,
+        "q": "Điện thoại hiện 5G nhưng mạng chậm, tôi nên đo thế nào?",
+        "a": "Tắt Wi-Fi rồi đo tốc độ tải xuống, tải lên và độ trễ. So kết quả trong nhà và ngoài trời vào các giờ khác nhau, rồi kiểm tra dung lượng tốc độ cao còn lại.",
+        "path": "/posts/kiem-tra-toc-do-mang-my-viettel"
+      },
+      {
+        "id": 27,
+        "q": "Đã bật 5G nhưng điện thoại vẫn hiện 4G thì kiểm tra gì?",
+        "a": "Kiểm tra máy có hỗ trợ 5G và đang dùng đúng SIM Viettel cho dữ liệu di động. Xem chế độ mạng của SIM và đối chiếu vùng phủ tại nơi sử dụng.",
+        "path": "/posts/loi-khong-dang-ky-duoc-mang-5g-viettel"
+      },
+      {
+        "id": 28,
+        "q": "Ở trong nước, vì sao tôi vào mạng được nhưng không gọi đi được?",
+        "a": "Thử nhận cuộc gọi và kiểm tra thuê bao có bị chặn gọi đi không. Nếu không bị chặn, kiểm tra máy có hỗ trợ gọi qua 4G và đã bật VoLTE chưa.",
+        "path": "/posts/viettel-co-4g-nhung-khong-goi-duoc-sau-tat-2g"
+      },
+      {
+        "id": 66,
+        "q": "Không thấy nút VoLTE trên Android thì tìm ở đâu?",
+        "a": "Mở phần Mạng di động, chọn SIM Viettel và tìm mục VoLTE hoặc Cuộc gọi qua LTE. Nếu thiếu tùy chọn này, tra hướng dẫn theo mã máy và hỏi Viettel xem thuê bao đã được hỗ trợ thoại qua LTE chưa.",
+        "path": "/posts/bat-volte-viettel-android"
+      },
+      {
+        "id": 67,
+        "q": "Làm sao chặn tin nhắn RCS có đường dẫn đáng ngờ?",
+        "a": "Đừng mở liên kết trong tin nhắn. Vào tùy chọn của cuộc trò chuyện để chặn người gửi. Nếu có mục báo cáo tin rác, bạn có thể dùng thêm để báo cho dịch vụ nhắn tin.",
+        "path": "/posts/chan-tin-nhan-lua-dao-imessage-rcs"
+      },
+      {
+        "id": 68,
+        "q": "Điện thoại phím bấm ghi 4G có chắc gọi được qua VoLTE?",
+        "a": "Nhãn 4G chưa đủ để xác nhận khả năng gọi thoại qua LTE. Tra thông số VoLTE theo đúng mã máy rồi nhờ nơi bán hoặc Viettel kiểm tra gọi thử với SIM của bạn.",
+        "path": "/posts/dien-thoai-ban-phim-4g-viettel-volte-tat-2g"
+      },
+      {
+        "id": 69,
+        "q": "eSIM vẫn nhận tin nhưng không gửi đi được, có phải bị khóa chiều gửi?",
+        "a": "Kiểm tra SIM đang được chọn để gửi SMS và xem có thông báo hạn chế dịch vụ từ Viettel không. Nếu gọi đi cũng lỗi, hãy báo cả hai dấu hiệu để nhà mạng kiểm tra phạm vi bị chặn.",
+        "path": "/posts/esim-viettel-bi-khoa-mot-chieu-khong-gui-duoc-sms"
+      },
+      {
+        "id": 70,
+        "q": "eSIM còn data nhưng tài khoản chính hết tiền thì gửi SMS được không?",
+        "a": "Dung lượng Internet còn lại chưa cho biết bạn có thể gửi SMS hay không. Hãy kiểm tra số dư tài khoản chính và xem gói đang dùng có bao gồm SMS đến loại số bạn định nhắn không.",
+        "path": "/posts/esim-viettel-khong-gui-duoc-sms-do-het-tien"
+      },
+      {
+        "id": 71,
+        "q": "iPhone có sóng Viettel nhưng không thấy mục Cuộc gọi Wi-Fi, tôi nên làm gì?",
+        "a": "Trong Cài đặt, mở Di động và chọn đúng đường dây Viettel. Kiểm tra bản cập nhật iOS và cài đặt nhà mạng, rồi hỏi Viettel xem tính năng này có được hỗ trợ cho số của bạn không.",
+        "path": "/posts/iphone-viettel-khong-thay-cuoc-goi-wifi-calling"
+      },
+      {
+        "id": 72,
+        "q": "Bấm mã kiểm tra tài khoản không được thì xem số dư bằng cách nào?",
+        "a": "Mở Viettel Tammi và chọn đúng thuê bao để xem tài khoản. Nếu máy vẫn gọi và dùng mạng được nhưng mã tra cứu báo lỗi, ghi lại thông báo để Viettel kiểm tra riêng chức năng USSD.",
+        "path": "/posts/ussd-viettel-qua-4g-volte-ims"
+      },
+      {
+        "id": 86,
+        "q": "Đang dùng 5G NSA, tôi có cần đổi SIM để dùng 5G SA?",
+        "a": "Đừng vội đổi SIM chỉ vì máy đang kết nối 5G NSA. Kiểm tra khả năng hỗ trợ 5G SA của đúng phiên bản máy, phần mềm đang dùng và hỏi Viettel về điều kiện của thuê bao tại khu vực của bạn.",
+        "path": "/posts/5g-sa-viettel-la-gi"
+      },
+      {
+        "id": 87,
+        "q": "Nhiều thuê bao cùng không gửi được SMS thì báo Viettel những gì?",
+        "a": "Ghi lại thời điểm, khu vực, nội dung thông báo lỗi và việc gọi điện hoặc nhận SMS còn hoạt động hay không. Báo cho Viettel biết các máy gặp lỗi cùng lúc và che số điện thoại, nội dung tin nhắn riêng tư trong ảnh minh họa.",
+        "path": "/posts/esim-viettel-khong-gui-duoc-sms-do-loi-he-thong"
+      },
+      {
+        "id": 88,
+        "q": "Làm sao kiểm tra số trung tâm tin nhắn trước khi sửa trên điện thoại?",
+        "a": "Nếu máy có mục Trung tâm tin nhắn, ghi lại cấu hình của đúng SIM đang gửi SMS. Đối chiếu với Viettel trước khi chỉnh sửa. Nếu máy không có mục này, hỏi cách kiểm tra theo đúng kiểu máy.",
+        "path": "/posts/esim-viettel-sai-trung-tam-tin-nhan"
+      },
+      {
+        "id": 89,
+        "q": "iPhone hiện LTE thay vì 4G có phải đang lỗi mạng?",
+        "a": "Riêng chữ LTE chưa đủ để kết luận mạng bị lỗi. Tắt Wi-Fi, kiểm tra đường dây đang dùng dữ liệu di động rồi thử mở một trang web để xác định máy có truy cập Internet được không.",
+        "path": "/posts/kiem-tra-bieu-tuong-4g-lte-5g-iphone"
+      }
+    ]
+  },
+  {
+    "label": "Chuyển vùng quốc tế",
+    "items": [
+      {
+        "id": 29,
+        "q": "Đang ở nước ngoài, tôi dùng được data nhưng không gọi được thì làm sao?",
+        "a": "Kiểm tra cách quay số quốc tế và dịch vụ thoại chuyển vùng của thuê bao. Nếu mạng đối tác hỗ trợ VoLTE chuyển vùng, hãy kiểm tra VoLTE trên SIM dùng để gọi.",
+        "path": "/posts/bat-volte-khi-roaming-viettel"
+      },
+      {
+        "id": 30,
+        "q": "Đi nước ngoài với nhiều SIM, tôi nên bật chuyển vùng dữ liệu cho SIM nào?",
+        "a": "Chọn SIM có gói dùng tại nước đến làm SIM dữ liệu. Chỉ bật chuyển vùng cho SIM đó nếu gói yêu cầu và kiểm tra tùy chọn tự chuyển dữ liệu.",
+        "path": "/posts/data-roaming-viettel-iphone-android"
+      },
+      {
+        "id": 31,
+        "q": "Tôi chỉ cần nhận OTP ở nước ngoài, có phải đăng ký gói DRE không?",
+        "a": "Trước hết, hỏi Viettel xem SIM có thể nhận SMS tại nước đến hay chưa. DRE là gói dữ liệu chuyển vùng, nên hãy cân nhắc riêng nhu cầu dùng Internet. Việc nhận OTP còn tùy bên gửi mã.",
+        "path": "/posts/goi-dre-viettel-roaming-nhan-otp"
+      },
+      {
+        "id": 32,
+        "q": "Về Việt Nam rồi, tôi muốn hủy gói data nhưng giữ dịch vụ chuyển vùng thì làm sao?",
+        "a": "Tìm đúng tên gói trong tin nhắn kích hoạt và làm theo hướng dẫn hủy riêng của gói đó. Đọc kỹ phản hồi trước khi xác nhận để tránh hủy cả dịch vụ chuyển vùng. Tắt chuyển vùng dữ liệu trên máy không thay cho yêu cầu hủy gói.",
+        "path": "/posts/huy-goi-data-roaming-viettel"
+      },
+      {
+        "id": 33,
+        "q": "Trước khi ra nước ngoài, tôi cần kiểm tra gì để dùng được gói roaming?",
+        "a": "Kiểm tra dịch vụ chuyển vùng quốc tế đã hoạt động trên SIM chưa. Đối chiếu nước đến, mạng đối tác và thời điểm gói bắt đầu có hiệu lực với lịch trình của bạn.",
+        "path": "/posts/kiem-tra-dieu-kien-goi-data-roaming-viettel"
+      },
+      {
+        "id": 34,
+        "q": "Vừa hạ cánh mà SIM Viettel vẫn báo không có dịch vụ, tôi nên thử gì?",
+        "a": "Kiểm tra dịch vụ chuyển vùng trên SIM và danh sách mạng đối tác tại nước đến. Nếu máy chưa tự kết nối, mở phần chọn nhà mạng của SIM Viettel và thử chọn thủ công một mạng phù hợp. Nếu máy đã hiện tên mạng nhưng chưa vào được Internet, kiểm tra tiếp cài đặt dữ liệu.",
+        "path": "/posts/chon-mang-thu-cong-roaming-viettel"
+      },
+      {
+        "id": 73,
+        "q": "Khi nào nên bật lại chế độ chọn mạng tự động sau khi roaming?",
+        "a": "Khi sang quốc gia khác hoặc về Việt Nam, mở mục lựa chọn mạng của SIM Viettel và bật lại Tự động. Nếu vẫn ở nước ngoài, kiểm tra tên mạng đang kết nối có trong phạm vi gói trước khi dùng data.",
+        "path": "/posts/chon-mang-thu-cong-roaming-viettel"
+      },
+      {
+        "id": 74,
+        "q": "Dùng gói roaming không giới hạn thì xem lượng data đã dùng ở đâu?",
+        "a": "Tra cứu dung lượng bằng tin nhắn theo hướng dẫn của Viettel dành cho đúng gói roaming. Đọc thêm điều kiện sử dụng của gói để biết có quy định về tốc độ sau một mức dùng nhất định hay không.",
+        "path": "/posts/kiem-tra-data-roaming-viettel"
+      },
+      {
+        "id": 75,
+        "q": "Đang ở nước ngoài mà không nhận được OTP thì xác thực SIM thế nào?",
+        "a": "Kiểm tra đường dây Viettel đã kết nối mạng chuyển vùng và còn nhận được SMS thông thường không. Nếu vẫn đăng nhập được ứng dụng Viettel, xem yêu cầu xác thực tại đó. Nếu bị kẹt ở bước OTP, liên hệ Viettel để hỏi cách xác minh được chấp nhận.",
+        "path": "/posts/xac-thuc-sim-viettel-o-nuoc-ngoai"
+      },
+      {
+        "id": 90,
+        "q": "Gói roaming theo quốc gia có dùng được trên tàu biển hoặc máy bay không?",
+        "a": "Kiểm tra danh sách mạng đối tác và các ngoại lệ hàng hải, hàng không trong điều kiện gói. Nếu chưa rõ mạng trên tàu hoặc máy bay có được tính trong gói hay không, hãy tắt chuyển vùng dữ liệu và hỏi Viettel trước khi kết nối.",
+        "path": "/posts/kiem-tra-dieu-kien-goi-data-roaming-viettel"
+      }
+    ]
+  },
+  {
+    "label": "Tài khoản và danh tính",
+    "items": [
+      {
+        "id": 35,
+        "q": "Làm sao biết SIM Viettel đang dùng có đứng tên tôi không?",
+        "a": "Chọn đúng số trong ứng dụng chính thức của Viettel và mở phần thông tin thuê bao. Đối chiếu họ tên, ngày sinh và giấy tờ đăng ký của bạn. Nếu có sai lệch, hỏi Viettel về thủ tục cập nhật.",
+        "path": "/posts/kiem-tra-sim-viettel-chinh-chu"
+      },
+      {
+        "id": 36,
+        "q": "Tôi bị mất điện thoại, cần làm gì trước khi xin cấp lại SIM?",
+        "a": "Liên hệ ngay với Viettel để báo mất, yêu cầu tạm khóa và xác nhận những dịch vụ nào đã bị chặn. Sau đó, hỏi về cách xác minh chủ thuê bao và giấy tờ cần mang khi xin cấp lại SIM giữ số.",
+        "path": "/posts/mat-sim-viettel-lam-lai-cap-lai-sim"
+      },
+      {
+        "id": 37,
+        "q": "Quên mật khẩu tài khoản Viettel thì đặt lại bằng OTP thế nào?",
+        "a": "Chọn “Quên mật khẩu” trên cổng chính thức của Viettel, nhập số cần khôi phục rồi yêu cầu mã OTP. Tự nhập mã trên trang bạn vừa mở và đặt mật khẩu mới. Nếu chưa nhận được mã, kiểm tra lại số vừa nhập và khả năng nhận SMS của SIM.",
+        "path": "/posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp"
+      },
+      {
+        "id": 38,
+        "q": "SIM bị chặn cả cuộc gọi đi và đến, tôi cần xác thực ở đâu?",
+        "a": "Xem thông báo của Viettel để biết thuê bao bị chặn vì thiếu xác thực hay vì lý do khác. Nếu cần xác thực, làm theo hướng dẫn trong ứng dụng chính thức hoặc hỏi điểm giao dịch về giấy tờ cần bổ sung.",
+        "path": "/posts/sim-viettel-bi-chan-2-chieu-chua-xac-thuc"
+      },
+      {
+        "id": 76,
+        "q": "Làm sao biết số điện thoại của SIM Viettel vừa lắp?",
+        "a": "Nếu đã đăng nhập Viettel Tammi, mở danh sách thuê bao và đối chiếu số đang chọn với SIM mới lắp. Nếu chưa đăng nhập, bạn có thể gọi từ đúng SIM đó tới máy người quen và nhờ họ đọc lại số hiện trên màn hình.",
+        "path": "/posts/cach-kiem-tra-so-dien-thoai-viettel-dang-dung"
+      },
+      {
+        "id": 77,
+        "q": "Tôi có thể chọn số và đăng ký SIM chính chủ ngay tại nhà không?",
+        "a": "Mở kênh mua SIM trực tuyến của Viettel, chọn số và xem phương thức xác thực, nhận SIM áp dụng cho đơn hàng. Sau khi đặt số, kiểm tra xem còn bước xác nhận thông tin thuê bao nào cần hoàn tất hay không.",
+        "path": "/posts/mua-sim-viettel-online-chon-so"
+      },
+      {
+        "id": 78,
+        "q": "Vừa lắp SIM sang máy khác đã không gọi đi được, tôi cần kiểm tra gì?",
+        "a": "Xem SIM nào đang được chọn để gọi và kiểm tra thông báo xác thực sau khi đổi thiết bị. Mở ứng dụng chính thức của Viettel để xem yêu cầu cho số đó. Nếu đã xác thực mà vẫn bị chặn, báo nhà mạng kiểm tra trạng thái thuê bao.",
+        "path": "/posts/sim-viettel-lap-sang-may-moi-bi-chan-1-chieu"
+      }
+    ]
+  },
+  {
+    "label": "Tra cứu địa phương",
+    "items": [
+      {
+        "id": 39,
+        "q": "Tôi đang ở Hà Nội, tìm cửa hàng Viettel gần mình bằng cách nào?",
+        "a": "Chọn phường hoặc xã hiện tại rồi mở mục “Tìm điểm giao dịch gần đây”. Tra địa chỉ trong danh bạ cửa hàng của Viettel và gọi xác nhận giờ làm việc trước khi đi.",
+        "path": "/tra-cuu-dia-phuong"
+      },
+      {
+        "id": 40,
+        "q": "Tôi chỉ có địa chỉ cũ của cửa hàng ở Cao Bằng, tìm lại thế nào?",
+        "a": "Thử tra tên huyện cũ rồi đối chiếu với tên xã hoặc phường hiện nay. Nếu có địa danh trùng tên, chọn kết quả thuộc Cao Bằng và kiểm tra thêm tên đường, số nhà trong danh bạ cửa hàng Viettel.",
+        "path": "/tra-cuu-dia-phuong"
+      },
+      {
+        "id": 41,
+        "q": "Ở Tuyên Quang, làm sao biết trong phòng có bắt được sóng 5G không?",
+        "a": "Tắt Wi-Fi, chọn SIM Viettel cho dữ liệu di động và xem biểu tượng mạng ngay trong phòng bạn thường dùng. Thử lại gần cửa sổ để so sánh. Bản đồ vùng phủ chỉ giúp tham khảo cho khu vực xung quanh.",
+        "path": "/tra-cuu-dia-phuong"
+      },
+      {
+        "id": 42,
+        "q": "Ở Lai Châu, làm sao tìm được nơi có thể đổi SIM sang eSIM?",
+        "a": "Tra địa chỉ điểm giao dịch gần bạn rồi gọi hỏi điểm đó có hỗ trợ đổi SIM vật lý sang eSIM cho số đang dùng hay không. Xác nhận giấy tờ cần mang và kiểm tra máy có hỗ trợ eSIM trước khi đi.",
+        "path": "/tra-cuu-dia-phuong"
+      },
+      {
+        "id": 43,
+        "q": "Tôi ở Hà Nội, làm sao biết SIM của mình có đăng ký được SD90?",
+        "a": "Xem điều kiện của SD90 rồi mở Viettel Tammi bằng đúng số cần đăng ký. Tìm mã SD90 trong danh sách gói dành cho số đó. Nếu chưa thấy, hỏi Viettel kiểm tra trực tiếp trên thuê bao vì địa chỉ ở Hà Nội chưa đủ để kết luận.",
+        "path": "/goi-cuoc/sd90"
+      },
+      {
+        "id": 79,
+        "q": "Ở Điện Biên, mạng Viettel thường chậm vào buổi tối thì nên báo lỗi thế nào?",
+        "a": "Tắt Wi-Fi rồi đo tốc độ và độ trễ tại nơi thường gặp lỗi vào buổi tối. Đo lại cùng vị trí vào giờ khác và thử thêm một điểm gần đó. Khi báo Viettel, gửi khu vực, thời điểm và kết quả để họ đối chiếu.",
+        "path": "/posts/cach-do-toc-do-4g-5g-viettel"
+      },
+      {
+        "id": 80,
+        "q": "Gõ “son la” không dấu thì tìm đúng địa phương thế nào?",
+        "a": "Nhập “son la” vào ô tìm địa phương rồi đọc tên đầy đủ và tỉnh, thành phố bên cạnh từng kết quả. Nếu có nhiều tên giống nhau, thêm tên xã hoặc phường để thu hẹp danh sách.",
+        "path": "/tra-cuu-dia-phuong#kiem-tra-goi"
+      },
+      {
+        "id": 81,
+        "q": "Đang ở Lào Cai thì làm sao biết gói Viettel nào áp dụng cho mình?",
+        "a": "Chọn đúng địa bàn rồi xem điều kiện của gói bạn quan tâm. Đối chiếu quy định về khu vực với thông tin dành cho số của bạn trên kênh Viettel trước khi đăng ký.",
+        "path": "/tra-cuu-dia-phuong#kiem-tra-goi"
+      }
+    ]
+  }
+]

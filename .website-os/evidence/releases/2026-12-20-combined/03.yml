@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói data Viettel phát Wi-Fi cho laptop
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-data-viettel-phat-wifi-cho-laptop
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-data-viettel-phat-wifi-cho-laptop.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-combined/03-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+- https://www.viettel.vn/vx/di-dong/goi-data/5G160
+reason: Đo một buổi phát mạng cho laptop để tính số GB, khác cách bật điểm truy cập và trang bán gói hotspot đang chờ.
+intent_review: Phát Wi-Fi cho laptop
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 08c6c8c1b94b074707e6cef162acb27a17f25c0b3c51bba48bd19f56ff356bca
+markdown_sha256: c05fe8e5831bfa45a81b622b0f9929814b69f930fd638450b411a9bbcf417dbf
+production_publication_status: PENDING_LIVE_CHECK

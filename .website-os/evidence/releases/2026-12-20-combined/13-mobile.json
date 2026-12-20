@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-data-viettel-du-lich-trong-nuoc",
+  "article_sha256": "60d2a429fb118f2277540e9433e7edb6a57af8b4e70ae988775a20bcd73801d6",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?",
+      "src": "/images/guides/goi-data-viettel-du-lich-trong-nuoc.svg",
+      "h1": "Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?",
+      "src": "/images/guides/goi-data-viettel-du-lich-trong-nuoc.svg",
+      "h1": "Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

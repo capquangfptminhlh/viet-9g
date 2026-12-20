@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói cước data là gì
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-cuoc-data-la-gi
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-cuoc-data-la-gi.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-combined/02-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/goi-data
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+- https://www.viettel.vn/vx/di-dong/goi-data/ST30K
+- https://www.viettel.vn/vx/di-dong/goi-data/5G29
+reason: Giải thích khái niệm, hạn mức ngày và dung lượng dùng chung bằng phép tính. Không thay danh mục gói.
+intent_review: Đọc thông tin gói cước lần đầu như thế nào?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: a8dacf37c3d2c4375efd0dbc48ebd4ab6af60e080cc0d070ea0f4074a0cb9c5d
+markdown_sha256: 5b32c619f36b46977dc3f777c8817ccd3b1d18dd1dfa22173bc4101350b77278
+production_publication_status: PENDING_LIVE_CHECK
