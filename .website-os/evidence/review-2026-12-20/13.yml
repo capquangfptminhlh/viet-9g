@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/doi-sim-4g-viettel-tren-my-viettel
+primary_intent: SUPPORT
+primary_keyword: đổi SIM 4G Viettel trên My Viettel
+intent_review: Đổi phôi SIM vật lý, giữ số cũ.
+reason: Tách thay SIM, đổi eSIM và mua số mới.
+source_references:
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/huong-dan-doi-sim-4g-viettel-tren-ung-dung-my-viettel/10636480
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 5058b5876b4470ef0d266b1b096efc358c43f933388a45fa601115351d397a04
