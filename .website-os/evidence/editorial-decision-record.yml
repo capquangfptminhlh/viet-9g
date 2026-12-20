@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: roaming Viettel có mạng nhưng không gọi được
+primary_keyword: chặn tin nhắn lừa đảo iMessage và RCS
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/bat-volte-khi-roaming-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/chan-tin-nhan-lua-dao-imessage-rcs
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/03-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/05-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://international.viettel.vn/uploads/ckfinder/files/5_HD%20su%20dung%20VOLTE%20Roaming_hinh%20anh.pdf#page=1
-reason: Hướng dẫn PDF nêu HDCALL gửi 191 và điều kiện thiết bị, mạng đối tác tùy điểm đến.
-intent_review: Chỉ xử lý có data nhưng mất thoại khi roaming.
+- https://www.viettel.vn/tin-tuc/chi-tiet/canh-bao-bung-phat-tin-nhan-lua-dao-thong-qua-imessage-ios-va-rcs-android/15365660
+- https://support.apple.com/vi-vn/111104
+- https://support.google.com/messages/answer/7029021?co=GENIE.Platform%3DAndroid&hl=vi
+reason: Ngày hiển thị 18/11/2026. Đối chiếu hướng dẫn Viettel, Apple và Google.
+intent_review: Cách chặn tin nhắn lừa đảo iMessage và RCS trên iPhone, Android
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: c6fe548a6ffd2d7f4237b10fe3119da9243cfca83bb94fcd6bb0defb6e75d5ec
-markdown_sha256: aef4e5b66e116deadd3d3879af7ac84a417590a2347faafa7514be77f93317d1
+article_sha256: be71584349182b3ffdc5dcf338a452326fd7c07b5c5c96b0c5be1d625feedd3c
+markdown_sha256: f5093b55d4bbedabcff17f8336f1f24415003eee15934f1f73406989bf06155b
 production_publication_status: PENDING_LIVE_CHECK
