@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-5g150e-viettel-esim
+primary_intent: INFORMATIONAL
+primary_keyword: gói 5G150E cho eSIM Viettel
+intent_review: 'Gói 5G150E Viettel cho eSIM: giá, chu kỳ và cách đăng ký 2026'
+reason: Đối chiếu 30, 90 và 180 ngày. Không khẳng định SIM cũ đủ điều kiện.
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/hoa-mang-esim-tan-huong-5g-sieu-toc-voi-uu-dai-len-den-200gb-data-thang/19892340
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/viettel-giam-toi-hon-50-phi-chuyen-doi-esim-uu-dai-cao-hon-tren-ung-dung-viettel-tammi/17076372
+image_path: /images/blogger/topic-b1-esim-5g-tuong-thich-4435b941a4f9.svg
+markdown_sha256: 26bb771a7cfbd91e6abf304ee6600aa0101c806188c52e85f9fa7586294d23dd
