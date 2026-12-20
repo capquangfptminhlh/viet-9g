@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-data-viettel-du-phong-khi-mat-mang",
+  "article_sha256": "799d20b189e27cb3e324d27a8c8273847aabbef62c7a2d4ac53da8a03f66427f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?",
+      "src": "/images/guides/goi-data-viettel-du-phong-khi-mat-mang.svg",
+      "h1": "Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?",
+      "src": "/images/guides/goi-data-viettel-du-phong-khi-mat-mang.svg",
+      "h1": "Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
