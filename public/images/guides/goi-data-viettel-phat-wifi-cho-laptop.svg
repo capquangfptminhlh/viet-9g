@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-weight="700" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Phát Wi-Fi cho laptop tốn bao nhiêu?</title><desc id="desc">Ví dụ điện thoại và laptop dùng 2,45 GB. Khi đồng bộ thêm thư mục ảnh 1,8 GB, tổng tăng lên 4,25 GB. Đừng cộng hai lần dữ liệu của cùng một buổi.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFAF0" stroke="none" stroke-width="0"/>
+<rect x="48" y="51" width="14" height="66" rx="7" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<text x="87" y="106" fill="#102E39" font-size="59" text-anchor="start">Phát Wi-Fi cho laptop tốn bao nhiêu?</text>
+<path d="M1174 101l14 -35" fill="none" stroke="#FFCA54" stroke-width="12"/>
+<path d="M1198 101l14 -35" fill="none" stroke="#FF7669" stroke-width="12"/>
+<path d="M1222 101l14 -35" fill="none" stroke="#006D69" stroke-width="12"/>
+<g transform="translate(48 166)">
+<rect x="0" y="0" width="400" height="400" rx="44" fill="#0A4147" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="201" cy="201" r="149" fill="#125459" stroke="none" stroke-width="0"/>
+<path d="M338 54v28m-14 -14h28 M50 318v22m-11 -11h22" fill="none" stroke="#FFCA54" stroke-width="7"/>
+<rect x="62" y="133" width="276" height="170" rx="17" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="77" y="148" width="246" height="142" rx="7" fill="#006D69" stroke="none" stroke-width="0"/>
+<path d="M40 301H360L342 323H58Z" fill="#81E2CF" stroke="none" stroke-width="0"/>
+<path d="M140 56q60 -42 120 0" fill="none" stroke="#FFCA54" stroke-width="11"/>
+<path d="M160 76q40 -28 80 0" fill="none" stroke="#FFCA54" stroke-width="11"/>
+<path d="M181 96q19 -13 38 0" fill="none" stroke="#FFCA54" stroke-width="11"/>
+<circle cx="200" cy="116" r="7" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<path d="M132 190H185L197 201H268V262H132Z" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<path d="M132 215H268" fill="none" stroke="#0A4147" stroke-width="6"/>
+</g>
+<rect x="486" y="169" width="746" height="118" rx="28" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="3"/>
+<rect x="504" y="199" width="8" height="58" rx="4" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<text x="539" y="245" fill="#102E39" font-size="46" text-anchor="start">Cả hai thiết bị</text>
+<text x="1208" y="246" fill="#C92C3E" font-size="49" text-anchor="end">2,45 GB</text>
+<rect x="486" y="307" width="746" height="118" rx="28" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="3"/>
+<rect x="504" y="337" width="8" height="58" rx="4" fill="#006D69" stroke="none" stroke-width="0"/>
+<text x="539" y="383" fill="#102E39" font-size="46" text-anchor="start">Đồng bộ ảnh</text>
+<text x="1208" y="384" fill="#006D69" font-size="49" text-anchor="end">1,8 GB</text>
+<rect x="486" y="445" width="746" height="118" rx="28" fill="#006D69" stroke="none" stroke-width="0"/>
+<text x="539" y="521" fill="#FFFFFF" font-size="46" text-anchor="start">Tổng trong ngày</text>
+<text x="1208" y="522" fill="#FFCA54" font-size="49" text-anchor="end">4,25 GB</text>
+<rect x="48" y="605" width="1184" height="86" rx="29" fill="#DDEEE9" stroke="none" stroke-width="0"/>
+<circle cx="94" cy="648" r="23" fill="#006D69" stroke="none" stroke-width="0"/>
+<path d="M84 648l7 7 13 -15" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<text x="139" y="663" fill="#102E39" font-size="45" text-anchor="start">Đừng cộng hai lần dữ liệu của cùng một buổi.</text>
+</svg>
