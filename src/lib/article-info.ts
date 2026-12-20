@@ -42,7 +42,7 @@ export function articleInfo(entry:Entry) {
   for (const m of body.matchAll(/(?<!!)\[[^\]\n]+\]\((https:\/\/[^\s)]+)\)/g)) {
     try {
       const url = new URL(m[1]);
-      if ((url.hostname === 'baochinhphu.vn' || /(^|\.)(viettel\.vn|vietteltelecom\.vn|viettelstore\.vn|apple\.com|google\.com|samsung\.com|gov\.vn|oppo\.com|mi\.com)$/i.test(url.hostname))
+      if ((url.hostname === 'support.reolink.com' || url.hostname === 'baochinhphu.vn' || /(^|\.)(viettel\.vn|vietteltelecom\.vn|viettelstore\.vn|apple\.com|google\.com|samsung\.com|gov\.vn|oppo\.com|mi\.com)$/i.test(url.hostname))
         && !url.username && !url.password && url.pathname !== '/') citations.add(url.href);
     } catch { /* malformed Markdown link */ }
   }
