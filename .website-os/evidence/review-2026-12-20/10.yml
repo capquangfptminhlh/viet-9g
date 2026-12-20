@@ -1,0 +1,17 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/dang-ky-sd135-viettel
+primary_intent: SUPPORT
+primary_keyword: lỗi đăng ký SD135 Viettel
+intent_review: Xử lý lỗi đăng ký theo từng mã, tách khỏi trang mua và hủy gói.
+reason: Kiểm tra cú pháp đại lý và phản hồi từ chối, bảng 2025 chỉ xác nhận mã từng được công bố. Không kết luận khả năng đăng ký theo số.
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
+- https://www.viettel.vn/vx/di-dong/sim-so?tab=simData
+image_path: /images/viettel-check-balance-banner.jpg
+markdown_sha256: e1604368574358229882bb5b78677310841bf0ed3457201489243e48bc361705
