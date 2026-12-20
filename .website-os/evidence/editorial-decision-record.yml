@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: thuê bao không đủ điều kiện V120B
+primary_keyword: không đăng ký được V90B
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v120b-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v90b-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-check-balance-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/34-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/35-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -25,8 +25,8 @@ source_references:
 - https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
 - https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
 reason: Kiểm tra cú pháp đại lý và phản hồi từ chối, bảng 2025 chỉ xác nhận mã từng được công bố. Không kết luận khả năng đăng ký theo số.
-intent_review: Xử lý phản hồi từ chối V120B, khác lỗi mở SMS.
+intent_review: Xử lý lỗi đăng ký theo từng mã, tách khỏi trang mua và hủy gói.
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: 0cfe4dca19b6d502e24d9436edeeda4d77e21fab02804ba69aebe094d8ccc44d
-markdown_sha256: 7c4972181977eada6bc86237b0170a94646d6295e830666356d3f6a0762b4029
+article_sha256: edddda0e3640e495f2d60e2c5b2de2871e3e3d528a2a159300b1b27e4a7a668d
+markdown_sha256: 3a3435188f87f8615e69e0c9326c06cc6fa2c19124c05ccbc570d2a4a51b712f
 production_publication_status: PENDING_LIVE_CHECK
