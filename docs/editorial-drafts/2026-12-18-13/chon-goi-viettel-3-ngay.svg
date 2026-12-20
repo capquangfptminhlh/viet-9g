@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Chọn gói Viettel cho chuyến đi ba ngày</title><desc id="d">ST15K 3GB cho cả kỳ, 5G20 6GB cho cả kỳ, 5G30 7GB mỗi ngày. Giá tương ứng 15, 20 và 30 nghìn đồng.</desc>
+<rect width="1200" height="800" rx="38" fill="#f4f7fa"/>
+<g font-family="Arial, sans-serif" fill="#10263d">
+<text x="64" y="84" font-size="50" font-weight="700">Đi 3 ngày, chọn gói nào?</text>
+<text x="64" y="135" font-size="32">So sánh giá và cách cấp data</text>
+<rect x="56" y="178" width="1088" height="150" rx="22" fill="#fff" stroke="#cfd9e3" stroke-width="2"/>
+<text x="90" y="232" font-size="40" font-weight="700">ST15K</text><text x="90" y="286" font-size="36">15.000đ</text>
+<rect x="395" y="204" width="710" height="96" rx="18" fill="#e1eef8"/>
+<text x="750" y="264" text-anchor="middle" font-size="40" font-weight="700">3GB / cả 3 ngày</text>
+<rect x="56" y="346" width="1088" height="150" rx="22" fill="#fff" stroke="#cfd9e3" stroke-width="2"/>
+<text x="90" y="400" font-size="40" font-weight="700">5G20</text><text x="90" y="454" font-size="36">20.000đ</text>
+<rect x="395" y="372" width="710" height="96" rx="18" fill="#d2e9e1"/>
+<text x="750" y="432" text-anchor="middle" font-size="40" font-weight="700">6GB / cả 3 ngày</text>
+<rect x="56" y="514" width="1088" height="150" rx="22" fill="#fff" stroke="#cfd9e3" stroke-width="2"/>
+<text x="90" y="568" font-size="40" font-weight="700">5G30</text><text x="90" y="622" font-size="36">30.000đ</text>
+<g fill="#f9dedb"><rect x="395" y="540" width="226" height="96" rx="18"/><rect x="637" y="540" width="226" height="96" rx="18"/><rect x="879" y="540" width="226" height="96" rx="18"/></g>
+<g font-size="35" font-weight="700" text-anchor="middle"><text x="508" y="581">7GB</text><text x="750" y="581">7GB</text><text x="992" y="581">7GB</text></g>
+<g font-size="26" text-anchor="middle"><text x="508" y="614">Ngày 1</text><text x="750" y="614">Ngày 2</text><text x="992" y="614">Ngày 3</text></g>
+<text x="64" y="722" font-size="29" font-weight="700">Không mặc định data ngày được cộng dồn.</text>
+<text x="64" y="762" font-size="24">Nguồn: Viettel.vn • Đối chiếu 18/12/2026 • Hình tự thiết kế</text>
+</g></svg>
