@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: gói Viettel gọi video cho gia đình
-primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/goi-viettel-goi-video-cho-gia-dinh
+primary_keyword: gói Viettel cho người đi làm có Wi-Fi ở nhà và văn phòng
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/goi-viettel-goi-video-cho-gia-dinh.svg
+image_path: /images/guides/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/08-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/09-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,13 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/ST5K
 - https://www.viettel.vn/vx/di-dong/goi-data/SD90
-- https://www.viettel.vn/vx/di-dong/goi-data/SD100
-reason: Ước lượng dung lượng gọi nhóm và gọi riêng, không nhầm phút thoại trong nước.
-intent_review: Gọi video cho người thân
+- https://support.apple.com/vi-vn/109323
+- https://support.google.com/pixelphone/answer/2819524?hl=vi
+reason: Tính theo ngày di chuyển giữa hai điểm có Wi-Fi, khác danh sách gói cho văn phòng.
+intent_review: Chỉ cần 4G trên đường đi làm ba ngày mỗi tuần thì mua gói ngày hay gói tháng?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 6a318e8827477d09b183cfd62be76f76a418b39239533478252a0cf20950df20
-markdown_sha256: 4177ad07a0d7026de43654c49cdce418ba20541974b79411b882ac33fc57b354
+article_sha256: 1062d7dfbdc76bd1922102727940dadc7ba1c335d16467c6c310f4dfb1e73995
+markdown_sha256: 3922c5c1beeafbe6dabd1811f5861f5d4760bdb6c8a02545fbc9fba58abf1b72
 production_publication_status: PENDING_LIVE_CHECK
