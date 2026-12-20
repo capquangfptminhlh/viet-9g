@@ -1,0 +1,30 @@
+{
+  "path": "/posts/cach-kiem-tra-so-dien-thoai-viettel-dang-dung",
+  "article_sha256": "a34876ee38763194708eb25b026d2a42351778e297b51a04367097ca6fffe550",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1376,
+      "alt": "Cách kiểm tra số điện thoại Viettel đang dùng",
+      "h1": "Cách kiểm tra số điện thoại Viettel đang dùng",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1376,
+      "alt": "Cách kiểm tra số điện thoại Viettel đang dùng",
+      "h1": "Cách kiểm tra số điện thoại Viettel đang dùng",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
