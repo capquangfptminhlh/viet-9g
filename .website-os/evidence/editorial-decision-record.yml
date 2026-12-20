@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: đổi điểm Viettel++ sang data
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data
+primary_keyword: ưu đãi Be khi mua eSIM Viettel trên Tammi
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/mua-esim-viettel-tammi-tang-uu-dai-be
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: cf11-mobile.json
+mobile_evidence_ref: cf21-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tinh-nang-doi-diem-tren-098-da-duoc-nang-cap-len-viettel-tammi/18325064
-- https://media.vietteltelecom.vn/upload/ckfinder/files/PL1_The%20le%20chuong%20trinh%20Viettel%2B%2B%20nam%202026.pdf#page=11
-reason: Sửa kênh đổi điểm và giải thích hai thời hạn.
-intent_review: Chọn data theo thời hạn khi đổi điểm.
+- https://www.viettel.vn/tin-tuc/chi-tiet/dac-quyen-tren-viettel-tammi-mua-esim-nhan-ngay-uu-dai-di-chuyen-be/12892856
+reason: Đánh dấu đã qua hạn 31/08/2026.
+intent_review: Ưu đãi Be khi mua eSIM Viettel đã kết thúc ngày 31/08/2026
 scope_note: Cloudflare Pages single-article release; preview and production checks are recorded separately.
-article_sha256: 194fbe1126b04a5a68913e291b37c9052ed9a4003435d5ea2786c85e63606e86
-markdown_sha256: 00d5c7a3dfb16b81dc9308f5427cfbf590f366dc3ef95032f7d8f9bb1ac82c99
+article_sha256: f7d3e15f0b318dcbb2217545087565c068289a87e291f8656a03d732db2e7dc4
+markdown_sha256: 6414b5ca25f6757783e279ab1ae05559046729d435d5521a63ec113069913f9b
 production_publication_status: PENDING_LIVE_CHECK
