@@ -1,0 +1,30 @@
+{
+  "path": "/posts/bat-volte-khi-roaming-viettel",
+  "article_sha256": "c6fe548a6ffd2d7f4237b10fe3119da9243cfca83bb94fcd6bb0defb6e75d5ec",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1376,
+      "alt": "Roaming Viettel có 4G/data nhưng không gọi được? Cách bật VoLTE",
+      "h1": "Roaming Viettel có 4G/data nhưng không gọi được? Cách bật VoLTE",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1376,
+      "alt": "Roaming Viettel có 4G/data nhưng không gọi được? Cách bật VoLTE",
+      "h1": "Roaming Viettel có 4G/data nhưng không gọi được? Cách bật VoLTE",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
