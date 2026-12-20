@@ -1,33 +1,19 @@
 version: 1
-decision: PASS
 scope: ARTICLE_MAINTENANCE
-observation_date: "2026-11-18"
-primary_keyword: "iPhone Viettel không thấy Cuộc gọi Wi-Fi"
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: kiểm tra dung lượng 4G Viettel còn lại
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/iphone-viettel-khong-thay-cuoc-goi-wifi-calling
+canonical_url: https://www.tracuugoicuoc.com/posts/c%C3%BA-ph%C3%A1p-ki%E1%BB%83m-tra-dung-l%C6%B0%E1%BB%A3ng-data-4g-viettel-c%C3%B2n-l%E1%BA%A1i
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/iphone-viettel-wifi-calling-check.svg
+image_path: /images/viettel-check-balance-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: https://github.com/capquangfptminhlh/viet-9g/actions/runs/44282755978
-mobile_template:
-  verified_viewport: 390x844
-  verified_source_run: https://github.com/capquangfptminhlh/viet-9g/actions/runs/44282755978
-  reused_template_unchanged: true
-  new_article_viewport_result: PASS
-  new_article_ci_run: https://github.com/capquangfptminhlh/viet-9g/actions/runs/44287620833
-  new_article_built_preview_checked_at: "2026-11-18T10:41:24Z"
-  observed_viewport: 390x844
-  document_width_px: 390
-  hero_loaded: true
-  hero_natural_width_px: 1200
-  package_list_cta_height_px: 48
-  article_list_cta_height_px: 48
-  hotline_cta_height_px: 48
+mobile_evidence_ref: cf1-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -36,20 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-  - https://support.apple.com/vi-vn/108066
-  - https://support.apple.com/vi-vn/109324
-  - https://shop.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-mang-5g-cham-hieu-qua/16939076
-  - https://viettelstore.vn/tin-tuc/wi-fi-calling-la-gi-cach-kich-hoat-wi-fi-calling-tren-android-va-ios
-seo_research:
-  serp_checked_at: "2026-11-18"
-  existing_repository_post_inventory_checked: true
-  existing_intent_owner: "VoLTE and 5G connectivity guides own separate jobs"
-  new_canonical_owner_row: .website-os/evidence/url-ownership-map.csv
-  keyword_intent_row: .website-os/evidence/keyword-intent-map.csv
-  gsc_90_day_baseline: UNKNOWN
-  query_volume: UNKNOWN
-  editorial_lane: routine_informational_no_price_no_promotion
-  seo_alpha_experiment: false
-  google_core_update_active: true
-  owner_direct_instruction: "Publish one new test article today in this conversation"
-reason: "Article source-review PASS using dated Apple/Viettel sources, independent K0 intent owner, actual preview HTML and Chromium 390x844 measurements from GitHub Actions run 44287620833. Central private engine, merge decision, deployment and live URL must still be checked separately."
+- https://098.viettel.vn/tin-tuc/chi-tiet/bat-mi-4-cach-kiem-tra-thong-tin-luu-luong-goi-cuoc-viettel/12831304/
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Bổ sung cú pháp tra dung lượng và ví dụ về hạn mức ngày.
+intent_review: Tra số dư data, tách khỏi hủy gia hạn.
+scope_note: Cloudflare Pages single-article release; preview and production checks are recorded separately.
+article_sha256: 38bd70bd526ebedbb65ab1145d2c3b3acad44db92dd06b8b6b2e0aa17d874e28
+markdown_sha256: ec43493d77652c605664bbc93c8e7cd5471807fcb64bcd9b4ce6a1cbe3fd3f1f
+production_publication_status: PENDING_LIVE_CHECK

@@ -19,7 +19,6 @@ V160B,V160B | gói V160B | V160B giá bao nhiêu | đăng ký V160B,COMMERCIAL,p
 MXH100,MXH100 | gói MXH100 | MXH100 giá bao nhiêu | đăng ký MXH100,COMMERCIAL,pkg-mxh100,https://www.tracuugoicuoc.com/goi-cuoc/mxh100/,RETAINED
 MXH120,MXH120 | gói MXH120 | MXH120 giá bao nhiêu | đăng ký MXH120,COMMERCIAL,pkg-mxh120,https://www.tracuugoicuoc.com/goi-cuoc/mxh120/,RETAINED
 MXH150,MXH150 | gói MXH150 | MXH150 giá bao nhiêu | đăng ký MXH150,COMMERCIAL,pkg-mxh150,https://www.tracuugoicuoc.com/goi-cuoc/mxh150/,RETAINED
-kiểm tra dung lượng Viettel,kiểm tra dung lượng Viettel | kiểm tra data Viettel | kiểm tra gói đang dùng,SUPPORT,data-check,https://www.tracuugoicuoc.com/posts/cach-huy-gia-han-4g-viettel/,RETAINED
 eSIM 5G Viettel,eSIM Viettel | kích hoạt eSIM Viettel QR | eSIM có dùng 5G Viettel không,INFORMATIONAL,esim-5g,https://www.tracuugoicuoc.com/posts/esim-5g-kich-hoat-quet-qr/,RETAINED
 hủy MXH120,hủy MXH120 | cách hủy gói MXH120 | hủy gia hạn MXH120,SUPPORT,mxh120-cancel,https://www.tracuugoicuoc.com/posts/cach-huy-goi-mxh120/,RETAINED
 Data Roaming Viettel,Data Roaming Viettel | bật roaming Viettel iPhone | bật roaming Viettel Android,SUPPORT,roaming-setup,https://www.tracuugoicuoc.com/posts/data-roaming-viettel-iphone-android/,RETAINED
@@ -51,3 +50,5 @@ gói Viettel 7 ngày,gói Viettel 7 ngày | gói 4G Viettel 7 ngày,COMMERCIAL,d
 gói Viettel 1 năm,gói Viettel 1 năm | gói data Viettel 12 tháng,COMMERCIAL,duration,https://www.tracuugoicuoc.com/goi-cuoc/12-thang/,HOLD
 5GIP200 Viettel,5GIP200 Viettel | goi 5GIP200 | 5GIP200 iPhone,COMMERCIAL_ENTITY,pkg-5gip200,https://www.tracuugoicuoc.com/posts/5gip200-viettel-iphone/,RETAINED
 iPhone Viettel không thấy Cuộc gọi Wi-Fi,iPhone Viettel không có Wi-Fi Calling | không bật được Wi-Fi Calling Viettel iPhone | vì sao iPhone không thấy cuộc gọi Wi-Fi,SUPPORT,iphone-wifi-calling,https://www.tracuugoicuoc.com/posts/iphone-viettel-khong-thay-cuoc-goi-wifi-calling/,RETAINED
+hủy gia hạn gói Viettel,hủy gia hạn gói Viettel | ngừng gia hạn Viettel,SUPPORT,stop-renewal,https://www.tracuugoicuoc.com/posts/cach-huy-gia-han-4g-viettel/,RETAINED
+kiểm tra dung lượng 4G Viettel còn lại,kiểm tra dung lượng 4G Viettel còn lại,SUPPORT,guide-cu-phap-kiem-tra-dung-luong-data-4g-viettel-con-lai,https://www.tracuugoicuoc.com/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại,RETAINED
