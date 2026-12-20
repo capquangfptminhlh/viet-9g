@@ -9,7 +9,7 @@ interface DynamicPostPageProps {
 }
 
 function formatDate(value: string): string {
-  return new Intl.DateTimeFormat('vi-VN', { dateStyle: 'long' }).format(new Date(value));
+  return new Intl.DateTimeFormat('vi-VN', { dateStyle: 'long', timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date(value));
 }
 
 export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
@@ -29,7 +29,7 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           <p className="text-sm leading-6 text-gray-700">
             Thông số dưới đây được đối chiếu với nguồn Viettel. Khả năng đăng ký của từng thuê bao có thể thay đổi tại thời điểm thực hiện.
           </p>
-          <p className="text-xs text-gray-500">Cập nhật: {formatDate(page.updatedAt)} · Giá trị đến: {formatDate(page.priceValidUntil)}</p>
+          <p className="text-xs text-gray-500">Đối chiếu ngày {formatDate(page.updatedAt)}</p>
         </header>
 
         <section aria-labelledby="thong-so-goi-cuoc" className="space-y-3">
@@ -51,12 +51,12 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           </ul>
         </section>
 
-        <section aria-labelledby="dieu-kien" className="space-y-3">
+        {page.eligibility.length > 0 && <section aria-labelledby="dieu-kien" className="space-y-3">
           <h2 id="dieu-kien" className="text-xl font-extrabold text-gray-900">Điều kiện cần lưu ý</h2>
           <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-gray-700">
             {page.eligibility.map((item) => <li key={item}>{item}</li>)}
           </ul>
-        </section>
+        </section>}
 
         {page.registration ? (
           <section aria-labelledby="cu-phap-nguon" className="space-y-3 rounded-xl border border-gray-200 bg-gray-50 p-5">
@@ -71,6 +71,7 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           <a
             className="inline-flex min-h-12 w-full items-center justify-center rounded-xl bg-red-600 px-5 py-3 text-center text-base font-bold text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 sm:w-auto"
             href={affiliateSmsUri}
+              aria-label={`Đăng ký ${pkg.code} qua đại lý, soạn ${affiliateSyntax} gửi ${REGISTRATION_CHANNEL.smsNumber}`}
           >
             Đăng ký {pkg.code}
           </a>

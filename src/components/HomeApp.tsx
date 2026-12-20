@@ -34,26 +34,18 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
     setSearchQuery(query);
     if (query) scrollToPackages();
   };
-  const handleCategorySelect = (category: string) => {
-    setSelectedCategory(category);
-    scrollToPackages();
-  };
-
   return (
     <div className="flex min-h-screen flex-col bg-gray-50 font-sans">
-      <Header searchQuery={searchQuery} onSearchChange={handleSearchChange} onCategorySelect={handleCategorySelect} selectedCategory={selectedCategory} />
-      <div className="border-b border-amber-200 bg-amber-50 px-4 py-3 text-center text-xs text-amber-950">
-        Đây là trang thông tin độc lập. Thông tin gói cước, điều kiện và việc đăng ký do Viettel xác nhận.
-      </div>
+      <Header searchQuery={searchQuery} onSearchChange={packages.length ? handleSearchChange : undefined} />
       <main className="flex-1">
         <section className="border-b border-slate-200 bg-white" aria-labelledby="home-primary-heading">
           <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-red-600">Tra cứu gói cước Viettel</p>
-            <h1 id="home-primary-heading" className="mt-2 max-w-4xl text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
+            <h1 id="home-primary-heading" className="mt-2 max-w-5xl text-balance text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
               Gói cước Viettel 4G/5G: tra cứu data, combo và gói mạng xã hội
             </h1>
-            <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-600 sm:text-base">
-              Chọn nhóm gói theo nhu cầu, xem các dữ kiện đã được xác minh và mở trang từng mã gói trước khi quyết định đăng ký.
+            <p className="mt-3 max-w-4xl text-pretty text-sm leading-6 text-slate-600 sm:text-base">
+              Nếu chủ yếu dùng Internet, hãy so sánh dung lượng mỗi ngày của gói data. Nếu thường gọi điện, hãy xem thêm số phút nội mạng và ngoại mạng trong gói combo. Trước khi đăng ký, kiểm tra ưu đãi dành cho số của bạn trên My Viettel.
             </p>
             <nav className="mt-5 flex flex-wrap gap-2" aria-label="Nhóm gói cước Viettel chính">
               <a href="/goi-cuoc" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Tất cả gói cước</a>
@@ -61,9 +53,11 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
               <a href="/goi-cuoc/5g" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói 5G</a>
               <a href="/goi-cuoc/mang-xa-hoi" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói mạng xã hội</a>
               <a href="/goi-cuoc/combo" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói combo</a>
+              <a href="/goi-cuoc/chu-ky-dai" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 hover:text-red-700">Chu kỳ dài</a>
             </nav>
+            {packages.length > 0 && <a href="#goi-cuoc" className="mt-4 inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white">So sánh {packages.length} gói cước</a>}
             {latestPosts[0] && (
-              <div className="mt-5 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm" aria-label="Bài SEO mới nhất">
+              <div className="mt-5 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm" aria-label="Bài mới nhất">
                 <span className="font-bold text-slate-700">Bài mới nhất{latestPosts[0].dateLabel ? ` · ${latestPosts[0].dateLabel}` : ''}:</span>
                 <a href={`/posts/${latestPosts[0].slug}`} className="font-semibold text-red-700 underline underline-offset-4 hover:text-red-800">
                   {latestPosts[0].title}
@@ -73,17 +67,27 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
             )}
           </div>
         </section>
-        <HeroCarousel packages={packages} onSelectPackage={selectPackage} />
+        {packages.length > 0 ? <>
+        <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
+        <HeroCarousel packages={packages.slice(0,6)} onSelectPackage={selectPackage} />
         <SmartRecommender packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} />
         <SimLookup packages={packages} onSelectPackage={selectPackage} />
-        <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
+        </> : (
+          <section id="goi-cuoc" className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
+            <h2 className="text-xl font-bold">Làm sao biết số của mình đăng ký được gói nào?</h2>
+            <p className="mt-2 max-w-3xl leading-7 text-slate-700">Mở My Viettel bằng số cần tra cứu, xem các gói dành cho thuê bao và đối chiếu giá, chu kỳ cùng điều kiện gia hạn. Bảng giá trên trang đang chờ xác minh lại.</p>
+            <a className="mt-3 inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white" href="https://vietteltelecom.vn/">Tra cứu tại Viettel</a>
+          </section>
+        )}
         <section className="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8" aria-labelledby="support-guides-heading">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
             <h2 id="support-guides-heading" className="text-lg font-black text-slate-950">Hướng dẫn tra cứu và quản lý gói</h2>
-            <p className="mt-2 text-sm leading-6 text-slate-600">Nếu nhu cầu của bạn là kiểm tra tài khoản hoặc quản lý gói đang dùng, xem hướng dẫn theo đúng mục đích thay vì chọn một gói mới ngay.</p>
+            <p className="mt-2 text-sm leading-6 text-slate-600">Số dư tài khoản, dung lượng còn lại và thời hạn gói là ba thông tin khác nhau. Chọn mục bạn cần kiểm tra.</p>
             <div className="mt-4 flex flex-wrap gap-3">
               <a href="/posts/cach-kiem-tra-tai-khoan-chinh" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Kiểm tra tài khoản Viettel</a>
               <a href="/posts/cach-huy-goi-mxh120" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Cách hủy gói MXH120</a>
+              <a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra dung lượng data</a>
+              <a href="/posts/kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra phút gọi</a>
               <a href="/tin-tuc" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Xem tất cả hướng dẫn</a>
             </div>
           </div>

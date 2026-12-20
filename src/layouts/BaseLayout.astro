@@ -121,7 +121,9 @@ const pageJsonLd: JsonLd = {
   '@id': webpageId,
   url: canonicalHref,
   name: cleanPageName,
-  ...(resolvedPageType === 'article' ? { headline: cleanPageName } : {}),
+  ...(resolvedPageType === 'article' ? {
+    headline: cleanPageName, mainEntityOfPage: canonicalHref,
+  } : {}),
   description,
   inLanguage: 'vi-VN',
   isPartOf: { '@id': websiteId },
@@ -203,6 +205,7 @@ const allJsonLd = [organizationJsonLd, websiteJsonLd, pageJsonLd, ...(breadcrumb
     <meta name="robots" content={robots} />
     <meta name="author" content="TraCuuGoiCuoc.com" />
     <link rel="canonical" href={canonicalHref} />
+    <link rel="alternate" type="application/rss+xml" title="Hướng dẫn Viettel" href={new URL('/rss.xml',site).href} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" href="/favicon.svg" />
@@ -225,7 +228,7 @@ const allJsonLd = [organizationJsonLd, websiteJsonLd, pageJsonLd, ...(breadcrumb
     <slot name="head" />
 
     {allJsonLd.map((schema) => (
-      <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
     ))}
 
     {GA_ID && (
