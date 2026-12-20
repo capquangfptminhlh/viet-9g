@@ -1,0 +1,19 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/phi-esim-viettel-2026
+primary_intent: INFORMATIONAL
+primary_keyword: phí đổi eSIM Viettel
+intent_review: Phân biệt phí theo giao dịch, tách khỏi cách đổi SIM.
+reason: Phân biệt hoàn điểm 50.000 và giảm hóa đơn 60.000, áp dụng đến hết 31/12/2026.
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/khuyen-mai-hoan-100-phi-dang-ky-esim-khi-hoa-mang-moi-tren-app-viettel-tammi/12804412
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/viettel-giam-toi-hon-50-phi-chuyen-doi-esim-uu-dai-cao-hon-tren-ung-dung-viettel-tammi/17076372
+- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972
+- https://www.viettel.vn/vx/tin-tuc/chi-tiet/5-luu-y-quan-trong-khi-doi-esim-online-tren-app-my-viettel/10663740
+- https://www.viettel.vn/vx/tin-tuc/chi-tiet/3-cach-chuyen-esim-sang-may-khac-nhanh-va-de-dang-nhat/10307424
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 7aa34dfd20966a3a696a70039f1efbaa65117007bc00d05ee73047c2fa0c19c7
