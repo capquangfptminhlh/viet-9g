@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: 5G135N Viettel chơi Liên Quân
-primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/huong-dan-dang-ky-5g135n-choi-lien-quan
+primary_keyword: so sánh 5G135 và 5G150 Viettel
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-5g135-va-5g150-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/viettel-check-balance-banner.jpg
+image_path: /images/5g-compare.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/36-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/37-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://098.viettel.vn/tin-tuc/chi-tiet/nhan-ma-mua-ve-som-chuong-trinh-2026-lck-team-roadshow-drx-homefront-presented-by-tv360/10415260
-- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
-- https://www.viettel.vn/vx/di-dong/sim-so?tab=simData
-reason: Giá và dung lượng theo bảng chọn SIM data trả trước ngày 20/12. Kiểm tra điều kiện cho SIM đang dùng.
-intent_review: Kiểm tra hạn mức chơi game với 5G135N.
+- https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
+reason: Chỉ so sánh mức giá lưu trữ ngày 03/04/2025, phân biệt với hai mã có đuôi N. Làm rõ mốc áp dụng ngay trong tiêu đề.
+intent_review: 5G135 và 5G150 Viettel khác nhau thế nào theo bảng giá tháng 4/2025?
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: 203a388b7d0379fde430ff5e8f100819d85ca8bf00138343e0cebf027bd16fdc
-markdown_sha256: 29a3e44e0cfaa5127f2450ed141bb031222078c12bae96a102fd3218a0c4a571
+article_sha256: aa4090c64c972082477da3537a5d036109f69dc95ac4a554659575d1b55edccf
+markdown_sha256: 12b2a20c0ad7650741d25ab946ab4f9ede850c1a546b265414a1f05a9d718ede
 production_publication_status: PENDING_LIVE_CHECK
