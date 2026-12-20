@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: chọn gói Viettel chơi game khi ping không ổn định
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/chon-goi-viettel-choi-game-ping-khong-on-dinh.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/12-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/toc-do-mang-5g-nhanh-den-muc-do-nao/16860196
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+reason: Khoanh vùng lỗi ping trước khi đổi gói. Khác kiểm tra tốc độ tải và gói chơi game đang chờ.
+intent_review: Còn nhiều GB nhưng chơi game vẫn bị nhảy ping thì có cần mua gói lớn hơn?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 07e1c6a5f9e60de66a04d8e364aa4bfa71568143510faedb5c019685597cc190
+markdown_sha256: 86d5ffcc20b17ab3b68d11e91928624a457c6b9d6dd46525d155002f8d3242ae
+production_publication_status: PENDING_LIVE_CHECK
