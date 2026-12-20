@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói data Viettel đi công trình
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-data-viettel-di-cong-trinh
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-data-viettel-di-cong-trinh.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/14-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/goi-data
+- https://www.viettel.vn/vx/di-dong/goi-data/5G40
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+reason: Dự toán lưu lượng gửi ảnh và bản vẽ công trình trong ngày cao điểm.
+intent_review: Khảo sát và nghiệm thu công trình
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: f3e20ef92ef364589ed72d2490ae3eb938bf29e3c45e284ea417b7b4fe3aa088
+markdown_sha256: fb4b4d23892fd321c05cc651714573fb05554d142d983389b1b3473cfb6e2ca1
+production_publication_status: PENDING_LIVE_CHECK
