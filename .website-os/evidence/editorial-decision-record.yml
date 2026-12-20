@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: gói DRE Viettel nhận OTP ở nước ngoài
+primary_keyword: gói 4G Viettel cho học sinh sinh viên
 primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/goi-dre-viettel-roaming-nhan-otp
+canonical_url: https://www.tracuugoicuoc.com/posts/g%C3%B3i-4g-viettel-r%E1%BA%BB-nh%E1%BA%A5t-cho-h%E1%BB%8Dc-sinh-sinh-vi%C3%AAn
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/18-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/19-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/giu-so-dien-thoai-duy-tri-nhan-otp-khi-ra-nuoc-ngoai-voi-goi-roaming-dre-viettel/10001728
-- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/cung-viettel-roaming-xac-thuc-sim-chinh-chu-tai-nuoc-ngoai/16655608
-reason: Giữ hai phạm vi theo hai nguồn riêng, không suy ra vùng phủ thực tế.
-intent_review: Gói DRE Viettel là gì? Cách duy trì roaming và nhận OTP ở nước ngoài
+- https://support.apple.com/vi-vn/109323
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Thay bảng ưu đãi cũ bằng cách ước tính nhu cầu.
+intent_review: Ước tính nhu cầu theo lịch học, không mở trang ưu đãi sinh viên mới.
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: efa9ed79bc7f0f575905c953eacfbb0582cfe7db869300835b1be0f8ac26fce9
-markdown_sha256: ea8037ffae682245ced3262ad0930402f02dd9c8d2eb64e21bdf90e9a09b3e6d
+article_sha256: 5468eb228f803985d9d63ff72acf1ec16f8c4ade6f2eec242a40def1bb53f4f4
+markdown_sha256: ee2b5555ce093474937385e13bec1657f1ee551f038792e803d9210ab9c8d86d
 production_publication_status: PENDING_LIVE_CHECK
