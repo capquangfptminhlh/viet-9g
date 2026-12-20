@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: nên mua gói Viettel 6 tháng hay 12 tháng
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/chon-goi-viettel-30-180-360-ngay
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/chon-goi-viettel-30-180-360-ngay.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/04-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/6SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD90
+reason: So sánh khoản trả trước theo kỳ và số ngày dùng với ba mã cụ thể, khác bảng giá một năm.
+intent_review: Duy trì SIM lâu dài
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 65af43bd9bae16980234868375a85f08fcc655756c74f78fdb18fa58d557fb66
+markdown_sha256: ac4df488558497c4d5bee4af7ff99259bbf780f024290d9af6fbead26f86fdba
+production_publication_status: PENDING_LIVE_CHECK

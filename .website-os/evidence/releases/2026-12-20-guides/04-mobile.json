@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chon-goi-viettel-30-180-360-ngay",
+  "article_sha256": "65af43bd9bae16980234868375a85f08fcc655756c74f78fdb18fa58d557fb66",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Nên dùng gói Viettel 30, 180 hay 360 ngày nếu cần 1,5 GB/ngày?",
+      "src": "/images/guides/chon-goi-viettel-30-180-360-ngay.svg",
+      "h1": "Nên dùng gói Viettel 30, 180 hay 360 ngày nếu cần 1,5 GB/ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Nên dùng gói Viettel 30, 180 hay 360 ngày nếu cần 1,5 GB/ngày?",
+      "src": "/images/guides/chon-goi-viettel-30-180-360-ngay.svg",
+      "h1": "Nên dùng gói Viettel 30, 180 hay 360 ngày nếu cần 1,5 GB/ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
