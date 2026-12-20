@@ -4,8 +4,6 @@ Nếu bạn không nhớ mật khẩu đăng nhập tài khoản Viettel, cổng
 
 > **Trả lời nhanh:** mở trang Quên mật khẩu của Viettel, nhập **số điện thoại**, chọn **Lấy mã OTP**, nhập mã xác thực, tạo **mật khẩu mới từ 8 ký tự trở lên**, nhập lại mật khẩu và xác nhận.
 
-**Meta description:** Cách lấy lại mật khẩu tài khoản Viettel bằng số điện thoại và OTP, yêu cầu mật khẩu mới từ 8 ký tự và cách đăng nhập khi đã khôi phục tài khoản.
-
 ## Quên mật khẩu Viettel thì lấy lại ở đâu?
 
 Viettel Telecom đang duy trì trang **Đặt lại mật khẩu đăng nhập tài khoản Viettel** trên tên miền chính thức. Luồng quên mật khẩu yêu cầu người dùng xác minh số điện thoại bằng OTP trước khi tạo mật khẩu mới.
@@ -100,3 +98,5 @@ Không. Cổng Viettel tách rõ **Đăng ký tài khoản** và **Quên mật k
 - Cổng Viettel Telecom — giao diện đăng nhập hiện hỗ trợ mật khẩu/OTP và hướng dẫn đăng nhập bằng QR thông qua ứng dụng My Viettel; quan sát ngày 19/08/2026.
 
 **Cập nhật:** 19/08/2026.
+
+- [Biểu mẫu đặt lại mật khẩu của Viettel](https://www.vietteltelecom.vn/quen-mat-khau)
