@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: 5G SA Viettel là gì
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/5g-sa-viettel-la-gi
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-4g-speed-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/02-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/toc-do-mang-5g-nhanh-den-muc-do-nao/16860196
+reason: Mốc 19/08/2024 có trong bài kỹ thuật của Viettel. Phân biệt SA với NSA.
+intent_review: 5G SA Viettel là gì? Khác 5G NSA thế nào và có cần đổi SIM không?
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: 68569ef5ac745a3860d654e1031711eb41bc9a3fa3396102e323859938143a47
+markdown_sha256: 75d19c7cbbc020efe84745b25c7bf23cf71d52070ab8722a6db208daa96d3003
+production_publication_status: PENDING_LIVE_CHECK

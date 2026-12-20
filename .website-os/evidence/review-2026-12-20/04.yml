@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/cach-kiem-tra-so-dien-thoai-viettel-dang-dung
+primary_intent: SUPPORT
+primary_keyword: kiểm tra số điện thoại Viettel đang dùng
+intent_review: Tìm số đang dùng, tách khỏi xác minh chủ SIM.
+reason: Bỏ cam kết có kết quả trong 3 giây và các mã chưa xác nhận.
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/4-cach-kiem-tra-thong-tin-sim-viettel-online-nhanh-chinh-xac/12403664
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+image_path: /images/viettel-check-balance-banner.jpg
+markdown_sha256: bdee6b029068a5fc5a264eb7b2b3790d80fe82e3cfe52f2425fb126f0257cba7

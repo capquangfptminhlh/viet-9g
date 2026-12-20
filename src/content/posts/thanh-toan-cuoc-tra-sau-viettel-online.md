@@ -4,8 +4,6 @@ Nếu bạn đang dùng thuê bao di động Viettel trả sau, cổng chính th
 
 > **Trả lời nhanh:** mở tiện ích Thanh toán của Viettel, chọn **Di động → Trả sau**, nhập số điện thoại Viettel, chọn **Thanh toán cước/Tra cứu**, kiểm tra nợ cước và cước tạm tính, chọn khoản hoặc nhập số tiền rồi tiếp tục thanh toán trên cổng chính thức.
 
-**Meta description:** Cách thanh toán cước trả sau Viettel online: nhập số điện thoại, tra nợ cước và cước tạm tính, chọn số tiền cần thanh toán trên cổng Viettel.
-
 ## Thanh toán cước trả sau Viettel online ở đâu?
 
 Viettel Telecom đang duy trì tiện ích **Nạp tiền/Thanh toán** trên tên miền chính thức. Trong phần Di động, giao diện tách hai lựa chọn **Trả trước** và **Trả sau**.
@@ -28,7 +26,7 @@ Nhập đúng số thuê bao di động Viettel trả sau. Sau đó dùng chức
 
 ### 4. Kiểm tra nợ cước và cước tạm tính
 
-Giao diện hiện tại của Viettel hiển thị các trường **Nợ cước** và **Cước tạm tính** sau bước tra cứu. Hãy kiểm tra thông tin hiển thị trước khi chọn số tiền thanh toán.
+Nếu kết quả có cả **Nợ cước** và **Cước tạm tính**, hãy đọc riêng từng khoản. Hãy kiểm tra thông tin hiển thị trước khi chọn số tiền thanh toán.
 
 Bài này không tự suy diễn số nợ, kỳ cước hoặc hạn thanh toán của một thuê bao cụ thể vì các dữ liệu đó phụ thuộc tài khoản thực tế tại thời điểm tra cứu.
 
@@ -42,13 +40,13 @@ Chỉ tiếp tục khi số điện thoại và số tiền hiển thị đúng 
 
 ## Nợ cước và cước tạm tính khác nhau thế nào trên giao diện?
 
-Cổng Viettel hiện hiển thị **Nợ cước** và **Cước tạm tính** thành hai mục riêng. Vì trạng thái và số tiền phụ thuộc từng thuê bao, bài hướng dẫn này không gán một con số mặc định hoặc khẳng định mọi thuê bao đều có cả hai khoản.
+Khi có cả hai mục, đừng tự cộng hai khoản nếu chưa đọc hướng dẫn thanh toán. Vì trạng thái và số tiền phụ thuộc từng thuê bao, bài hướng dẫn này không gán một con số mặc định hoặc khẳng định mọi thuê bao đều có cả hai khoản.
 
 Nếu cần biết chính xác số tiền phải trả, hãy nhập số thuê bao vào tiện ích chính thức và sử dụng dữ liệu được Viettel trả về tại thời điểm tra cứu.
 
 ## Thanh toán cước và tra cứu hóa đơn điện tử có giống nhau không?
 
-Không. Hai luồng phục vụ hai user job khác nhau:
+Thanh toán giúp bạn trả khoản cước còn nợ. Tra cứu hóa đơn giúp bạn xem chứng từ của kỳ cước.
 
 - **Thanh toán cước trả sau:** tra cứu khoản cước theo số điện thoại và thực hiện thanh toán.
 - **Tra cứu hóa đơn điện tử:** tìm hóa đơn/chứng từ theo biểu mẫu tra cứu hóa đơn của Viettel.
@@ -88,11 +86,13 @@ Giao diện hiện có lựa chọn **chọn nợ cước hoặc nhập số ti�
 
 ### Thanh toán xong muốn lấy hóa đơn thì xem ở đâu?
 
-Hãy dùng luồng riêng về [tra cứu hóa đơn điện tử Viettel](/posts/tra-cuu-hoa-don-dien-tu-viettel/), vì tra cứu hóa đơn không phải cùng intent với thanh toán cước.
+Để tìm chứng từ của kỳ đã thanh toán, hãy xem cách [tra cứu hóa đơn điện tử Viettel](/posts/tra-cuu-hoa-don-dien-tu-viettel/).
 
 ## Nguồn kiểm chứng
 
-- Viettel Telecom, **Nạp tiền/Thanh toán** (`/pay/ts`) — giao diện Di động/Trả sau, nhập số điện thoại, Nợ cước, Cước tạm tính, chọn nợ cước hoặc nhập số tiền và nút Thanh toán; quan sát ngày 20/08/2026.
+- Viettel Telecom, **Nạp tiền/Thanh toán** (cổng thanh toán trực tuyến) — giao diện Di động/Trả sau, nhập số điện thoại, Nợ cước, Cước tạm tính, chọn nợ cước hoặc nhập số tiền và nút Thanh toán; quan sát ngày 20/08/2026.
 - Viettel Telecom, trang Dịch vụ di động — footer/tiện ích chính thức liệt kê **Thanh toán cước/Nạp tiền** và **Tra cứu Hóa đơn điện tử** thành hai tiện ích riêng; quan sát ngày 20/08/2026.
 
 **Cập nhật:** 20/08/2026.
+
+- [Cổng nạp tiền trả trước và thanh toán trả sau của Viettel](https://www.viettel.vn/vx/pay)

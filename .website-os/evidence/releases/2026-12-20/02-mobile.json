@@ -1,0 +1,30 @@
+{
+  "path": "/posts/5g-sa-viettel-la-gi",
+  "article_sha256": "68569ef5ac745a3860d654e1031711eb41bc9a3fa3396102e323859938143a47",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1376,
+      "alt": "5G SA Viettel là gì? Khác 5G NSA thế nào và có cần đổi SIM không?",
+      "h1": "5G SA Viettel là gì? Khác 5G NSA thế nào và có cần đổi SIM không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1376,
+      "alt": "5G SA Viettel là gì? Khác 5G NSA thế nào và có cần đổi SIM không?",
+      "h1": "5G SA Viettel là gì? Khác 5G NSA thế nào và có cần đổi SIM không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

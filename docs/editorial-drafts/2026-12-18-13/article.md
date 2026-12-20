@@ -1,7 +1,7 @@
 ---
 title: "Đi 3 ngày nên mua gói Viettel nào? ST15K, 5G20 hay 5G30"
 description: "So sánh gói Viettel 3 ngày từ 15.000đ đến 30.000đ theo mức sử dụng từng ngày, phân biệt data dùng chung và hạn mức mỗi ngày."
-image: "/images/editorial/chon-goi-viettel-3-ngay.svg"
+image: "./chon-goi-viettel-3-ngay.svg"
 status: "HOLD — draft only; no production date or approved canonical yet"
 proposed_slug: "chon-goi-viettel-3-ngay"
 verified_on: "2026-12-18"

@@ -4,8 +4,6 @@ Nếu bạn đang dùng thuê bao Viettel trả trước, cổng chính thức c
 
 > **Trả lời nhanh:** mở tiện ích **Thanh toán cước/Nạp tiền** của Viettel, chọn **Di động → Trả trước**, nhập đúng số điện thoại Viettel cần nạp, kiểm tra thông tin hiển thị và tiếp tục thanh toán trên cổng chính thức.
 
-**Meta description:** Cách nạp tiền Viettel trả trước online bằng số điện thoại trên cổng chính thức: chọn Trả trước, nhập đúng thuê bao và kiểm tra giao dịch trước khi thanh toán.
-
 ## Nạp tiền Viettel trả trước online ở đâu?
 
 Viettel Telecom đang duy trì tiện ích **Nạp tiền/Thanh toán** trên website chính thức. Trong phần dịch vụ di động, giao diện tách riêng hai chế độ **Trả trước** và **Trả sau**.
@@ -36,12 +34,12 @@ Chỉ tiếp tục khi số điện thoại và thông tin giao dịch khớp v�
 
 ## Nạp tiền trả trước và thanh toán cước trả sau có giống nhau không?
 
-Không. Đây là hai user job khác nhau dù cùng nằm trong nhóm tiện ích thanh toán của Viettel:
+Hai hình thức này phục vụ hai loại thuê bao khác nhau.
 
 - **Nạp tiền trả trước:** bổ sung tiền cho thuê bao trả trước.
 - **Thanh toán cước trả sau:** xử lý khoản cước phát sinh của thuê bao trả sau.
 
-Nếu bạn đang dùng thuê bao trả sau, hãy dùng owner riêng về [thanh toán cước trả sau Viettel](/posts/thanh-toan-cuoc-tra-sau-viettel-online/) thay vì cố dùng luồng Trả trước.
+Nếu dùng thuê bao trả sau, hãy xem hướng dẫn [thanh toán cước trả sau Viettel](/posts/thanh-toan-cuoc-tra-sau-viettel-online/).
 
 ## Có thể nạp tiền cho số Viettel khác không?
 
@@ -51,7 +49,7 @@ Bài này không khẳng định thay Viettel về mọi điều kiện giao d�
 
 ## Nạp xong muốn kiểm tra số dư thì làm gì?
 
-Sau khi giao dịch hoàn tất, nếu bạn cần kiểm tra số tiền hiện có trong tài khoản, xem hướng dẫn riêng về [cách kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/). Việc kiểm tra số dư và việc thực hiện nạp tiền là hai intent khác nhau nên được tách thành hai hướng dẫn.
+Sau khi nạp, bạn có thể xem số dư theo hướng dẫn [cách kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/).
 
 ## Nếu nhập nhầm số điện thoại thì sao?
 
@@ -73,7 +71,7 @@ Không. Thuê bao trả sau có luồng riêng. Hãy xem bài [thanh toán cư�
 
 ### Nạp tiền xong có thể kiểm tra tài khoản ở đâu?
 
-Bạn có thể dùng hướng dẫn [kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/) để kiểm tra số dư theo đúng owner của intent tra cứu tài khoản.
+Bạn có thể [kiểm tra tài khoản chính Viettel](/posts/cach-kiem-tra-tai-khoan-chinh/) sau khi nhận thông báo giao dịch thành công.
 
 ### Bài này có áp dụng một mức tiền hoặc khuyến mại cố định không?
 
@@ -81,7 +79,9 @@ Không. Mức nạp và các ưu đãi nếu có phải căn cứ thông tin Vie
 
 ## Nguồn kiểm chứng
 
-- Viettel Telecom, **Nạp tiền/Thanh toán** (`/pay/ts`) — tiện ích di động có lựa chọn **Trả trước** và **Trả sau**, nhập số điện thoại và tiếp tục luồng thanh toán; quan sát ngày 20/08/2026.
+- Viettel Telecom, **Nạp tiền/Thanh toán** (cổng thanh toán trực tuyến) — tiện ích di động có lựa chọn **Trả trước** và **Trả sau**, nhập số điện thoại và tiếp tục luồng thanh toán; quan sát ngày 20/08/2026.
 - Viettel Telecom, trang chủ/cổng dịch vụ — nhóm tiện ích chính thức liệt kê **Thanh toán cước/Nạp tiền** tách biệt với **Tra cứu Hóa đơn điện tử** và các tiện ích My Viettel; quan sát ngày 20/08/2026.
 
 **Cập nhật:** 20/08/2026.
+
+- [Cổng nạp tiền trả trước và thanh toán trả sau của Viettel](https://www.viettel.vn/vx/pay)

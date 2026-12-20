@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/chuyen-tra-truoc-sang-tra-sau-viettel-online
+primary_intent: SUPPORT
+primary_keyword: chuyển trả trước sang trả sau Viettel online
+intent_review: Cách chuyển thuê bao Viettel từ trả trước sang trả sau
+reason: Phân biệt giao diện cũ với Tammi.
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chuyen-doi-tu-thue-bao-tra-truoc-sang-thue-bao-tra-sau-tren-ung-dung-my-viettel/10868840
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+image_path: /images/my-viettel-tammi-transition-2026.svg
+markdown_sha256: a1c999e256611886350262779e98df96cd5b14c350f608ebd93a47c8d4ab682a
