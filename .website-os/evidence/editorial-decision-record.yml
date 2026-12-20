@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: đổi eSIM Viettel có mất danh bạ không
+primary_keyword: đổi SIM 4G Viettel trên My Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/doi-esim-viettel-co-mat-danh-ba-khong
+canonical_url: https://www.tracuugoicuoc.com/posts/doi-sim-4g-viettel-tren-my-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/viettel-cancel-package-banner.jpg
+image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/12-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/13-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972
-- https://support.apple.com/vi-vn/109325
-- https://support.google.com/contacts/answer/15147365?co=GENIE.Platform%3DAndroid&hl=vi-VN
-reason: Đối chiếu sao lưu trên SIM vật lý theo Viettel, Apple và Google Contacts.
-intent_review: Chuyển danh bạ, tách khỏi quy trình đổi eSIM.
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/huong-dan-doi-sim-4g-viettel-tren-ung-dung-my-viettel/10636480
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Tách thay SIM, đổi eSIM và mua số mới.
+intent_review: Đổi phôi SIM vật lý, giữ số cũ.
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: f679096c21cc4132154fca57a31081dee206e2035a5cd5db017bf9df21fdc47c
-markdown_sha256: 29e024331596a91cefdec33a82db2c79d9e52af5a7dd3e75689a9d753d684976
+article_sha256: f4ee44fd8b35d3b786fe49ab25882cfafc1e669171092dbe1c0c21ee07424a52
+markdown_sha256: 5058b5876b4470ef0d266b1b096efc358c43f933388a45fa601115351d397a04
 production_publication_status: PENDING_LIVE_CHECK
