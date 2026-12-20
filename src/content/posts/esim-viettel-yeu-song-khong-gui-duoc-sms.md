@@ -10,7 +10,7 @@ date: 2026-09-05
 
 > **Trả lời nhanh:** nếu vừa đổi sang eSIM rồi thấy sóng yếu, data chậm hoặc SMS không gửi được, đừng vội đổi ngược về SIM vật lý. Hãy kiểm tra trước xem điện thoại có đang ở vùng phủ kém, có chọn đúng eSIM cho dữ liệu/SMS, thuê bao có hoạt động bình thường và lỗi có xảy ra ở cả gọi điện, data lẫn SMS hay chỉ một dịch vụ.
 
-**Cập nhật kiểm chứng: 05/09/2026.** Bài này sở hữu search job về **eSIM Viettel yếu sóng / không gửi được SMS và cách phân biệt nguyên nhân**. Nếu bạn chỉ cần thực hiện chuyển đổi SIM vật lý sang eSIM, xem [cách đổi eSIM Viettel trên Tammi](/posts/doi-esim-viettel-tren-my-viettel/). Nếu mục tiêu là kiểm tra máy có hỗ trợ eSIM hay không, xem riêng bài [kiểm tra iPhone hỗ trợ eSIM](/posts/kiem-tra-iphone-co-ho-tro-esim-viettel/) hoặc [kiểm tra Android hỗ trợ eSIM](/posts/kiem-tra-android-co-ho-tro-esim-viettel/).
+Nếu bạn chỉ cần thực hiện chuyển đổi SIM vật lý sang eSIM, xem [cách đổi eSIM Viettel trên Tammi](/posts/doi-esim-viettel-tren-my-viettel/). Nếu mục tiêu là kiểm tra máy có hỗ trợ eSIM hay không, xem riêng bài [kiểm tra iPhone hỗ trợ eSIM](/posts/kiem-tra-iphone-co-ho-tro-esim-viettel/) hoặc [kiểm tra Android hỗ trợ eSIM](/posts/kiem-tra-android-co-ho-tro-esim-viettel/).
 
 ## Đổi sang eSIM có làm yếu sóng hoặc giảm tốc độ 4G/5G không?
 
@@ -60,7 +60,7 @@ Không có cơ sở từ nguồn Viettel để kết luận như vậy. Viettel 
 
 Nếu điện thoại vẫn có sóng nhưng tốc độ 4G/5G bất thường, xem [cách kiểm tra tốc độ mạng bằng My Viettel](/posts/kiem-tra-toc-do-mang-my-viettel/) để tách bài toán tốc độ khỏi bài toán eSIM/SMS.
 
-Nếu máy có sóng nhưng không vào được Internet, xem [cách kiểm tra APN Viettel 4G/5G](/posts/cai-apn-viettel-4g-5g-v-internet/). APN là một search job khác; không nên đổi APN chỉ vì SMS lỗi.
+Nếu máy có sóng nhưng không vào được Internet, xem [cách kiểm tra APN Viettel 4G/5G](/posts/cai-apn-viettel-4g-5g-v-internet/). Không nên đổi APN chỉ vì SMS lỗi.
 
 ## Có nên xóa eSIM rồi cài lại ngay khi sóng yếu không?
 
@@ -106,3 +106,6 @@ Không nên mặc định như vậy. Hãy xác định nguyên nhân trước; 
 - Viettel — **Nguyên nhân và cách khắc phục eSIM Viettel không gửi được tin nhắn nhanh chóng**, 10/04/2023: liệt kê vùng phủ kém, tài khoản, trung tâm tin nhắn, trạng thái một chiều và lỗi hệ thống là các nhóm nguyên nhân có thể ảnh hưởng SMS; hướng dẫn di chuyển đến vùng có sóng ổn định khi tín hiệu yếu.
 
 Thông tin giao diện, trạng thái thuê bao và chính sách dịch vụ có thể thay đổi. Với lỗi kéo dài sau các bước kiểm tra cơ bản, ưu tiên kênh hỗ trợ chính thức của Viettel để đối soát đúng thuê bao.
+
+- [Viettel hướng dẫn chuyển sang eSIM trên Tammi và giải đáp thắc mắc](https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972)
+- [Viettel hướng dẫn xử lý khi eSIM không gửi được tin nhắn](https://098.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-esim-viettel-khong-gui-duoc-tin-nhan-nhanh-chong/19495412)
