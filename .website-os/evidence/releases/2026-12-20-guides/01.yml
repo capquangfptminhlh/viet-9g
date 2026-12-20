@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: tra cứu gói cước Viettel theo số điện thoại
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/01-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://shop.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+- https://nine.vietteltelecom.vn/vx/ho-tro/cau-hoi-thuong-gap/
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+reason: Tách gói đang dùng với ưu đãi riêng của SIM và hướng dẫn chủ thuê bao tự xem. Khác kiểm tra số dư, dung lượng còn lại và đăng ký SIM mới.
+intent_review: Làm sao phân biệt gói đang dùng và ưu đãi dành cho số của mình?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: eb2f63daf2de937ea270079222ca901481f880e18b19c8dcb7e033f4884e8bbb
+markdown_sha256: dc3c9f692f3f800ff66b5eb098780d592f6abb04f1139d9dfae28f3cdf136c39
+production_publication_status: PENDING_LIVE_CHECK

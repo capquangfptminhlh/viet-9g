@@ -114,7 +114,7 @@ function getPostImage(slug: string, title: string) {
   return '/images/viettel-4g-speed-banner.jpg';
 }
 
-const heroImage = getPostImage(entry.slug, displayTitle);
+const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTitle);
 ---
 <BaseLayout
   title={`${seoTitle} | TraCuuGoiCuoc.com`}

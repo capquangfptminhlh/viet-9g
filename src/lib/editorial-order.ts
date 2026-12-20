@@ -2,7 +2,7 @@
 export type DatedEditorialPost = {
   slug: string;
   body?: string;
-  data: { date?: Date; title?: string };
+  data: { date?: Date; title?: string; illustration?: string };
 };
 
 function publicationTime(post: DatedEditorialPost): number {

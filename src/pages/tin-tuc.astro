@@ -79,7 +79,7 @@ function getPostImage(slug: string, title: string) {
 // Chuẩn bị danh sách bài viết với tiêu đề, tóm tắt và ảnh thumbnail rút trích từ nội dung markdown
 const formattedPosts = posts.map((post) => {
   const {title,summary} = articleInfo(post);
-  return { slug:post.slug, title, excerpt:summary, date:post.data.date, image:getPostImage(post.slug,title) };
+  return { slug:post.slug, title, excerpt:summary, date:post.data.date, image:post.data.illustration ?? getPostImage(post.slug,title) };
 });
 
 ---

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai",
+  "article_sha256": "eb2f63daf2de937ea270079222ca901481f880e18b19c8dcb7e033f4884e8bbb",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cách tra cứu gói cước Viettel theo số điện thoại của bạn",
+      "src": "/images/guides/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai.svg",
+      "h1": "Cách tra cứu gói cước Viettel theo số điện thoại của bạn",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cách tra cứu gói cước Viettel theo số điện thoại của bạn",
+      "src": "/images/guides/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai.svg",
+      "h1": "Cách tra cứu gói cước Viettel theo số điện thoại của bạn",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

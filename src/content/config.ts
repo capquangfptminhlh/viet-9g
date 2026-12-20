@@ -7,6 +7,7 @@ const postsCollection = defineCollection({
     description: z.string().optional(),
     date: z.date().optional(),
     pubDate: z.coerce.date().optional(),
+    illustration: z.string().regex(/^\/images\/guides\/[a-z0-9-]+\.svg$/).optional(),
     updatedDate: z.coerce.date().optional(),
   }).transform(data => ({ ...data, date: data.date ?? data.pubDate })),
 });
