@@ -1,0 +1,32 @@
+{
+  "path": "/posts/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming",
+  "article_sha256": "0cecc6f63c5711e2965d181ac29de3ad28adddbd4c756847de01eed95d634b87",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?",
+      "src": "/images/guides/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming.svg",
+      "h1": "Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?",
+      "src": "/images/guides/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming.svg",
+      "h1": "Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
