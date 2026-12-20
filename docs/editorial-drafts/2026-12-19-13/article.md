@@ -50,7 +50,7 @@ Với lịch có một ngày dự kiến 10GB, 5G70 không tự nhiên đáp ứ
 
 ## Kiểm tra trước khi đăng ký
 
-1. Mở My Viettel bằng số muốn mua gói, tìm mã gói trong danh sách dành cho thuê bao. Viettel cũng hướng dẫn tra cứu qua *098# hoặc trang quản lý thuê bao chính thức.
+1. Mở Viettel Tammi bằng số muốn mua gói, tìm mã gói trong danh sách dành cho thuê bao. Viettel cũng hướng dẫn tra cứu qua *098# hoặc trang quản lý thuê bao chính thức.
 2. Đọc giá thực trả, hạn sử dụng, quy tắc cấp data, xử lý khi dùng hết và gia hạn. Nếu tên gói có nhưng quyền lợi khác bảng này, ưu tiên thông tin của chính thuê bao.
 3. Nếu đang có gói khác, kiểm tra khả năng đăng ký đồng thời hoặc thay đổi gói; không tự hủy gói đang dùng khi chưa biết quyền lợi còn lại có bị mất không.
 4. Nếu sử dụng nút SMS đại lý trên website, kiểm tra đúng mã GB và số 290, ví dụ ST30K GB gửi 290, 5G40 GB gửi 290 hoặc 5G70 GB gửi 290. Đây là kênh đại lý của website, không phải cam kết đủ điều kiện. Chỉ sử dụng sau khi đã đọc chính sách và xác nhận đúng SIM.
@@ -60,7 +60,7 @@ Với lịch có một ngày dự kiến 10GB, 5G70 không tự nhiên đáp ứ
 
 ### 7GB của ST30K có phải là 1GB mỗi ngày không?
 
-Danh mục Viettel ghi 7GB trong 7 ngày, không ghi 1GB/ngày. 1GB là mức trung bình khi chia đều, không phải hạn mức ngày được công bố. Kiểm tra điều khoản trên My Viettel trước khi chọn.
+Danh mục Viettel ghi 7GB trong 7 ngày, không ghi 1GB/ngày. 1GB là mức trung bình khi chia đều, không phải hạn mức ngày được công bố. Kiểm tra điều khoản trên Viettel Tammi trước khi chọn.
 
 ### 5G40 có chắc đủ xem video trong một tuần không?
 
@@ -80,4 +80,4 @@ Tên gói không đủ để xác nhận điều kiện của thiết bị hay t
 - [Cổng Viettel Telecom](https://hub.vietteltelecom.vn/vx), đối chiếu 19/12/2026.
 - [Hỏi đáp hỗ trợ Viettel](https://hub.vietteltelecom.vn/vx/ho-tro/cau-hoi-thuong-gap), phương thức kiểm tra gói theo thuê bao.
 
-Trang thông tin độc lập; gói hiển thị trong danh mục không bảo đảm áp dụng cho mọi số. Các ví dụ ngân sách là tính toán minh họa. 
+Trang thông tin độc lập; gói hiển thị trong danh mục không bảo đảm áp dụng cho mọi số. Các ví dụ ngân sách là tính toán minh họa.

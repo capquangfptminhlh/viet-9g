@@ -1,30 +1,33 @@
-﻿# So Sánh Gói 5G135N và 5G150N Viettel: Nên Chọn Gói Cước Nào Tốt Nhất?
+# So sánh 5G135N và 5G150N Viettel trước khi đăng ký
 
-![So sánh gói 5G135N và 5G150N](/images/5g-compare.jpg)
-Cả hai gói **5G135N** và **5G150N** đều là những gói cước 5G Data "khủng" nhất vừa được Viettel ra mắt. Mức chênh lệch chỉ 15.000đ/tháng khiến nhiều người dùng phân vân. Hãy cùng xem bảng so sánh chi tiết dưới đây để quyết định chọn gói nào phù hợp nhất với nhu cầu của bạn.
+Ngày 20/12/2026, mục chọn SIM data trả trước của Viettel hiển thị hai gói có chu kỳ 30 ngày. **5G150N cao hơn 5G135N 15.000 đồng và có thêm 2 GB mỗi ngày.** Thông tin này áp dụng cho bảng chọn SIM mới. Với SIM đang dùng, hãy kiểm tra ưu đãi theo số trước khi mua.
 
-## Bảng So Sánh Chi Tiết 5G135N vs 5G150N
+| Mã gói | Giá cho 30 ngày | Hạn mức ngày | Tổng trong 30 ngày |
+| --- | ---: | ---: | ---: |
+| 5G135N | 135.000 đồng | 6 GB | 180 GB |
+| 5G150N | 150.000 đồng | 8 GB | 240 GB |
 
-| Tiêu chí | Gói 5G135N | Gói 5G150N |
-| :--- | :--- | :--- |
-| **Giá cước** | 135.000 VNĐ / 30 ngày | 150.000 VNĐ / 30 ngày |
-| **Data mỗi ngày** | 6 GB / Ngày (Tổng 180GB) | **8 GB / Ngày** (Tổng 240GB) |
-| **Tiện ích đi kèm** | Miễn phí TV360 Basic + 20GB Mybox | Miễn phí TV360 Basic + 20GB Mybox |
-| **Băng thông** | Chuẩn 5G Siêu tốc | Chuẩn 5G Siêu tốc |
-| **Cú pháp đăng ký** | `5G135N GB` gửi `290` | `5G150N GB` gửi `290` |
+Nếu thường dùng 7 GB vào ngày làm việc, mức 6 GB sẽ thiếu khoảng 1 GB trong những ngày đó. Nếu chỉ dùng 3 GB mỗi ngày, hãy cân nhắc liệu bạn có cần trả thêm cho phần chưa dùng hết hay không.
 
-## Điểm Giống Nhau Của 2 Gói Cước
-- Đều cung cấp khả năng kết nối mạng **5G Viettel** siêu nhanh, độ trễ cực thấp.
-- Đều có đặc quyền giải trí cao cấp: Truy cập kho phim truyền hình qua TV360 Basic và 20GB dung lượng lưu trữ cá nhân Mybox.
-- Đây là hai gói cước thuần Data (Không bao gồm số phút gọi điện nội/ngoại mạng miễn phí). Nếu bạn cần gói có gọi thoại, hãy tham khảo các mã như `5G180B` hoặc `V200B`.
+## So sánh trên cùng một thuê bao
 
-## Lời Khuyên: Bạn Nên Chọn Gói Nào?
+Mở Viettel Tammi, chọn đúng số và kiểm tra từng mã có đuôi N. Nếu cả hai cùng xuất hiện, ghi lại các thông tin sau trước khi quyết định.
 
-1. **Hãy chọn gói 5G135N (135K/Tháng) nếu:** 
-Bạn chủ yếu dùng Wifi ở nhà/công ty và chỉ cần mạng di động khi đi ra ngoài lướt Tiktok, xem Youtube và chơi game giải trí cơ bản. Mức 6GB/ngày đã là quá sức dư thừa cho mọi nhu cầu hằng ngày.
+| Cần so sánh | Câu hỏi cần trả lời |
+| --- | --- |
+| Giá và thời hạn | Cùng số ngày sử dụng thì mỗi gói tốn bao nhiêu? |
+| Data dùng chung | Nhận một lần hay được cấp lại mỗi ngày? |
+| Ứng dụng đi kèm | Dịch vụ nào được miễn data và có giới hạn riêng không? |
+| Gia hạn | Khi nào bị trừ tiền lần tiếp theo? |
 
-2. **Hãy chọn gói 5G150N (150K/Tháng) nếu:**
-Bạn làm công việc liên tục di chuyển, thường xuyên livestream bán hàng, phát Wifi (Tethering) cho Laptop để làm việc, hoặc bạn có nhu cầu tải các tệp tin Video 4K, Game dung lượng lớn. Mức 8GB/ngày sẽ đảm bảo kết nối của bạn không bao giờ bị gián đoạn.
+## Khi nào nên trả thêm?
 
-**Thao tác đăng ký ngay:**
-Soạn cú pháp: **5G150N GB gửi 290** (Miễn phí tin nhắn) để tận hưởng ngay gói cước VIP nhất ở phân khúc 150K!
+Nếu gói giá thấp hơn đã đủ cho ngày bạn dùng nhiều mạng nhất, hãy xem liệu quyền lợi bổ sung của gói kia có thực sự hữu ích. Nếu một mã không xuất hiện, hỏi Viettel về điều kiện của số đang dùng trước khi đăng ký.
+
+Đừng lấy số GB từ [bảng so sánh 5G135 và 5G150](/posts/so-sanh-5g135-va-5g150-viettel) để điền cho hai gói có chữ N. Đó là các mã riêng.
+
+## Nguồn tham khảo
+
+- [Danh sách mã gói, mức giá và chu kỳ trong thể lệ sự kiện LCK năm 2026 của Viettel](https://098.viettel.vn/tin-tuc/chi-tiet/nhan-ma-mua-ve-som-chuong-trinh-2026-lck-team-roadshow-drx-homefront-presented-by-tv360/10415260)
+- [Viettel thông báo chuyển dịch vụ từ My Viettel sang Viettel Tammi](https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648)
+- [Bảng gói trả trước khi chọn SIM data trên website Viettel](https://www.viettel.vn/vx/di-dong/sim-so?tab=simData)

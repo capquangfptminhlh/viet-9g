@@ -1,0 +1,30 @@
+{
+  "path": "/posts/so-sanh-goi-5g135n-va-5g150n-viettel",
+  "article_sha256": "d69e1a14511ece9a9cd35e869d63f5a6d9976daa2d17ce4238762bde3f9d2ee0",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1376,
+      "alt": "So sánh 5G135N và 5G150N Viettel trước khi đăng ký",
+      "h1": "So sánh 5G135N và 5G150N Viettel trước khi đăng ký",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1376,
+      "alt": "So sánh 5G135N và 5G150N Viettel trước khi đăng ký",
+      "h1": "So sánh 5G135N và 5G150N Viettel trước khi đăng ký",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

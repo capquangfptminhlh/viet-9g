@@ -2,15 +2,16 @@
 title: "Cách chặn tin nhắn lừa đảo iMessage và RCS trên iPhone, Android"
 description: "Viettel cảnh báo tin nhắn lừa đảo đang lợi dụng iMessage và RCS. Xem cách lọc người gửi lạ, bật chống spam và xử lý an toàn trên iPhone, Android."
 date: 2026-08-27
+updatedDate: 2026-12-20
 ---
 
 # Cách chặn tin nhắn lừa đảo iMessage và RCS trên iPhone, Android
 
-Ngày 26/08/2026, Viettel Telecom phát cảnh báo về tình trạng đối tượng xấu lợi dụng **iMessage trên iPhone** và **RCS trên Android** để phát tán tin nhắn spam, đường dẫn giả mạo và nội dung có dấu hiệu lừa đảo tới người dùng di động.
+Trong thông báo đề ngày 18/11/2026, Viettel Telecom cảnh báo về tình trạng đối tượng xấu lợi dụng **iMessage trên iPhone** và **RCS trên Android** để phát tán tin nhắn spam, đường dẫn giả mạo và nội dung có dấu hiệu lừa đảo tới người dùng di động.
 
 > **Trả lời nhanh:** nếu tin nhắn đến từ người gửi lạ, không làm theo hướng dẫn, không bấm vào liên kết và nên xóa tin sau khi xác minh là spam. Trên iPhone, bật lọc người gửi không xác định và lọc tin rác. Trên Android, bật tính năng chống tin nhắn rác trong ứng dụng Tin nhắn hoặc phần cài đặt bảo vệ/an toàn của máy.
 
-Bài này tập trung vào **lọc và chặn tin nhắn lừa đảo qua iMessage/RCS**. Nếu thuê bao Viettel của bạn bị chặn sau khi đổi điện thoại, đó là search job khác; xem [SIM Viettel lắp sang máy mới bị chặn 1 chiều](/posts/sim-viettel-lap-sang-may-moi-bi-chan-1-chieu/).
+Bài này tập trung vào **lọc và chặn tin nhắn lừa đảo qua iMessage/RCS**. Nếu thuê bao Viettel của bạn bị chặn sau khi đổi điện thoại, xem [SIM Viettel lắp sang máy mới bị chặn 1 chiều](/posts/sim-viettel-lap-sang-may-moi-bi-chan-1-chieu/).
 
 ## Vì sao iMessage và RCS có thể bị lợi dụng để spam?
 
@@ -93,6 +94,10 @@ Nếu tin có dấu hiệu spam/lừa đảo, không cần tương tác. Việc 
 
 ## Nguồn kiểm chứng
 
-- Viettel Telecom — **Cảnh báo bùng phát tin nhắn lừa đảo thông qua iMessage (iOS) và RCS (Android)**, đăng ngày 26/08/2026. Nguồn xác nhận bối cảnh cảnh báo và hướng dẫn bật lọc người gửi lạ/chống tin nhắn rác trên iPhone, Android.
+- Viettel Telecom — **Cảnh báo bùng phát tin nhắn lừa đảo thông qua iMessage (iOS) và RCS (Android)**, bản hiển thị ngày 18/11/2026. Nguồn xác nhận bối cảnh cảnh báo và hướng dẫn bật lọc người gửi lạ/chống tin nhắn rác trên iPhone, Android.
 
-**Cập nhật:** 27/08/2026. Tên menu có thể khác theo phiên bản iOS/Android hoặc hãng thiết bị; nguyên tắc an toàn là không tương tác với liên kết/người gửi không rõ nguồn gốc và ưu tiên kênh chính thức để xác minh.
+**Cập nhật:** 20/12/2026. Tên menu có thể khác theo phiên bản iOS/Android hoặc hãng thiết bị; nguyên tắc an toàn là không tương tác với liên kết/người gửi không rõ nguồn gốc và ưu tiên kênh chính thức để xác minh.
+
+- [Cảnh báo của Viettel về lừa đảo qua iMessage và RCS](https://www.viettel.vn/tin-tuc/chi-tiet/canh-bao-bung-phat-tin-nhan-lua-dao-thong-qua-imessage-ios-va-rcs-android/15365660)
+- [Apple hướng dẫn chặn số điện thoại và liên hệ](https://support.apple.com/vi-vn/111104)
+- [Google hướng dẫn chặn người gửi và báo cáo tin nhắn rác trên Android](https://support.google.com/messages/answer/7029021?co=GENIE.Platform%3DAndroid&hl=vi)
