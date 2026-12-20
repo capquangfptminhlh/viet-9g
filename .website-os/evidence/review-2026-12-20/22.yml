@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/mua-sim-viettel-online-chon-so
+primary_intent: SUPPORT
+primary_keyword: mua SIM Viettel online chọn số
+intent_review: 'Mua SIM Viettel online: cách chọn số và đăng ký chính chủ'
+reason: Chỉ hướng dẫn chọn số và đọc đơn hàng, chưa đăng ký thay chủ SIM.
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/tin-dich-vu/tra-cuu-sim-so-dep-viettel-gia-re-tren-kenh-so-de-dang-tien-loi/19734836
+- https://hub.vietteltelecom.vn/vx/di-dong/sim-so
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: affea862a6975101db401a2c4e68183da2e1d33a13c0dfc824168cfc4bc0f708
