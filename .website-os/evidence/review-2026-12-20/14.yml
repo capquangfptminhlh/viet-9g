@@ -1,0 +1,17 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/esim-viettel-co-phat-wifi-hotspot
+primary_intent: SUPPORT
+primary_keyword: phát Wi-Fi từ eSIM Viettel
+intent_review: eSIM Viettel có phát Wi-Fi được không? Cách bật hotspot trên iPhone, Android
+reason: Đối chiếu cách phát Wi-Fi với hướng dẫn Viettel, Apple và Android.
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/giai-dap-esim-co-phat-wi-fi-duoc-khong-cach-chia-se-mang-don-gian/10594300
+- https://support.apple.com/vi-vn/119837
+- https://support.google.com/android/answer/9059108?hl=vi
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 49f7da9a679e3511ad520d702e88927b412b0f9627b8d532c6d93c8a611a7f91

@@ -2,9 +2,9 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-20'
-primary_keyword: đổi SIM 4G Viettel trên My Viettel
+primary_keyword: phát Wi-Fi từ eSIM Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/doi-sim-4g-viettel-tren-my-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/esim-viettel-co-phat-wifi-hotspot
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
@@ -13,7 +13,7 @@ image_path: /images/viettel-4g-speed-banner.jpg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/13-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/14-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/huong-dan-doi-sim-4g-viettel-tren-ung-dung-my-viettel/10636480
-- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
-reason: Tách thay SIM, đổi eSIM và mua số mới.
-intent_review: Đổi phôi SIM vật lý, giữ số cũ.
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/giai-dap-esim-co-phat-wi-fi-duoc-khong-cach-chia-se-mang-don-gian/10594300
+- https://support.apple.com/vi-vn/119837
+- https://support.google.com/android/answer/9059108?hl=vi
+reason: Đối chiếu cách phát Wi-Fi với hướng dẫn Viettel, Apple và Android.
+intent_review: eSIM Viettel có phát Wi-Fi được không? Cách bật hotspot trên iPhone, Android
 scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
-article_sha256: f4ee44fd8b35d3b786fe49ab25882cfafc1e669171092dbe1c0c21ee07424a52
-markdown_sha256: 5058b5876b4470ef0d266b1b096efc358c43f933388a45fa601115351d397a04
+article_sha256: 6cafddc182bcdd6e896796dbbe3e96246e1fb277c73f30aa77feffbc87c7ccf2
+markdown_sha256: 49f7da9a679e3511ad520d702e88927b412b0f9627b8d532c6d93c8a611a7f91
 production_publication_status: PENDING_LIVE_CHECK
