@@ -12,8 +12,8 @@ if (!base || !head) {
   console.log('No pull-request content diff to inspect; not a publication approval.');
   process.exit(0);
 }
-const changed = execFileSync('git', ['diff', '--name-only', '--diff-filter=AM', base, head, '--', 'src/content/posts'], { encoding: 'utf8' })
-  .split(/\r?\n/).filter(x => x.endsWith('.md'));
+const changed = execFileSync('git', ['diff', '--name-only', '-z', '--diff-filter=AM', base, head, '--', 'src/content/posts'], { encoding: 'utf8' })
+  .split("\0").filter(x => x.endsWith('.md'));
 if (changed.length === 0) {
   console.log('PASS: source maintenance without new or modified article; no publication claim.');
   process.exit(0);
@@ -34,7 +34,7 @@ const path = articles[0];
 const slug = path.split('/').at(-1).replace(/\.md$/, '');
 const canonical = new URL(field('canonical_url'));
 assert.equal(canonical.hostname, 'www.tracuugoicuoc.com', 'HOLD: canonical domain mismatch');
-assert.equal(canonical.pathname.replace(/\/$/, ''), '/posts/' + slug, 'HOLD: canonical ownership mismatch');
+assert.equal(decodeURIComponent(canonical.pathname).replace(/\/$/, ''), '/posts/' + slug, 'HOLD: canonical ownership mismatch');
 const markdown = readFileSync(path, 'utf8');
 const substantive = markdown.replace(/^---[\s\S]*?---/m, '').replace(/\[[^\]]+\]\([^)]*\)/g, '').replace(/[#*|>!]/g, '');
 const words = substantive.trim().split(/\s+/u).filter(Boolean);
@@ -49,11 +49,18 @@ const html = readFileSync(built, 'utf8');
 assert.match(html, /<h1\b/i, 'HOLD: H1 missing');
 assert.match(html, /<meta[^>]+name=["']description["']/i, 'HOLD: meta description missing');
 assert.match(html, /<link[^>]+rel=["']canonical["']/i, 'HOLD: canonical missing');
-assert(html.includes('/posts/' + slug), 'HOLD: target URL not rendered');
+const rendered = [...html.matchAll(/<link\b[^>]*\brel=["']canonical["'][^>]*>/gi)];
+assert.equal(rendered.length, 1, 'HOLD: ambiguous canonical');
+const href = rendered[0][0].match(/\bhref=["']([^"']+)["']/i)?.[1];
+assert(href && new URL(href).href === canonical.href, 'HOLD: target URL not rendered');
 const listing = [ 'dist/tin-tuc.html', 'dist/tin-tuc/index.html' ].find(existsSync);
 assert(listing && readFileSync(listing, 'utf8').includes('/posts/' + slug), 'HOLD: article not listed');
 const { readdirSync } = await import('node:fs');
+const expectedPath = '/posts/' + slug;
 const sitemap = readdirSync('dist').filter(x => /^sitemap.*\.xml$/.test(x))
-  .some(x => readFileSync(join('dist', x), 'utf8').includes('/posts/' + slug));
+  .some(x => [...readFileSync(join('dist', x), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].some(([, loc]) => {
+    const url = new URL(loc);
+    return url.origin === canonical.origin && decodeURIComponent(url.pathname).replace(/\/$/, '') === expectedPath;
+  }));
 assert(sitemap, 'HOLD: article missing in sitemap');
 console.log('PASS — one substantive article, approved editorial, canonical, HTML, mobile record, listing, sitemap:', slug);
