@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh",
+  "article_sha256": "07e1c6a5f9e60de66a04d8e364aa4bfa71568143510faedb5c019685597cc190",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?",
+      "src": "/images/guides/chon-goi-viettel-choi-game-ping-khong-on-dinh.svg",
+      "h1": "Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?",
+      "src": "/images/guides/chon-goi-viettel-choi-game-ping-khong-on-dinh.svg",
+      "h1": "Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
