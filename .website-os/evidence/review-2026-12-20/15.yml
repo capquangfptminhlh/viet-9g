@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/esim-viettel-yeu-song-khong-gui-duoc-sms
+primary_intent: SUPPORT
+primary_keyword: đổi eSIM Viettel có yếu sóng không
+intent_review: Đổi sang eSIM Viettel có yếu sóng không? Khi nào SMS không gửi được
+reason: Viettel giải thích hạ tầng eSIM và cách kiểm tra lỗi SMS. Cài đặt phụ thuộc thiết bị.
+source_references:
+- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972
+- https://098.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-esim-viettel-khong-gui-duoc-tin-nhan-nhanh-chong/19495412
+image_path: /images/blogger/b5-complete-16-e9ba5da114a8.svg
+markdown_sha256: 752396da7b4aa3dbc2634488129949f4ae05e6bbd38034b13575acd58defba04
