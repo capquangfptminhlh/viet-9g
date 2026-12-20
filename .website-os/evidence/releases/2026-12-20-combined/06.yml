@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói data Viettel dự phòng khi mất mạng
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-phong-khi-mat-mang
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-data-viettel-du-phong-khi-mat-mang.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-combined/06-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G10
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+reason: Ước tính giờ làm việc còn lại và hạn dùng qua nửa đêm khi mạng cố định bị gián đoạn.
+intent_review: Mất Internet cố định
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 3d1c26d9057daabaefeaf548e652afb795954330f01512b242afd58b10c90e3b
+markdown_sha256: db03aa78dbd6d9774728165b910f0f5ef0bf9b7e5f9ee882b19c0f771d238fb0
+production_publication_status: PENDING_LIVE_CHECK

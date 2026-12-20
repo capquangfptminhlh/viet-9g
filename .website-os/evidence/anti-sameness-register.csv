@@ -1,0 +1,5 @@
+pattern,prior_example,decision,rationale
+Plan selector,HomeApp.tsx,REJECT,Service eligibility is unknown
+Chronological grid,tin-tuc.astro,REJECT,An old address is not a publication date
+Heading above a filter,HomeApp.tsx,ADAPT,Keep known search action but route by place and fragment
+Repeated sections,goi-cuoc/index.astro,ADAPT,"One destination per province with old names, not a price grid"

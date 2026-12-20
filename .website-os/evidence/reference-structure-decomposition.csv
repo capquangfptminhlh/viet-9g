@@ -1,0 +1,7 @@
+source,entry_model,navigation,topology,content_flow,interaction,motion,typography,mobile,action,data_presentation
+R1,Known name,Search landmark,Form before destination,Question to options,Text then submit,None required,Named field and button,Retain submit text,Find,One query
+R2,Secondary detail,Summary,Optional nested block,Cue then explanation,Expand collapse,Native state,Distinct summary,Use for long index,Open directory,Defer optional detail
+R3,Results event,Retain focus,Status separate from results,Count before choices,Announce without interruption,No visual motion premise,Short count heading,Avoid focus jump,Read choices,Aggregate before records
+R4,Text control,Edit and clear,Single field,Read typed value,Native keyboard,No prescribed motion,Readable input,Search keyboard,Submit query,Bounded string
+R5,Font family,N/A,N/A,Vietnamese glyphs,N/A,No kinetic use,Inter weights,Avoid clipped marks,Read names,Vietnamese subset
+R6,Source attribution,N/A,N/A,License to provenance,N/A,N/A,OFL 1.1,Same rights,Verify provenance,No UI pattern claimed

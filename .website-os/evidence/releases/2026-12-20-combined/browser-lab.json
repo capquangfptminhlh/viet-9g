@@ -1,0 +1,236 @@
+{
+  "cold_load": {
+    "observed": "2026-12-20T10:01:02.898149+00:00",
+    "observation": "Browser sample, no field percentile. maxEvent is the maximum captured interaction event, threshold 16ms.",
+    "runs": [
+      {
+        "width": 390,
+        "path": "/tra-cuu-dia-phuong",
+        "lcp": 884,
+        "cls": 0.07481924730655053,
+        "maxEvent": 40,
+        "interactions": 20,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 390,
+        "path": "/tin-tuc",
+        "lcp": 632,
+        "cls": 0.0002773634373925529,
+        "maxEvent": 40,
+        "interactions": 18,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 390,
+        "path": "/goi-cuoc",
+        "lcp": 472,
+        "cls": 0.0070531970219758,
+        "maxEvent": 48,
+        "interactions": 6,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/tra-cuu-dia-phuong",
+        "lcp": 404,
+        "cls": 0.000589503066799652,
+        "maxEvent": 48,
+        "interactions": 21,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/tin-tuc",
+        "lcp": 548,
+        "cls": 0.0002840985619061366,
+        "maxEvent": 56,
+        "interactions": 18,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/goi-cuoc",
+        "lcp": 472,
+        "cls": 0.00047921836093703715,
+        "maxEvent": 88,
+        "interactions": 6,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      }
+    ]
+  },
+  "with_sequential_browser_interception": {
+    "observed": "2026-12-20T09:57:58.555416+00:00",
+    "observation": "Browser sample, no field percentile. maxEvent is the maximum captured interaction event, threshold 16ms.",
+    "runs": [
+      {
+        "width": 390,
+        "path": "/tra-cuu-dia-phuong",
+        "lcp": 740,
+        "cls": 0,
+        "maxEvent": 40,
+        "interactions": 21,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 390,
+        "path": "/tin-tuc",
+        "lcp": 356,
+        "cls": 0,
+        "maxEvent": 48,
+        "interactions": 21,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 390,
+        "path": "/goi-cuoc",
+        "lcp": 192,
+        "cls": 0.2374851895734597,
+        "maxEvent": 32,
+        "interactions": 6,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/tra-cuu-dia-phuong",
+        "lcp": 172,
+        "cls": 0,
+        "maxEvent": 48,
+        "interactions": 21,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/tin-tuc",
+        "lcp": 340,
+        "cls": 0,
+        "maxEvent": 40,
+        "interactions": 21,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/goi-cuoc",
+        "lcp": 120,
+        "cls": 0.51640625,
+        "maxEvent": 32,
+        "interactions": 6,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      }
+    ]
+  },
+  "recorded_with_screenshots": {
+    "observed": "2026-12-20T10:00:10.771758+00:00",
+    "observation": "Browser sample, no field percentile. maxEvent is the maximum captured interaction event, threshold 16ms.",
+    "runs": [
+      {
+        "width": 390,
+        "path": "/tra-cuu-dia-phuong",
+        "lcp": 728,
+        "cls": 0.07717031298054246,
+        "maxEvent": 376,
+        "interactions": 24,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 390,
+        "path": "/tin-tuc",
+        "lcp": 476,
+        "cls": 0.0001849089582617019,
+        "maxEvent": 336,
+        "interactions": 23,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 390,
+        "path": "/goi-cuoc",
+        "lcp": 320,
+        "cls": 0.0070531970219758,
+        "maxEvent": 32,
+        "interactions": 6,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/tra-cuu-dia-phuong",
+        "lcp": 380,
+        "cls": 0.000589503066799652,
+        "maxEvent": 408,
+        "interactions": 25,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/tin-tuc",
+        "lcp": 588,
+        "cls": 0.00032162101347864525,
+        "maxEvent": 352,
+        "interactions": 23,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      },
+      {
+        "width": 1280,
+        "path": "/goi-cuoc",
+        "lcp": 332,
+        "cls": 0.00047921836093703715,
+        "maxEvent": 32,
+        "interactions": 6,
+        "overflow": 0,
+        "headings": 1,
+        "missingLabels": [],
+        "missingAlts": 0
+      }
+    ]
+  }
+}

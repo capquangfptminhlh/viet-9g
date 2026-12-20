@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-viettel-goi-video-cho-gia-dinh",
+  "article_sha256": "417ebfd79ea645ed54fba4909721c2d95afe4ac1b9581148fa6e34e91eef29c7",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?",
+      "src": "/images/guides/goi-viettel-goi-video-cho-gia-dinh.svg",
+      "h1": "Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?",
+      "src": "/images/guides/goi-viettel-goi-video-cho-gia-dinh.svg",
+      "h1": "Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

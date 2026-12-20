@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong",
+  "article_sha256": "64ddddbb12a666a3dc5dc8394c730a6f5a0cd4a9f07f412ac310c70ec2599c3a",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?",
+      "src": "/images/guides/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong.svg",
+      "h1": "Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?",
+      "src": "/images/guides/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong.svg",
+      "h1": "Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

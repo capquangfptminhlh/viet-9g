@@ -1,0 +1,21 @@
+decision: PASS
+observed_at: '2026-12-20T09:34:03+00:00'
+scope: Structural review of /tra-cuu-dia-phuong only. Existing prototype evaluated before integration. No
+  publication authority.
+reviewer_type: AI visual inspection of generated neutral structure board
+board: silhouette-review-board.png
+sha256: f2785c377d38abd033d31ab2350b043c61ebeb3c56154c0519fd7758eb5e4d94
+method: Desktop and mobile thumbnails in grayscale, with text bars instead of content, no logos or imagery.
+  Compare hierarchy and navigation geometry.
+distinctions:
+  A: Query above paired controls, narrow anchored index alongside regional text. Mobile moves directory into
+    disclosure.
+  B: Floating command tray with small previews. Mobile moves actions to lower tray.
+  C: Vertical progress bar, response rows and forward action. Mobile uses a thin top indicator and two bottom
+    buttons.
+  D: Mirrored linked rows. Mobile preserves the two selected labels above the detail.
+  E: Letter strip and repeated oversized initials. Mobile retains an alphabet menu above grouped text.
+conclusion: Five distinct silhouettes on both frames. A and E both permit free browsing, but only A combines
+  a first-line search with optional place-specific actions.
+limitations:
+- No user testing, independent human sign-off or high-fidelity design certification inferred.

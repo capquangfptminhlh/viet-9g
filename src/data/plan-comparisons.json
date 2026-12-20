@@ -1,0 +1,282 @@
+[
+  {
+    "q": "Chuyến đi cần khoảng 6,5 GB, chọn 5G20 hay 5G22?",
+    "a": "Trong 3 ngày, 5G20 (20.000đ) cấp 6 GB cho cả kỳ, 5G22 (22.000đ) cấp 7 GB cho cả kỳ. 5G22 đắt hơn 2.000đ, cấp thêm 1 GB cho cả kỳ. Nếu dự tính dùng 6,5 GB, 5G20 thiếu khoảng 0,5 GB còn 5G22 dư chừng 0,5 GB. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/5g20",
+    "second": "/goi-cuoc/5g22",
+    "reason": "Dung lượng cả chuyến đi"
+  },
+  {
+    "q": "Cần gọi khách và gửi hồ sơ trong 3 ngày, chọn 5G22 hay 5G29?",
+    "a": "Trong 3 ngày, 5G22 (22.000đ) cấp 7 GB cho cả kỳ, 5G29 (29.000đ) cấp 6 GB/ngày. 5G29 đắt hơn 7.000đ. 5G29 kèm 10 phút ngoại mạng. Nếu cần dồn cả 7 GB vào một ngày, 5G22 có thể đáp ứng, nhưng bạn sẽ hết phần data của kỳ đó. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/5g22",
+    "second": "/goi-cuoc/5g29",
+    "reason": "Dồn data hay dùng thêm phút gọi"
+  },
+  {
+    "q": "Cùng ghi 7 GB, 5G22 và 5G30 khác nhau ở đâu?",
+    "a": "Trong 3 ngày, 5G22 (22.000đ) cấp 7 GB cho cả kỳ, 5G30 (30.000đ) cấp 7 GB/ngày. 5G30 đắt hơn 8.000đ. Nếu dùng 4 GB mỗi ngày trong 3 ngày, tổng là 12 GB. 5G22 thiếu 5 GB cho lịch đó, còn từng ngày đều nằm trong hạn mức của 5G30. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/5g22",
+    "second": "/goi-cuoc/5g30",
+    "reason": "Tổng dung lượng và hạn mức ngày"
+  },
+  {
+    "q": "5G29 hay 5G30 khi cần vừa gọi điện vừa gửi video?",
+    "a": "Trong 3 ngày, 5G29 (29.000đ) cấp 6 GB/ngày, 5G30 (30.000đ) cấp 7 GB/ngày. 5G30 đắt hơn 1.000đ, cấp thêm 1 GB mỗi ngày. Sau khi dùng 6,5 GB, 5G30 còn khoảng 0,5 GB trong ngày. Nếu dùng dưới 6 GB và cần gọi khách, xem 70 phút nội mạng và 10 phút ngoại mạng của 5G29. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/5g29",
+    "second": "/goi-cuoc/5g30",
+    "reason": "Cuộc gọi và video"
+  },
+  {
+    "q": "5G70 và 5GVS80 khác gì nếu tôi muốn xem TV360 trong tuần?",
+    "a": "Trong 7 ngày, 5G70 (70.000đ) cấp 8 GB/ngày, 5GVS80 (80.000đ) cấp 8 GB/ngày. 5GVS80 đắt hơn 10.000đ. Nếu chỉ cần data, 5G70 có chi phí thấp hơn. Danh mục ghi nhận TV360 ở 5GVS80, nên kiểm tra nội dung được xem và cách tính data trước khi chọn. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/5g70",
+    "second": "/goi-cuoc/5gvs80",
+    "reason": "Cùng data, cân nhắc TV360"
+  },
+  {
+    "q": "Cần tổng cộng 7 GB, khi nào chọn ST30K thay cho 5G22?",
+    "a": "5G22 có 7 GB cho cả kỳ (22.000đ/3 ngày). ST30K có 7 GB cho cả kỳ (30.000đ/7 ngày). ST30K đắt hơn 8.000đ. ST30K kéo dài thêm 4 ngày với cùng tổng dung lượng. Nếu cần tra đường cả ngày thứ năm, hãy cân nhắc thời hạn của ST30K. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/5g22",
+    "second": "/goi-cuoc/st30k",
+    "reason": "Cùng tổng data, khác hạn dùng"
+  },
+  {
+    "q": "5G30 hay ST30K nếu chỉ cần Internet vào vài ngày trong tuần?",
+    "a": "5G30 có 7 GB/ngày (30.000đ/3 ngày). ST30K có 7 GB cho cả kỳ (30.000đ/7 ngày). Hai gói cùng giá. Nếu cần 5 GB hôm nay và 5 GB ngày mai, hạn mức từng ngày của 5G30 phù hợp hơn. Nếu dùng 1 GB mỗi ngày trong một tuần, ST30K vừa đủ theo phép tính. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/5g30",
+    "second": "/goi-cuoc/st30k",
+    "reason": "Cùng ngân sách, khác cách cấp data"
+  },
+  {
+    "q": "Đi làm xa từ 5 đến 7 ngày, chọn 5G50 hay 5G70?",
+    "a": "5G50 có 6 GB/ngày (50.000đ/5 ngày). 5G70 có 8 GB/ngày (70.000đ/7 ngày). 5G70 đắt hơn 20.000đ. 5G70 dài hơn 2 ngày và thêm 2 GB mỗi ngày. Nếu hoàn tất công việc trong 5 ngày và cần liên lạc, xem 20 phút gọi ngoại mạng của 5G50. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/5g50",
+    "second": "/goi-cuoc/5g70",
+    "reason": "Thời gian đi làm xa"
+  },
+  {
+    "q": "Nhu cầu tăng từ 1,5 lên 1,8 GB mỗi ngày, nên giữ SD90 hay chọn ST120K?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD90 (90.000đ) cấp 1,5 GB/ngày, ST120K (120.000đ) cấp 2 GB/ngày. ST120K đắt hơn 30.000đ, cấp thêm 0,5 GB mỗi ngày. Ở mức 1,8 GB, SD90 thiếu khoảng 0,3 GB mỗi ngày. ST120K còn khoảng 0,2 GB, nhưng kết nối sẽ dừng khi hết dung lượng tốc độ cao. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/sd90",
+    "second": "/goi-cuoc/st120k",
+    "reason": "Dự phòng khi dùng gần hết data"
+  },
+  {
+    "q": "SD100 và ST120K cùng có 2 GB/ngày, cần kiểm tra thêm điều gì?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD100 (100.000đ) cấp 2 GB/ngày, ST120K (120.000đ) cấp 2 GB/ngày. ST120K đắt hơn 20.000đ. Nếu chỉ so hạn mức ngày, SD100 tiết kiệm hơn. ST120K ghi rõ kết nối dừng khi hết data tốc độ cao. Hãy hỏi riêng cách xử lý của SD100 nếu bạn thường dùng vượt mức. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/sd100",
+    "second": "/goi-cuoc/st120k",
+    "reason": "Cùng hạn mức, kiểm tra khi dùng hết"
+  },
+  {
+    "q": "Cùng ngân sách, ST120K hay SD120 đủ cho ngày dùng 2,5 GB?",
+    "a": "Với SIM trả trước dùng 30 ngày, ST120K (120.000đ) cấp 2 GB/ngày, SD120 (120.000đ) cấp 3 GB/ngày. Cùng giá, SD120 có thêm 1 GB mỗi ngày. Ở mức 2,5 GB, SD120 còn khoảng 0,5 GB trong ngày. ST120K thiếu khoảng 0,5 GB và sẽ dừng kết nối khi hết data tốc độ cao. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/st120k",
+    "second": "/goi-cuoc/sd120",
+    "reason": "Hai mã 120 có hạn mức khác nhau"
+  },
+  {
+    "q": "Đang dùng ST120K, khi nào nên cân nhắc ST150K?",
+    "a": "Với SIM trả trước dùng 30 ngày, ST120K (120.000đ) cấp 2 GB/ngày, ST150K (150.000đ) cấp 3 GB/ngày. ST150K đắt hơn 30.000đ, cấp thêm 1 GB mỗi ngày. Hãy đếm số ngày bạn dùng quá 2 GB. Nếu thường xuyên cần khoảng 2,8 GB, ST150K còn khoảng 0,2 GB trong những ngày đó. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/st120k",
+    "second": "/goi-cuoc/st150k",
+    "reason": "Nâng hạn mức gói ST"
+  },
+  {
+    "q": "Gửi tệp 3,5 GB trong ngày thì SD120 hay SD150 phù hợp hơn?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD120 (120.000đ) cấp 3 GB/ngày, SD150 (150.000đ) cấp 4 GB/ngày. SD150 đắt hơn 30.000đ, cấp thêm 1 GB mỗi ngày. Nếu đầu ngày còn nguyên hạn mức, riêng tệp 3,5 GB đã vượt SD120 khoảng 0,5 GB. SD150 còn khoảng 0,5 GB trước khi tính các ứng dụng khác. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/sd120",
+    "second": "/goi-cuoc/sd150",
+    "reason": "Gửi tệp lớn trong ngày"
+  },
+  {
+    "q": "SD150 và ST150K cùng giá, chọn thế nào khi cần xem TV360?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD150 (150.000đ) cấp 4 GB/ngày, ST150K (150.000đ) cấp 3 GB/ngày. Cùng giá, SD150 có thêm 1 GB mỗi ngày. Nếu thường dùng khoảng 3,8 GB/ngày, hãy cân nhắc SD150. ST150K có quyền lợi TV360, nhưng nên kiểm tra nội dung được xem và cách tính data. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/sd150",
+    "second": "/goi-cuoc/st150k",
+    "reason": "Data cho cả ngày hay TV360"
+  },
+  {
+    "q": "Ngày làm việc cần 5 GB, chọn SD150 hay 5G160?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD150 (150.000đ) cấp 4 GB/ngày, 5G160 (160.000đ) cấp 6 GB/ngày. 5G160 đắt hơn 10.000đ, cấp thêm 2 GB mỗi ngày. Nếu mỗi ngày cần 5 GB, SD150 thiếu 1 GB còn 5G160 dư 1 GB. Nếu mức dùng hiếm khi vượt 4 GB, cân nhắc giữ ngân sách thấp hơn. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/sd150",
+    "second": "/goi-cuoc/5g160",
+    "reason": "Ngưỡng 4 đến 6 GB mỗi ngày"
+  },
+  {
+    "q": "Phải gửi ảnh liên tục, ST150K và 5G160 chênh nhau bao nhiêu data?",
+    "a": "Với SIM trả trước dùng 30 ngày, ST150K (150.000đ) cấp 3 GB/ngày, 5G160 (160.000đ) cấp 6 GB/ngày. 5G160 đắt hơn 10.000đ, cấp thêm 3 GB mỗi ngày. Nếu các việc thường ngày đã dùng 2 GB, bạn còn 1 GB để gửi ảnh với ST150K hoặc 4 GB với 5G160. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/st150k",
+    "second": "/goi-cuoc/5g160",
+    "reason": "Data còn lại sau công việc thường ngày"
+  },
+  {
+    "q": "SD150 hay 5GMAX200 cho ngày có nhiều buổi họp trực tuyến?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD150 (150.000đ) cấp 4 GB/ngày, 5GMAX200 (200.000đ) cấp 8 GB/ngày. 5GMAX200 đắt hơn 50.000đ, cấp thêm 4 GB mỗi ngày. Sau khi dùng 3 GB vào buổi sáng, bạn còn 1 GB với SD150 hoặc 5 GB với 5GMAX200. Hãy đo mức dùng của một buổi họp trước khi đổi. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/sd150",
+    "second": "/goi-cuoc/5gmax200",
+    "reason": "Họp nhiều buổi trong ngày"
+  },
+  {
+    "q": "SD120 hay C150S nếu tôi dựng video rồi tải lên bằng mạng di động?",
+    "a": "Với SIM trả trước dùng 30 ngày, SD120 (120.000đ) cấp 3 GB/ngày, C150S (150.000đ) cấp 2 GB/ngày. C150S đắt hơn 30.000đ, cấp ít hơn 1 GB mỗi ngày. C150S kèm tài khoản CapCut Standard. Nếu đã có công cụ dựng phim và thường tải video khoảng 2,5 GB mỗi ngày, SD120 còn khoảng 0,5 GB cho việc khác. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/sd120",
+    "second": "/goi-cuoc/c150s",
+    "reason": "Dựng video và tải tệp"
+  },
+  {
+    "q": "C150S và SD150 cùng giá, nên chọn gói nào khi đã có CapCut?",
+    "a": "Với SIM trả trước dùng 30 ngày, C150S (150.000đ) cấp 2 GB/ngày, SD150 (150.000đ) cấp 4 GB/ngày. Cùng giá, SD150 có thêm 2 GB mỗi ngày. C150S kèm CapCut Standard. Nếu đã có tài khoản phù hợp và thường tải video bằng mạng di động, lượng data bổ sung của SD150 có thể hữu ích hơn. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/c150s",
+    "second": "/goi-cuoc/sd150",
+    "reason": "Đã có công cụ biên tập video"
+  },
+  {
+    "q": "Nên chọn C150S hay 5G160 khi quay và đăng video tại hiện trường?",
+    "a": "Với SIM trả trước dùng 30 ngày, C150S (150.000đ) cấp 2 GB/ngày, 5G160 (160.000đ) cấp 6 GB/ngày. 5G160 đắt hơn 10.000đ, cấp thêm 4 GB mỗi ngày. Nếu cần tải lên khoảng 5 GB trước khi về nhà, 5G160 còn 1 GB cho việc khác. Nếu có Wi-Fi để tải lên và cần CapCut Standard, xem quyền lợi đó trong C150S. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/c150s",
+    "second": "/goi-cuoc/5g160",
+    "reason": "Làm video khi đi hiện trường"
+  },
+  {
+    "q": "Thường gọi khách khác mạng, 5G280B hay 30N đủ cho 180 phút?",
+    "a": "Với SIM trả trước dùng 30 ngày, 5G280B (280.000đ) cấp 10 GB/ngày, 30N (300.000đ) cấp 5 GB/ngày. 30N đắt hơn 20.000đ, cấp ít hơn 5 GB mỗi ngày. 5G280B có 200 phút ngoại mạng, 30N có 150 phút. Với 180 phút gọi sang mạng khác, 30N thiếu 30 phút còn 5G280B dư 20 phút. Nếu thường gọi nội mạng, đọc thêm giới hạn từng cuộc và tổng số phút. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/5g280b",
+    "second": "/goi-cuoc/30n",
+    "reason": "Ngưỡng 180 phút ngoại mạng"
+  },
+  {
+    "q": "5G280B hay 5G330B cho công việc cần gọi ngoại mạng 250 phút?",
+    "a": "Với SIM trả trước dùng 30 ngày, 5G280B (280.000đ) cấp 10 GB/ngày, 5G330B (330.000đ) cấp 12 GB/ngày. 5G330B đắt hơn 50.000đ, cấp thêm 2 GB mỗi ngày. 5G280B có 200 phút ngoại mạng, 5G330B có 300 phút. Với 250 phút ngoại mạng, 5G280B vượt hạn mức 50 phút còn 5G330B dư 50 phút. So chi phí gọi vượt mức thực tế trước khi nâng gói. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/5g280b",
+    "second": "/goi-cuoc/5g330b",
+    "reason": "Gọi khách thường xuyên"
+  },
+  {
+    "q": "Từ 5G330B lên 5G380B có thêm phút gọi ngoại mạng không?",
+    "a": "Với SIM trả trước dùng 30 ngày, 5G330B (330.000đ) cấp 12 GB/ngày, 5G380B (380.000đ) cấp 15 GB/ngày. 5G380B đắt hơn 50.000đ, cấp thêm 3 GB mỗi ngày. Cả hai có 300 phút ngoại mạng. Khoản chênh lệch đáng cân nhắc nếu cần thêm data. Ví dụ, ngày bận nhất cần 14 GB thì 5G380B còn khoảng 1 GB dự phòng. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/5g330b",
+    "second": "/goi-cuoc/5g380b",
+    "reason": "Giữ nguyên phút gọi, tăng data"
+  },
+  {
+    "q": "Nhiều ngày cần 18 GB, nên cân nhắc 5G380B hay 5G480B?",
+    "a": "Với SIM trả trước dùng 30 ngày, 5G380B (380.000đ) cấp 15 GB/ngày, 5G480B (480.000đ) cấp 20 GB/ngày. 5G480B đắt hơn 100.000đ, cấp thêm 5 GB mỗi ngày. Cả hai có 300 phút ngoại mạng. Ở mức 18 GB, 5G380B thiếu 3 GB trong ngày. 5G480B còn 2 GB. Đếm số ngày thực sự vượt 15 GB trước khi quyết định. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/5g380b",
+    "second": "/goi-cuoc/5g480b",
+    "reason": "Data lớn cho nhiều phiên làm việc"
+  },
+  {
+    "q": "Chọn 6SD90 hay 6SD100 khi thường cần gần 2 GB mỗi ngày?",
+    "a": "Trong 180 ngày, 6SD90 (540.000đ) cấp 1,5 GB/ngày, 6SD100 (600.000đ) cấp 2 GB/ngày. 6SD100 đắt hơn 60.000đ, cấp thêm 0,5 GB mỗi ngày. Nếu hay dùng khoảng 1,9 GB/ngày, 6SD100 còn khoảng 0,1 GB. Nếu hầu hết các ngày dưới 1,5 GB, 6SD90 giúp giảm số tiền phải trả ngay. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/6sd90",
+    "second": "/goi-cuoc/6sd100",
+    "reason": "Hạn mức cho 180 ngày"
+  },
+  {
+    "q": "Trong 180 ngày, 6SD150 và 6T5G150 khác nhau thế nào?",
+    "a": "Trong 180 ngày, 6SD150 (900.000đ) cấp 4 GB/ngày, 6T5G150 (900.000đ) cấp 6 GB/ngày. Cùng giá, 6T5G150 có thêm 2 GB mỗi ngày. Nếu bắt đầu ngày với hạn mức đầy đủ, tải tệp 5 GB sẽ vượt hạn mức 6SD150 khoảng 1 GB. Với 6T5G150, bạn còn khoảng 1 GB. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/6sd150",
+    "second": "/goi-cuoc/6t5g150",
+    "reason": "Cùng tiền trả trước cho 180 ngày"
+  },
+  {
+    "q": "12SD90 và 12SD100 chênh nhau bao nhiêu nếu chia theo 30 ngày?",
+    "a": "Trong 360 ngày, 12SD90 (1.080.000đ) cấp 1,5 GB/ngày, 12SD100 (1.200.000đ) cấp 2 GB/ngày. 12SD100 đắt hơn 120.000đ, cấp thêm 0,5 GB mỗi ngày. Chia mức chênh cho 12 kỳ 30 ngày thì mỗi kỳ chênh 10.000đ. Nếu hay vượt 1,5 GB trong ngày, cân nhắc 12SD100 theo phần data cần thêm. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/12sd90",
+    "second": "/goi-cuoc/12sd100",
+    "reason": "Quy đổi tiền chênh theo 30 ngày"
+  },
+  {
+    "q": "Học và nộp bài cần 2,6 GB mỗi ngày, chọn 12SD100 hay 12SD120?",
+    "a": "Trong 360 ngày, 12SD100 (1.200.000đ) cấp 2 GB/ngày, 12SD120 (1.440.000đ) cấp 3 GB/ngày. 12SD120 đắt hơn 240.000đ, cấp thêm 1 GB mỗi ngày. Nếu mức dùng ổn định ở 2,6 GB/ngày, 12SD100 thiếu khoảng 0,6 GB. 12SD120 còn khoảng 0,4 GB để tải thêm tài liệu. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/12sd100",
+    "second": "/goi-cuoc/12sd120",
+    "reason": "Data cho lịch học dài hạn"
+  },
+  {
+    "q": "12SD120 hay 12SD150 nếu muốn để dành data cho buổi tối?",
+    "a": "Trong 360 ngày, 12SD120 (1.440.000đ) cấp 3 GB/ngày, 12SD150 (1.800.000đ) cấp 4 GB/ngày. 12SD150 đắt hơn 360.000đ, cấp thêm 1 GB mỗi ngày. Nếu trước bữa tối đã dùng 2,7 GB, phần còn lại trong ngày là 0,3 GB với 12SD120 và 1,3 GB với 12SD150. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/12sd120",
+    "second": "/goi-cuoc/12sd150",
+    "reason": "Dung lượng còn lại cuối ngày"
+  },
+  {
+    "q": "12SD150 và 12T5G150 có cùng hạn mức mỗi ngày không?",
+    "a": "Trong 360 ngày, 12SD150 (1.800.000đ) cấp 4 GB/ngày, 12T5G150 (1.800.000đ) cấp 6 GB/ngày. Cùng giá, 12T5G150 có thêm 2 GB mỗi ngày. Ở mức 4,5 GB/ngày, 12SD150 thiếu 0,5 GB còn 12T5G150 dư 1,5 GB. Trước khi trả tiền dài hạn, hãy xác định mức sử dụng ở nơi làm việc. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/12sd150",
+    "second": "/goi-cuoc/12t5g150",
+    "reason": "Cùng ngân sách cho 360 ngày"
+  },
+  {
+    "q": "12SD100 hay 12C150S nếu cần cả data và công cụ làm video?",
+    "a": "Trong 360 ngày, 12SD100 (1.200.000đ) cấp 2 GB/ngày, 12C150S (1.350.000đ) cấp 2 GB/ngày. 12C150S đắt hơn 150.000đ. 12C150S kèm tài khoản CapCut Standard. Nếu chỉ cần 2 GB mỗi ngày và đã có phần mềm dựng video, 12SD100 có mức trả trước thấp hơn. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/12sd100",
+    "second": "/goi-cuoc/12c150s",
+    "reason": "Cùng hạn mức, cân nhắc CapCut"
+  },
+  {
+    "q": "12C150S và 12C230P khác nhau ở bản CapCut hay lượng data?",
+    "a": "Trong 360 ngày, 12C150S (1.350.000đ) cấp 2 GB/ngày, 12C230P (1.800.000đ) cấp 2 GB/ngày. 12C230P đắt hơn 450.000đ. 12C150S kèm CapCut Standard, 12C230P kèm CapCut Pro. Nếu muốn tăng hạn mức Internet, đổi giữa hai mã này vẫn chỉ có 2 GB/ngày. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/12c150s",
+    "second": "/goi-cuoc/12c230p",
+    "reason": "CapCut Standard và CapCut Pro"
+  },
+  {
+    "q": "12C230P hay 12T5G150 khi cần dựng phim và tải bản gốc?",
+    "a": "Trong 360 ngày, 12C230P (1.800.000đ) cấp 2 GB/ngày, 12T5G150 (1.800.000đ) cấp 6 GB/ngày. Cùng giá, 12T5G150 có thêm 4 GB mỗi ngày. 12C230P kèm CapCut Pro. Nếu thường chuyển bản gốc 5 GB qua mạng di động, hãy tính thêm data ngoài tệp và đối chiếu hạn mức của 12T5G150. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/12c230p",
+    "second": "/goi-cuoc/12t5g150",
+    "reason": "CapCut Pro hay data để chuyển bản gốc"
+  },
+  {
+    "q": "Dùng SD100 liên tục 180 ngày có đắt hơn 6SD100 không?",
+    "a": "Với SIM trả trước, cả hai cấp 2 GB/ngày. Nếu giá và điều kiện giữ nguyên, 6 kỳ SD100 liên tiếp (100.000đ/30 ngày) hết 600.000đ. 6SD100 có giá 600.000đ cho 180 ngày, bằng tổng trên. Kỳ dài cần trả ngay nhiều hơn 500.000đ so với một kỳ SD100. Nếu lịch làm việc có thể thay đổi sớm, kỳ ngắn giúp bạn cân nhắc lại nhu cầu trước lần gia hạn tiếp theo. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/sd100",
+    "second": "/goi-cuoc/6sd100",
+    "reason": "Dùng SIM cho hợp đồng ngắn hạn"
+  },
+  {
+    "q": "SD120 và 12SD120 có chênh tổng tiền trong 360 ngày không?",
+    "a": "Với SIM trả trước, cả hai cấp 3 GB/ngày. Nếu giá và điều kiện giữ nguyên, 12 kỳ SD120 liên tiếp (120.000đ/30 ngày) hết 1.440.000đ. 12SD120 có giá 1.440.000đ cho 360 ngày, bằng tổng trên. Kỳ dài cần trả ngay nhiều hơn 1.320.000đ so với một kỳ SD120. Nếu định giữ SIM lâu, xem điều kiện chuyển gói giữa kỳ và thời điểm gia hạn trước khi trả một lần. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/sd120",
+    "second": "/goi-cuoc/12sd120",
+    "reason": "Ngân sách 360 ngày cho 3 GB mỗi ngày"
+  },
+  {
+    "q": "SD150 hay 6SD150 khi tôi cần 4 GB mỗi ngày trong 180 ngày?",
+    "a": "Với SIM trả trước, cả hai cấp 4 GB/ngày. Nếu giá và điều kiện giữ nguyên, 6 kỳ SD150 liên tiếp (150.000đ/30 ngày) hết 900.000đ. 6SD150 có giá 900.000đ cho 180 ngày, bằng tổng trên. Kỳ dài cần trả ngay nhiều hơn 750.000đ so với một kỳ SD150. Nếu có tháng làm việc hoàn toàn qua Wi-Fi, hãy tính lại theo số kỳ thực sự cần dùng mạng di động. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/sd150",
+    "second": "/goi-cuoc/6sd150",
+    "reason": "Lịch dùng mạng có tháng ngắt quãng"
+  },
+  {
+    "q": "5G160 và 3T5G160 khác nhau thế nào cho đợt công tác 90 ngày?",
+    "a": "Với SIM trả trước, cả hai cấp 6 GB/ngày. Nếu giá và điều kiện giữ nguyên, 3 kỳ 5G160 liên tiếp (160.000đ/30 ngày) hết 480.000đ. 3T5G160 có giá 480.000đ cho 90 ngày, bằng tổng trên. Kỳ dài cần trả ngay nhiều hơn 320.000đ so với một kỳ 5G160. Nếu chuyến đi có thể kết thúc sau 60 ngày, hãy so tiền của hai kỳ ngắn với khoản trả ngay cho cả 90 ngày. Kiểm tra điều kiện thuê bao và mốc gia hạn.",
+    "first": "/goi-cuoc/5g160",
+    "second": "/goi-cuoc/3t5g160",
+    "reason": "Công tác đến 90 ngày"
+  },
+  {
+    "q": "Cần 6 GB/ngày trong 180 ngày, 3T5G160 hay 6T5G150 tốn ít hơn?",
+    "a": "Với SIM trả trước, cả hai cấp 6 GB/ngày. Nếu giá và điều kiện giữ nguyên, 2 kỳ 3T5G160 liên tiếp (480.000đ/90 ngày) hết 960.000đ. 6T5G150 có giá 900.000đ cho 180 ngày, thấp hơn 60.000đ. Kỳ dài cần trả ngay nhiều hơn 420.000đ so với một kỳ 3T5G160. Nếu chưa chắc dùng hết 180 ngày, hãy cân nhắc khoản trả ngay và điều kiện dừng gói sớm. Xem gói nào áp dụng cho SIM của bạn trên Viettel Tammi.",
+    "first": "/goi-cuoc/3t5g160",
+    "second": "/goi-cuoc/6t5g150",
+    "reason": "Dùng liên tục 180 ngày"
+  },
+  {
+    "q": "6T5G150 và 12T5G150 có giảm chi phí khi kéo dài kỳ không?",
+    "a": "Với SIM trả trước, cả hai cấp 6 GB/ngày. Nếu giá và điều kiện giữ nguyên, 2 kỳ 6T5G150 liên tiếp (900.000đ/180 ngày) hết 1.800.000đ. 12T5G150 có giá 1.800.000đ cho 360 ngày, bằng tổng trên. Kỳ dài cần trả ngay nhiều hơn 900.000đ so với một kỳ 6T5G150. Nếu chưa biết nhu cầu sau 180 ngày, kỳ ngắn cho bạn cơ hội đánh giá lại mức 6 GB/ngày sớm hơn. Đối chiếu điều kiện áp dụng cho số đang dùng.",
+    "first": "/goi-cuoc/6t5g150",
+    "second": "/goi-cuoc/12t5g150",
+    "reason": "Duy trì 6 GB mỗi ngày"
+  },
+  {
+    "q": "C150S hay 12C150S nếu dùng CapCut Standard suốt 360 ngày?",
+    "a": "Với SIM trả trước, cả hai cấp 2 GB/ngày. Nếu giá và điều kiện giữ nguyên, 12 kỳ C150S liên tiếp (150.000đ/30 ngày) hết 1.800.000đ. 12C150S có giá 1.350.000đ cho 360 ngày, thấp hơn 450.000đ. Kỳ dài cần trả ngay nhiều hơn 1.200.000đ so với một kỳ C150S. Cả hai kèm CapCut Standard. Nếu chỉ làm video theo mùa, hãy so chi phí các kỳ thực sự cần dùng với số tiền trả một lần. Hỏi Viettel xem SIM có đủ điều kiện đăng ký cả hai gói không.",
+    "first": "/goi-cuoc/c150s",
+    "second": "/goi-cuoc/12c150s",
+    "reason": "Công việc dựng phim theo mùa"
+  }
+]

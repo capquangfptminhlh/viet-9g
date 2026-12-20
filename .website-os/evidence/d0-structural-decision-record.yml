@@ -1,0 +1,27 @@
+decision: PASS
+observed_at: '2026-12-20T09:34:03+00:00'
+central_commit: 6d0b7c7c4d8458746f552704ce8d6fe517d9c847
+scope: Structural review of /tra-cuu-dia-phuong only. Existing prototype evaluated before integration. No
+  publication authority.
+reviewer_type: AI design review
+selected: A
+alternatives_considered: 12
+shortlisted: 5
+reason: A uses the historic name as the starting point, preserves linked province destinations with no JavaScript,
+  and places the optional task and current-plan selector after the search. It avoids mandatory steps, chat
+  and maps.
+design_history:
+  comparison: Same-brand and latest locally available Website OS baseline a03aa58. Homepage, catalog and news
+    reviewed. No independent global design archive supplied.
+  heuristic: Six or more materially different axes across each compared local design. At most two shared axes
+    of eight, an estimated 25% overlap. Internal judgment only.
+  reuse: The existing search prototype remains an input to this review, not an independent prior design. Its
+    index is retained to preserve links and non-script access.
+decision_limits:
+- Structure only. Existing prototype predates this assessment. No retroactive process approval, user approval,
+  human reviewer or exception claimed.
+- The place plus plan interaction is a design proposal. Its runtime behavior, real browser layout, screen
+  reader announcements, field performance and release eligibility need separate evidence.
+- Retain current plan checks, no new URLs per place, no unverified location-specific availability.
+human_review: NOT_RECORDED
+release_authorization: NONE

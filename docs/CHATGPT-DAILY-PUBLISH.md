@@ -1,5 +1,7 @@
 # Đăng bài hằng ngày cho TraCuuGoiCuoc.com
 
+Đọc [skill biên tập của dự án](../.agents/skills/tracuugoicuoc-seo/SKILL.md) trước khi chọn chủ đề. Các mốc giờ và hạn mức trong tài liệu này dùng cho lượt tự động. Đợt làm ngay theo yêu cầu trực tiếp của chủ trang có phạm vi riêng và vẫn kiểm tra từng bài.
+
 Mỗi lượt, ChatGPT tự nghiên cứu, viết, minh họa và đưa **một bài mới** đủ điều kiện lên [Tra Cứu Gói Cước](https://www.tracuugoicuoc.com/). Mục tiêu là giúp người dùng Viettel giải quyết một việc cụ thể. Chỉ ghi nhận kết quả sau khi đã mở và kiểm tra bài trên tên miền chính.
 
 ## 1. Lịch theo giờ Việt Nam

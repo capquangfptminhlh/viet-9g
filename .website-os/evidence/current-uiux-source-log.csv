@@ -1,0 +1,7 @@
+id,observed_at,source_family,name,url,observed_pattern,relevance,decision
+R1,2026-12-20T09:30:05Z,public-service-search,USWDS Search,https://designsystem.digital.gov/components/search/,Search landmark with named search input and separate submit,Fast path when an old place name is known,USE
+R2,2026-12-20T09:30:05Z,public-service-disclosure,GOV.UK Details,https://design-system.service.gov.uk/components/details/,Optional supporting material in a native disclosure,"Compact route to 34 areas, persistent guidance outside",USE
+R3,2026-12-20T09:30:05Z,accessibility-standard,W3C WAI SC 4.1.3,https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html,A count can be announced as a status separately from its list,"Keep focus during typing, announce a short count",USE
+R4,2026-12-20T09:30:05Z,browser-platform,MDN Search Input,https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search,"Native input, value access and maxlength","Bound local matching, no query in URL",USE
+R5,2026-12-20T09:30:39Z,font-metadata,Google Fonts Inter metadata,https://raw.githubusercontent.com/google/fonts/main/ofl/inter/METADATA.pb,"Vietnamese coverage, opsz and wght axes",Existing site font for place names,USE
+R6,2026-12-20T09:30:39Z,font-license,Inter OFL,https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt,Inter authors and OFL 1.1 notice,Confirm provenance before design choice,USE

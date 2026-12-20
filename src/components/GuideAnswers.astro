@@ -1,0 +1,79 @@
+---
+import answers from '../data/guide-answers.json';
+const total = answers.reduce((count, group) => count + group.items.length, 0);
+---
+<section id="hoi-dap" class="mb-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6" aria-labelledby="qa-title">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 id="qa-title" class="text-xl font-bold text-slate-900">Hỏi nhanh về Viettel</h2>
+    <a class="inline-flex min-h-12 items-center font-semibold text-red-700 underline underline-offset-4" href="/tra-cuu-dia-phuong">Tra theo địa phương →</a>
+  </div>
+  <div id="qa-controls">
+    <label for="qa-filter" class="block text-sm text-slate-700 mb-2">Tìm trong {total} câu trả lời, có thể gõ không dấu</label>
+    <div class="flex gap-2">
+      <input type="search" id="qa-filter" class="min-w-0 grow rounded-lg border border-slate-500 px-3 min-h-12" maxlength="128" autocomplete="off" placeholder="Ví dụ, eSIM hoặc gia hạn" />
+      <button id="qa-clear" class="min-h-12 px-4 rounded-lg text-red-800 font-bold bg-red-50" type="button">Xóa</button>
+    </div>
+    <p role="status" class="text-sm mt-2 text-slate-700" id="qa-count"></p>
+  </div>
+  <div class="mt-3 divide-y divide-slate-200">
+    {answers.map(group => (
+      <details data-qa-group>
+        <summary class="cursor-pointer py-3 min-h-12 font-bold text-slate-800">{group.label} <span class="text-sm font-normal" data-qa-total>({group.items.length})</span></summary>
+        {group.items.map(item => (
+          <details id={'cau-hoi-'+item.id} data-guide-answer class="pl-3 border-l-2 border-red-200 mb-2">
+            <summary class="cursor-pointer py-3 min-h-12 font-semibold text-slate-800">{item.q}</summary>
+            <p class="max-w-3xl text-slate-700 leading-relaxed">{item.a}</p>
+            <a href={item.path} class="inline-flex items-center min-h-12 text-red-700 underline underline-offset-4 font-semibold" aria-label={'Xem chi tiết cho câu hỏi “'+item.q+'”'}>Xem chi tiết →</a>
+          </details>
+        ))}
+      </details>
+    ))}
+  </div>
+</section>
+<style>
+  #hoi-dap, [data-guide-answer] {scroll-margin-top: 6rem;}
+  @media (scripting: none) { #qa-controls {display:none;} }
+  #hoi-dap [hidden] {display:none;}
+</style>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#qa-filter')!;
+  const count = document.querySelector('#qa-count')!;
+  const norm = (s:string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g,' ').trim();
+  const groups = Array.from(document.querySelectorAll<HTMLDetailsElement>('[data-qa-group]'), el => ({
+    el, label:el.querySelector('[data-qa-total]')!,
+    entries:Array.from(el.querySelectorAll<HTMLDetailsElement>('[data-guide-answer]'), card => ({
+      card, text:norm(card.querySelector('summary')!.textContent + ' ' + card.querySelector('p')!.textContent)
+    }))
+  }));
+  function filterAnswers() {
+    const terms = norm(input.value).split(' ').filter(Boolean);
+    let matches = 0;
+    for (const {el, label, entries} of groups) {
+      let n = 0;
+      for (const {card,text} of entries) {
+        card.hidden = !terms.every(term => text.includes(term));
+        card.open = false;
+        if (!card.hidden) n++;
+      }
+      el.hidden = n === 0;
+      el.open = Boolean(terms.length && n);
+      label.textContent = '('+n+')';
+      matches += n;
+    }
+    count.textContent = !terms.length ? '' : matches ? 'Tìm thấy '+matches+' câu hỏi.' : 'Chưa có câu phù hợp. Thử tên gói hoặc cụm ngắn hơn.';
+  }
+  function openAnswer() {
+    if (!/^#cau-hoi-\d+$/.test(location.hash)) return;
+    const card = document.querySelector<HTMLDetailsElement>(location.hash);
+    if (!card) return;
+    input.value = '';
+    filterAnswers();
+    card.closest<HTMLDetailsElement>('[data-qa-group]')!.open = true;
+    card.open = true;
+    card.scrollIntoView();
+  }
+  input.addEventListener('input',filterAnswers);
+  document.querySelector('#qa-clear')!.addEventListener('click',()=>{ input.value='';filterAnswers();input.focus(); });
+  window.addEventListener('hashchange',openAnswer);
+  openAnswer();
+</script>

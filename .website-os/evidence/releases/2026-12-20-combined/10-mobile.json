@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-viettel-livestream-ban-hang",
+  "article_sha256": "7fb46f51caaf0aced00a05b35ab73e7a6981dede30d47277b91a98b411dd022f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?",
+      "src": "/images/guides/goi-viettel-livestream-ban-hang.svg",
+      "h1": "Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?",
+      "src": "/images/guides/goi-viettel-livestream-ban-hang.svg",
+      "h1": "Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

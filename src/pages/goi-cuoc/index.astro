@@ -1,5 +1,6 @@
 ---
 import { buildSmsSyntax, buildSmsUri, SMS_NUMBER } from '../../config/agent-code';
+import PlanComparisons from '../../components/PlanComparisons.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -57,6 +58,8 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
       </nav>
     </section>
 
+    <PlanComparisons />
+
     {verifiedPackages.length > 0 && <section class="mt-12 border-t border-slate-200 pt-8" aria-labelledby="verified-package-pages">
       <h2 id="verified-package-pages" class="text-2xl font-black text-slate-900">Giá và dung lượng các gói Viettel theo thời hạn</h2>
       <p class="mt-2 max-w-3xl text-sm leading-6 text-slate-600">
@@ -92,6 +95,8 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
       <div class="mt-4 flex flex-wrap gap-x-5 gap-y-3">
         <a href="/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai" class="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tra gói theo số điện thoại</a>
         <a href="/posts/goi-cuoc-data-la-gi" class="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Phân biệt GB/ngày và GB cả kỳ</a>
+        <a href="/tin-tuc#hoi-dap" class="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tra câu hỏi thường gặp</a>
+        <a href="/tra-cuu-dia-phuong" class="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tra gói theo địa phương</a>
         <a href="/posts/cach-kiem-tra-tai-khoan-chinh" class="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Kiểm tra tài khoản Viettel</a>
         <a href="/posts/cach-huy-goi-mxh120" class="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Cách hủy gói MXH120</a>
         <a href="/tin-tuc" class="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Tin tức & hướng dẫn Viettel</a>

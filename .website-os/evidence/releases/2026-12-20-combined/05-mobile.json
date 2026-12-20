@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-viettel-cho-tai-xe-giao-hang",
+  "article_sha256": "af972df193ebe772539d950b19613b1a68c60235fe03f1e4babdcaa72a80371b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?",
+      "src": "/images/guides/goi-viettel-cho-tai-xe-giao-hang.svg",
+      "h1": "Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?",
+      "src": "/images/guides/goi-viettel-cho-tai-xe-giao-hang.svg",
+      "h1": "Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

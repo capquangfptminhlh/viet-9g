@@ -1,0 +1,8 @@
+pattern,risk,decision
+Split hero,Entry panel plus decorative art competes with search,Keep input first and art noninteractive
+CTA strip and tiles,Repeated homepage purchase path,"No purchase block, route to checks"
+Bento and 3-column cards,Confuses repeated places with benefits,Use an index and one section per province
+Glass effects and gradient blobs,Low contrast over text,"No glass or floating blobs, test actual gradient"
+Decorative 3D,No place lookup benefit,Reject
+Logos and testimonials,No evidence for geographic claims,Reject
+Article card feed,Recent news template on this site,Replace chronological sorting with local query and region grouping

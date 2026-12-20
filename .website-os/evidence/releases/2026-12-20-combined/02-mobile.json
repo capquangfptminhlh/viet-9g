@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-cuoc-data-la-gi",
+  "article_sha256": "a8dacf37c3d2c4375efd0dbc48ebd4ab6af60e080cc0d070ea0f4074a0cb9c5d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gói cước data là gì? Cách đọc số GB, hạn dùng và phút gọi",
+      "src": "/images/guides/goi-cuoc-data-la-gi.svg",
+      "h1": "Gói cước data là gì? Cách đọc số GB, hạn dùng và phút gọi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gói cước data là gì? Cách đọc số GB, hạn dùng và phút gọi",
+      "src": "/images/guides/goi-cuoc-data-la-gi.svg",
+      "h1": "Gói cước data là gì? Cách đọc số GB, hạn dùng và phút gọi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

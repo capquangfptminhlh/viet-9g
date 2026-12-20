@@ -1,30 +1,113 @@
 version: 1.0.0
-observed_at: 2026-08-16T23:49:00+07:00
-scope_type: POST_LAUNCH_INDEXABILITY_REMEDIATION
-website_os_source_commit: 271928de181040a5c4234a4d5386e362b8b7a0a1
-manifest_version: 1.2.0
-baseline_main_sha: b496bb36b1029f03cb85ef176552aba0174b8883
-preview_code_sha: 791312f0e14386bd86e29a2507747a61ffa55349
-preview_deployment_id: dpl_E5ASXWiQWbWBdy4HZsdrdYimS3Bq
-checks:
-  project_scope_matrix: PASS
-  page_inventory: PASS
-  keyword_page_coverage: PASS
-  image_plan: PASS_NOT_APPLICABLE_TECHNICAL_SCOPE
-  url_disposition: PASS
-  canonical_owner_consolidation: PASS
-  internal_link_normalization: PASS
-  blogger_canonical_target_resolution: PASS
-  tests: PASS_215_OF_215
-  k0: PASS
-  static_build: PASS_96_PAGES
-  seo_aeo_geo_audit: PASS_100_OF_100
-  preview_runtime: PARTIAL_VERIFIED
-  production_runtime: PENDING_AFTER_MERGE
-production_invariants:
-  dns_unchanged: true
-  domain_routing_unchanged: true
-  registration_contract_preserved: "MÃ_GÓI GB -> 290"
-decision: PASS_FOR_MERGE_AFTER_FINAL_EXACT_PREVIEW
+scope_type: GUIDES_AND_LOCAL_LOOKUP_20261220
+observed_at: '2026-12-20T10:01:18.441246+00:00'
+decision: PASS
+website_os_source_commit: 6d0b7c7c4d8458746f552704ce8d6fe517d9c847
+manifest_version: 1.4.0
+baseline_main_sha: a03aa58b735c33d631a6dd009af4f0de4b921e8b
 whole_site_launch_complete_claim: false
-reason: This record applies only to the explicit GSC crawl/indexability remediation scope. Full production runtime verification remains mandatory after merge before LIVE can be claimed.
+planned_launch_pages: 16
+implemented_launch_pages: 16
+planned_images: 16
+implemented_images: 16
+missing_launch_pages: 0
+missing_images: 0
+known_placeholders: 0
+broken_internal_links: 0
+mobile_unverified_pages: 0
+seo_unverified_pages: 0
+facts_unverified: 0
+post_launch_scope:
+  classification: BUILD_POST_LAUNCH
+  new_article_urls: 15
+  new_lookup_urls: 1
+  scope_note: Only the current release delta on an existing website is counted. Previous remediation totals are excluded.
+    No per-location pages.
+  daily_editorial_default_max: 3
+  publication_status: No publication or production verification asserted by this QA record.
+checks:
+  editorial_records_verified_against_reference_build: 15
+  identical_article_html_in_current_build: 0
+  verified_mobile_layouts: 16
+  verified_desktop_layouts: 16
+  local_browser_runs: 32
+  same_origin_static_links_with_missing_targets: {}
+  source_links_or_lookup_controls_present: 16
+  technical_seo_pages_checked_successfully: 16
+  unique_asset_digests: 16
+  scope_matrix_rows_added: 16
+  retained_primary_terms_mapped: 16
+  visual_approval: NO_NEW_DEMO_APPROVAL_CLAIMED
+  production_runtime: UNVERIFIED
+  release_checks: LOCAL_HARD_CHECKS_RECORDED_SEPARATELY
+  visual_qa: PASS
+  combined_guide_checks: 15
+evidence_limits:
+- Local static files only. STATIC_BUILD_PASS confirms file presence. It does not represent a production HTTP observation.
+- A prior guide layout measurement applies only where HTML and illustration hashes match. Fresh browser measurements use local
+  files with external requests blocked. The original SVGs used CRLF and the full build uses LF. Each manifest digest is the
+  exact full build file digest.
+- Mobile and desktop checks measure overflow, illustration loading and controls. Visual approval and real-world performance
+  are separate.
+- Technical checks cover title, description, canonical, H1, local JSON-LD fields, link targets, parent link and sitemap membership.
+  No external rich-results test.
+- Placeholder scan covers obvious unresolved text markers. Source presence does not revalidate live package terms or geographic
+  availability.
+- Asset inventory records completed artwork retrospectively. Fifteen original SVG guides also supply social metadata. The
+  tool uses one existing OG image only. No new demo approval, prior image-plan approval or social client rendering check is
+  asserted.
+- Per-article checks are separate from full release approval. The full release evidence and production checks are outside
+  this record.
+- No independent telecom network tests or social preview service checks. Visual QA concerns rendering in two widths. It is
+  not a user design signoff.
+reason: Static release scope only. Editorial checks repeated for all 15 guides. The lookup uses official administrative references
+  and existing plan evidence, without claims of local service, eligibility or coverage. Live readback remains a separate operation.
+rendered_html_sha256:
+  /posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai: 5d5ebe5a0ce6cb08efac95783193523352fcca1bf49bc880ca66e1821bc7c04e
+  /posts/goi-cuoc-data-la-gi: a8dacf37c3d2c4375efd0dbc48ebd4ab6af60e080cc0d070ea0f4074a0cb9c5d
+  /posts/goi-data-viettel-phat-wifi-cho-laptop: 08c6c8c1b94b074707e6cef162acb27a17f25c0b3c51bba48bd19f56ff356bca
+  /posts/chon-goi-viettel-30-180-360-ngay: 88ff833d63ec9e7308571231b62a17c447d32cf3fd2ae6b5cedc48222cc587f5
+  /posts/goi-viettel-cho-tai-xe-giao-hang: af972df193ebe772539d950b19613b1a68c60235fe03f1e4babdcaa72a80371b
+  /posts/goi-data-viettel-du-phong-khi-mat-mang: 3d1c26d9057daabaefeaf548e652afb795954330f01512b242afd58b10c90e3b
+  /posts/goi-viettel-hoc-online-theo-so-tiet: ef84431a67155472d84099f7632646476140d318c6b01e47c65a975a37775a5c
+  /posts/goi-viettel-goi-video-cho-gia-dinh: 417ebfd79ea645ed54fba4909721c2d95afe4ac1b9581148fa6e34e91eef29c7
+  /posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong: 64ddddbb12a666a3dc5dc8394c730a6f5a0cd4a9f07f412ac310c70ec2599c3a
+  /posts/goi-viettel-livestream-ban-hang: 7fb46f51caaf0aced00a05b35ab73e7a6981dede30d47277b91a98b411dd022f
+  /posts/camera-4g-viettel-tinh-data-tai-clip-chuyen-dong: e1c63019027b10b4e7890cb5d6fcb65235f67bb17e0e3f050840fbcd3627d508
+  /posts/chon-goi-viettel-choi-game-ping-khong-on-dinh: 704136e9ffc1d6fc014c88f254ac16e72072e92f4a55186b500478480f2c15d5
+  /posts/goi-data-viettel-du-lich-trong-nuoc: 60d2a429fb118f2277540e9433e7edb6a57af8b4e70ae988775a20bcd73801d6
+  /posts/goi-data-viettel-di-cong-trinh: 57e3a928080ebaa39fac0c25f6f8d61107108531d4696feab566a4f44cd6597e
+  /posts/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming: d8528b6666f02fca4345a90d2bf0b16ea0c543194524c308b2a7bd436600bf07
+  /tra-cuu-dia-phuong: 66b7589a41827f48ca0812e5eb53378b27165e2ca1d18e4542b07da5192ea259
+history_before_this_delta:
+  version: 1.0.0
+  observed_at: 2026-08-16 23:49:00+07:00
+  scope_type: POST_LAUNCH_INDEXABILITY_REMEDIATION
+  website_os_source_commit: 271928de181040a5c4234a4d5386e362b8b7a0a1
+  manifest_version: 1.2.0
+  baseline_main_sha: b496bb36b1029f03cb85ef176552aba0174b8883
+  preview_code_sha: 791312f0e14386bd86e29a2507747a61ffa55349
+  preview_deployment_id: dpl_E5ASXWiQWbWBdy4HZsdrdYimS3Bq
+  checks:
+    project_scope_matrix: PASS
+    page_inventory: PASS
+    keyword_page_coverage: PASS
+    image_plan: PASS_NOT_APPLICABLE_TECHNICAL_SCOPE
+    url_disposition: PASS
+    canonical_owner_consolidation: PASS
+    internal_link_normalization: PASS
+    blogger_canonical_target_resolution: PASS
+    tests: PASS_215_OF_215
+    k0: PASS
+    static_build: PASS_96_PAGES
+    seo_aeo_geo_audit: PASS_100_OF_100
+    preview_runtime: PARTIAL_VERIFIED
+    production_runtime: PENDING_AFTER_MERGE
+  production_invariants:
+    dns_unchanged: true
+    domain_routing_unchanged: true
+    registration_contract_preserved: MÃ_GÓI GB -> 290
+  decision: PASS_FOR_MERGE_AFTER_FINAL_EXACT_PREVIEW
+  whole_site_launch_complete_claim: false
+  reason: This record applies only to the explicit GSC crawl/indexability remediation scope. Full production runtime verification
+    remains mandatory after merge before LIVE can be claimed.

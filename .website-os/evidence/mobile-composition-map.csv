@@ -1,0 +1,6 @@
+id,desktop,mobile,touch,keyboard_and_reader,reduced_motion,low_power
+A,"Sticky two-column province links beside one section rail, results above task and optional code selection",Disclosure replaces sticky rail below 880px. Single result list below 620px. Plan and purpose remain optional after search,Visible submit and return links,"Input, count, selection, optional controls, next step","Normal fragment travel, no required motion",Static links available
+B,Central command list with action pane,Single token field and bottom actions,Text and visible delete button,Announce active token and alternatives,Replace without animation,Flat search form
+C,Questionnaire with left progress rail,"Short step counter, one prompt and back button",Choice group near next,"Fieldset, legend, progress, answer",Step swap only,Numbered form
+D,Old names and new names in linked panes,Selection opens counterpart while preserving origin label,Explicit back and details,Announce source then target,Color-independent emphasis,Paired text list
+E,Letters beside one long reading column,Compact letter menu replaces rail,Tap letter then return link,Heading order and anchors,Native jumps,Static alphabet

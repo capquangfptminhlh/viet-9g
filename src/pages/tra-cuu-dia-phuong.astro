@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
+import template from '../data/tra-cuu-dia-phuong.html?raw';
+import localGuides from '../data/province-guides.json';
+
+const escapeText = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const bySlug = new Map(localGuides.map(item => [item.slug, item]));
+if (bySlug.size !== 34 || bySlug.size !== localGuides.length) throw new Error('Check province guides');
+let inserted = 0;
+const content = template.replace(/(<section class="vn-card" id="([a-z0-9-]+)"[^>]*>[\s\S]*?)(<div class="vn-cta">)/g, (_match, before, slug, after) => {
+  const entry = bySlug.get(slug);
+  if (!entry) throw new Error('Missing provincial guide ' + slug);
+  inserted++;
+  const paragraphs = entry.body.split(/\n\n+/).map(p => '<p>'+escapeText(p)+'</p>').join('');
+  return before+'<details data-local-article><summary>'+escapeText(entry.title)+'</summary>'+paragraphs+'</details>'+after;
+});
+if (inserted !== localGuides.length) throw new Error('Check province anchors');
+import { getPackageRoutes } from '../data/package-routes';
+
+const plans = getPackageRoutes().sort((a,b) => a.code.localeCompare(b.code, 'vi', { numeric: true }));
+const [beforePicker, afterPicker] = content.split('<!-- package-picker -->');
+if (!afterPicker) throw new Error('Missing local lookup insertion point');
+---
+<BaseLayout title="Tra cứu gói cước Viettel theo địa phương và tên huyện cũ" description="Nhập tên tỉnh, huyện cũ, phường, xã hoặc đặc khu để tìm tỉnh thành hiện nay, xem cách kiểm tra mạng di động và chọn gói Viettel theo nhu cầu." canonical="/tra-cuu-dia-phuong"
+  citation={[
+    "https://danhmuchanhchinh.nso.gov.vn/",
+    "https://danhmuchanhchinh.nso.gov.vn/NghiDinh.aspx",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm",
+    "https://provinces.open-api.vn/",
+    "https://github.com/thanglequoc/vietnamese-provinces-database"
+]}>
+  <Header />
+  <Fragment set:html={beforePicker} />
+  <section class="vn-check" id="kiem-tra-goi" aria-labelledby="vn-step">
+    <h2 id="vn-step">Kiểm tra gói theo nhu cầu</h2>
+    <p id="vn-zone" aria-live="polite">Tìm địa danh phía trên hoặc chọn tỉnh, thành phố bên dưới.</p>
+    <div class="vn-fields">
+      <label>Việc bạn muốn làm
+        <select id="vn-need">
+          <option value="sim">Kiểm tra gói trên SIM</option>
+          <option value="signal">Đo sóng 4G, 5G trong nhà</option>
+          <option value="speed">Kiểm tra mạng chậm theo giờ</option>
+          <option value="store">Tìm điểm giao dịch gần đây</option>
+          <option value="esim">Đổi eSIM</option>
+          <option value="short">Dùng data ngắn ngày</option>
+          <option value="voice">Dùng data và gọi thoại</option>
+          <option value="5g">So sánh các gói 5G</option>
+        </select>
+      </label>
+      <label>Mã gói muốn đối chiếu
+        <select id="vn-plan">
+          <option value="">Tôi chưa chọn gói</option>
+          {plans.map(p => <option value={p.id} data-code={p.code} data-note={p.priceVnd.toLocaleString('vi-VN') + 'đ / ' + p.durationDays + ' ngày · ' + (p.dataPerDay ?? (p.dataAllowance + ' cho cả kỳ'))}>{p.code}</option>)}
+        </select>
+      </label>
+    </div>
+    <div class="vn-advice" aria-live="polite">
+      <p id="vn-task"></p>
+      <p id="vn-offer" hidden></p>
+      <div class="vn-actions">
+        <a id="vn-detail" class="vn-link" hidden></a>
+        <a id="vn-guide" class="vn-link"></a>
+      </div>
+    </div>
+  </section>
+  <Fragment set:html={afterPicker} />
+  <Footer />
+</BaseLayout>

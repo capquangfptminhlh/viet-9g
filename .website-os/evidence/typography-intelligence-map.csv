@@ -1,0 +1,6 @@
+scope,role,strategy,loading,provenance,verification
+All,Vietnamese text,"Inter, system-ui, sans-serif. Test Đắk Lắk, Thừa Thiên Huế, Đạ Huoai","Existing site CSS Google Fonts swap, offline system fallback","R5 R6 Vietnamese, OFL 1.1","Unicode names checked against CSV, visual fallback check pending"
+All,Weight,Source axes wght 100–900 and opsz 14–32. Site imports discrete 300–800. Let browser match 750/760,No additional font or kinetic type,src/index.css and R5,Do not assume variable file was downloaded
+A,Title and place headings,"Title clamp 32–52px at 1.15, regional labels 23px down to 20px, body 16px down to 15px",Full names wrap without ellipsis,Proposed source CSS,Measure contrast in final rendered header and inspect accents at 200% zoom
+A,Index and results,"14px index with 44px target height, 16px bold result names, 13px secondary text",Stable count and explicit labels,R1 R3,Check keyboard and reader announcements
+B–E,Other concepts,"B command list, C numbered prompts, D old/new paired labels, E alphabetical headings",Same fallback and 16px input,R5 R6,Wireframe only
