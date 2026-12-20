@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-weight="700" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Chơi game bị nhảy ping?</title><desc id="desc">Ba lần đọc độ trễ trong trận minh họa một đợt tăng từ 36 lên 140 rồi giảm về 42 mili giây. Đo lại ở cùng vị trí và cùng máy chủ trò chơi.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFAF0" stroke="none" stroke-width="0"/>
+<rect x="48" y="51" width="14" height="66" rx="7" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<text x="87" y="106" fill="#102E39" font-size="64" text-anchor="start">Chơi game bị nhảy ping?</text>
+<path d="M1174 101l14 -35" fill="none" stroke="#FFCA54" stroke-width="12"/>
+<path d="M1198 101l14 -35" fill="none" stroke="#FF7669" stroke-width="12"/>
+<path d="M1222 101l14 -35" fill="none" stroke="#006D69" stroke-width="12"/>
+<g transform="translate(48 166)">
+<rect x="0" y="0" width="400" height="400" rx="44" fill="#0A4147" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="201" cy="201" r="149" fill="#125459" stroke="none" stroke-width="0"/>
+<path d="M338 54v28m-14 -14h28 M50 318v22m-11 -11h22" fill="none" stroke="#FFCA54" stroke-width="7"/>
+<path d="M127 127C75 127 72 172 55 270C44 334 95 337 123 294L155 252H245L277 294C305 337 356 334 345 270C328 172 325 127 273 127Z" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M103 192h60m-30 -30v60" fill="none" stroke="#0A4147" stroke-width="18"/>
+<circle cx="267" cy="164" r="12" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<circle cx="267" cy="220" r="12" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="239" cy="192" r="12" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="295" cy="192" r="12" fill="#0A4147" stroke="none" stroke-width="0"/>
+<path d="M94 102h54l20 -36 26 47 28 -63 23 52h59" fill="none" stroke="#FFCA54" stroke-width="9"/>
+</g>
+<text x="518" y="214" fill="#102E39" font-size="52" text-anchor="start">Ví dụ trong một trận</text>
+<path d="M550 526H1184" fill="none" stroke="#BBCEC7" stroke-width="6"/>
+<path d="M570 465L859 331L1149 455" fill="none" stroke="#006D69" stroke-width="12"/>
+<circle cx="570" cy="465" r="20" fill="#006D69" stroke="#FFFAF0" stroke-width="6"/>
+<text x="570" y="429" fill="#006D69" font-size="45" text-anchor="middle">36 ms</text>
+<circle cx="859" cy="331" r="20" fill="#C92C3E" stroke="#FFFAF0" stroke-width="6"/>
+<text x="859" y="295" fill="#C92C3E" font-size="45" text-anchor="middle">140 ms</text>
+<circle cx="1149" cy="455" r="20" fill="#006D69" stroke="#FFFAF0" stroke-width="6"/>
+<text x="1149" y="419" fill="#006D69" font-size="45" text-anchor="middle">42 ms</text>
+<rect x="48" y="605" width="1184" height="86" rx="29" fill="#DDEEE9" stroke="none" stroke-width="0"/>
+<circle cx="94" cy="648" r="23" fill="#006D69" stroke="none" stroke-width="0"/>
+<path d="M84 648l7 7 13 -15" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<text x="139" y="663" fill="#102E39" font-size="45" text-anchor="start">Đo lại ở cùng vị trí và cùng máy chủ trò chơi.</text>
+</svg>
