@@ -4,8 +4,6 @@ Nếu bạn muốn **mua SIM Viettel online**, Viettel hiện có kênh chính t
 
 > **Trả lời nhanh:** trên kênh mua SIM số chính thức của Viettel, người dùng có thể tìm số theo mẫu mong muốn, chọn thuê bao trả trước hoặc trả sau tùy luồng đang được cung cấp, chọn gói cước/dịch vụ đi kèm và hoàn thiện thông tin nhận SIM. Viettel cũng có hướng dẫn mua SIM/eSIM tại nhà qua My Viettel.
 
-**Meta description:** Hướng dẫn mua SIM Viettel online: cách chọn số, chọn trả trước/trả sau, hoàn thiện đơn hàng và đăng ký chính chủ trên kênh Viettel.
-
 ## Mua SIM Viettel online ở đâu?
 
 Viettel đang duy trì khu vực **Mua sim số** trên hệ thống Viettel Telecom. Luồng này cho phép người dùng tìm số, chọn loại thuê bao và tiếp tục đến bước hoàn thiện đơn hàng.
@@ -54,7 +52,7 @@ Nếu bạn chưa chắc điện thoại có hỗ trợ eSIM Viettel, xem:
 - [iPhone nào hỗ trợ eSIM Viettel?](/posts/kiem-tra-iphone-co-ho-tro-esim-viettel/)
 - [Android có hỗ trợ eSIM Viettel không?](/posts/kiem-tra-android-co-ho-tro-esim-viettel/)
 
-Nếu bạn đang dùng SIM vật lý và muốn chuyển số hiện tại sang eSIM, đó là một intent khác với mua số mới. Xem [đổi eSIM Viettel có mất danh bạ không](/posts/doi-esim-viettel-co-mat-danh-ba-khong/).
+Nếu đang dùng SIM vật lý và muốn giữ số khi đổi sang eSIM, xem [đổi eSIM Viettel có mất danh bạ không](/posts/doi-esim-viettel-co-mat-danh-ba-khong/) trước khi thực hiện.
 
 ## Có thể mua SIM Viettel trả trước hoặc trả sau online không?
 
@@ -82,7 +80,7 @@ Không. Mua một số/eSIM mới là luồng onboarding thuê bao mới; chuy�
 
 ### Chọn gói cước khi mua SIM có làm thay đổi cú pháp đăng ký trên website này không?
 
-Không. Bài này chỉ giải thích luồng mua SIM trên kênh Viettel và **không thay đổi** cơ chế đăng ký gói cước đã được phê duyệt trên website này.
+Không. Khi mua SIM trên kênh Viettel, bạn làm theo hướng dẫn tại bước chọn gói. Nếu đăng ký sau qua đại lý, hãy kiểm tra nội dung tin nhắn được soạn sẵn trên trang gói.
 
 ## Nguồn kiểm chứng
 
@@ -91,3 +89,6 @@ Không. Bài này chỉ giải thích luồng mua SIM trên kênh Viettel và **
 - Viettel, **“Các cách mua sim số Viettel online trên kênh số chính hãng”** — hướng dẫn mua qua ứng dụng/website Viettel và các bước chọn số, thông tin nhận SIM, thanh toán.
 
 **Cập nhật:** 19/08/2026.
+
+- [Viettel hướng dẫn tìm và chọn số trên kênh trực tuyến](https://www.vietteltelecom.vn/tin-tuc/tin-dich-vu/tra-cuu-sim-so-dep-viettel-gia-re-tren-kenh-so-de-dang-tien-loi/19734836)
+- [Viettel Telecom cung cấp công cụ chọn SIM và gói đi kèm](https://hub.vietteltelecom.vn/vx/di-dong/sim-so)
