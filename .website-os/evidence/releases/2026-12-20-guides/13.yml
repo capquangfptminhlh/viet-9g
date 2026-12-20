@@ -1,0 +1,36 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: gói data Viettel đi du lịch trong nước
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-lich-trong-nuoc
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-data-viettel-du-lich-trong-nuoc.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-guides/13-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/goi-data
+- https://www.viettel.vn/vx/di-dong/goi-data/ST30K
+- https://www.viettel.vn/vx/di-dong/goi-data/ST15K
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+- https://www.viettel.vn/vx/di-dong/goi-data/5G40
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+reason: Tính dung lượng dùng theo hành trình trong nước, khác thời hạn đơn thuần và roaming.
+intent_review: Du lịch trong nước
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: ef48daae22e3306f00ba00fe9d3664cbcf5950e62a1d694b0fb140e007c00e3c
+markdown_sha256: cc304efb3388858f6e88edbe887ac06c4473f25152060780bce05947180754a0
+production_publication_status: PENDING_LIVE_CHECK
