@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: chuyển trả trước sang trả sau Viettel online
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/chuyen-tra-truoc-sang-tra-sau-viettel-online
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-cancel-package-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/06-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chuyen-doi-tu-thue-bao-tra-truoc-sang-thue-bao-tra-sau-tren-ung-dung-my-viettel/10868840
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Phân biệt giao diện cũ với Tammi.
+intent_review: Cách chuyển thuê bao Viettel từ trả trước sang trả sau
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: 86ac8ce0893898e876fa7381743407593469d941ba276485d877d6086888f088
+markdown_sha256: a1c999e256611886350262779e98df96cd5b14c350f608ebd93a47c8d4ab682a
+production_publication_status: PENDING_LIVE_CHECK

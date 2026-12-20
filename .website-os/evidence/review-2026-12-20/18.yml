@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-dre-viettel-roaming-nhan-otp
+primary_intent: INFORMATIONAL
+primary_keyword: gói DRE Viettel nhận OTP ở nước ngoài
+intent_review: Gói DRE Viettel là gì? Cách duy trì roaming và nhận OTP ở nước ngoài
+reason: Giữ hai phạm vi theo hai nguồn riêng, không suy ra vùng phủ thực tế.
+source_references:
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/giu-so-dien-thoai-duy-tri-nhan-otp-khi-ra-nuoc-ngoai-voi-goi-roaming-dre-viettel/10001728
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/cung-viettel-roaming-xac-thuc-sim-chinh-chu-tai-nuoc-ngoai/16655608
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: ea8037ffae682245ced3262ad0930402f02dd9c8d2eb64e21bdf90e9a09b3e6d

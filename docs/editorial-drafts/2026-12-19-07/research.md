@@ -1,3 +1,5 @@
+> **Bản thảo đang chờ duyệt (HOLD).** Xác nhận lại thời hạn, cách cấp data từng chu kỳ và các bước mua SIM hiện hành. Các ghi chú bên dưới phản ánh thời điểm nghiên cứu. Khi phát hành, đọc lại trạng thái GitHub và nguồn hiện hành.
+
 # Research record — 2026-12-19 07:00 ICT
 
 Status: HOLD / documentation-only; do not index, merge or deploy as content.
@@ -7,7 +9,7 @@ Status: HOLD / documentation-only; do not index, merge or deploy as content.
 - Search evidence: qualitative SERP for “mua sim data Viettel 1 năm My Viettel”; official Viettel guides and shop show a distinct prepaid-duration decision task. No quantified demand: volume, CPC, KD, rank UNKNOWN. Site listing checked for SIM data / 12 tháng; existing /posts/mua-sim-viettel-online-chon-so covers generic purchase and identification. Proposed intent narrowly about prepayment duration and reading allowances, not generic purchase. Canonical ownership HOLD: review whether this should instead be incorporated into the existing article; no duplicate public URL.
 - Other topics: 13h candidate 1 vs 3 vs 6 cycle budget and flexibility (existing hub collision, check first); 20h candidate device-specific mobile data troubleshooting, pending fresh primary source and inventory; reserve review of package purchase versus new-SIM differences. No publication authorization.
 - New technical finding: Viettel new-SIM shop search result displayed SD120 2 GB/day and SD150 3 GB/day, while live homepage lists SD120 3 GB/day and SD150 4 GB/day. May be different offers/eligibility or stale rendering; not sufficient to overwrite either catalog. Review exact package source and new-SIM conditions separately. No price or allowance from that shop repeated as existing-subscriber fact.
-- GSC Wizard list_sites returned payment_required; direct browser list_tabs unavailable (originating browser context required). No current GSC figures. Live homepage/listing and 12SD90 content retrievable; robots/sitemap/preview/new article not accessible through web tool, HTTP statuses not established for those URLs.
+Search Console chưa có dữ liệu mới được xác minh.
 - Google Search Status Dashboard 19 Dec: December update Closed; January 2027 core update labeled Active (start 16 Dec PST). No discretionary publication during unresolved release gates. Source https://status.search.google.com/
 - Image: original self-authored SVG, 1200×630, no external resources or scripts; illustrative arithmetic only. No mobile rendering or production HTML QA yet.
 - Link plan: relevant existing article /posts/mua-sim-viettel-online-chon-so, /goi-cuoc/12sd90, /goi-cuoc/chu-ky-dai, /goi-cuoc/data. Add contextual backlink from general article only if approved distinct canonical owner, otherwise integrate content into existing article. No live changes.

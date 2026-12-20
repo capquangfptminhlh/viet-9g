@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/viettel-plus-ho-linh-trang-si-voucher-xem-phim
+primary_intent: INFORMATIONAL
+primary_keyword: voucher Viettel++ Hộ Linh Tráng Sĩ
+intent_review: 'Viettel++ Hộ Linh Tráng Sĩ: cách nhận voucher xem phim trên Tammi 2026'
+reason: Đối chiếu ngày hết hạn chương trình.
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/dong-hanh-cung-ho-linh-trang-si-rinh-voucher-cuc-chat-cung-viettel/10648480
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 3897107876da6e936e873c800f8578ec3aaf986c4fb75073716490fc486c715e

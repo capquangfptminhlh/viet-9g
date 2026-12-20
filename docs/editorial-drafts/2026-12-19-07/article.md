@@ -1,6 +1,6 @@
 ---
 title: "Mua SIM data Viettel 12 chu kỳ: kiểm tra gì trước khi trả tiền?"
-description: "SIM data Viettel 12 chu kỳ là khoảng 360 ngày. Xem cách đọc dung lượng, tính hạn dùng, chọn SIM vật lý hoặc eSIM và kiểm tra đơn hàng trên My Viettel."
+description: "SIM data Viettel 12 chu kỳ là khoảng 360 ngày. Xem cách đọc dung lượng, tính hạn dùng, chọn SIM vật lý hoặc eSIM và kiểm tra đơn hàng trên Viettel Tammi."
 slug: mua-sim-data-viettel-12-chu-ky
 proposed_canonical: https://www.tracuugoicuoc.com/posts/mua-sim-data-viettel-12-chu-ky
 category: "Hướng dẫn di động"
@@ -12,7 +12,7 @@ publication_status: HOLD
 
 # Mua SIM data Viettel 12 chu kỳ: kiểm tra gì trước khi trả tiền?
 
-Nếu muốn mua một SIM riêng để dùng Internet lâu dài, hãy tìm mục **SIM data** trên My Viettel hoặc website Viettel, chọn 12 chu kỳ và kiểm tra tổng tiền, hạn dùng, cách cấp data trước khi xác nhận. Viettel mô tả một chu kỳ của luồng mua SIM data là 30 ngày; 12 chu kỳ tương ứng khoảng 360 ngày, không nhất thiết tròn một năm dương lịch.
+Nếu muốn mua một SIM riêng để dùng Internet lâu dài, hãy tìm mục **SIM data** trên Viettel Tammi hoặc website Viettel, chọn 12 chu kỳ và kiểm tra tổng tiền, hạn dùng, cách cấp data trước khi xác nhận. Viettel mô tả một chu kỳ của luồng mua SIM data là 30 ngày; 12 chu kỳ tương ứng khoảng 360 ngày, không nhất thiết tròn một năm dương lịch.
 
 ![Ba mục cần kiểm tra trước khi mua SIM data Viettel 12 chu kỳ](./sim-data-viettel-12-chu-ky.svg)
 
@@ -36,7 +36,7 @@ Tên gọi SIM data không đủ để kết luận SIM sẽ nhận được m�
 
 Nếu chỉ cần gói cho số đang hoạt động, tham khảo [12SD90](/goi-cuoc/12sd90) và [danh mục gói chu kỳ dài](/goi-cuoc/chu-ky-dai). Đây là trang tham khảo gói cho thuê bao, không phải cam kết giá hoặc ưu đãi khi mua SIM mới.
 
-## 3. Cách mua trên My Viettel
+## 3. Cách mua trên Viettel Tammi
 
 Vào khu vực mua SIM số trong Viettel Shop, chọn SIM data và lọc 12 chu kỳ. Mở chi tiết gói đang được hệ thống chào bán, đọc đủ ba thông tin ở trên. Tiếp tục chọn loại SIM và phương thức hỗ trợ phù hợp. Chỉ thực hiện xác minh giấy tờ ngay trong kênh Viettel chính thức, kiểm tra lại dữ liệu đơn hàng rồi xác nhận thanh toán.
 
@@ -44,7 +44,7 @@ SIM vật lý cần được nhận và kích hoạt theo thông báo; eSIM cầ
 
 ## 4. Đã mua xong, cần kiểm tra gì?
 
-Giữ lại thông báo đơn hàng. Sau khi hoàn thành kích hoạt, xem trong My Viettel bằng đúng số mới: tên gói đang hoạt động, data còn lại và hạn sử dụng. Với máy có hai SIM, chọn đúng SIM data trong cài đặt dữ liệu di động. Thử mở một trang web khi đã tắt Wi-Fi, sau đó kiểm tra data lại. Nếu ưu đãi không khớp đơn hàng, liên hệ hỗ trợ chính thức trước khi mua thêm gói khác.
+Giữ lại thông báo đơn hàng. Sau khi hoàn thành kích hoạt, xem trong Viettel Tammi bằng đúng số mới: tên gói đang hoạt động, data còn lại và hạn sử dụng. Với máy có hai SIM, chọn đúng SIM data trong cài đặt dữ liệu di động. Thử mở một trang web khi đã tắt Wi-Fi, sau đó kiểm tra data lại. Nếu ưu đãi không khớp đơn hàng, liên hệ hỗ trợ chính thức trước khi mua thêm gói khác.
 
 Không gửi OTP, ảnh căn cước hoặc mã kích hoạt eSIM cho người lạ. Trang TraCuuGoiCuoc.com là trang tham khảo độc lập, không nhận giấy tờ mua SIM.
 
@@ -60,7 +60,7 @@ Không mặc định được. Cần kiểm tra cách phân bổ của gói cụ
 
 ### Tôi có thể mua gói 12 chu kỳ mà không đổi số không?
 
-Có thể kiểm tra gói đa chu kỳ cho thuê bao hiện hữu bằng My Viettel. Điều kiện phụ thuộc số đang sử dụng, khác với quy trình mua SIM mới. Xem [danh mục data](/goi-cuoc/data) để tìm gói phù hợp, rồi xác nhận trên kênh Viettel.
+Có thể kiểm tra gói đa chu kỳ cho thuê bao hiện hữu bằng Viettel Tammi. Điều kiện phụ thuộc số đang sử dụng, khác với quy trình mua SIM mới. Xem [danh mục data](/goi-cuoc/data) để tìm gói phù hợp, rồi xác nhận trên kênh Viettel.
 
 ### Điện thoại chưa hỗ trợ eSIM thì sao?
 

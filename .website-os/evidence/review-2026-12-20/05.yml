@@ -1,0 +1,17 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/chan-tin-nhan-lua-dao-imessage-rcs
+primary_intent: SUPPORT
+primary_keyword: chặn tin nhắn lừa đảo iMessage và RCS
+intent_review: Cách chặn tin nhắn lừa đảo iMessage và RCS trên iPhone, Android
+reason: Ngày hiển thị 18/11/2026. Đối chiếu hướng dẫn Viettel, Apple và Google.
+source_references:
+- https://www.viettel.vn/tin-tuc/chi-tiet/canh-bao-bung-phat-tin-nhan-lua-dao-thong-qua-imessage-ios-va-rcs-android/15365660
+- https://support.apple.com/vi-vn/111104
+- https://support.google.com/messages/answer/7029021?co=GENIE.Platform%3DAndroid&hl=vi
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: f5093b55d4bbedabcff17f8336f1f24415003eee15934f1f73406989bf06155b

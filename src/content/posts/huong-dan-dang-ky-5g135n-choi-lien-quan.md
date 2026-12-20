@@ -1,37 +1,25 @@
-﻿# Hướng Dẫn Đăng Ký Gói 5G135N Viettel: Cày Liên Quân, Lướt Web Không Cần Wifi
+# Cách kiểm tra gói 5G135N Viettel trước khi đăng ký để chơi Liên Quân
 
-![Đăng ký 5G135N chơi game mượt mà](/images/5g-gaming.jpg)
-Để đăng ký gói cước 5G135N Viettel nhận ngay 6GB Data siêu tốc độ mỗi ngày, bạn soạn tin nhắn theo cú pháp: **5G135N GB gửi 290** (Miễn phí cước SMS). Hệ thống sẽ tự động trừ 135.000đ vào tài khoản chính và kích hoạt ưu đãi.
+Trước khi đăng ký **5G135N** để chơi Liên Quân, hãy kiểm tra đúng mã có chữ **N** trên Viettel Tammi. Trong một danh sách gói công bố cho sự kiện năm 2026, Viettel liệt kê riêng 5G135 và 5G135N. Danh sách đó chưa đủ để kết luận số của bạn hiện được đăng ký hoặc được miễn data khi chơi game.
 
-## Gói 5G135N Có Đủ Chơi Liên Quân Mobile Không?
+## Cách kiểm tra trên số của bạn
 
-**Câu trả lời là hoàn toàn CÓ và cực kỳ mượt mà.** 
-Với băng thông công nghệ 5G thế hệ mới nhất từ Viettel, độ trễ (ping) khi chơi game gần như bằng 0 (chỉ từ 5ms - 10ms). Thêm vào đó, dung lượng **6GB/ngày** là mức siêu khủng: 
-- Một ván Liên Quân Mobile 15 phút thường chỉ tiêu tốn khoảng 30MB - 50MB.
-- Như vậy, với 6GB (tương đương 6144 MB), bạn có thể chơi hàng trăm ván mỗi ngày mà không sợ giật lag hay hết dung lượng giữa chừng.
+1. Chọn số dùng cho dữ liệu di động, tìm 5G135N và mở chi tiết gói nếu có.
+2. Đọc giá, thời hạn, lượng data mỗi ngày và quy định khi hết hạn mức. Nếu muốn chơi Liên Quân, tìm tên trò chơi và phạm vi ưu đãi trong điều kiện gói.
+3. Nếu gói phù hợp, đối chiếu thông tin trước khi xác nhận. Chờ tin nhắn kích hoạt rồi mới sử dụng. Nếu không tìm thấy mã, hãy hỏi Viettel trước khi gửi yêu cầu.
 
-## Thông tin chi tiết gói cước 5G135N
+## Ước tính data cho một buổi chơi
 
-| Thông số | Chi tiết ưu đãi |
-| :--- | :--- |
-| Mã gói cước | **5G135N** |
-| Giá cước | 135.000 VNĐ / 30 Ngày |
-| Lưu lượng Data | **180 GB / Tháng** (Chia đều 6GB / Ngày) |
-| Tiện ích giải trí | Miễn phí TV360 Basic và 20GB kho lưu trữ Mybox |
-| Loại mạng áp dụng | 5G, 4G LTE |
-| Phí đăng ký qua SMS | 0đ |
+Ghi lại lượng dữ liệu di động của trò chơi trước và sau một trận. Nhân phần chênh lệch với số trận thường chơi và dành thêm dung lượng cho cập nhật game, gọi thoại hoặc phát trực tiếp.
 
-## Cách Kiểm Tra Lưu Lượng Gói 5G135N Còn Lại
+Nhiều GB hơn không bảo đảm độ trễ thấp hơn. Nếu vẫn còn data nhưng game thường giật, hãy thử tạm dừng tải nền rồi so sánh độ trễ ở cùng một vị trí và khung giờ trước khi đổi gói.
 
-Trong quá trình leo Rank, nếu bạn muốn kiểm tra xem dung lượng 6GB trong ngày của mình đã sử dụng hết bao nhiêu, hãy làm theo 2 cách đơn giản nhất:
-1. **Qua SMS (Miễn phí):** Soạn tin nhắn văn bản `KTTK` và gửi đến số `191`.
-2. **Qua Ứng dụng di động:** Mở ứng dụng **My Viettel** trên điện thoại, đăng nhập bằng số điện thoại 4G/5G của bạn, dung lượng data còn lại sẽ hiển thị ngay ở màn hình chính.
+## 5G135N có bao nhiêu GB cho mỗi ngày?
 
-## Lỗi Thường Gặp Khi Đăng Ký Gói 5G135N
+Ngày 20/12/2026, trang mua SIM data trả trước của Viettel hiển thị 5G135N giá 135.000 đồng cho 30 ngày, 6 GB mỗi ngày. Con số 180 GB là tổng 30 lần cấp. Nếu bạn tải bản cập nhật 4 GB từ hạn mức chưa dùng trong ngày, phần còn lại theo phép tính là 2 GB. Quyền lợi này được ghi nhận ở bước chọn SIM mới, chưa xác nhận cho mọi thuê bao đang hoạt động.
 
-Nếu bạn nhắn tin nhưng hệ thống báo lỗi không thành công, hãy kiểm tra các nguyên nhân sau:
-- **Lỗi không đủ tiền:** Kiểm tra tài khoản gốc bằng cách bấm `*101#`. Bạn phải có ít nhất 135.000đ, không tính tài khoản khuyến mãi.
-- **Lỗi không thuộc đối tượng:** Gói 5G135N là gói cước ưu đãi đặc quyền, có thể SIM của bạn chưa nằm trong danh sách được hưởng ưu đãi này. Khi đó, bạn có thể tham khảo các gói tương tự như `V200B` hoặc `5G150N`.
-- **Sai mã cú pháp:** Hãy chắc chắn bạn gõ đúng `5G135N GB` (Có khoảng trắng ở giữa) và gửi đến `290`. Mã `GB` là mã đại lý bắt buộc để hệ thống ghi nhận miễn phí cước dịch vụ SMS.
+## Nguồn tham khảo
 
-*(Thông tin số liệu được đồng bộ trực tiếp từ Cổng thông tin gói cước di động Viettel - Cập nhật 2026).*
+- [Danh sách mã gói, mức giá và chu kỳ trong thể lệ sự kiện LCK năm 2026 của Viettel](https://098.viettel.vn/tin-tuc/chi-tiet/nhan-ma-mua-ve-som-chuong-trinh-2026-lck-team-roadshow-drx-homefront-presented-by-tv360/10415260)
+- [Viettel thông báo chuyển dịch vụ từ My Viettel sang Viettel Tammi](https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648)
+- [Bảng gói trả trước khi chọn SIM data trên website Viettel](https://www.viettel.vn/vx/di-dong/sim-so?tab=simData)

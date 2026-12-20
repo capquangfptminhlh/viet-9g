@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/nap-tien-viettel-tra-truoc-online
+primary_intent: SUPPORT
+primary_keyword: nạp tiền Viettel trả trước online
+intent_review: Nạp trả trước, tách khỏi thanh toán trả sau.
+reason: Biểu mẫu có mục trả trước. Không thực hiện thanh toán.
+source_references:
+- https://www.viettel.vn/vx/pay
+image_path: /images/viettel-check-balance-banner.jpg
+markdown_sha256: 36cd4795bdaf2ac021a2f112d762a2aac46d569d0ad25b33e47dff39bc5459f9

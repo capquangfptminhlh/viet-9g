@@ -11,7 +11,7 @@ tags:
   - 5g150e
 ---
 
-Nếu bạn đang tìm **gói 5G Viettel dành cho eSIM**, Viettel hiện công bố nhóm **5G150E** cho khách hàng hòa mạng eSIM, với lựa chọn 30, 90 hoặc 180 ngày. Đây là nhóm gói theo thực thể eSIM/5G, khác với hướng dẫn đổi SIM vật lý sang eSIM hoặc hướng dẫn kích hoạt eSIM trên iPhone.
+Nếu bạn đang tìm **gói 5G Viettel dành cho eSIM**, Viettel đã công bố nhóm **5G150E** cho khách hàng hòa mạng eSIM, với lựa chọn 30, 90 hoặc 180 ngày. Đây là nhóm gói theo thực thể eSIM/5G, khác với hướng dẫn đổi SIM vật lý sang eSIM hoặc hướng dẫn kích hoạt eSIM trên iPhone.
 
 > **Trả lời nhanh:** theo bài công bố chính thức của Viettel ngày 09/06/2026, nhóm gói gồm **5G150E giá 150.000đ/30 ngày**, **3T5G150E giá 450.000đ/90 ngày** và **6T5G150E giá 900.000đ/180 ngày**. Viettel giới thiệu nhóm này với ưu đãi data lên tới **200GB mỗi chu kỳ 30 ngày**. Điều kiện và ưu đãi thực tế của từng thuê bao nên được kiểm tra trên kênh Viettel tại thời điểm đăng ký.
 
@@ -47,7 +47,7 @@ Nếu bạn đang dùng SIM vật lý và chỉ muốn chuyển sang eSIM, xem [
 
 Trong bài công bố 09/06/2026, Viettel hướng dẫn cú pháp đăng ký nhóm gói theo **tên gói gửi 191**. Tuy nhiên, điều kiện áp dụng có thể phụ thuộc thuê bao và chính sách tại thời điểm thực hiện.
 
-Website này có luồng đăng ký gói data riêng theo hợp đồng đã được kiểm chứng là **`MÃ_GÓI GB` gửi `290`** cho các CTA gói được hệ thống hỗ trợ. Bài viết này không tự thêm CTA 290 cho 5G150E khi chưa có bằng chứng catalog/đối tác xác nhận gói đủ điều kiện trên luồng đó. Vì vậy, với nhóm 5G150E, hãy ưu tiên kiểm tra trực tiếp trên kênh Viettel được công bố.
+Website sử dụng cú pháp đại lý **`MÃ_GÓI GB` gửi `290`** cho các gói được hỗ trợ. Riêng 5G150E, bạn nên kiểm tra trực tiếp với Viettel vì chưa có xác nhận gói này dùng được qua đầu số 290.
 
 ## eSIM có tự động được 5G sau khi đăng ký không?
 
@@ -88,4 +88,5 @@ Viettel từng hướng dẫn rằng các gói 4G/5G đang sử dụng được 
 - Viettel Telecom, **“Hòa mạng eSIM, tận hưởng 5G siêu tốc với ưu đãi lên đến 200GB data/tháng”**, công bố 09/06/2026.
 - Viettel Telecom, **“Viettel giảm tới hơn 50% phí chuyển đổi eSIM, ưu đãi cao hơn trên ứng dụng Viettel Tammi”**, công bố 03/07/2026, dùng để phân biệt luồng đổi eSIM với gói data dành cho eSIM.
 
-Thông tin gói cước có thể thay đổi. Bài này giữ nguyên số liệu theo nguồn Viettel nêu trên và không tự tạo volume, KD, CPC, ranking hay điều kiện thuê bao chưa được xác minh.
+- [Viettel công bố nhóm gói 5G150E dành cho khách hàng hòa mạng eSIM](https://www.vietteltelecom.vn/tin-tuc/chi-tiet/hoa-mang-esim-tan-huong-5g-sieu-toc-voi-uu-dai-len-den-200gb-data-thang/19892340)
+- [Thông báo của Viettel về phí chuyển đổi sang eSIM](https://www.vietteltelecom.vn/tin-tuc/chi-tiet/viettel-giam-toi-hon-50-phi-chuyen-doi-esim-uu-dai-cao-hon-tren-ung-dung-viettel-tammi/17076372)

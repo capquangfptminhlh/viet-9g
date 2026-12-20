@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-20'
+primary_keyword: lỗi soạn tin V120B GB gửi 290
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/dang-ky-goi-v120b
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/viettel-check-balance-banner.jpg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-20/09-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
+reason: Kiểm tra cú pháp đại lý và phản hồi từ chối, bảng 2025 chỉ xác nhận mã từng được công bố. Không kết luận khả năng đăng ký theo số.
+intent_review: Lỗi mở và soạn SMS, khác với thuê bao V120B bị từ chối.
+scope_note: Bản cập nhật một bài hiện có theo yêu cầu phát hành ngày 20/12/2026. Hồ sơ này thay cho bản duyệt trước đó. Xác minh tên miền chính được ghi riêng sau khi phát hành.
+article_sha256: 3604c99b5e14465e10764d5ae3d53d0e8967503077a75ed9daf73705d6feaa10
+markdown_sha256: e607f3119f571ea14acbbeaf35eba8f5351611cc372b46bd695a661e175e5067
+production_publication_status: PENDING_LIVE_CHECK

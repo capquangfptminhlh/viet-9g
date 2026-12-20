@@ -1,47 +1,19 @@
-﻿# 5 Cách kiểm tra số điện thoại Viettel đang dùng nhanh nhất 2026
+# Cách kiểm tra số điện thoại Viettel đang dùng
 
-**Bạn mới mua SIM Viettel hoặc vô tình quên mất số điện thoại của mình? Dưới đây là 5 cách tra cứu số điện thoại Viettel đang sử dụng hoàn toàn miễn phí, chính xác và có kết quả ngay trong 3 giây.**
+Nếu Viettel Tammi đã đăng nhập, mở danh sách thuê bao trên tài khoản và đối chiếu số đang chọn. Một tài khoản có thể quản lý nhiều số. Với máy hai SIM, hãy kiểm tra thêm nhãn SIM đang dùng để gọi hoặc truy cập mạng.
 
----
+## Khi không vào được ứng dụng
 
-## 1. Kiểm tra số điện thoại bằng mã USSD *098# (Cách nhanh nhất)
-Mã lệnh USSD là phương pháp đơn giản nhất không cần kết nối Internet, không tốn cước phí:
-1. Mở ứng dụng **Điện thoại / Bàn phím gọi** trên máy của bạn.
-2. Bấm cú pháp: **\*098#** rồi nhấn nút **Gọi / Call**.
-3. Ngay lập tức màn hình sẽ hiển thị bảng menu Viettel, trong đó **số điện thoại của bạn** sẽ xuất hiện ở dòng đầu tiên.
+- **Có người quen ở gần.** Gọi cho họ từ đúng SIM và nhờ đọc lại số hiển thị. Cách này cần cuộc gọi đi được và máy nhận nhìn thấy số gọi đến.
+- **Còn tin nhắn của nhà mạng.** Mở thông báo hòa mạng hoặc xác nhận dịch vụ và xem có số thuê bao hay không. Đừng nhầm số tổng đài gửi tin với số của bạn.
+- **Còn hợp đồng hoặc phiếu hòa mạng.** Tìm dòng số thuê bao. Dãy số dài in trên phôi SIM là thông tin nhận dạng SIM, có thể khác số điện thoại.
+- **Muốn kiểm tra thông tin đăng ký.** Xem hướng dẫn tra cứu của Viettel bên dưới. Nếu hệ thống yêu cầu xác thực, thực hiện trực tiếp trên kênh chính thức.
 
-*(Mẹo nhỏ: Với một số dòng SIM đời mới hoặc trả sau, bạn có thể thử thêm cú pháp **\*777#** hoặc **\*888#** và nhấn Gọi).*
+## Làm sao biết mình đã chọn đúng SIM?
 
----
+Chọn SIM gọi đi một lần nữa trước khi gọi thử. Nếu số hiển thị khác số trong ứng dụng, kiểm tra xem tài khoản có đang mở một số khác hay không. Không đăng ảnh giấy tờ hoặc tin nhắn chứa thông tin thuê bao lên nhóm công khai.
 
-## 2. Gọi điện lên tổng đài Viettel (Miễn phí 100%)
-Nếu bạn muốn được thông báo rõ số điện thoại và kiểm tra tình trạng SIM:
-- Gọi đến số tổng đài chăm sóc khách hàng: **198** hoặc **1800.8098** (Miễn phí cước gọi).
-- Nhấn phím theo hướng dẫn của hệ thống tự động để nghe số điện thoại hiện tại của thuê bao đang gọi.
+## Nguồn tham khảo
 
----
-
-## 3. Xem trực tiếp trong ứng dụng My Viettel
-Nếu điện thoại của bạn đang có kết nối 4G hoặc Wifi và đã từng cài đặt My Viettel:
-1. Mở ứng dụng **My Viettel**.
-2. Nếu sử dụng mạng 3G/4G/5G Viettel, ứng dụng sẽ tự động nhận dạng thuê bao và hiển thị rõ **Số điện thoại, Tên chủ thuê bao, Tài khoản chính** ngay trên đỉnh trang chủ.
-
----
-
-## 4. Kiểm tra trong phần Cài đặt của điện thoại (iPhone / Android)
-- **Trên iPhone (iOS):** Vào **Cài đặt (Settings)** > **Điện thoại (Phone)** > Xem dòng **Số của tôi (My Number)**.
-- **Trên Android (Samsung, Xiaomi, Oppo...):** Vào **Cài đặt** > **Giới thiệu về điện thoại (About Phone)** > Xem dòng **Số điện thoại / Trạng thái SIM**.
-
----
-
-## 5. Gợi ý gói cước 4G/5G Viettel ưu đãi nhất sau khi tra cứu số SIM
-Sau khi đã biết chính xác số điện thoại Viettel của mình, hãy soạn ngay cú pháp đăng ký các gói cước 4G/5G hot nhất dưới đây để lướt web, cày TikTok và gọi thoại thả ga:
-
-| Tên gói | Giá cước | Ưu đãi Data & Thoại | Cú pháp đăng ký nhanh |
-| :--- | :--- | :--- | :--- |
-| **MXH120** | 120.000đ / 30 ngày | **30 GB Data** + Miễn phí 100% Data TikTok, YouTube, Facebook + Free gọi nội mạng | Soạn **MXH120 GB** gửi **290** |
-| **SD135** | 135.000đ / 30 ngày | **150 GB Data** (5 GB/ngày) tốc độ cao + Free TV360 | Soạn **SD135 GB** gửi **290** |
-| **V150B** | 150.000đ / 30 ngày | **60 GB Data** (2 GB/ngày) + Miễn phí gọi nội/ngoại mạng | Soạn **V150B GB** gửi **290** |
-| **5G135** | 135.000đ / 30 ngày | **120 GB Data 5G/4G** siêu tốc độ (4 GB/ngày) | Soạn **5G135 GB** gửi **290** |
-
-> **Lưu ý:** Gửi tin nhắn đến tổng đài **290** là hoàn toàn **miễn phí cước SMS**. Hãy đảm bảo số dư tài khoản chính lớn hơn hoặc bằng giá gói cước trước khi đăng ký.
+- [Viettel hướng dẫn tra cứu thông tin thuê bao](https://098.viettel.vn/tin-tuc/chi-tiet/4-cach-kiem-tra-thong-tin-sim-viettel-online-nhanh-chinh-xac/12403664)
+- [Viettel thông báo chuyển dịch vụ từ My Viettel sang Viettel Tammi](https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648)

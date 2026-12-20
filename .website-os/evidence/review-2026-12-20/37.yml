@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-5g135-va-5g150-viettel
+primary_intent: COMPARISON
+primary_keyword: so sánh 5G135 và 5G150 Viettel
+intent_review: So sánh hai mã không có đuôi N. Giữ trang so sánh dự kiến ở HOLD.
+reason: Chỉ so sánh mức giá lưu trữ ngày 03/04/2025, phân biệt với hai mã có đuôi N.
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
+image_path: /images/5g-compare.jpg
+markdown_sha256: a2f7ffb8f3f308b7469817f890961683bdc945fb7af2dbb5e6a7d5688f238dbc

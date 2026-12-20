@@ -1,18 +1,18 @@
 ---
-title: "Viettel++ Hộ Linh Tráng Sĩ: cách nhận voucher xem phim trên Tammi 2026"
-description: "Hướng dẫn điều kiện nhận hoặc đổi điểm Viettel++ lấy voucher Hộ Linh Tráng Sĩ, cách lấy mã trên Viettel Tammi, rạp áp dụng và thời gian chương trình đến 30/09/2026."
+title: "Viettel++ đã kết thúc đợt tặng voucher Hộ Linh Tráng Sĩ"
+description: "Đợt nhận và đổi voucher Hộ Linh Tráng Sĩ trên Viettel Tammi đã kết thúc. Xem cách tìm mã cũ, kiểm tra hạn của vé và đối chiếu điểm đã dùng."
 date: 2026-08-29
 ---
 
-# Viettel++ Hộ Linh Tráng Sĩ: cách nhận voucher xem phim trên Tammi 2026
+# Viettel++ đã kết thúc đợt tặng voucher Hộ Linh Tráng Sĩ
 
-Viettel đang triển khai chương trình Viettel++ dành cho phim **Hộ Linh Tráng Sĩ** trong giai đoạn **22/08/2026 đến 30/09/2026**. Tùy hạng hội viên, khách hàng có thể được tặng voucher hoặc dùng điểm Viettel++ để đổi voucher xem phim trên ứng dụng Viettel Tammi.
+**Chương trình đã qua thời hạn công bố.** Viettel thông báo thời gian nhận hoặc đổi voucher xem phim **Hộ Linh Tráng Sĩ** từ **22/08/2026 đến 30/09/2026**. Thông tin dưới đây giúp bạn đối chiếu giao dịch cũ trên ứng dụng Viettel Tammi.
 
-> **Trả lời nhanh:** hội viên Viettel++ hạng Kim Cương, Vàng hoặc Bạc đang đáp ứng điều kiện chương trình có thể nhận 2 voucher vé xem phim tại CGV hoặc Lotte. Khách hàng Viettel++ khác có thể dùng **5.000 điểm** để đổi 1 voucher tại CGV, Lotte, BHD hoặc Galaxy. Voucher được nhận và quản lý trên Viettel Tammi.
+> **Trong thời gian chương trình,** hội viên Viettel++ hạng Kim Cương, Vàng hoặc Bạc đáp ứng điều kiện chương trình đã có thể nhận 2 voucher vé xem phim tại CGV hoặc Lotte. Khách hàng Viettel++ khác đã có thể dùng **5.000 điểm** để đổi 1 voucher tại CGV, Lotte, BHD hoặc Galaxy. Voucher được nhận và quản lý trên Viettel Tammi.
 
-Bài này chỉ sở hữu intent **Viettel++ + Hộ Linh Tráng Sĩ + nhận/đổi voucher xem phim**. Nội dung không thay thế các bài hướng dẫn về gói data, eSIM, roaming hay đăng ký dịch vụ di động.
+Nếu đã đổi điểm, hãy kiểm tra mã trong mục **Ưu đãi đã nhận** và xem hạn sử dụng của từng voucher.
 
-## Ai được nhận voucher miễn phí?
+## Ai từng được nhận voucher miễn phí?
 
 Theo thông báo chính thức của Viettel Telecom ngày 28/08/2026, chương trình có nhóm ưu đãi dành cho hội viên Viettel++ hạng cao:
 
@@ -99,17 +99,19 @@ Nguồn Viettel ngày 28/08/2026 công bố mức **5.000 điểm Viettel++** đ
 
 Viettel liệt kê CGV, Lotte, BHD và Galaxy cho nhóm voucher đổi bằng điểm.
 
-### Nhận voucher ở đâu?
+### Xem lại voucher đã nhận ở đâu?
 
 Trên ứng dụng **Viettel Tammi**, trong khu vực **My Viettel → Viettel++**, sau đó kiểm tra tại **Ưu đãi đã nhận**.
 
-### Chương trình có chắc chắn còn đến 30/09/2026 không?
+### Có thể tiếp tục đổi điểm sau ngày 30/09/2026 không?
 
-Không nên mặc định như vậy. Viettel ghi thời gian chương trình đến 30/09/2026 nhưng có thể kết thúc sớm khi hết voucher hoặc hết suất chiếu của chương trình.
+Thông báo này chỉ áp dụng đến ngày 30/09/2026 và có thể kết thúc sớm khi hết voucher hoặc hết suất chiếu. Muốn dùng điểm cho chương trình khác, hãy kiểm tra ưu đãi đang hiển thị trong ứng dụng.
 
 ## Nguồn kiểm chứng
 
 - Viettel Telecom — **Đồng hành cùng Hộ Linh Tráng Sĩ - Rinh voucher cực chất cùng Viettel++**, đăng ngày **28/08/2026**: nguồn chính cho thời gian chương trình, nhóm hội viên được tặng voucher, mức 5.000 điểm đổi voucher, hệ thống rạp và luồng nhận voucher trên Viettel Tammi.
 - Viettel Telecom — **Thể lệ chương trình Cộng đồng Viettel++ năm 2026**: dùng để xác nhận Viettel++ là chương trình khách hàng thường xuyên đang triển khai trong năm 2026; bài này không dùng tài liệu này để suy diễn thêm quyền lợi riêng ngoài chương trình Hộ Linh Tráng Sĩ.
 
-Thông tin ưu đãi có thể thay đổi hoặc kết thúc sớm theo trạng thái voucher/suất chiếu. Trước khi đổi điểm hoặc đặt vé, nên kiểm tra lại trực tiếp trên Viettel Tammi và hệ thống rạp tương ứng.
+Hãy đối chiếu điều kiện và thời hạn ghi trên voucher đã nhận trước khi liên hệ rạp.
+
+- [Viettel công bố thời hạn và điều kiện đổi voucher Hộ Linh Tráng Sĩ](https://www.vietteltelecom.vn/tin-tuc/chi-tiet/dong-hanh-cung-ho-linh-trang-si-rinh-voucher-cuc-chat-cung-viettel/10648480)
