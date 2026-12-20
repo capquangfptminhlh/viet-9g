@@ -8,15 +8,15 @@ tags: ["Viettel", "V120B", "đăng ký không được", "hỗ trợ"]
 
 # Đăng ký V120B không được? Kiểm tra điều kiện và SMS phản hồi
 
-**Nếu V120B không đăng ký được, hãy dừng gửi lặp lại và đọc đúng SMS phản hồi.** URL này chỉ xử lý lỗi đăng ký; thông tin giá, data, chu kỳ, quyền lợi và CTA chính nằm tại [trang V120B](/goi-cuoc/v120b/).
+**Nếu V120B không đăng ký được, hãy dừng gửi lặp lại và đọc kỹ SMS phản hồi.** Nếu bạn cần cả data lẫn phút gọi, hãy tham khảo [những gói combo khác](/goi-cuoc/v120b/) trong lúc kiểm tra điều kiện của V120B.
 
 ## Cú pháp đăng ký của website
 
 > **V120B GB** gửi **290**
 
-Đây là hợp đồng đăng ký được khóa của website.
+`GB` là mã đại lý. Kiểm tra cả số nhận lẫn nội dung trong mục tin nhắn đã gửi.
 
-## Checklist khi đăng ký thất bại
+## Các bước kiểm tra khi đăng ký thất bại
 
 ### 1. Đúng mã gói
 
@@ -32,7 +32,7 @@ Không mặc định mọi thuê bao đều có thể đăng ký V120B. Nếu h�
 
 ### 4. Trạng thái SIM/tài khoản
 
-Nếu SMS báo thiếu điều kiện, xử lý đúng điều kiện đó trước. Bài này không tự suy đoán số dư, trạng thái gói đang dùng hay quyền áp dụng cho từng thuê bao.
+Nếu tin nhắn báo thiếu số dư hoặc dịch vụ bị hạn chế, hãy kiểm tra đúng vấn đề được nêu trước khi thử lại.
 
 ### 5. Giữ lại SMS phản hồi
 
@@ -44,20 +44,27 @@ Nguyên văn SMS giúp phân biệt lỗi cú pháp, điều kiện hay trạng 
 2. Không gửi lặp lại cùng cú pháp nếu hệ thống đã từ chối.
 3. Liên hệ hỗ trợ Viettel khi cần xác minh điều kiện thuê bao.
 
-## FAQ
+## Câu hỏi thường gặp
 
 ### Xem thông tin V120B ở đâu?
 
-Tại [landing V120B](/goi-cuoc/v120b/), là canonical owner cho intent thương mại/entity của gói.
+Kiểm tra V120B trên ứng dụng Viettel bằng đúng số cần đăng ký. Nếu muốn so sánh, xem thêm [các gói combo data và thoại](/goi-cuoc/v120b/).
 
 ### Website dùng cú pháp gì?
 
 **V120B GB gửi 290**.
 
-### Bài này có thay landing V120B không?
+### Không thấy V120B trên ứng dụng thì làm gì?
 
-Không. Bài này chỉ giữ intent troubleshooting đăng ký.
+Hãy hỏi Viettel xem số của bạn có thuộc nhóm được đăng ký V120B hay không trước khi gửi lại.
 
 ## Kết luận
 
-`/goi-cuoc/v120b/` giữ vai trò trang gói chính; URL này chỉ xử lý trường hợp đăng ký không thành công. Việc tách intent giúp giảm cannibalization và loại bỏ các claim cũ thiếu source of truth.
+Khi liên hệ hỗ trợ, hãy chuẩn bị mã V120B, thời điểm bạn gửi tin và nội dung Viettel trả lời. Những thông tin này giúp nhân viên kiểm tra đúng yêu cầu.
+
+Bảng gói trả trước năm 2025 bên dưới chỉ giúp đối chiếu mã từng được Viettel công bố. Hãy kiểm tra ưu đãi cho số của bạn trên Viettel Tammi. Cú pháp có mã GB gửi 290 thuộc kênh đại lý của website.
+
+## Nguồn tham khảo
+
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)
+- [Viettel hướng dẫn kiểm tra các gói thuê bao có thể đăng ký](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672)

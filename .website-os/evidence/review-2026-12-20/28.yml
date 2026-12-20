@@ -1,0 +1,15 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-cuu-hoa-don-dien-tu-viettel
+primary_intent: SUPPORT
+primary_keyword: tra cứu hóa đơn điện tử Viettel
+intent_review: 'Tra cứu hóa đơn điện tử Viettel: số điện thoại, mã xác thực và ngày lập hóa đơn'
+reason: Giới hạn ở hóa đơn dịch vụ, đối chiếu loại thuê bao, mã xác thực và ngày lập.
+source_references:
+- https://www.vietteltelecom.vn/index.php/tra-cuu-hoa-don-dien-tu
+image_path: /images/viettel-check-balance-banner.jpg
+markdown_sha256: fddb67856f4361e27debf5f8f16348f0652e4c1b7d171ffa6bf4482eff0f645d

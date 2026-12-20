@@ -10,7 +10,7 @@ date: 2026-08-30
 
 > **Trả lời nhanh:** nếu mục tiêu của bạn chỉ là sử dụng 5G Viettel trên điện thoại tương thích, không nên tự hiểu rằng bắt buộc phải đổi sang một loại SIM riêng cho “5G SA”. Viettel từng nêu người dùng có điện thoại hỗ trợ 5G có thể sử dụng 5G mà không cần đổi SIM. Tuy nhiên, nguồn công khai không cho phép kết luận rằng mọi thiết bị, mọi khu vực và mọi thuê bao đều đang dùng SA hoặc có một công tắc “SA” riêng phải bật. Khả năng thực tế còn phụ thuộc thiết bị, phần mềm, vùng phủ và cấu hình mạng.
 
-Bài này chỉ sở hữu intent **giải thích 5G SA/NSA và cách hiểu đúng ở góc độ người dùng**. Nếu bạn cần cài 4G/5G trên iPhone, xem [cách cài 4G/5G/VoLTE Viettel trên iPhone](/posts/cai-dat-4g-5g-volte-iphone-viettel/). Nếu cần đo chất lượng kết nối, xem [cách đo tốc độ 4G/5G Viettel](/posts/cach-do-toc-do-4g-5g-viettel/) hoặc [kiểm tra tốc độ mạng trên My Viettel/i-SPEED](/posts/kiem-tra-toc-do-mang-my-viettel/).
+Nếu cần cài 4G hoặc 5G trên iPhone, xem [cách cài 4G/5G/VoLTE Viettel trên iPhone](/posts/cai-dat-4g-5g-volte-iphone-viettel/). Để đánh giá chất lượng kết nối, hãy thử [cách đo tốc độ 4G/5G Viettel](/posts/cach-do-toc-do-4g-5g-viettel/) hoặc [kiểm tra tốc độ mạng trên My Viettel/i-SPEED](/posts/kiem-tra-toc-do-mang-my-viettel/).
 
 ## 5G SA và 5G NSA khác nhau ở đâu?
 
@@ -67,9 +67,7 @@ Nếu cần so sánh thực tế, hãy đo tại cùng địa điểm và điề
 
 **Có.** Viettel Telecom cho biết Viettel đã triển khai thành công 5G SA đầu tiên tại Việt Nam vào ngày 19/08/2024. Khi thương mại hóa 5G tháng 10/2024, Viettel High Tech cho biết mạng 5G Viettel triển khai đồng thời trên hai nền tảng NSA và SA.
 
-Đến tháng 10/2025, Viettel High Tech tiếp tục cho biết mạng lõi của Viettel đã hỗ trợ hàng triệu thuê bao 5G NSA và 5G SA.
-
-Điều này xác nhận **SA là kiến trúc thật đang tồn tại trên mạng Viettel**, nhưng không nên suy diễn thành tuyên bố “SA phủ mọi nơi” hoặc “mọi máy 5G đều đang bám SA”. Phạm vi SA theo từng vị trí/thiết bị hiện được giữ là **UNKNOWN** nếu không có nguồn trực tiếp.
+Viettel đã triển khai 5G SA. Điện thoại hiện biểu tượng 5G vẫn có thể kết nối theo kiến trúc NSA, tùy thiết bị và vị trí sử dụng.
 
 ## Khi điện thoại không lên 5G nên kiểm tra gì trước?
 
@@ -109,7 +107,7 @@ Không. Biểu tượng 5G không phải bằng chứng đủ để xác định
 ## Nguồn kiểm chứng
 
 - Viettel Telecom — **Tốc độ của mạng 5G nhanh hơn bao nhiêu lần so với 4G?**, 03/03/2025: dùng để xác nhận khác biệt NSA/SA, mốc triển khai SA của Viettel và thông tin người dùng điện thoại 5G không cần đổi SIM chỉ để sử dụng 5G.
-- Viettel High Tech — **Điểm độc đáo nhất của 5G Viettel là được sản xuất bởi thiết bị Viettel**, 15/10/2024: xác nhận mạng 5G thương mại Viettel triển khai đồng thời NSA và SA.
-- Viettel High Tech — **OMDIA ghi nhận Viettel là nhà cung cấp mạng lõi mới nổi toàn cầu**, 24/10/2025: xác nhận mạng lõi Viettel đã hỗ trợ hàng triệu thuê bao 5G NSA và 5G SA.
 
-Các thông tin về vùng phủ SA theo vị trí, model hỗ trợ SA cụ thể, công tắc SA theo từng hãng máy và điều kiện SA theo từng thuê bao được giữ là **UNKNOWN** nếu không có nguồn Viettel trực tiếp tương ứng.
+Muốn biết số của bạn có thể kết nối 5G SA hay không, hãy hỏi Viettel về vùng phủ tại địa chỉ cụ thể và cung cấp tên máy, phiên bản phần mềm bạn đang dùng.
+
+- [Viettel giải thích mạng 5G NSA, SA và yêu cầu về SIM](https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/toc-do-mang-5g-nhanh-den-muc-do-nao/16860196)

@@ -10,15 +10,15 @@ tags: ["Viettel", "MXH120", "đăng ký không được", "hỗ trợ"]
 
 **Nếu bạn đã thử đăng ký MXH120 nhưng hệ thống không chấp nhận, đừng tiếp tục gửi lặp lại nhiều lần.** Hãy kiểm tra theo thứ tự: đúng mã gói → đúng cú pháp → thuê bao có thuộc diện áp dụng hay không → tài khoản và trạng thái thuê bao → sau đó mới thử đăng ký lại.
 
-Trang này chỉ xử lý **intent hỗ trợ khi đăng ký MXH120 gặp lỗi**. Thông tin đầy đủ về giá, dung lượng, quyền lợi và các gói thay thế được giữ tại trang gói chính [MXH120](/goi-cuoc/mxh120/) để tránh hai URL cùng cạnh tranh một intent.
+Nếu Viettel báo thuê bao không đủ điều kiện, bạn có thể [tham khảo các gói mạng xã hội](/goi-cuoc/mxh120/) rồi kiểm tra gói nào dành cho số của mình.
 
 ## Cú pháp đăng ký MXH120 trên website này
 
-Luồng đăng ký của website sử dụng:
+Khi kiểm tra tin nhắn đã soạn qua đại lý, hãy đối chiếu với mẫu sau.
 
 > **MXH120 GB** gửi **290**
 
-Trong đó `GB` là mã đại lý được cấu hình cho luồng đăng ký của website. Nếu bạn bấm nút **Đăng ký** tại trang gói MXH120 trên điện thoại, hệ thống sẽ mở ứng dụng SMS với nội dung tương ứng.
+`GB` là mã đại lý của website. Nếu dùng nút **Đăng ký** trên điện thoại, hãy đọc lại mã gói và số nhận trong ứng dụng SMS trước khi gửi.
 
 ## Trước khi đăng ký lại, kiểm tra 5 điểm này
 
@@ -28,11 +28,11 @@ Mã cần gửi là `MXH120`. Tránh thêm ký tự lạ, dấu tiếng Việt h
 
 ### 2. Đúng cú pháp đăng ký
 
-Với luồng đăng ký của website này, cú pháp là `MXH120 GB` gửi `290`. Nếu bạn đang dùng một kênh Viettel khác, hãy làm theo hướng dẫn hiển thị trên chính kênh đó thay vì trộn nhiều cú pháp.
+Mẫu qua đại lý là `MXH120 GB` gửi `290`. Khi dùng một kênh khác của Viettel, hãy làm theo hướng dẫn riêng của kênh đó.
 
 ### 3. Kiểm tra thuê bao có đủ điều kiện hay không
 
-Không nên mặc định mọi thuê bao Viettel đều đăng ký được cùng một gói. Catalog nguồn của dự án ghi MXH120 là gói có điều kiện áp dụng theo chính sách Viettel. Nếu hệ thống từ chối đăng ký dù cú pháp đúng, khả năng thuê bao không thuộc nhóm được áp dụng cần được kiểm tra qua kênh Viettel chính thức.
+Viettel có điều kiện áp dụng riêng cho MXH120. Nếu cú pháp đã đúng nhưng yêu cầu bị từ chối, kiểm tra xem gói có hiển thị cho số của bạn trên ứng dụng Viettel hay không.
 
 ### 4. Kiểm tra tài khoản và trạng thái thuê bao
 
@@ -42,11 +42,11 @@ Nếu thuê bao trả trước không đủ số dư cần thiết tại thời 
 
 Tin nhắn phản hồi của hệ thống là bằng chứng tốt nhất để biết lỗi thuộc nhóm nào. Nếu SMS báo không thuộc đối tượng, không nên tiếp tục gửi lại cùng một lệnh nhiều lần. Nếu SMS báo thiếu điều kiện khác, xử lý đúng điều kiện đó trước khi thử lại.
 
-## Thông tin MXH120 đang được dự án xác minh từ đâu?
+## Mức giá MXH120 bạn từng thấy còn áp dụng không?
 
-Source of Truth hiện tại của dự án ghi MXH120 ở mức **120.000đ/30 ngày, 1 GB/ngày, tổng 30 GB/tháng**, kèm ưu đãi gọi và dịch vụ mạng xã hội theo điều kiện sử dụng của Viettel. Dữ liệu này được lấy từ nguồn Viettel đã lưu trong `data/package-catalog.v1.json` và có thời hạn xác minh riêng.
+Thông tin tại thời điểm viết bài ghi nhận mức **120.000đ/30 ngày, 1 GB/ngày, tổng 30 GB/tháng**, kèm ưu đãi gọi và dịch vụ mạng xã hội theo điều kiện của Viettel. Giá và ưu đãi hiện tại có thể đã thay đổi.
 
-Bài hỗ trợ này không tự sao chép toàn bộ quyền lợi gói để tránh tạo thêm một trang cạnh tranh với landing chính. Khi cần xem quyền lợi hiện hành, hãy dùng [trang MXH120](/goi-cuoc/mxh120/).
+Trước khi đăng ký, đối chiếu mức giá mới trên ứng dụng Viettel và [so sánh các gói mạng xã hội](/goi-cuoc/mxh120/).
 
 ## Nếu vẫn không đăng ký được thì làm gì?
 
@@ -63,7 +63,7 @@ Không nên kết luận như vậy. Khả năng đăng ký phụ thuộc điề
 
 ### Tôi nên xem giá và dung lượng MXH120 ở đâu trên website?
 
-Xem tại [landing gói MXH120](/goi-cuoc/mxh120/). URL đó là owner cho intent thương mại/entity MXH120; bài hiện tại chỉ xử lý tình huống đăng ký gặp lỗi.
+Bạn có thể [xem danh mục gói mạng xã hội](/goi-cuoc/mxh120/). Nếu không thấy MXH120, hãy kiểm tra trực tiếp trên ứng dụng Viettel với số cần đăng ký.
 
 ### Có nên gửi lại SMS nhiều lần khi hệ thống báo lỗi không?
 
@@ -71,4 +71,11 @@ Không. Nên đọc nguyên nhân trong SMS phản hồi và xử lý điều ki
 
 ## Kết luận
 
-Nếu đăng ký MXH120 không thành công, hãy ưu tiên xác định **lỗi cú pháp hay lỗi điều kiện thuê bao**. Trang gói chính giữ vai trò cung cấp thông tin gói và CTA đăng ký; URL này chỉ giữ vai trò hỗ trợ troubleshooting để giảm cannibalization và giúp người dùng xử lý lỗi rõ ràng hơn.
+Chỉ thử lại khi bạn đã xác định được lỗi. Nếu tin nhắn từ chối không nêu rõ lý do, giữ lại nội dung phản hồi và thời điểm gửi để nhờ Viettel kiểm tra.
+
+Bảng gói trả trước năm 2025 bên dưới chỉ giúp đối chiếu mã từng được Viettel công bố. Hãy kiểm tra ưu đãi cho số của bạn trên Viettel Tammi. Cú pháp có mã GB gửi 290 thuộc kênh đại lý của website.
+
+## Nguồn tham khảo
+
+- [Bảng gói trả trước do Viettel công bố ngày 03/04/2025](https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500)
+- [Viettel hướng dẫn kiểm tra các gói thuê bao có thể đăng ký](https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672)

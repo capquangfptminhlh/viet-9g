@@ -1,0 +1,16 @@
+stage: REVIEW_ONLY
+production_publication_status: HOLD
+local_content_review: PASS
+local_review_basis: 5a4b106809a9cbae455507f5a4e6fa892b71e8c9
+note: Chỉ dùng để duyệt. Kiểm tra lại nguồn, dựng và tạo hồ sơ phát hành riêng cho một bài trên phiên bản hiện hành.
+observation_date: '2026-12-20'
+canonical_url: https://www.tracuugoicuoc.com/posts/nap-the-cao-viettel-bang-ma-the
+primary_intent: SUPPORT
+primary_keyword: nạp thẻ cào Viettel bằng mã thẻ
+intent_review: Mã thẻ cào, khác với nạp tiền qua cổng trực tuyến.
+reason: Phân biệt mã nạp và số sê-ri. Không nạp thử.
+source_references:
+- https://shop.viettel.vn/tin-tuc/chi-tiet/nap-the-cao-bang-so-seri-qua-my-viettel-co-duoc-khong/17640668
+- https://www.viettel.vn/vx/pay
+image_path: /images/viettel-4g-speed-banner.jpg
+markdown_sha256: 697748e3c26254aae225d42d65bc13271710dce9ea74b57edc7a54734153d8cf

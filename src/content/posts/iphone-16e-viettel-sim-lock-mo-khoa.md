@@ -88,7 +88,7 @@ Hãy kiểm tra hướng khác nếu:
 - máy nhận SIM nhưng chỉ lỗi data hoặc cuộc gọi;
 - thiết bị mua ngoài chương trình trợ giá và không có cam kết khóa mạng Viettel.
 
-Các trường hợp này có search job khác với “mở khóa iPhone 16e SIM lock” và không nên xử lý bằng cùng một kết luận.
+Hãy kiểm tra từng lỗi riêng trước khi yêu cầu mở khóa mạng.
 
 ## Câu hỏi thường gặp
 
@@ -114,3 +114,5 @@ Không. Nguồn được dùng ở đây là tài liệu **chương trình trợ
 - Viettel eSIM — nguồn bổ sung để phân biệt khả năng hỗ trợ eSIM của iPhone 16e với trạng thái khóa mạng.
 
 **Cập nhật:** 26/08/2026. Chính sách thương mại và trạng thái của từng thiết bị có thể phụ thuộc hợp đồng/chương trình cụ thể; hãy xác minh trên kênh Viettel trước khi thực hiện thay đổi.
+
+- [Điều kiện mở khóa iPhone 16e trong chương trình trợ giá của Viettel (PDF)](https://media.vietteltelecom.vn/upload/ckfinder/files/CT%20Viettel%20tr%E1%BB%A3%20gi%C3%A1%20iPhone%2016e%20khi%20mua%20c%C3%B9ng%20g%C3%B3i%205G%20Viettel.pdf#page=6)
