@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-weight="700" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Mất mạng lúc 22 giờ, cần lưu ý gì?</title><desc id="desc">Ví dụ gói chỉ dùng đến hết ngày đăng ký sẽ còn hai giờ nếu kích hoạt lúc 22 giờ. Nếu cần dùng đến sáng, hãy kiểm tra giờ hết hạn.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFAF0" stroke="none" stroke-width="0"/>
+<rect x="48" y="51" width="14" height="66" rx="7" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<text x="87" y="106" fill="#102E39" font-size="63" text-anchor="start">Mất mạng lúc 22 giờ, cần lưu ý gì?</text>
+<path d="M1174 101l14 -35" fill="none" stroke="#FFCA54" stroke-width="12"/>
+<path d="M1198 101l14 -35" fill="none" stroke="#FF7669" stroke-width="12"/>
+<path d="M1222 101l14 -35" fill="none" stroke="#006D69" stroke-width="12"/>
+<g transform="translate(48 166)">
+<rect x="0" y="0" width="400" height="400" rx="44" fill="#0A4147" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="201" cy="201" r="149" fill="#125459" stroke="none" stroke-width="0"/>
+<path d="M338 54v28m-14 -14h28 M50 318v22m-11 -11h22" fill="none" stroke="#FFCA54" stroke-width="7"/>
+<circle cx="200" cy="205" r="144" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="200" cy="205" r="129" fill="#0A4147" stroke="none" stroke-width="0"/>
+<path d="M200 205L96 145A120 120 0 0 1 200 85Z" fill="#FF7669" stroke="none" stroke-width="0"/>
+<circle cx="311" cy="205" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="296" cy="260" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="256" cy="301" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="200" cy="316" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="145" cy="301" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="104" cy="260" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="89" cy="205" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="104" cy="150" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="144" cy="109" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="200" cy="94" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="256" cy="109" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<circle cx="296" cy="149" r="6" fill="#FFCA54" stroke="none" stroke-width="0"/>
+<path d="M200 102V205L126 162" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<circle cx="200" cy="205" r="14" fill="#FFCA54" stroke="none" stroke-width="0"/>
+</g>
+<text x="504" y="230" fill="#102E39" font-size="51" text-anchor="start">Nếu gói hết hạn lúc 24 giờ</text>
+<path d="M544 370H1177" fill="none" stroke="#006D69" stroke-width="17"/>
+<circle cx="544" cy="370" r="21" fill="#C92C3E" stroke="#FFFAF0" stroke-width="5"/>
+<text x="544" y="326" fill="#102E39" font-size="46" text-anchor="middle">22h</text>
+<circle cx="860" cy="370" r="21" fill="#006D69" stroke="#FFFAF0" stroke-width="5"/>
+<text x="860" y="326" fill="#102E39" font-size="46" text-anchor="middle">23h</text>
+<circle cx="1177" cy="370" r="21" fill="#C92C3E" stroke="#FFFAF0" stroke-width="5"/>
+<text x="1177" y="326" fill="#102E39" font-size="46" text-anchor="middle">24h</text>
+<rect x="498" y="432" width="722" height="117" rx="26" fill="#DDEEE9" stroke="none" stroke-width="0"/>
+<text x="859" y="508" fill="#006D69" font-size="53" text-anchor="middle">Còn 2 giờ sử dụng</text>
+<rect x="48" y="605" width="1184" height="86" rx="29" fill="#DDEEE9" stroke="none" stroke-width="0"/>
+<circle cx="94" cy="648" r="23" fill="#006D69" stroke="none" stroke-width="0"/>
+<path d="M84 648l7 7 13 -15" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<text x="139" y="663" fill="#102E39" font-size="43" text-anchor="start">Nếu cần dùng đến sáng, hãy kiểm tra giờ hết hạn.</text>
+</svg>
