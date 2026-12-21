@@ -1,0 +1,32 @@
+{
+  "path": "/posts/cai-apn-viettel-khi-roaming",
+  "article_sha256": "ba6d40877be3ba4bd8e7cb25c63ec40e831b40277f7f1472a3bfe03b01549899",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?",
+      "src": "/images/guides/cai-apn-viettel-khi-roaming.svg",
+      "h1": "Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?",
+      "src": "/images/guides/cai-apn-viettel-khi-roaming.svg",
+      "h1": "Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

@@ -828,6 +828,10 @@
     {
       "slug": "bat-5g-viettel-xiaomi-oppo-huawei",
       "codes": []
+    },
+    {
+      "slug": "cai-apn-viettel-khi-roaming",
+      "codes": []
     }
   ]
 }

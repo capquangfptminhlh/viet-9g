@@ -764,5 +764,9 @@
   [
     "sim-4g-viettel-co-dung-duoc-5g-khong",
     "bat-5g-viettel-xiaomi-oppo-huawei"
+  ],
+  [
+    "chon-mang-thu-cong-roaming-viettel",
+    "cai-apn-viettel-khi-roaming"
   ]
 ]
