@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-viettel-che-do-du-lieu-thap",
+  "article_sha256": "4a4f2114179ab9bfd2f72a38768557d7319c5edf4976f7486b774d4c99a07873",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?",
+      "src": "/images/guides/iphone-viettel-che-do-du-lieu-thap.svg",
+      "h1": "Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?",
+      "src": "/images/guides/iphone-viettel-che-do-du-lieu-thap.svg",
+      "h1": "Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
