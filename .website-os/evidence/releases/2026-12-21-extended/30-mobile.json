@@ -1,0 +1,32 @@
+{
+  "path": "/posts/gui-tep-8gb-bang-4g-viettel",
+  "article_sha256": "0c1b7575b91dd93f2e567c3ab7e5e24a4b6c3a871e20a4a68a6c812899c3fcd5",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cần gửi tệp 8 GB một lần qua 4G Viettel, chọn gói nào và mất bao lâu?",
+      "src": "/images/guides/gui-tep-8gb-bang-4g-viettel.svg",
+      "h1": "Cần gửi tệp 8 GB một lần qua 4G Viettel, chọn gói nào và mất bao lâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cần gửi tệp 8 GB một lần qua 4G Viettel, chọn gói nào và mất bao lâu?",
+      "src": "/images/guides/gui-tep-8gb-bang-4g-viettel.svg",
+      "h1": "Cần gửi tệp 8 GB một lần qua 4G Viettel, chọn gói nào và mất bao lâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

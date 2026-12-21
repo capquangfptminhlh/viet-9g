@@ -698,6 +698,14 @@
         "5G20",
         "SD90"
       ]
+    },
+    {
+      "slug": "gui-tep-8gb-bang-4g-viettel",
+      "codes": [
+        "5G40",
+        "5G70",
+        "5G30"
+      ]
     }
   ]
 }
