@@ -26,6 +26,6 @@ source_references:
 reason: Lập trình tự kiểm tra lịch sử trừ tiền theo thời điểm, dịch vụ nội dung, thoại và cước ngoài gói.
 intent_review: Data còn nhiều nhưng tài khoản chính vẫn giảm, tra khoản nào trước?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: fe42fe278fe43bbc630f2aaffb3fe3358b33d902f4ca17027e97f8a6e75e3378
+article_sha256: 6b1b48d27dc404b28b96cf263bf807155c1916978c3eae9738f49ff89f20c75a
 markdown_sha256: ae33df821ee184efc496d4051e1e303364a5c1156c3293601c8ecd9b4362e6ce
 production_publication_status: PENDING_LIVE_CHECK

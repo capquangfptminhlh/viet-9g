@@ -14,7 +14,7 @@ import { getVerifiedPackages } from '../../data/verified-package';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('posts')).filter(isPrimaryGuide);
-  const titles = new Map(posts.map(post => [post.slug, articleInfo(post).title]));
+  const titles = new Map(posts.map((post: (typeof posts)[number]) => [post.slug, articleInfo(post).title]));
   function related(slug: string) {
     const candidates = new Set(readingGroups.filter(group => group.includes(slug)).flat());
     candidates.delete(slug);
@@ -44,7 +44,9 @@ const updated = entry.data.updatedDate;
 const modified = updated instanceof Date && (!entry.data.date || updated >= entry.data.date) ? updated : undefined;
 const offers = getVerifiedPackages(loadPackageCatalog());
 const relatedPackageLinks = getGuidePackageLinks(entry.slug, offers);
-const hasFigures = /(?:\d[.\d]*\s*(?:đồng|vnđ|đ)(?!\p{L})|\d\s*GB\s*\/)/iu.test(entry.body);
+// Hypothetical balance and payment examples are not advertised rates.
+const priceText = (entry.body ?? '').replace(/^Giả sử (?=[^\r\n]*(?:tài khoản còn|ghi nợ))[^\r\n]*$/gm, '');
+const hasFigures = /(?:\d[.\d]*\s*(?:đồng|vnđ|đ)(?!\p{L})|\d\s*GB\s*\/)/iu.test(priceText);
 // A recommendation does not attest to the price or allowance in the guide.
 const showArchiveNote = info.archive || (hasFigures && !citesCurrentOffers(entry.body, modified, offers));
 
