@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-sd120-va-st150k-viettel",
+  "article_sha256": "eb109676b53c0da1d4ebff17f5d1e39634e9fd19194b374b19e2ab22bb3a6f6f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SD120 hay ST150K khi cùng có 3 GB mỗi ngày và TV360?",
+      "src": "/images/guides/so-sanh-sd120-va-st150k-viettel.svg",
+      "h1": "SD120 hay ST150K khi cùng có 3 GB mỗi ngày và TV360?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SD120 hay ST150K khi cùng có 3 GB mỗi ngày và TV360?",
+      "src": "/images/guides/so-sanh-sd120-va-st150k-viettel.svg",
+      "h1": "SD120 hay ST150K khi cùng có 3 GB mỗi ngày và TV360?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
