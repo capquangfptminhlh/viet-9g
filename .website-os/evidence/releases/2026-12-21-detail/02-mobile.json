@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-6sd150-va-12sd150-viettel",
+  "article_sha256": "d6d636ebef84b54e9af8aa9e43c457633b7818835d3fce34d972e8cbb734f5c5",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "6SD150 và 12SD150 khác nhau thế nào khi đi nước ngoài?",
+      "src": "/images/guides/so-sanh-6sd150-va-12sd150-viettel.svg",
+      "h1": "6SD150 và 12SD150 khác nhau thế nào khi đi nước ngoài?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "6SD150 và 12SD150 khác nhau thế nào khi đi nước ngoài?",
+      "src": "/images/guides/so-sanh-6sd150-va-12sd150-viettel.svg",
+      "h1": "6SD150 và 12SD150 khác nhau thế nào khi đi nước ngoài?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
