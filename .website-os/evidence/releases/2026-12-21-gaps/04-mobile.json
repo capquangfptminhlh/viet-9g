@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-goi-noi-mang-ngoai-mang-viettel",
+  "article_sha256": "3dd04f3bce51e97442ac523f3a9d30a4981f7804f20b73afcf9c01342bb650f3",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chọn gói gọi nội mạng và ngoại mạng Viettel theo lịch sử gọi",
+      "src": "/images/guides/goi-goi-noi-mang-ngoai-mang-viettel.svg",
+      "h1": "Chọn gói gọi nội mạng và ngoại mạng Viettel theo lịch sử gọi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chọn gói gọi nội mạng và ngoại mạng Viettel theo lịch sử gọi",
+      "src": "/images/guides/goi-goi-noi-mang-ngoai-mang-viettel.svg",
+      "h1": "Chọn gói gọi nội mạng và ngoại mạng Viettel theo lịch sử gọi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
