@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: iPhone nhập khẩu khóa mạng không nhận SIM Viettel
+primary_keyword: iPhone có Wi-Fi vẫn dùng data Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-dung-wifi-van-hao-data-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel.svg
+image_path: /images/guides/iphone-dung-wifi-van-hao-data-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/17-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/18-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/109316
-- https://support.apple.com/vi-vn/109324
-reason: Xem mục Khóa mạng trên iPhone mua lại, phân biệt máy bị giới hạn nhà mạng với lỗi nhận SIM và tìm đúng nơi xử lý trước khi đổi sang eSIM.
-intent_review: iPhone nhập khẩu không nhận SIM Viettel, kiểm tra khóa mạng ở đâu?
+- https://support.apple.com/vi-vn/127686
+- https://support.apple.com/vi-vn/109323
+reason: Kiểm tra Hỗ trợ kết nối trên iPhone và thử lại ở nơi Wi-Fi yếu. Tách dữ liệu dùng tại nhà khỏi phần đã phát cho máy khác khi đi đường.
+intent_review: iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 6b434d53e3f4e65a3e701e354dae64fc01331a31adb1888ef0399d1c4089b514
-markdown_sha256: 9d6388b2ce6c565e1493aa67f573d0f85aed4fa74f6ee374bce2fefd253a2401
+article_sha256: a09ec6b6a6574813454c52174f821e7ec20d3f856aeb0c75d35e6be9ba47a56b
+markdown_sha256: 39d06fd9027e99f187be258f72e24fdca9d228b4772e0c4a0fca80c289375b5c
 production_publication_status: PENDING_LIVE_CHECK
