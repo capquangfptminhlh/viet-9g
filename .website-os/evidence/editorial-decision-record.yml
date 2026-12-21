@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: Ảnh iCloud tạm dừng đồng bộ khi dùng 4G Viettel
+primary_keyword: iPhone dùng Viettel nên chọn 5G tự động hay 5G bật
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/anh-icloud-tam-dung-dong-bo-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-5g-tu-dong-hay-bat-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/anh-icloud-tam-dung-dong-bo-4g-viettel.svg
+image_path: /images/guides/iphone-5g-tu-dong-hay-bat-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/18-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/19-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/101559
-- https://support.apple.com/vi-vn/102433
-reason: Đọc trạng thái thư viện ảnh trên iPhone để phân biệt giới hạn dữ liệu, pin yếu và đầy iCloud. Chọn cách tiếp tục đồng bộ mà vẫn kiểm soát data.
-intent_review: iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?
+- https://support.apple.com/vi-vn/108383
+reason: So sánh ba lựa chọn mạng trên iPhone, thử mức tiêu hao pin trên cùng hành trình và phân biệt cài đặt ưu tiên sóng với chế độ dùng nhiều dữ liệu.
+intent_review: Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 543547c3b0e8c5a22654e563d576c8ae2d3a4e42f73f0c6504800bb6816c4847
-markdown_sha256: 46f88f5a62af310126e32223bf91711283c7371969efce5e4e5bb1ad4e321070
+article_sha256: 382f6f2ea0a1fbb183507a0b3ea9656e61693787381e1d064cd23f12ea7f4993
+markdown_sha256: 2afb40934ceff301e084cf7838d11a17d8c1f7192f1346a789349eb88139e311
 production_publication_status: PENDING_LIVE_CHECK

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-5g-tu-dong-hay-bat-viettel",
+  "article_sha256": "382f6f2ea0a1fbb183507a0b3ea9656e61693787381e1d064cd23f12ea7f4993",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?",
+      "src": "/images/guides/iphone-5g-tu-dong-hay-bat-viettel.svg",
+      "h1": "Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?",
+      "src": "/images/guides/iphone-5g-tu-dong-hay-bat-viettel.svg",
+      "h1": "Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
