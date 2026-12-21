@@ -753,6 +753,17 @@
         "SD100",
         "SD120"
       ]
+    },
+    {
+      "slug": "dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc",
+      "codes": [
+        "12SD90",
+        "12SD100",
+        "12C150S",
+        "12SD120",
+        "12SD150",
+        "12T5G150"
+      ]
     }
   ]
 }

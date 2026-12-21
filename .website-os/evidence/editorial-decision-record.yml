@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: cách đổi gói 4g viettel đang sử dụng
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/cach-doi-goi-4g-viettel-dang-su-dung
+primary_keyword: đăng ký 4g viettel 1 năm cho sim trả trước
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/cach-doi-goi-4g-viettel-dang-su-dung.svg
+image_path: /images/guides/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/06-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/07-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,15 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
-- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-doi-goi-cuoc-data-dang-su-dung-tren-my-viettel/15304740
-reason: Phân biệt đổi gói chính với mua thêm data và chỉ cách kiểm tra quyền lợi trước khi xác nhận.
-intent_review: Cách đổi gói 4G Viettel đang dùng khi muốn tăng hoặc giảm data
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD100
+- https://www.viettel.vn/vx/di-dong/goi-data/12C150S
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD120
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD150
+- https://www.viettel.vn/vx/di-dong/goi-data/12T5G150
+reason: Chọn gói cho cả năm theo nhu cầu thay đổi giữa mùa thấp điểm và mùa bận, phân biệt hai gói cùng giá.
+intent_review: Đăng ký 4G Viettel một năm cho SIM trả trước nên chọn gói nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: a01d6947bbe1139413fba10d9902f344348eadec9b366b31b3b658b446a9f33e
-markdown_sha256: fe286ad4f0649052f023ffe20d467430e32cda10ff2b880c8cdbcca9da99ed68
+article_sha256: 758d6dab4c4becfa8f7861e8140717b2bcf7217666c339faf2c8d68015dc136f
+markdown_sha256: 453deacfacbbacc67bb170eaccad7a350f5ecaeb988abe1f50eb423756dc8a55
 production_publication_status: PENDING_LIVE_CHECK
