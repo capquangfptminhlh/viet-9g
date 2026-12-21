@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-1gb-moi-ngay",
+  "article_sha256": "b769c50ed46150012cd73e0c02ae65c73a5d095b99cd2d3cd4e0dca66c90b66d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cần 1 GB mỗi ngày, chọn gói 4G Viettel nào khi không thấy SD70?",
+      "src": "/images/guides/goi-4g-viettel-1gb-moi-ngay.svg",
+      "h1": "Cần 1 GB mỗi ngày, chọn gói 4G Viettel nào khi không thấy SD70?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cần 1 GB mỗi ngày, chọn gói 4G Viettel nào khi không thấy SD70?",
+      "src": "/images/guides/goi-4g-viettel-1gb-moi-ngay.svg",
+      "h1": "Cần 1 GB mỗi ngày, chọn gói 4G Viettel nào khi không thấy SD70?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
