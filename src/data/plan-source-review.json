@@ -746,6 +746,13 @@
         "5GMAX200",
         "5G280B"
       ]
+    },
+    {
+      "slug": "cach-doi-goi-4g-viettel-dang-su-dung",
+      "codes": [
+        "SD100",
+        "SD120"
+      ]
     }
   ]
 }
