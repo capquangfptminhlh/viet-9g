@@ -1,0 +1,32 @@
+{
+  "path": "/posts/android-khong-gui-duoc-sms-den-dau-so-dich-vu",
+  "article_sha256": "0757c1da6f600f53d6514f2c6b8aeceadd1b75faa072fb0e059a0b70011ba696",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Android gửi SMS thường được nhưng lỗi khi nhắn đầu số dịch vụ",
+      "src": "/images/guides/android-khong-gui-duoc-sms-den-dau-so-dich-vu.svg",
+      "h1": "Android gửi SMS thường được nhưng lỗi khi nhắn đầu số dịch vụ",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Android gửi SMS thường được nhưng lỗi khi nhắn đầu số dịch vụ",
+      "src": "/images/guides/android-khong-gui-duoc-sms-den-dau-so-dich-vu.svg",
+      "h1": "Android gửi SMS thường được nhưng lỗi khi nhắn đầu số dịch vụ",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
