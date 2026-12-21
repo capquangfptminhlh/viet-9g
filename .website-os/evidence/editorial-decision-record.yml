@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: iMessage hiện hai số giống nhau sau đổi eSIM Viettel
+primary_keyword: iPhone nhập khẩu khóa mạng không nhận SIM Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/iphone-hai-dong-cung-so-viettel-imessage
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/iphone-hai-dong-cung-so-viettel-imessage.svg
+image_path: /images/guides/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/16-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/17-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/125367
-- https://support.apple.com/vi-vn/109317
-reason: Phân biệt hồ sơ SIM cũ với số đang dùng khi iMessage trên iOS 26 hiện trùng số. Kiểm tra bản cập nhật trước khi nghĩ đến xóa eSIM Viettel.
-intent_review: iPhone hiện hai dòng cùng số Viettel, vì sao iMessage chưa nhận số?
+- https://support.apple.com/vi-vn/109316
+- https://support.apple.com/vi-vn/109324
+reason: Xem mục Khóa mạng trên iPhone mua lại, phân biệt máy bị giới hạn nhà mạng với lỗi nhận SIM và tìm đúng nơi xử lý trước khi đổi sang eSIM.
+intent_review: iPhone nhập khẩu không nhận SIM Viettel, kiểm tra khóa mạng ở đâu?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 7daf75dfa44ae15fc887ce47256f1c825b1ab9804568aa634731f0c90cc0a602
-markdown_sha256: d1a45f594cfeabe0667d350362080330f1a2d9acab4978f6430d8dcd3016f6b3
+article_sha256: 6b434d53e3f4e65a3e701e354dae64fc01331a31adb1888ef0399d1c4089b514
+markdown_sha256: 9d6388b2ce6c565e1493aa67f573d0f85aed4fa74f6ee374bce2fefd253a2401
 production_publication_status: PENDING_LIVE_CHECK
