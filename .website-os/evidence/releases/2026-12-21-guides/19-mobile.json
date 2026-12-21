@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh",
+  "article_sha256": "2b67cb04b023daacd06fe11268ecea7c37ee5994c37980a17c21158d0a6be21a",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi",
+      "src": "/images/guides/chia-se-mang-viettel-qua-usb-cho-may-tinh.svg",
+      "h1": "Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi",
+      "src": "/images/guides/chia-se-mang-viettel-qua-usb-cho-may-tinh.svg",
+      "h1": "Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
