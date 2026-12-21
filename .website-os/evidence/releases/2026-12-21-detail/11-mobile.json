@@ -1,0 +1,32 @@
+{
+  "path": "/posts/30n-hay-5g280b-goi-khach-hang",
+  "article_sha256": "c2d89c00caf7299ad8432cda4f78af72ac52b37104a06ac6673384223bdd0c23",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "30N hay 5G280B khi thường nhắn tin và gọi khách hàng?",
+      "src": "/images/guides/30n-hay-5g280b-goi-khach-hang.svg",
+      "h1": "30N hay 5G280B khi thường nhắn tin và gọi khách hàng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "30N hay 5G280B khi thường nhắn tin và gọi khách hàng?",
+      "src": "/images/guides/30n-hay-5g280b-goi-khach-hang.svg",
+      "h1": "30N hay 5G280B khi thường nhắn tin và gọi khách hàng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
