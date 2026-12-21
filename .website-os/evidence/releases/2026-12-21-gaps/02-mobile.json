@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dang-ky-4g-viettel-3-ngay",
+  "article_sha256": "3685cc4ec7bc49eabbb20fb6c2a006e2532ed257ab34c9658caa86c65fee55c4",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel 3 ngày, nên chọn gói nào cho chuyến đi?",
+      "src": "/images/guides/dang-ky-4g-viettel-3-ngay.svg",
+      "h1": "Đăng ký 4G Viettel 3 ngày, nên chọn gói nào cho chuyến đi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel 3 ngày, nên chọn gói nào cho chuyến đi?",
+      "src": "/images/guides/dang-ky-4g-viettel-3-ngay.svg",
+      "h1": "Đăng ký 4G Viettel 3 ngày, nên chọn gói nào cho chuyến đi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
