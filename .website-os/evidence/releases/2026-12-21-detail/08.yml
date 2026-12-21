@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: so sánh SD120 và ST120K
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/sd120-hay-st120k-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/sd120-hay-st120k-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/08-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+- https://www.viettel.vn/vx/di-dong/goi-data/ST120K
+reason: So hạn mức từng ngày, quyền lợi lưu trữ, cách xử lý khi hết data và kỳ cước đầu của hai gói có số 120 trong tên.
+intent_review: SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 0b131511047437a60c8e2f043a96a93ba7769e0f2c2f73d3e8c7b436f27a1291
+markdown_sha256: eff817c7303d4c4bd571e74e5e40cad114f771ce0ba353d9e7565085b5239f39
+production_publication_status: PENDING_LIVE_CHECK

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sd120-hay-st120k-viettel",
+  "article_sha256": "0b131511047437a60c8e2f043a96a93ba7769e0f2c2f73d3e8c7b436f27a1291",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?",
+      "src": "/images/guides/sd120-hay-st120k-viettel.svg",
+      "h1": "SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?",
+      "src": "/images/guides/sd120-hay-st120k-viettel.svg",
+      "h1": "SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
