@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: đăng ký 4g viettel 1 năm cho sim trả trước
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc
+primary_keyword: tra cứu lịch sử nạp tiền Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-cuu-lich-su-nap-tien-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc.svg
+image_path: /images/guides/tra-cuu-lich-su-nap-tien-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/07-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/08-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,15 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/12SD90
-- https://www.viettel.vn/vx/di-dong/goi-data/12SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/12C150S
-- https://www.viettel.vn/vx/di-dong/goi-data/12SD120
-- https://www.viettel.vn/vx/di-dong/goi-data/12SD150
-- https://www.viettel.vn/vx/di-dong/goi-data/12T5G150
-reason: Chọn gói cho cả năm theo nhu cầu thay đổi giữa mùa thấp điểm và mùa bận, phân biệt hai gói cùng giá.
-intent_review: Đăng ký 4G Viettel một năm cho SIM trả trước nên chọn gói nào?
+- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-tra-cuu-lich-su-nap-tien-dien-thoai-tren-my-viettel/11043892
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-tra-cuu-cuoc-tren-my-viettel-don-gian-nhat/19884476
+- https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Tìm lần nạp gần nhất theo ngày, giờ và kênh nạp. Đối chiếu hai giao dịch cùng mệnh giá để biết khoản nào đã về SIM trước khi mua gói.
+intent_review: Làm sao xem lại lịch sử nạp tiền Viettel trước khi gia hạn 4G?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 758d6dab4c4becfa8f7861e8140717b2bcf7217666c339faf2c8d68015dc136f
-markdown_sha256: 453deacfacbbacc67bb170eaccad7a350f5ecaeb988abe1f50eb423756dc8a55
+article_sha256: e2711c4a0809b61192b10695db8cb2baba71d04213506e21a266a8379583121c
+markdown_sha256: 9312673b16298dbe8efd9b82b323d4fbcaa5c8d6bfee5dc74845a7c37afd904d
 production_publication_status: PENDING_LIVE_CHECK
