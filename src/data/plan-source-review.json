@@ -605,6 +605,13 @@
         "5G40",
         "5G70"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-cho-quay-ban-hang-hoi-cho",
+      "codes": [
+        "ST15K",
+        "5G20"
+      ]
     }
   ]
 }
