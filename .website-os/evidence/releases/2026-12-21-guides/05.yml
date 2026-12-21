@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: điện thoại báo không có SIM Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/dien-thoai-bao-khong-co-sim-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/dien-thoai-bao-khong-co-sim-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/05-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.apple.com/vi-vn/108914
+reason: Phân biệt SIM không được nhận với đã nhận SIM nhưng chưa đăng ký được vào mạng, kèm tiêu chí liên hệ nơi sửa máy.
+intent_review: Máy báo Không có SIM trong khi SIM vẫn ở trong khay thì kiểm tra theo thứ tự nào?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: d12f7f425eb175876f259fc5d9a7fefdcf36a2e3b978681876cca221e66123b1
+markdown_sha256: 229dd98ce6bc15005352dcc8c711ca2209a795fdba954f5d01371e52a11ca2f6
+production_publication_status: PENDING_LIVE_CHECK
