@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: mua sim data viettel 12 chu kỳ
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/mua-sim-data-viettel-12-chu-ky
+primary_keyword: tải tệp lớn qua 4g viettel 5g10 hay 5g20
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/tai-tep-lon-qua-4g-viettel-5g10-5g20
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/mua-sim-data-viettel-12-chu-ky.svg
+image_path: /images/guides/tai-tep-lon-qua-4g-viettel-5g10-5g20.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/09-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/10-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://hub.vietteltelecom.vn/vx/tin-tuc/chi-tiet/huong-dan-mua-sim-data-tron-goi-1-nam-tren-my-viettel/11818240
-- https://www.vietteltelecom.vn/vx/di-dong/sim-so?tab=simData
-reason: Theo dõi một đơn hàng từ lúc chọn số tới lúc nhận SIM và xác minh gói đã được cấp đúng.
-intent_review: Mua SIM data Viettel 12 chu kỳ cần kiểm tra gì trước khi trả tiền?
+- https://www.viettel.vn/vx/di-dong/goi-data/5G10
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+reason: Quy đổi kích thước tệp thành thời gian tải trước nửa đêm và lượng data còn lại nếu phải tải lại một phần.
+intent_review: Tải tệp 4 GB qua 4G Viettel lúc 23 giờ nên chọn 5G10 hay 5G20?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: df1d6158ca5b5f1879f6d0e887e99306a051fed1be4603517bebf92115fccc85
-markdown_sha256: 708b827adb6696b8ed3095a9e28a039463bc2b38d82b1013b87c45a595fd8e66
+article_sha256: da72688660810f2b205a70f2893b39eb51120e3d903e0e264f24e820bd6c9576
+markdown_sha256: ffa268121d80bb67decbe6c7477794bd98419d66c9c5d3513219809c9a7bd3c7
 production_publication_status: PENDING_LIVE_CHECK

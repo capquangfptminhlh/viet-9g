@@ -856,6 +856,13 @@
     {
       "slug": "mua-sim-data-viettel-12-chu-ky",
       "codes": []
+    },
+    {
+      "slug": "tai-tep-lon-qua-4g-viettel-5g10-5g20",
+      "codes": [
+        "5G10",
+        "5G20"
+      ]
     }
   ]
 }
