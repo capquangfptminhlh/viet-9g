@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sms-tieng-viet-bi-tinh-nhieu-tin",
+  "article_sha256": "072c095be7cab61f00b89b35333b7adffab4282c0e9e791aab3d28851da2d97e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?",
+      "src": "/images/guides/sms-tieng-viet-bi-tinh-nhieu-tin.svg",
+      "h1": "Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?",
+      "src": "/images/guides/sms-tieng-viet-bi-tinh-nhieu-tin.svg",
+      "h1": "Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
