@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh 6SD100 và 12SD100 Viettel
+primary_keyword: so sánh 6SD150 và 12SD150 Viettel
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-6sd100-va-12sd100-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-6sd150-va-12sd150-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/so-sanh-6sd100-va-12sd100-viettel.svg
+image_path: /images/guides/so-sanh-6sd150-va-12sd150-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/01-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/02-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/6SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/12SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/SD100
-reason: So tiền phải trả ngay với chi phí thực tế khi lịch sáu tháng dài hơn 180 ngày.
-intent_review: Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?
+- https://www.viettel.vn/vx/di-dong/goi-data/6SD150
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD150
+reason: Phân biệt hạn mức mỗi ngày ở Việt Nam với mức chuyển vùng cấp theo 30 ngày, đối chiếu nhiều chuyến đi cùng kỳ.
+intent_review: 6SD150 và 12SD150 khác nhau thế nào khi đi nước ngoài?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: e214c59ea582591b11b4966f520e8e40aaef070ae095a2de547746d1fe50b46b
-markdown_sha256: c42ae6a6f1a6060bab7a8e73814de9b7ce9639c9831fa6e5e68cdded51789b08
+article_sha256: d6d636ebef84b54e9af8aa9e43c457633b7818835d3fce34d972e8cbb734f5c5
+markdown_sha256: eb78c56e5d763efeaf2bb70f500e922d3cf6c73af7399f63b21789eab9423f19
 production_publication_status: PENDING_LIVE_CHECK
