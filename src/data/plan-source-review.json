@@ -713,6 +713,14 @@
         "SD90",
         "SD100"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-150k-mot-thang",
+      "codes": [
+        "SD150",
+        "ST150K",
+        "C150S"
+      ]
     }
   ]
 }
