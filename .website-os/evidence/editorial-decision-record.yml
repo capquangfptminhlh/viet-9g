@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: đổi điểm Viettel++ lấy gói TV360 năm 2026
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-goi-tv360-2026
+primary_keyword: sim data viettel 1 năm hay theo tháng
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/sim-data-viettel-1-nam-hay-theo-thang
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/doi-diem-viettel-plus-sang-goi-tv360-2026.svg
+image_path: /images/guides/sim-data-viettel-1-nam-hay-theo-thang.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/07-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/08-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://media.vietteltelecom.vn/upload/ckfinder/files/PL1_The%20le%20chuong%20trinh%20Viettel%2B%2B%20nam%202026.pdf#page=13
-- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tinh-nang-doi-diem-tren-098-da-duoc-nang-cap-len-viettel-tammi/18325064
-reason: Tra mức đổi VIP Mobile, Standard, VCine và Giải trí – Không quảng cáo. Xem cách chọn gói trên Viettel Tammi khi mỗi tháng chỉ được đổi một lần.
-intent_review: Đổi điểm Viettel++ lấy gói TV360 năm 2026 cần bao nhiêu điểm?
+- https://www.viettel.vn/vx/tin-tuc/chi-tiet/mua-sim-data-viettel-luot-web-tha-ga-khong-lo-ve-gia/10574100
+- https://www.viettel.vn/vx/di-dong/sim-so?tab=simData
+reason: Tính số kỳ thực sự dùng máy tính bảng ngoài vùng Wi-Fi và tách chi phí mua SIM mới khỏi tiền gia hạn.
+intent_review: Nên mua SIM data Viettel 1 năm hay theo tháng cho máy tính bảng?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: f68b4322972c1708253203b1bec01bda99b0cb3c654ad16e6adb9c2a14c75ff8
-markdown_sha256: 9d6df3a742a22dad163482ff04046e538f8719abf22dc1bdbcf44212bcae9fb6
+article_sha256: 6155ed407adb856f5458de973969b70d0e26936fb2772aa0a485c6183c3ea955
+markdown_sha256: 74469ec426c8c919dd68f2e31a23ddbde2306a0985b94b5ee2d88edbd766166e
 production_publication_status: PENDING_LIVE_CHECK

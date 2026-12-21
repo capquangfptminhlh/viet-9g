@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sim-data-viettel-1-nam-hay-theo-thang",
+  "article_sha256": "6155ed407adb856f5458de973969b70d0e26936fb2772aa0a485c6183c3ea955",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Nên mua SIM data Viettel 1 năm hay theo tháng cho máy tính bảng?",
+      "src": "/images/guides/sim-data-viettel-1-nam-hay-theo-thang.svg",
+      "h1": "Nên mua SIM data Viettel 1 năm hay theo tháng cho máy tính bảng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Nên mua SIM data Viettel 1 năm hay theo tháng cho máy tính bảng?",
+      "src": "/images/guides/sim-data-viettel-1-nam-hay-theo-thang.svg",
+      "h1": "Nên mua SIM data Viettel 1 năm hay theo tháng cho máy tính bảng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
