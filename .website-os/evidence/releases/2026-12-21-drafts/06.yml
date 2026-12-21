@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: kích hoạt YouTube Premium từ gói TV360 VIP YouTube
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/tv360-vip-youtube-kich-hoat-premium
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/tv360-vip-youtube-kich-hoat-premium.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/06-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/ra-mat-goi-tv360-vip-youtube-tich-hop-youtube-premium-tiet-kiem-len-toi-20-tien-phong-giai-tri-da-nen-tang/10962484
+- https://support.google.com/youtube/answer/10217125?hl=vi
+reason: Dùng đúng số mua gói để mở liên kết từ TV360, chọn email nhận YouTube Premium và kiểm tra trạng thái thành viên trước khi thanh toán thêm.
+intent_review: Mua TV360 VIP YouTube rồi kích hoạt Premium thế nào?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: c5de4f036c6865bdb2e1b2d40afcac58f802330261493e3cbd1effa89bf3e058
+markdown_sha256: 05e1cb67a832113731ad342407426c981b5ddf43819cb288011aaaa4e98508fa
+production_publication_status: PENDING_LIVE_CHECK
