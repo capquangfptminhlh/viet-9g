@@ -3,6 +3,9 @@ import type { VerifiedPackage } from './verified-package';
 const singleDay = 'cách-đăng-ký-4g-viettel-1-ngày-siêu-tốc-giá-rẻ';
 
 export const GUIDE_LINKS: Record<string, string[]> = {
+  'đăng-ký-mạng-viettel-tháng-ưu-đãi-khủng-nhất': ['sd90', 'sd100', 'sd120', 'sd150'],
+  'gói-combo-viettel-data-thoại-rẻ-nhất': ['c150s', '5g280b'],
+  'gói-cước-4g-viettel-không-giới-hạn-dung-lượng': ['sd120', 'sd150'],
   [singleDay]: ['st5k-1-ngay', '5g10'],
   'gói-4g-viettel-rẻ-nhất-cho-học-sinh-sinh-viên': ['sd90', 'sd100'],
   'cach-dang-ky-mang-viettel-cho-sim-moi-kich-hoat': ['sd90', 'sd120'],

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/ung-dung-khong-vao-duoc-4g-viettel",
+  "article_sha256": "7b5bbcbb1c42af857161da52a86cc5b86b0dee63ea58274d8fdf9ce09f2193d8",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Vào web được nhưng một ứng dụng mất mạng 4G Viettel",
+      "src": "/images/guides/ung-dung-khong-vao-duoc-4g-viettel.svg",
+      "h1": "Vào web được nhưng một ứng dụng mất mạng 4G Viettel",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Vào web được nhưng một ứng dụng mất mạng 4G Viettel",
+      "src": "/images/guides/ung-dung-khong-vao-duoc-4g-viettel.svg",
+      "h1": "Vào web được nhưng một ứng dụng mất mạng 4G Viettel",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

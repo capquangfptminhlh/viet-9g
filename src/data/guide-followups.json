@@ -1,0 +1,394 @@
+[
+  {
+    "slug": "cai-apn-viettel-4g-5g-v-internet",
+    "id": "hoi-dap-1",
+    "question": "Bật DNS riêng xong điện thoại báo có mạng nhưng không mở được tên miền thì xử lý thế nào?",
+    "answer": "Trên Android, mở phần Mạng và Internet rồi tìm DNS riêng. Nếu vừa nhập tên máy chủ, hãy ghi lại tên đó, chuyển về Tự động và thử mở lại cùng trang web. So sánh trên Wi-Fi và mạng di động. Nếu cả hai đều truy cập lại được, hãy kiểm tra tên máy chủ với nhà cung cấp DNS trước khi sửa APN của SIM.",
+    "sources": [
+      "https://support.google.com/android/answer/9654714?hl=vi"
+    ]
+  },
+  {
+    "slug": "kiem-tra-toc-do-mang-my-viettel",
+    "id": "hoi-dap-2",
+    "question": "Chỉ chậm khi kết nối VPN công ty qua mạng Viettel thì báo cho ai?",
+    "answer": "Nếu chỉ chậm khi vào VPN công ty, hãy báo bộ phận công nghệ thông tin trước. Ghi thời điểm, vị trí, loại mạng và tác vụ bị chậm. Nếu chính sách công ty cho phép, so sánh tốc độ truy cập cùng một trang công khai khi có và khi không có VPN. Nếu mạng di động cũng chậm ở các ứng dụng khác, gửi kết quả đo đó cho Viettel.",
+    "sources": [
+      "https://support.google.com/android/answer/9089766?hl=vi",
+      "https://speedtest.vn/faq"
+    ]
+  },
+  {
+    "slug": "cach-do-toc-do-4g-5g-viettel",
+    "id": "hoi-dap-3",
+    "question": "Đo tốc độ mạng nhiều lần có làm hao dung lượng SIM không?",
+    "answer": "Khi đo qua SIM, ứng dụng có thể dùng data để tải xuống và gửi dữ liệu thử. Muốn biết mức hao thực tế, ghi số liệu của ứng dụng trong phần sử dụng dữ liệu di động trước khi đo. Chạy một lần rồi đối chiếu lại. Nếu đo bằng trình duyệt, hãy đóng các thẻ khác để hạn chế lưu lượng phát sinh trong lúc thử.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109323",
+      "https://speedtest.vn/faq"
+    ]
+  },
+  {
+    "slug": "loi-khong-dang-ky-duoc-mang-5g-viettel",
+    "id": "hoi-dap-4",
+    "question": "Sau khi bật tiết kiệm pin, vì sao iPhone ít hiện 5G hơn?",
+    "answer": "Apple cho biết trên iPhone 12 và iPhone 13, Chế độ nguồn điện thấp có thể tắt 5G, trừ một số tác vụ như phát video hoặc tải tệp lớn. Hãy thử cùng một tác vụ ở cùng vị trí trước và sau khi tắt chế độ này. Kiểm tra thêm tùy chọn Thoại và dữ liệu của SIM đang dùng trước khi kết luận khu vực mất sóng 5G.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108383"
+    ]
+  },
+  {
+    "slug": "kiem-tra-toc-do-mang-my-viettel",
+    "id": "hoi-dap-5",
+    "question": "Dùng mạng trong thang máy xong ra ngoài vẫn mất kết nối, cần ghi lại gì khi báo lỗi?",
+    "answer": "Ghi thời điểm rời thang máy, tầng bạn đứng, thông báo trên màn hình và khoảng thời gian đến khi có sóng trở lại. Khi ra chỗ thoáng và an toàn, thử gọi điện rồi mở một trang web bằng mạng di động. Nếu máy hiện lại cột sóng nhưng vẫn chưa vào được mạng, báo rõ cả hai mốc thời gian để Viettel dễ kiểm tra.",
+    "sources": [
+      "https://support.apple.com/vi-vn/120000"
+    ]
+  },
+  {
+    "slug": "kiem-tra-sim-viettel-chinh-chu",
+    "id": "hoi-dap-6",
+    "question": "Muốn chuyển quyền sử dụng SIM trong gia đình sang người đang dùng thì cần kiểm tra hồ sơ nào?",
+    "answer": "Trước hết, đối chiếu tên chủ thuê bao với người đang dùng SIM. Nếu hai người khác nhau, hãy hỏi Viettel về thủ tục chuyển quyền sử dụng và giấy tờ cần chuẩn bị cho từng bên. Xác nhận cả hai có cần cùng đến quầy hay được ủy quyền. Nếu chỉ sai chính tả tên của cùng một người, hãy yêu cầu kiểm tra cách cập nhật thông tin.",
+    "sources": [
+      "https://media.vietteltelecom.vn/upload/ckfinder/files/01_Hop%20dong%20DVDD%20tra%20truoc%20CN%20_%20UQ.pdf#page=2"
+    ]
+  },
+  {
+    "slug": "mat-sim-viettel-lam-lai-cap-lai-sim",
+    "id": "hoi-dap-7",
+    "question": "Tìm lại điện thoại sau khi đã báo mất SIM có mở khóa từ xa được không?",
+    "answer": "Hãy liên hệ lại kênh Viettel đã tiếp nhận báo mất và hỏi SIM cũ đang bị khóa tạm thời hay đã được cấp lại. Nếu mới tạm khóa, hỏi cách xác minh để mở lại từ xa cho trường hợp của bạn. Nếu đã nhận SIM thay thế, xác nhận với Viettel SIM nào còn hiệu lực trước khi dùng lại máy vừa tìm thấy.",
+    "sources": [
+      "https://media.vietteltelecom.vn/upload/ckfinder/files/01_Hop%20dong%20DVDD%20tra%20truoc%20CN%20_%20UQ.pdf#page=3"
+    ]
+  },
+  {
+    "slug": "mua-sim-viettel-online-chon-so",
+    "id": "hoi-dap-8",
+    "question": "SIM đặt online đã giao nhưng hệ thống báo chưa hoàn tất kích hoạt thì liên hệ bên nào?",
+    "answer": "Liên hệ kênh Viettel đã tiếp nhận đơn hàng và cung cấp mã đơn cùng thời điểm nhận SIM. Đề nghị kiểm tra riêng trạng thái giao hàng, xác nhận thông tin thuê bao và kích hoạt dịch vụ. Nếu hệ thống còn thiếu bước xác thực, hãy yêu cầu hướng dẫn trên kênh chính thức. Chỉ liên hệ đơn vị vận chuyển nếu thông tin bàn giao có sai lệch.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/mua-sim-data-viettel-luot-web-tha-ga-khong-lo-ve-gia/10574100"
+    ]
+  },
+  {
+    "slug": "esim-viettel-doi-may-quet-lai-qr",
+    "id": "hoi-dap-9",
+    "question": "Máy cũ bị vỡ màn hình, không xác nhận chuyển eSIM được thì còn cách nào?",
+    "answer": "Nếu máy cũ không thể mở khóa hoặc xác nhận, hãy báo rõ tình trạng đó khi yêu cầu Viettel hỗ trợ chuyển eSIM. Chuẩn bị thông tin về mẫu máy mới và hỏi cách xác minh chủ thuê bao để được cấp lại nếu cần. Đừng xóa cấu hình trên máy cũ hoặc thử quét lại mã QR nhiều lần khi chưa rõ mã còn dùng được hay không.",
+    "sources": [
+      "https://support.apple.com/vi-vn/118669",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/esim-5g-viettel-loi-ich-thiet-bi-ho-tro-va-cach-kich-hoat/10391888"
+    ]
+  },
+  {
+    "slug": "dung-esim-va-sim-vat-ly-viettel-cung-luc",
+    "id": "hoi-dap-10",
+    "question": "Tắt tạm một eSIM trong cài đặt có đồng nghĩa với hủy số không?",
+    "answer": "Tắt đường dây eSIM trong cài đặt chỉ thay đổi cách điện thoại sử dụng đường dây đó. Nếu muốn ngừng gói cước hoặc chấm dứt dịch vụ, bạn cần gửi yêu cầu riêng cho nhà mạng và kiểm tra xác nhận. Đừng xóa eSIM chỉ để tạm ngưng sử dụng vì sau đó bạn có thể phải xin cấp lại cấu hình.",
+    "sources": [
+      "https://support.apple.com/vi-vn/102421",
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "slug": "iphone-dung-2-esim-viettel-cung-luc",
+    "id": "hoi-dap-11",
+    "question": "iPhone báo hết chỗ thêm gói di động thì làm sao xác định eSIM nào còn dùng?",
+    "answer": "Mở phần Di động trên iPhone, chọn từng đường dây rồi ghi lại nhãn, số điện thoại và nhà mạng. So sánh với các số còn hoạt động trong tài khoản của bạn, kể cả số du lịch hoặc số công việc. Đừng dựa riêng vào trạng thái đang tắt để quyết định xóa. Nếu chưa nhận ra một eSIM, hỏi nhà mạng về khả năng cấp lại trước khi gỡ.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109317",
+      "https://support.apple.com/vi-vn/102421"
+    ]
+  },
+  {
+    "slug": "viettel-co-4g-nhung-khong-goi-duoc-sau-tat-2g",
+    "id": "hoi-dap-12",
+    "question": "Tôi đang nghe máy mà không biết có cuộc gọi khác, làm sao kiểm tra cuộc gọi chờ?",
+    "answer": "Nhờ người khác gọi vào đúng số bạn đang nghe máy. Nếu không có tín hiệu báo, tìm mục Chờ cuộc gọi trong cài đặt điện thoại và hỏi Viettel xem thuê bao đã hỗ trợ tính năng này chưa. Trên iPhone dùng SIM kép, cuộc gọi đến số còn lại còn phụ thuộc cấu hình của từng đường dây. Hãy thử riêng từng tình huống.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "slug": "dung-esim-va-sim-vat-ly-viettel-cung-luc",
+    "id": "hoi-dap-13",
+    "question": "Đang gọi trên SIM phụ thì SIM data mất mạng, do gói hay do điện thoại?",
+    "answer": "Hãy kiểm tra đường dây nào đang gọi và đường dây nào được chọn cho dữ liệu di động. Trên iPhone dùng SIM kép, xem tùy chọn Cho phép chuyển đổi dữ liệu di động. Nếu định bật, kiểm tra cách tính cước dữ liệu trên SIM phụ trước. Thử mở lại cùng trang web trong lúc gọi và sau khi kết thúc cuộc gọi để đối chiếu.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "slug": "esim-viettel-khong-gui-duoc-sms-do-loi-he-thong",
+    "id": "hoi-dap-14",
+    "question": "Vì sao SMS gửi cho mọi người được trừ một người nhận?",
+    "answer": "Mở một cuộc trò chuyện mới và nhập lại số người nhận, kể cả mã quốc gia nếu cần. So sánh với số trong danh bạ và xem liên hệ có nằm trong danh sách chặn không. Hỏi người nhận xem họ có nhận được SMS của người khác không. Khi chỉ một liên hệ gặp lỗi, hãy kiểm tra các bước này trước khi thay đổi cài đặt chung của SIM.",
+    "sources": [
+      "https://support.google.com/messages/answer/9077245?hl=vi"
+    ]
+  },
+  {
+    "slug": "quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp",
+    "id": "hoi-dap-15",
+    "question": "Chỉ thiếu tin nhắn mã xác nhận của một ứng dụng trong nước thì cần liên hệ ai?",
+    "answer": "Kiểm tra số đã liên kết với ứng dụng rồi mở danh sách tin nhắn từ người gửi không xác định và thư rác. Nếu vẫn nhận được SMS thông thường và chỉ thiếu mã của một dịch vụ, hãy báo bộ phận hỗ trợ của dịch vụ đó kèm thời điểm yêu cầu. Khi nhiều nguồn gửi cùng gặp lỗi, liên hệ Viettel. Giữ kín mã xác thực.",
+    "sources": [
+      "https://support.apple.com/vi-vn/102606"
+    ]
+  },
+  {
+    "slug": "tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai",
+    "id": "hoi-dap-16",
+    "question": "Có nhiều gói cùng hoạt động thì phần data nào được trừ trước?",
+    "answer": "Ghi lại tên từng gói, phần data được tặng và mốc hết hạn trong tài khoản. Đọc điều kiện dùng đồng thời, nhất là mục ưu tiên trừ dung lượng của từng mã. Nếu chưa rõ, hãy hỏi Viettel gói nào bị trừ khi mở ứng dụng bạn thường dùng và khi vào một trang web khác. Tránh suy ra thứ tự chỉ từ ngày đăng ký.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/bat-mi-4-cach-kiem-tra-thong-tin-luu-luong-goi-cuoc-viettel/12831304/"
+    ]
+  },
+  {
+    "slug": "cach-huy-gia-han-4g-viettel",
+    "id": "hoi-dap-17",
+    "question": "Đã báo dừng gia hạn nhưng vẫn có tin nhắc gia hạn, cần xử lý gì?",
+    "answer": "Mở lại tin nhắn phản hồi sau yêu cầu dừng gia hạn, đối chiếu đúng mã gói và thời điểm gửi. Kiểm tra xem tin đó xác nhận đã xử lý hay còn yêu cầu bạn thực hiện bước tiếp theo. Nếu trạng thái trên ứng dụng khác nội dung phản hồi, hãy nhờ Viettel đối soát trước khi gửi lệnh khác, nhất là lệnh hủy ngay gói đang dùng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K"
+    ]
+  },
+  {
+    "slug": "chon-goi-viettel-30-180-360-ngay",
+    "id": "hoi-dap-18",
+    "question": "Đã đóng tiền gói dài kỳ nhưng muốn chuyển sang trả sau thì phần còn lại xử lý ra sao?",
+    "answer": "Trước khi đổi sang trả sau, ghi lại mã gói dài kỳ, số kỳ còn lại và ngày dự kiến chuyển đổi. Đề nghị Viettel xác nhận riêng cách xử lý số dư tài khoản và phần gói đã thanh toán trước. Nếu không được bảo lưu, hãy so thời điểm chuyển ngay với lúc hết kỳ. Chỉ tính khoản hoàn tiền khi có xác nhận cho chính hợp đồng của bạn.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/giai-dap-chuyen-tu-tra-truoc-sang-tra-sau-co-mat-tien-trong-tai-khoan-khong/13181656"
+    ]
+  },
+  {
+    "slug": "loi-dang-ky-4g-viettel-khong-thanh-cong-va-cach-khac-phuc",
+    "id": "hoi-dap-19",
+    "question": "Đăng ký trên ứng dụng báo có yêu cầu khác đang xử lý thì có nên đổi kênh không?",
+    "answer": "Khoan đăng ký lại qua SMS hoặc một ứng dụng khác. Ghi mã gói, thời điểm gửi và thông báo đang xử lý, rồi kiểm tra danh sách gói hoạt động cùng các tin nhắn xác nhận. Nếu chưa xác định được kết quả, hãy gửi mã yêu cầu cho kênh hỗ trợ Viettel và hỏi khi nào có thể thử lại mà không tạo thêm giao dịch.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-tra-cuu-cuoc-tren-my-viettel-don-gian-nhat/19884476",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "slug": "doi-diem-viettel-plus-sang-data",
+    "id": "hoi-dap-20",
+    "question": "Đã trừ điểm đổi data nhưng chưa thấy dung lượng cộng vào đâu thì tra thế nào?",
+    "answer": "Mở Viettel++ trong Viettel Tammi, chọn đúng số nhận data và xem lịch sử đổi điểm. Đối chiếu thời gian, tên phần thưởng, hạn dùng và thông báo kết quả. Nếu giao dịch đã hoàn tất, kiểm tra cả phần quà tặng thay vì chỉ nhìn dung lượng gói chính. Nếu vẫn chưa thấy data, lưu mã giao dịch để nhờ Viettel kiểm tra trước khi đổi lần nữa.",
+    "sources": [
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/tinh-nang-doi-diem-tren-098-da-duoc-nang-cap-len-viettel-tammi/18325064"
+    ]
+  },
+  {
+    "slug": "tra-cuu-tien-do-chuyen-mang-giu-so-viettel",
+    "id": "hoi-dap-21",
+    "question": "Chuyển mạng giữ số bị từ chối do cam kết đang còn hiệu lực thì tra thông tin nào?",
+    "answer": "Hãy hỏi nhà mạng đang quản lý số của bạn xem cam kết nào còn hiệu lực, ngày kết thúc và điều kiện để hoàn tất cam kết. Đối chiếu với hợp đồng hoặc phụ lục đã ký khi mua máy hay đăng ký gói. Sau khi nhà mạng chuyển đi xác nhận tình trạng đã cập nhật, kiểm tra hồ sơ hiện tại với Viettel trước khi nộp lại.",
+    "sources": [
+      "https://international.viettel.vn/customer/news/detail/hon-2-tuan-nua-thue-bao-vinaphone-mobifone-viettel-bat-dau-duoc-chuyen-mang-giu-nguyen-so"
+    ]
+  },
+  {
+    "slug": "esim-viettel-co-phat-wifi-hotspot",
+    "id": "hoi-dap-22",
+    "question": "Máy tính kết nối được điểm phát nhưng hiện Không có Internet thì kiểm tra ở đâu?",
+    "answer": "Tắt Wi-Fi trên điện thoại phát mạng rồi thử mở một trang web bằng dữ liệu di động. Nếu điện thoại vào được, hãy thử kết nối thêm một thiết bị với cùng điểm phát. Khi chỉ máy tính báo mất Internet, ngắt rồi kết nối lại đúng tên mạng trên máy tính. Nếu mọi thiết bị đều gặp lỗi, kiểm tra cài đặt điểm phát và điều kiện chia sẻ của gói.",
+    "sources": [
+      "https://support.google.com/android/answer/9059108?hl=vi",
+      "https://support.apple.com/vi-vn/119837"
+    ]
+  },
+  {
+    "slug": "esim-viettel-co-phat-wifi-hotspot",
+    "id": "hoi-dap-23",
+    "question": "Điểm phát Wi-Fi tự tắt khi tôi để điện thoại nghỉ, có phải do hết data không?",
+    "answer": "Chưa thể kết luận đã hết data. Một số điện thoại Android có tùy chọn tự tắt điểm phát khi không còn thiết bị kết nối. Mở phần cài đặt điểm phát, xem thời gian chờ và kiểm tra máy tính có ngắt Wi-Fi khi nghỉ không. Sau đó thử dùng mạng ngay trên điện thoại và đối chiếu dung lượng còn lại với nhà mạng.",
+    "sources": [
+      "https://support.google.com/android/answer/9059108?hl=vi"
+    ]
+  },
+  {
+    "slug": "goi-data-viettel-phat-wifi-cho-laptop",
+    "id": "hoi-dap-24",
+    "question": "Làm sao biết thiết bị nào đang nối vào Wi-Fi phát từ điện thoại của mình?",
+    "answer": "Tìm mục Thiết bị đã kết nối trong cài đặt điểm phát, chẳng hạn trên Xiaomi 14T. Nếu máy chỉ hiển thị số lượng, hãy lần lượt ngắt Wi-Fi trên từng thiết bị của bạn rồi quan sát con số thay đổi. Khi còn kết nối lạ, tắt chia sẻ, xem lại quyền truy cập của gia đình và đổi mật khẩu trước khi kết nối lại.",
+    "sources": [
+      "https://www.mi.com/uk/support/faq/details/KA-503670/",
+      "https://support.apple.com/vi-vn/111785"
+    ]
+  },
+  {
+    "slug": "goi-data-viettel-phat-wifi-cho-laptop",
+    "id": "hoi-dap-25",
+    "question": "Khi máy tính dùng Wi-Fi từ SIM, làm sao hạn chế ứng dụng chạy nền trên Windows?",
+    "answer": "Trên Windows, mở Cài đặt, chọn Mạng và Internet rồi chọn mạng Wi-Fi do điện thoại phát. Trong thuộc tính của mạng đó, bật tùy chọn kết nối tính theo lưu lượng sử dụng. Một số ứng dụng vẫn có thể truyền dữ liệu. Nếu đang dùng SIM để họp, hãy kiểm tra thêm hàng đợi tải tệp và tạm dừng đồng bộ ảnh trong từng ứng dụng.",
+    "sources": [
+      "https://support.microsoft.com/vi-vn/windows/experience/connectivity-networking/metered-connections-in-windows"
+    ]
+  },
+  {
+    "slug": "goi-data-viettel-du-lich-trong-nuoc",
+    "id": "hoi-dap-26",
+    "question": "Wi-Fi khách sạn đã kết nối nhưng không hiện trang đăng nhập thì tiếp tục thế nào?",
+    "answer": "Hỏi lễ tân tên Wi-Fi chính xác và cách đăng nhập. Trên iPhone, mở Cài đặt, chọn Wi-Fi rồi chạm vào tên mạng của khách sạn và chờ màn hình chào mừng. Nếu máy từng tự đăng nhập, mở thông tin mạng và kiểm tra tùy chọn Tự động đăng nhập. Tạm tắt dữ liệu di động khi thử để biết điện thoại có thực sự vào mạng qua Wi-Fi không.",
+    "sources": [
+      "https://support.apple.com/vi-vn/102554"
+    ]
+  },
+  {
+    "slug": "nap-the-cao-viettel-bang-ma-the",
+    "id": "hoi-dap-27",
+    "question": "Thẻ cào bị rách mất một phần mã nhưng vẫn còn số sê-ri thì có thể nhờ kiểm tra không?",
+    "answer": "Giữ nguyên chiếc thẻ, phần mã còn đọc được và biên nhận mua thẻ nếu có. Viettel từng hướng dẫn tra cứu tình trạng thẻ bằng số sê-ri. Hãy kiểm tra xem ứng dụng hiện có mục tra cứu thẻ cào hay hỏi điểm giao dịch về cách xử lý thẻ hỏng. Tránh thử đoán phần mã bị mất hoặc đăng ảnh thẻ lên nhóm cộng đồng.",
+    "sources": [
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/nap-the-cao-bang-so-seri-qua-my-viettel-co-duoc-khong/17640668"
+    ]
+  },
+  {
+    "slug": "nap-tien-viettel-tra-truoc-online",
+    "id": "hoi-dap-28",
+    "question": "Nạp tiền thành công nhưng số dư tăng ít hơn số đã nạp thì tra khoản nào?",
+    "answer": "Trước tiên, đối chiếu số nhận và số tiền trên biên nhận với tài khoản chính của SIM. Kiểm tra xem bạn có từng ứng tiền chưa hoàn hay không, vì khoản ứng và phí có thể được thu ở lần nạp tiếp theo. Sau đó, tra các giao dịch gia hạn và phí dịch vụ quanh giờ nạp. Nếu vẫn còn chênh lệch, lưu mã giao dịch để hỏi Viettel.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/mach-ban-cach-kiem-tra-tai-sao-dien-thoai-bi-tru-tien-qua-my-viettel/10785576",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-ung-tien-viettel-don-gian-nhanh-chong-khi-co-nhu-cau/13223820"
+    ]
+  },
+  {
+    "slug": "thanh-toan-cuoc-tra-sau-viettel-online",
+    "id": "hoi-dap-29",
+    "question": "Cước tạm tính cao hơn số tiền cần thanh toán kỳ này thì phải đối chiếu thế nào?",
+    "answer": "Hãy đặt hóa đơn đã phát hành cạnh màn hình thanh toán và đối chiếu số hợp đồng, kỳ cước, ngày chốt và khoản đã trả. Xem riêng mục nợ cước và cước tạm tính. Nếu các khoản phát sinh nằm sau ngày chốt, hỏi Viettel chúng sẽ được ghi vào hóa đơn nào. Xác nhận số còn phải trả của kỳ đã chốt trước khi thanh toán.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/thanh-toan-online-cuoc-viettel-moi-luc-moi-noi-voi-my-viettel/12788340/"
+    ]
+  },
+  {
+    "slug": "tra-cuu-hoa-don-dien-tu-viettel",
+    "id": "hoi-dap-30",
+    "question": "Công ty cần nhận hóa đơn điện tử hằng tháng qua email thì kiểm tra đăng ký ở đâu?",
+    "answer": "Nhờ người quản lý hợp đồng dịch vụ của công ty kiểm tra địa chỉ email nhận hóa đơn đã đăng ký với Viettel. Nếu cần đổi địa chỉ hoặc thêm người nhận, hỏi đầu mối phụ trách doanh nghiệp về cách xác nhận thay đổi và kỳ bắt đầu áp dụng. Trong lúc chờ, kế toán có thể đề nghị người được phân quyền tra cứu hóa đơn đã phát hành.",
+    "sources": [
+      "https://solutions.viettel.vn/vi/hoa-don-dien-tu-dich-vu-vien-thong",
+      "https://www.viettel.vn/tra-cuu-hoa-don-dien-tu"
+    ]
+  },
+  {
+    "slug": "tra-cuu-hoa-don-dien-tu-viettel",
+    "id": "hoi-dap-31",
+    "question": "Kế toán cần cả tệp XML và bản xem hóa đơn điện thoại thì tải ở đâu?",
+    "answer": "Tra cứu hóa đơn dịch vụ trên cổng chính thức của Viettel bằng đúng loại dịch vụ, số liên hệ và khoảng ngày lập. Chọn hóa đơn cần đối chiếu rồi xem các định dạng được phép tải. Nếu chỉ có bản xem, nhờ người quản lý hợp đồng liên hệ Viettel để hỏi cách nhận XML. Đối chiếu số hóa đơn và ngày lập giữa các tệp trước khi lưu.",
+    "sources": [
+      "https://www.viettel.vn/tra-cuu-hoa-don-dien-tu"
+    ]
+  },
+  {
+    "slug": "kiem-tra-dieu-kien-goi-data-roaming-viettel",
+    "id": "hoi-dap-32",
+    "question": "Chỉ quá cảnh ở sân bay nước khác, gói roaming cho điểm đến có dùng được không?",
+    "answer": "Hãy kiểm tra riêng nước quá cảnh trong danh sách địa bàn áp dụng của đúng mã gói. Nếu có tên nước đó, xem tiếp nhà mạng đối tác tại sân bay và mốc bắt đầu tính thời hạn. Khi chưa xác nhận được phạm vi sử dụng, bạn có thể giữ chuyển vùng dữ liệu ở trạng thái tắt và dùng Wi-Fi của sân bay nếu cần.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/diem-danh-cac-goi-data-roaming-khong-gioi-han-viettel/18303500"
+    ]
+  },
+  {
+    "slug": "goi-roaming-viettel-co-tu-gia-han-khong",
+    "id": "hoi-dap-33",
+    "question": "Gói roaming hết hạn theo giờ Việt Nam hay giờ nước đang đến?",
+    "answer": "Xem đủ ngày, giờ và múi giờ trong tin nhắn xác nhận cùng điều khoản của mã gói. Nếu đăng ký hẹn ngày, đọc riêng mốc bắt đầu và mốc hết hạn. Khi thông báo chỉ ghi giờ mà thiếu múi giờ, hãy hỏi Viettel trước khi quy đổi sang giờ địa phương. Ghi lời nhắc trên điện thoại theo mốc đã được xác nhận.",
+    "sources": [
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/viettel-tien-phong-trien-khai-tinh-nang-dang-ky-hen-ngay-cho-cac-goi-cuoc-roaming/10523976"
+    ]
+  },
+  {
+    "slug": "kiem-tra-dieu-kien-goi-data-roaming-viettel",
+    "id": "hoi-dap-34",
+    "question": "Chuyến đi qua nhiều nước liên tiếp có phải kích hoạt lại gói roaming ở mỗi chặng không?",
+    "answer": "Trước mỗi chặng, đối chiếu mã gói với danh sách quốc gia và mạng đối tác tại điểm đến kế tiếp. Kiểm tra thời hạn, số dư và điều kiện tiếp tục dùng gói sau khi sang nước khác. Nếu trước đó đã chọn mạng thủ công, hãy trả về chế độ tự động khi đổi quốc gia. Chờ xác nhận kết nối đúng mạng trước khi dùng data.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/diem-danh-cac-goi-data-roaming-khong-gioi-han-viettel/18303500",
+      "https://media.vietteltelecom.vn/upload/InternationalMessagePrice/e2/99/9e/c4b3c6195f1625a2348d376cafac129dbdb253b3.pdf"
+    ]
+  },
+  {
+    "slug": "goi-dre-viettel-roaming-nhan-otp",
+    "id": "hoi-dap-35",
+    "question": "Giữ SIM Việt Nam nhận tin nhưng chuyển tiếp cuộc gọi khi đi nước ngoài cần kiểm tra cước gì?",
+    "answer": "Hỏi Viettel cách tính cước cho từng trường hợp bạn dự định dùng, chẳng hạn chuyển mọi cuộc gọi hoặc chỉ chuyển khi máy bận, mất sóng hay không trả lời. Nêu rõ quốc gia đang đến và số nhận chuyển tiếp thuộc mạng nào, ở nước nào. Kiểm tra riêng chi phí nhận cuộc gọi khi chuyển vùng, chi phí chuyển tiếp và điều kiện nhận SMS trên SIM gốc.",
+    "sources": [
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/tong-hop-thong-tin-ve-dich-vu-chuyen-vung-quoc-te-cua-viettel/16948020"
+    ]
+  },
+  {
+    "slug": "topic-b1-roaming-chon-mang-thu-cong",
+    "id": "hoi-dap-36",
+    "question": "Từ nước ngoài về Việt Nam mà máy vẫn báo chỉ gọi khẩn cấp thì xử lý thế nào?",
+    "answer": "Kiểm tra đường dây Viettel đã được bật lại sau chuyến đi chưa. Nếu đã chọn mạng thủ công ở nước ngoài, chuyển về chế độ chọn mạng tự động để máy quét lại mạng trong nước. Thử bật rồi tắt chế độ máy bay ở nơi thoáng. Nếu máy vẫn báo chỉ gọi khẩn cấp, liên hệ Viettel qua Wi-Fi hoặc một số khác để kiểm tra trạng thái SIM.",
+    "sources": [
+      "https://media.vietteltelecom.vn/upload/InternationalMessagePrice/e2/99/9e/c4b3c6195f1625a2348d376cafac129dbdb253b3.pdf",
+      "https://support.apple.com/vi-vn/120000"
+    ]
+  },
+  {
+    "slug": "goi-data-viettel-du-lich-trong-nuoc",
+    "id": "hoi-dap-37",
+    "question": "Tải bản đồ trước chuyến đi có giúp tiết kiệm data và còn dùng được chức năng nào?",
+    "answer": "Nếu dùng Google Maps trên Android, tải trước qua Wi-Fi khu vực bao trọn tuyến đường dự định lái xe. Khi mất mạng, bạn vẫn có thể dùng chỉ đường ô tô trong phần bản đồ đã lưu. Thông tin giao thông trực tiếp, tuyến thay thế và chỉ đường đi bộ, xe đạp hoặc phương tiện công cộng cần kết nối. Hãy thử mở tuyến trước lúc khởi hành.",
+    "sources": [
+      "https://support.google.com/maps/answer/6291838?hl=vi"
+    ]
+  },
+  {
+    "slug": "goi-cuoc-data-la-gi",
+    "id": "hoi-dap-38",
+    "question": "Đã kết nối Wi-Fi yếu mà máy vẫn trừ dữ liệu di động, tìm tùy chọn tự chuyển mạng ở đâu?",
+    "answer": "Trên iPhone đã cập nhật, vào Cài đặt, chọn Wi-Fi, bật Wi-Fi rồi cuộn xuống Hỗ trợ kết nối. Trên phiên bản cũ, tìm Hỗ trợ Wi-Fi trong mục Di động. Tính năng này có thể chuyển sang dùng mạng di động khi Wi-Fi yếu. Ghi lượng data đã dùng của ứng dụng, thử lại cùng tác vụ khi tắt tùy chọn này rồi so sánh. Nếu dữ liệu vẫn tăng, kiểm tra thêm các ứng dụng khác hoạt động trong khoảng thời gian đó.",
+    "sources": [
+      "https://support.apple.com/vi-vn/127686"
+    ]
+  },
+  {
+    "slug": "goi-viettel-hoc-online-theo-so-tiet",
+    "id": "hoi-dap-39",
+    "question": "Học trực tuyến bằng SIM, bật chia sẻ màn hình có làm tăng data như bật camera không?",
+    "answer": "Chia sẻ màn hình và bật camera có thể dùng lượng data khác nhau. Trang trình chiếu ít chuyển động cũng khác với video chạy trên màn hình. Hãy thử hai phiên học có cùng thời lượng trên cùng thiết bị và đường truyền. Phiên đầu chỉ bật camera, phiên sau chỉ chia sẻ tài liệu. Ghi chênh lệch trên bộ đếm dữ liệu sau mỗi lần thử.",
+    "sources": [
+      "https://learn.microsoft.com/en-us/microsoftteams/prepare-network/"
+    ]
+  },
+  {
+    "slug": "goi-viettel-livestream-ban-hang",
+    "id": "hoi-dap-40",
+    "question": "Livestream đang bán hàng mà đổi từ Wi-Fi sang 4G có bị ngắt phiên không?",
+    "answer": "Phiên phát có thể bị gián đoạn khi đổi kết nối. Trước buổi bán hàng, hãy tạo một phiên thử riêng nếu nền tảng hỗ trợ. Nhờ người xem từ mạng khác theo dõi hình và tiếng trong lúc bạn chuyển từ Wi-Fi sang 4G. Kiểm tra ứng dụng có nối lại đúng phiên cũ hay yêu cầu phát lại. Chuẩn bị sẵn cách thông báo cho khách nếu phiên bị ngắt.",
+    "sources": [
+      "https://support.google.com/youtube/answer/2853856?hl=vi"
+    ]
+  },
+  {
+    "slug": "camera-4g-viettel-tinh-data-tai-clip-chuyen-dong",
+    "id": "hoi-dap-41",
+    "question": "Camera dùng SIM ghi liên tục lên đám mây thì tính data khác gì gửi clip khi có chuyển động?",
+    "answer": "Kiểm tra mẫu camera có hỗ trợ tải liên tục lên đám mây hay chỉ ghi liên tục vào thẻ nhớ. Nếu thực sự truyền liên tục, lấy tốc độ gửi trung bình tính bằng Mbps nhân số giây truyền rồi chia 8 để ước tính MB. Với chế độ gửi clip, cộng dung lượng các tệp đã tải lên. Cả hai cách đều cần tính thêm lượt xem trực tiếp và dữ liệu phát sinh.",
+    "sources": [
+      "https://support.reolink.com/articles/360025099173-How-Much-Data-Will-be-Consumed-to-Upload-Cloud-Recordings-for-Reolink-Go-Series/?search=cloud&slug=cloud",
+      "https://support.reolink.com/articles/360008997773-How-Much-Data-Do-Reolink-4G-Cameras-Need-in-Normal-Usage/?slug=sim-card"
+    ]
+  },
+  {
+    "slug": "chon-goi-viettel-choi-game-ping-khong-on-dinh",
+    "id": "hoi-dap-42",
+    "question": "Tải lại tài nguyên trò chơi sau khi cập nhật khác gì cập nhật ứng dụng trên cửa hàng?",
+    "answer": "Sau khi cửa hàng ứng dụng báo cập nhật xong, hãy mở trò chơi khi vẫn còn Wi-Fi. Kiểm tra xem trò chơi có yêu cầu tải thêm bản đồ, âm thanh hoặc hình ảnh không. Trên Android, bạn có thể chọn cập nhật ứng dụng qua Wi-Fi trong Google Play. Hãy xem riêng tùy chọn tải tài nguyên trong trò chơi trước khi chuyển sang dùng SIM.",
+    "sources": [
+      "https://support.google.com/googleplay/answer/113412?hl=vi",
+      "https://lienquan.garena.vn/chi-tiet-ban-cap-nhat-vet-nut-thoi-khong-29-09-2026/"
+    ]
+  }
+]

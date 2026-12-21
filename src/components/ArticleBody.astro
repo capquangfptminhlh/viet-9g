@@ -8,7 +8,14 @@ const current = new Set(getPackageRoutes(catalog).map(p => p.id.toLowerCase()));
 const raw = await Astro.slots.render('default');
 // Only normalize the site's own compiled Markdown links and image paths.
 // The template places the heading before the table of contents.
-const html = raw.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, '').replace(/(<(?:a|img)\b[^>]*?\s(?:href|src)=")([^"]+)"/gi,
+const localized = raw.replace(
+  /<li>([A-Z0-9]+) is listed at (\d+),(\d{3})đ for (\d+) days with (?:\d+GB high-speed data \()?(\d+(?:\.\d+)?)GB\/day[^<]*<\/li>/g,
+  (_, code, thousands, rest, days, daily) =>
+    '<li>Ở thời điểm viết bài, ' + code + ' có giá ' + thousands + '.' + rest +
+    'đ cho ' + days + ' ngày, với ' + daily.replace('.', ',') + ' GB mỗi ngày. ' +
+    'Xem nguồn cuối bài để đối chiếu các quyền lợi đi kèm tại thời điểm đó.</li>',
+);
+const html = localized.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, '').replace(/(<(?:a|img)\b[^>]*?\s(?:href|src)=")([^"]+)"/gi,
   (_whole, attr, url) => attr + resolveGuideLink(url, current) + '"');
 ---
 <Fragment set:html={html} />

@@ -1,4 +1,6 @@
 ---
+import followups from '../../data/guide-followups.json';
+import readingGroups from '../../data/guide-reading-groups.json';
 import { articleInfo } from '../../lib/article-info';
 import ArticleBody from '../../components/ArticleBody.astro';
 import { getCollection } from 'astro:content';
@@ -12,17 +14,28 @@ import { getVerifiedPackages } from '../../data/verified-package';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('posts')).filter(isPrimaryGuide);
+  const titles = new Map(posts.map(post => [post.slug, articleInfo(post).title]));
+  function related(slug: string) {
+    const candidates = new Set(readingGroups.filter(group => group.includes(slug)).flat());
+    candidates.delete(slug);
+    return [...candidates].flatMap(other => {
+      const title = titles.get(other);
+      return title ? [{slug: other, title}] : [];
+    });
+  }
   return posts.map((entry: any) => ({
     params: { slug: entry.slug },
-    props: { entry },
+    props: { entry, reading: related(entry.slug) },
   }));
 }
 
 interface Props {
   entry: any;
+  reading: {slug: string; title: string}[];
 }
 
-const { entry } = Astro.props;
+const { entry, reading } = Astro.props;
+const questions = followups.filter(item => item.slug === entry.slug);
 // @ts-ignore
 const { Content, headings } = await entry.render();
 const sections = headings.filter((h: {depth:number}) => h.depth === 2);
@@ -37,6 +50,12 @@ const showArchiveNote = info.archive || (hasFigures && !citesCurrentOffers(entry
 
 const displayTitle = info.title;
 const seoTitle = entry.data?.title || displayTitle;
+const historicReview = entry.slug.startsWith('b4-review-');
+const codes = new Set<string>((entry.body ?? '').toUpperCase().match(/\b[A-Z0-9]+\b/g) ?? []);
+const comparisons = offers.filter(pkg => info.guide
+  ? relatedPackageLinks.some(link => link.href === '/goi-cuoc/' + pkg.id)
+  : showArchiveNote && codes.has(pkg.code)).slice(0, 6);
+const citations = [...new Set([...info.citations, ...questions.flatMap(q => q.sources), ...comparisons.map(p => p.sourceUrl)])];
 const publishedTime = entry.data?.date instanceof Date ? entry.data.date.toISOString() : undefined;
 
 // Hàm chọn ảnh minh họa cao cấp khớp chính xác với từng nội dung bài viết
@@ -117,10 +136,10 @@ function getPostImage(slug: string, title: string) {
 const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTitle);
 ---
 <BaseLayout
-  title={`${seoTitle} | TraCuuGoiCuoc.com`}
+  title={`${historicReview ? displayTitle : seoTitle} | TraCuuGoiCuoc.com`}
   description={info.summary}
   modifiedTime={modified?.toISOString()}
-  citation={info.citations}
+  citation={citations}
   image={heroImage}
   canonical={`/posts/${entry.slug}`}
   pageType="article"
@@ -158,6 +177,25 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
         </div>
         <article class="viettel-post-content">
           <h1>{displayTitle}</h1>
+          {historicReview && (
+            <p>Bài này lưu lại ưu đãi từng được công bố cho gói cước. Hãy <a href="/goi-cuoc">so sánh các gói đang được giới thiệu</a> trước khi đăng ký. Đối chiếu dung lượng được cấp mỗi ngày với tổng dung lượng cả kỳ và kiểm tra yêu cầu về loại thuê bao.</p>
+          )}
+          {comparisons.length > 0 && (
+            <section class="archive-note" aria-label="Gói đã đối chiếu">
+              <strong>{info.guide ? 'Một số gói để bạn đối chiếu' : 'Thông số trong danh mục đã kiểm tra'}</strong>
+              <ul>
+                {comparisons.map(pkg => (
+                  <li>
+                    <a href={'/goi-cuoc/' + pkg.id}>{pkg.code}</a>
+                    {' · ' + pkg.priceVnd.toLocaleString('vi-VN') + 'đ cho ' + pkg.durationDays + ' ngày · ' + pkg.dataLimit + ' · '}
+                    <a href={pkg.sourceUrl}>Nguồn Viettel</a>
+                    {' (' + new Date(pkg.updatedAt).toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'}) + ')'}
+                  </li>
+                ))}
+              </ul>
+              <p>Kiểm tra ưu đãi dành riêng cho số của bạn trên ứng dụng của Viettel trước khi chọn.</p>
+            </section>
+          )}
           {info.guide ? (
             <section>
               <p>{info.guide.answer}</p>
@@ -178,7 +216,7 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
           ) : (
             <>
               {showArchiveNote && <p class="archive-note">Thông tin lưu trữ theo ngày viết. Giá và ưu đãi bên dưới có thể đã thay đổi. Hãy kiểm tra trên My Viettel trước khi đăng ký.</p>}
-              {sections.length >= 3 && (
+              {!historicReview && sections.length >= 3 && (
                 <nav aria-label="Mục lục" class="article-toc">
                   <strong>Trong bài này</strong>
                   <ul>{sections.map((section: {slug:string; text:string}) => (
@@ -186,10 +224,39 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
                   ))}</ul>
                 </nav>
               )}
-              <ArticleBody><Content /></ArticleBody>
+              {historicReview ? (
+                <details data-nosnippet>
+                  <summary class="cursor-pointer py-3 font-bold">Xem bài đánh giá và thông số tại ngày viết</summary>
+                  <ArticleBody><Content /></ArticleBody>
+                </details>
+              ) : <ArticleBody><Content /></ArticleBody>}
             </>
           )}
+          {questions.length > 0 && (
+            <section aria-label="Câu hỏi bổ sung">
+              <h2>Câu hỏi liên quan</h2>
+              {questions.map(({id, question, answer, sources}) => (
+                <section>
+                  <h3 id={id}>{question}</h3>
+                  <p>{answer}</p>
+                  <p class="text-sm">Đọc thêm {sources.map((url, i) => (
+                    <>{i > 0 && ' · '}<a href={url}>{new URL(url).hostname}</a></>
+                  ))}</p>
+                </section>
+              ))}
+            </section>
+          )}
         </article>
+        {reading.length > 0 && (
+          <nav aria-label="Hướng dẫn liên quan" class="mt-8 rounded-2xl bg-slate-50 p-5">
+            <h2 class="text-lg font-bold text-slate-900">Hướng dẫn liên quan</h2>
+            <ul class="mt-2 divide-y divide-slate-200">
+              {reading.map(link => (
+                <li><a class="flex min-h-12 items-center py-3 text-sm font-semibold text-red-700 hover:underline" href={'/posts/' + link.slug}>{link.title}</a></li>
+              ))}
+            </ul>
+          </nav>
+        )}
         {relatedPackageLinks.length > 0 && (
           <aside class="mt-10 rounded-2xl border border-red-100 bg-red-50 p-6" aria-label="Gói cước liên quan">
             <h2 class="text-lg font-extrabold text-gray-900">Gói cước liên quan</h2>

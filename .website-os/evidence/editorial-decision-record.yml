@@ -1,19 +1,19 @@
 version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
-observation_date: '2026-12-20'
-primary_keyword: eSIM Viettel cho khách quốc tế đến Việt Nam
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming
+observation_date: '2026-12-21'
+primary_keyword: ứng dụng không vào được 4G Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/ung-dung-khong-vao-duoc-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming.svg
+image_path: /images/guides/ung-dung-khong-vao-duoc-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-20-combined/15-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/01-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/118227
-- https://nine.vietteltelecom.vn/vx/tin-tuc/chi-tiet/viettel-esim-phone-number-how-to-get-a-new-number-find-it/16304128
-reason: So sánh nhu cầu số nội địa và dữ liệu của khách đến Việt Nam, khác roaming cho thuê bao Việt ra nước ngoài.
-intent_review: Đến Việt Nam một tuần muốn dùng data nội địa và giữ số nước ngoài nhận OTP thì làm thế nào?
-scope_note: Bài hướng dẫn mới theo yêu cầu ngày 20/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: d8528b6666f02fca4345a90d2bf0b16ea0c543194524c308b2a7bd436600bf07
-markdown_sha256: e6544fae0474f4fb44426d52cb4c70129ca83910c612995b3f25f17f23f89927
+- https://support.apple.com/vi-vn/109323
+- https://support.google.com/pixelphone/answer/2819524/
+reason: Khoanh vùng quyền dùng dữ liệu di động của riêng ứng dụng qua phép thử cùng tài khoản trên Wi-Fi và mạng SIM.
+intent_review: Điện thoại vào web được nhưng chỉ một ứng dụng không hoạt động khi dùng 4G, kiểm tra gì?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 7b5bbcbb1c42af857161da52a86cc5b86b0dee63ea58274d8fdf9ce09f2193d8
+markdown_sha256: d3f4cb91af1f6b7350eb104b0e30bb3596714e0b839d66868c416635003fd50b
 production_publication_status: PENDING_LIVE_CHECK
