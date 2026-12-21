@@ -1,0 +1,32 @@
+{
+  "path": "/posts/bat-5g-viettel-xiaomi-oppo-huawei",
+  "article_sha256": "467dc748276cba31b38092121cb8ed857fb700ebbf0db556656f9a5cf5ccc637",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Bật 5G Viettel trên Xiaomi, OPPO và Huawei ở đâu?",
+      "src": "/images/guides/bat-5g-viettel-xiaomi-oppo-huawei.svg",
+      "h1": "Bật 5G Viettel trên Xiaomi, OPPO và Huawei ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Bật 5G Viettel trên Xiaomi, OPPO và Huawei ở đâu?",
+      "src": "/images/guides/bat-5g-viettel-xiaomi-oppo-huawei.svg",
+      "h1": "Bật 5G Viettel trên Xiaomi, OPPO và Huawei ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

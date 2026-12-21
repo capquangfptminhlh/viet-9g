@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: bật 5g viettel trên xiaomi oppo huawei
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/bat-5g-viettel-xiaomi-oppo-huawei
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/bat-5g-viettel-xiaomi-oppo-huawei.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/02-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/tin-tuc/chi-tiet/huong-dan-moi-nhat-cach-bat-mang-5g-viettel-cho-dien-thoai-smartphone/16290128
+- https://www.mi.com/global/support/faq/details/KA-513145/
+reason: Chỉ đường theo từng hãng và tách trường hợp thiếu lựa chọn 5G khỏi trường hợp kết nối tự lùi về 4G.
+intent_review: Bật 5G Viettel trên Xiaomi, OPPO và Huawei ở đâu?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 467dc748276cba31b38092121cb8ed857fb700ebbf0db556656f9a5cf5ccc637
+markdown_sha256: 40b7b67bf5657f4e7751bde6436e81527f11c65d5781072d6ccc74e6c9b94787
+production_publication_status: PENDING_LIVE_CHECK
