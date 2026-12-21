@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: cài apn viettel khi roaming
+primary_keyword: chế độ dữ liệu thấp iphone viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/cai-apn-viettel-khi-roaming
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-viettel-che-do-du-lieu-thap
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/cai-apn-viettel-khi-roaming.svg
+image_path: /images/guides/iphone-viettel-che-do-du-lieu-thap.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/03-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/04-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/di-nhat-ban-khong-co-mang-huong-dan-bat-4g5g-va-roaming-viettel-chi-tiet/16239800
-- https://support.apple.com/vi-vn/102483
-- https://www.samsung.com/vn/support/mobile-devices/calls-disconnect-no-network-signal-samsung-galaxy/
-reason: Khoanh vùng lỗi sau khi điện thoại đã vào mạng đối tác và tránh sửa nhầm thông số của eSIM du lịch.
-intent_review: Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?
+- https://support.apple.com/vi-vn/102433
+- https://support.apple.com/vi-vn/109323
+- https://support.apple.com/vi-vn/108383
+reason: Chọn đúng đường dây để giảm hoạt động nền và so mức sử dụng của từng ứng dụng trong hai khoảng thời gian tương đương.
+intent_review: Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: ba6d40877be3ba4bd8e7cb25c63ec40e831b40277f7f1472a3bfe03b01549899
-markdown_sha256: 40af975f7bca42e3998bb04953d5db9a803f52b669768792bae9a5fac4d113ca
+article_sha256: 4a4f2114179ab9bfd2f72a38768557d7319c5edf4976f7486b774d4c99a07873
+markdown_sha256: cee0c9b0092f3899a332aba19876a93618365328e5172a3db480eea41086711c
 production_publication_status: PENDING_LIVE_CHECK
