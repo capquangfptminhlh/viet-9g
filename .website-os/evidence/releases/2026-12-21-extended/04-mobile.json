@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-15-ngay",
+  "article_sha256": "e22643ff1fad679c8b35ca83a0f7c292a50bb60e8e99701be3b35f29c62f1f22",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cần mạng Viettel 15 ngày, mua gói nửa tháng thế nào cho đủ?",
+      "src": "/images/guides/goi-4g-viettel-15-ngay.svg",
+      "h1": "Cần mạng Viettel 15 ngày, mua gói nửa tháng thế nào cho đủ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cần mạng Viettel 15 ngày, mua gói nửa tháng thế nào cho đủ?",
+      "src": "/images/guides/goi-4g-viettel-15-ngay.svg",
+      "h1": "Cần mạng Viettel 15 ngày, mua gói nửa tháng thế nào cho đủ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
