@@ -1,0 +1,32 @@
+{
+  "path": "/posts/het-goi-5g22-imuzik-co-tinh-phi-khong",
+  "article_sha256": "fef010d2a8f3545e5735d606895f16ee6b479b1043ee0af31b69f5962485b8eb",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Hết gói 5G22, nhạc chờ Imuzik có tiếp tục tính phí không?",
+      "src": "/images/guides/het-goi-5g22-imuzik-co-tinh-phi-khong.svg",
+      "h1": "Hết gói 5G22, nhạc chờ Imuzik có tiếp tục tính phí không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Hết gói 5G22, nhạc chờ Imuzik có tiếp tục tính phí không?",
+      "src": "/images/guides/het-goi-5g22-imuzik-co-tinh-phi-khong.svg",
+      "h1": "Hết gói 5G22, nhạc chờ Imuzik có tiếp tục tính phí không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
