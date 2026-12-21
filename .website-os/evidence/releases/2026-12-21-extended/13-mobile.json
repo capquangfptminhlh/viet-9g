@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-chon-sim-gui-tin-dang-ky-viettel",
+  "article_sha256": "e8b4763fe2ce1c894b6c19e09f50d30678076701672ca4b745927d0e38166c8d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?",
+      "src": "/images/guides/iphone-chon-sim-gui-tin-dang-ky-viettel.svg",
+      "h1": "iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?",
+      "src": "/images/guides/iphone-chon-sim-gui-tin-dang-ky-viettel.svg",
+      "h1": "iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
