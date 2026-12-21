@@ -1,0 +1,32 @@
+{
+  "path": "/posts/esim-viettel-dang-kich-hoat-iphone-co-wifi",
+  "article_sha256": "0564ce00718042753a7798eddebb5831ffca637367c2144d22f98e4b191e0544",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "eSIM Viettel trên iPhone cứ báo đang kích hoạt dù có Wi-Fi",
+      "src": "/images/guides/esim-viettel-dang-kich-hoat-iphone-co-wifi.svg",
+      "h1": "eSIM Viettel trên iPhone cứ báo đang kích hoạt dù có Wi-Fi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "eSIM Viettel trên iPhone cứ báo đang kích hoạt dù có Wi-Fi",
+      "src": "/images/guides/esim-viettel-dang-kich-hoat-iphone-co-wifi.svg",
+      "h1": "eSIM Viettel trên iPhone cứ báo đang kích hoạt dù có Wi-Fi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
