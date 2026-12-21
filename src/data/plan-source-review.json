@@ -737,6 +737,15 @@
         "5G160",
         "5GMAX200"
       ]
+    },
+    {
+      "slug": "goi-data-viettel-kem-thong-bao-cuoc-goi-nho",
+      "codes": [
+        "5G160",
+        "3T5G160",
+        "5GMAX200",
+        "5G280B"
+      ]
     }
   ]
 }
