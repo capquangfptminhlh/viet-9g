@@ -1,0 +1,32 @@
+{
+  "path": "/posts/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh",
+  "article_sha256": "e92d4be868cb01d03eb335addc7c5ac01baded614e292a365d7fd094168cff71",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?",
+      "src": "/images/guides/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh.svg",
+      "h1": "Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?",
+      "src": "/images/guides/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh.svg",
+      "h1": "Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

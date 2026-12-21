@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: Gmail không tự nhận thư khi dùng 4G Viettel
+primary_keyword: điểm truy cập tự động Samsung chia sẻ 4G Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/gmail-android-chi-nhan-thu-khi-mo-ung-dung-4g
+canonical_url: https://www.tracuugoicuoc.com/posts/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/gmail-android-chi-nhan-thu-khi-mo-ung-dung-4g.svg
+image_path: /images/guides/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/20-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/21-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.google.com/mail/answer/4780745?co=GENIE.Platform%3DAndroid&hl=vi
-reason: Thử một thư không có tệp đính kèm để tìm lỗi đồng bộ Gmail trên Android. Phân biệt đồng bộ tài khoản với thông báo và quyền dùng dữ liệu nền.
-intent_review: Gmail chỉ nhận thư khi mở ứng dụng trên 4G Viettel, sửa thế nào?
+- https://www.samsung.com/vn/support/mobile-devices/use-a-mobile-hotspot-on-your-galaxy-phone-or-tablet/
+reason: Thiết lập Điểm truy cập tự động giữa hai thiết bị Samsung, kiểm tra quyền của nhóm gia đình và tách lỗi phát mạng khỏi lỗi kết nối tự động.
+intent_review: Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: f1c41710ce097406043c89a47eaa498c128a2269a5143334f3c280bb15b5925f
-markdown_sha256: 2780ceb3bba36345e8ec102b159ada1c592c59b21aba478f90ec8565d740eb44
+article_sha256: e92d4be868cb01d03eb335addc7c5ac01baded614e292a365d7fd094168cff71
+markdown_sha256: 155cf3bba5515dfbf2ec54d4ae40d6ca101dfa8b52003e0a21e51dcf5cee047f
 production_publication_status: PENDING_LIVE_CHECK
