@@ -1,0 +1,32 @@
+{
+  "path": "/posts/anh-icloud-tam-dung-dong-bo-4g-viettel",
+  "article_sha256": "543547c3b0e8c5a22654e563d576c8ae2d3a4e42f73f0c6504800bb6816c4847",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?",
+      "src": "/images/guides/anh-icloud-tam-dung-dong-bo-4g-viettel.svg",
+      "h1": "iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?",
+      "src": "/images/guides/anh-icloud-tam-dung-dong-bo-4g-viettel.svg",
+      "h1": "iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

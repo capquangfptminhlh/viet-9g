@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: Netflix không bật được tiết kiệm dữ liệu khi dùng 4G Viettel
+primary_keyword: Ảnh iCloud tạm dừng đồng bộ khi dùng 4G Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/anh-icloud-tam-dung-dong-bo-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel.svg
+image_path: /images/guides/anh-icloud-tam-dung-dong-bo-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/17-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/18-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://help.netflix.com/vi/node/87
-reason: Gỡ vướng khi Netflix không cho đổi mức dùng data trên điện thoại. Ước tính số MB cho hai tập phim và kiểm tra cài đặt trước khi dùng 4G Viettel.
-intent_review: Vì sao nút tiết kiệm dữ liệu Netflix bị mờ khi dùng 4G Viettel?
+- https://support.apple.com/vi-vn/101559
+- https://support.apple.com/vi-vn/102433
+reason: Đọc trạng thái thư viện ảnh trên iPhone để phân biệt giới hạn dữ liệu, pin yếu và đầy iCloud. Chọn cách tiếp tục đồng bộ mà vẫn kiểm soát data.
+intent_review: iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 146a8f549f29625adfc47067e1fb66ed13e773dba525081f5efc6a6999c1759e
-markdown_sha256: 88f4134bb2289a3ffb742043ac59ec5a0d2a33bdd69a49d12812e9959022a345
+article_sha256: 543547c3b0e8c5a22654e563d576c8ae2d3a4e42f73f0c6504800bb6816c4847
+markdown_sha256: 46f88f5a62af310126e32223bf91711283c7371969efce5e4e5bb1ad4e321070
 production_publication_status: PENDING_LIVE_CHECK
