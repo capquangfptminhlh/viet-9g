@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chon-goi-viettel-theo-gb-moi-ngay",
+  "article_sha256": "b5f4a647d64e92ee9d37af96cd24ef4763a9bb3ef9e1c5f7c7f9677c2c9b68d2",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?",
+      "src": "/images/guides/chon-goi-viettel-theo-gb-moi-ngay.svg",
+      "h1": "Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?",
+      "src": "/images/guides/chon-goi-viettel-theo-gb-moi-ngay.svg",
+      "h1": "Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

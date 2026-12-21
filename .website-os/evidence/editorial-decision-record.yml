@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh SD90 và SD120 Viettel
+primary_keyword: gói Viettel theo GB mỗi ngày
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-sd90-sd120-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/chon-goi-viettel-theo-gb-moi-ngay
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/so-sanh-sd90-sd120-viettel.svg
+image_path: /images/guides/chon-goi-viettel-theo-gb-moi-ngay.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-gaps/06-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-gaps/07-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -25,9 +25,12 @@ source_references:
 - https://www.viettel.vn/vx/di-dong/goi-data/SD90
 - https://www.viettel.vn/vx/di-dong/goi-data/SD100
 - https://www.viettel.vn/vx/di-dong/goi-data/SD120
-reason: Giải thích chênh lệch SD90 và SD120 theo ngày vượt hạn mức và đưa SD100 làm lựa chọn trung gian.
-intent_review: SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?
+- https://www.viettel.vn/vx/di-dong/goi-data/SD150
+- https://www.viettel.vn/vx/di-dong/goi-data/30N
+- https://www.viettel.vn/vx/di-dong/goi-data/5G160
+reason: Chọn theo từng ngưỡng dung lượng của ngày cao điểm, tách gói cấp cả kỳ.
+intent_review: Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: f46d8cb85219d05c6f1f4dd89e9ed4b6d8fd9c27d1d9d3648c6fe248ca6a9e7e
-markdown_sha256: 14b4cb9079189a1398f2dda7467839ead7f6f84ab150b68dd910e52f14a1154e
+article_sha256: b5f4a647d64e92ee9d37af96cd24ef4763a9bb3ef9e1c5f7c7f9677c2c9b68d2
+markdown_sha256: bde282aa6ac804661bd2891ed842ef7fdeaea394bb52c5538ff02dc6655259bd
 production_publication_status: PENDING_LIVE_CHECK

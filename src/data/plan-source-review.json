@@ -390,6 +390,17 @@
         "SD100",
         "SD120"
       ]
+    },
+    {
+      "slug": "chon-goi-viettel-theo-gb-moi-ngay",
+      "codes": [
+        "SD90",
+        "SD100",
+        "SD120",
+        "SD150",
+        "30N",
+        "5G160"
+      ]
     }
   ]
 }
