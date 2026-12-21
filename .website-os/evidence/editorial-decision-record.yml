@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: chia sẻ mạng Viettel qua USB
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh
+primary_keyword: SIM Viettel cho bộ phát Wi-Fi di động
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/sim-viettel-cho-bo-phat-wifi-di-dong
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/chia-se-mang-viettel-qua-usb-cho-may-tinh.svg
+image_path: /images/guides/sim-viettel-cho-bo-phat-wifi-di-dong.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/19-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/20-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.google.com/android/answer/9059108?hl=vi
-- https://support.apple.com/vi-vn/guide/iphone/iph45447ca6/27/ios/27
-reason: Làm rõ yêu cầu về cáp dữ liệu, hệ điều hành và cách chọn kết nối khi không có bộ thu Wi-Fi.
-intent_review: Máy tính không có Wi-Fi có thể dùng mạng Viettel từ điện thoại qua cáp USB không?
+- https://www.tp-link.com/vn/support/faq/2530/
+reason: Xác định khe SIM, băng tần, cách nhập PIN và cấu hình truy cập của bộ phát độc lập trước khi chọn gói.
+intent_review: Muốn dùng SIM Viettel trong bộ phát Wi-Fi di động thì cần kiểm tra tương thích gì?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 2b67cb04b023daacd06fe11268ecea7c37ee5994c37980a17c21158d0a6be21a
-markdown_sha256: 7b5c3ad426dbd18f43d985d39c7106672c277357c0a6fcaf9e650065f272a0dc
+article_sha256: 76a85e0ddc9bec040c410f5714d66c378a3a07bb5abf3bcb5e27267e7f4dc8b5
+markdown_sha256: 4f2568487d7869e648c05df4fdc6e2147497d316ce0354612df55be94d70abf8
 production_publication_status: PENDING_LIVE_CHECK
