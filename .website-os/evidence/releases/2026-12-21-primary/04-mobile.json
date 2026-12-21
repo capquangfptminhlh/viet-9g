@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-100gb-mot-thang",
+  "article_sha256": "64e6ce05f0c9688727f41ead126345c276d2780743b17d52ccb9ba8aea3195b6",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Dùng 100 GB một tháng nên đăng ký gói 4G Viettel nào?",
+      "src": "/images/guides/goi-4g-viettel-100gb-mot-thang.svg",
+      "h1": "Dùng 100 GB một tháng nên đăng ký gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Dùng 100 GB một tháng nên đăng ký gói 4G Viettel nào?",
+      "src": "/images/guides/goi-4g-viettel-100gb-mot-thang.svg",
+      "h1": "Dùng 100 GB một tháng nên đăng ký gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
