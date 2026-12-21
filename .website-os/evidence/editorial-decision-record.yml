@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: gửi album ảnh cưới bằng 4G Viettel
+primary_keyword: gói 4G Viettel cho quầy bán hàng hội chợ
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/gui-album-anh-cuoi-bang-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-cho-quay-ban-hang-hoi-cho
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/gui-album-anh-cuoi-bang-4g-viettel.svg
+image_path: /images/guides/goi-4g-viettel-cho-quay-ban-hang-hoi-cho.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/11-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/12-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G40
-- https://www.viettel.vn/vx/di-dong/goi-data/5G70
-reason: Tính dung lượng theo hai lần giao ảnh và số khách phải giao trong tuần.
-intent_review: Gửi album ảnh cưới bằng 4G Viettel cần bao nhiêu GB?
+- https://www.viettel.vn/vx/di-dong/goi-data/ST15K
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+reason: Dự trù dung lượng cho máy bán hàng ở hội chợ theo số lần đồng bộ danh mục.
+intent_review: Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 99017d52ff1bb38eb2cca2c0850e35f1dfa4bdead7dcf8c7eca06e1b9e6c8116
-markdown_sha256: 7ccc90c7894b620ca1cc08407731d5f0d1d8ffdc985f12929daab517796f8c9a
+article_sha256: ba674b87ee3319d3383a06774fd95f32765c0258331340be611405da6dca694b
+markdown_sha256: 8214a9d0de25ac196514327920b0474dcadc87c9dede8f7eeb8c916a3d8abf68
 production_publication_status: PENDING_LIVE_CHECK

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-cho-quay-ban-hang-hoi-cho",
+  "article_sha256": "ba674b87ee3319d3383a06774fd95f32765c0258331340be611405da6dca694b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?",
+      "src": "/images/guides/goi-4g-viettel-cho-quay-ban-hang-hoi-cho.svg",
+      "h1": "Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?",
+      "src": "/images/guides/goi-4g-viettel-cho-quay-ban-hang-hoi-cho.svg",
+      "h1": "Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
