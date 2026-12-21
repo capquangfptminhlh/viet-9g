@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-3t5g160-6t5g150-viettel",
+  "article_sha256": "82611d3bcb8296bcae1a7b6324206f1bf859f004ca3daae078f47965607d9c0e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Công tác 90 đến 180 ngày, chọn 3T5G160 hay 6T5G150?",
+      "src": "/images/guides/so-sanh-3t5g160-6t5g150-viettel.svg",
+      "h1": "Công tác 90 đến 180 ngày, chọn 3T5G160 hay 6T5G150?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Công tác 90 đến 180 ngày, chọn 3T5G160 hay 6T5G150?",
+      "src": "/images/guides/so-sanh-3t5g160-6t5g150-viettel.svg",
+      "h1": "Công tác 90 đến 180 ngày, chọn 3T5G160 hay 6T5G150?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
