@@ -1,0 +1,32 @@
+{
+  "path": "/posts/cach-doi-goi-4g-viettel-dang-su-dung",
+  "article_sha256": "a01d6947bbe1139413fba10d9902f344348eadec9b366b31b3b658b446a9f33e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cách đổi gói 4G Viettel đang dùng khi muốn tăng hoặc giảm data",
+      "src": "/images/guides/cach-doi-goi-4g-viettel-dang-su-dung.svg",
+      "h1": "Cách đổi gói 4G Viettel đang dùng khi muốn tăng hoặc giảm data",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cách đổi gói 4G Viettel đang dùng khi muốn tăng hoặc giảm data",
+      "src": "/images/guides/cach-doi-goi-4g-viettel-dang-su-dung.svg",
+      "h1": "Cách đổi gói 4G Viettel đang dùng khi muốn tăng hoặc giảm data",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
