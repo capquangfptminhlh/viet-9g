@@ -608,5 +608,9 @@
   [
     "android-khong-gui-duoc-sms-den-dau-so-dich-vu",
     "android-tim-sms-xac-nhan-goi-viettel-bi-chan"
+  ],
+  [
+    "cach-kiem-tra-so-dien-thoai-viettel-dang-dung",
+    "pixel-hai-sim-mat-data-khi-goi-so-khac"
   ]
 ]

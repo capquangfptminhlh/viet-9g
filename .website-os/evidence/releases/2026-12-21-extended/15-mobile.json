@@ -1,0 +1,32 @@
+{
+  "path": "/posts/pixel-hai-sim-mat-data-khi-goi-so-khac",
+  "article_sha256": "de6a6529bd39b17ba65932f2131cb8e5b618625c642af9da8b8e28c7b02c7a14",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Vì sao Pixel đang dùng 4G Viettel lại mất mạng khi gọi bằng SIM kia?",
+      "src": "/images/guides/pixel-hai-sim-mat-data-khi-goi-so-khac.svg",
+      "h1": "Vì sao Pixel đang dùng 4G Viettel lại mất mạng khi gọi bằng SIM kia?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Vì sao Pixel đang dùng 4G Viettel lại mất mạng khi gọi bằng SIM kia?",
+      "src": "/images/guides/pixel-hai-sim-mat-data-khi-goi-so-khac.svg",
+      "h1": "Vì sao Pixel đang dùng 4G Viettel lại mất mạng khi gọi bằng SIM kia?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
