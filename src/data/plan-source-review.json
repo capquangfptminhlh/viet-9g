@@ -620,6 +620,10 @@
     {
       "slug": "android-tim-sms-xac-nhan-goi-viettel-bi-chan",
       "codes": []
+    },
+    {
+      "slug": "pixel-hai-sim-mat-data-khi-goi-so-khac",
+      "codes": []
     }
   ]
 }
