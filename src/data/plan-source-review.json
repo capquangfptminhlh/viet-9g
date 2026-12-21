@@ -371,6 +371,13 @@
         "5G70",
         "5GVS80"
       ]
+    },
+    {
+      "slug": "goi-goi-noi-mang-ngoai-mang-viettel",
+      "codes": [
+        "5G280B",
+        "5G330B"
+      ]
     }
   ]
 }
