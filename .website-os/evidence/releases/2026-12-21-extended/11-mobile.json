@@ -1,0 +1,32 @@
+{
+  "path": "/posts/gui-album-anh-cuoi-bang-4g-viettel",
+  "article_sha256": "99017d52ff1bb38eb2cca2c0850e35f1dfa4bdead7dcf8c7eca06e1b9e6c8116",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gửi album ảnh cưới bằng 4G Viettel cần bao nhiêu GB?",
+      "src": "/images/guides/gui-album-anh-cuoi-bang-4g-viettel.svg",
+      "h1": "Gửi album ảnh cưới bằng 4G Viettel cần bao nhiêu GB?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gửi album ảnh cưới bằng 4G Viettel cần bao nhiêu GB?",
+      "src": "/images/guides/gui-album-anh-cuoi-bang-4g-viettel.svg",
+      "h1": "Gửi album ảnh cưới bằng 4G Viettel cần bao nhiêu GB?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

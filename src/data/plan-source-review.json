@@ -598,6 +598,13 @@
         "5G380B",
         "5G480B"
       ]
+    },
+    {
+      "slug": "gui-album-anh-cuoi-bang-4g-viettel",
+      "codes": [
+        "5G40",
+        "5G70"
+      ]
     }
   ]
 }
