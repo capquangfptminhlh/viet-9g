@@ -439,6 +439,13 @@
         "5G20",
         "ST30K"
       ]
+    },
+    {
+      "slug": "so-sanh-goi-viettel-7-ngay-va-30-ngay",
+      "codes": [
+        "5G40",
+        "SD100"
+      ]
     }
   ]
 }

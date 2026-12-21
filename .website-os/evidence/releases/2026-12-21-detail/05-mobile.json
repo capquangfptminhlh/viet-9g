@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-goi-viettel-7-ngay-va-30-ngay",
+  "article_sha256": "719d4786c119f83727056426d08b825d1c9e8ce9744071b0635edbd14efbc82f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?",
+      "src": "/images/guides/so-sanh-goi-viettel-7-ngay-va-30-ngay.svg",
+      "h1": "Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?",
+      "src": "/images/guides/so-sanh-goi-viettel-7-ngay-va-30-ngay.svg",
+      "h1": "Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
