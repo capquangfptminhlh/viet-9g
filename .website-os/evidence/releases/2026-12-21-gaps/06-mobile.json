@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-sd90-sd120-viettel",
+  "article_sha256": "f46d8cb85219d05c6f1f4dd89e9ed4b6d8fd9c27d1d9d3648c6fe248ca6a9e7e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?",
+      "src": "/images/guides/so-sanh-sd90-sd120-viettel.svg",
+      "h1": "SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?",
+      "src": "/images/guides/so-sanh-sd90-sd120-viettel.svg",
+      "h1": "SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
