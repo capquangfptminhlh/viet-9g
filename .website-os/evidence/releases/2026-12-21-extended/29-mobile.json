@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-viettel-chi-dung-thu-bay-chu-nhat",
+  "article_sha256": "6670a576662dbcdba2195da3b8487034b4c089b45c4b94986fd6768220d0526b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chỉ dùng 4G Viettel vào cuối tuần, mua từng đợt hay cả tháng?",
+      "src": "/images/guides/goi-viettel-chi-dung-thu-bay-chu-nhat.svg",
+      "h1": "Chỉ dùng 4G Viettel vào cuối tuần, mua từng đợt hay cả tháng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chỉ dùng 4G Viettel vào cuối tuần, mua từng đợt hay cả tháng?",
+      "src": "/images/guides/goi-viettel-chi-dung-thu-bay-chu-nhat.svg",
+      "h1": "Chỉ dùng 4G Viettel vào cuối tuần, mua từng đợt hay cả tháng?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

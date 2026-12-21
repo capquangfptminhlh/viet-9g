@@ -690,6 +690,14 @@
         "SD120",
         "SD150"
       ]
+    },
+    {
+      "slug": "goi-viettel-chi-dung-thu-bay-chu-nhat",
+      "codes": [
+        "ST15K",
+        "5G20",
+        "SD90"
+      ]
     }
   ]
 }
