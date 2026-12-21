@@ -12,21 +12,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { packageHubs } from '../../data/package-hubs';
 import { getPackageRoutes } from '../../data/package-routes';
 import { reviewedBasis } from '../../lib/reviewed-cost';
+import { oldPeriodAnchors, planSections } from '../../lib/plan-navigation';
 
 const title = 'Gói cước Viettel 4G/5G: Data, Combo, Mạng Xã Hội';
 const description = 'Tra cứu giá gói cước Viettel 4G, 5G theo số ngày sử dụng. So sánh data mỗi ngày, dung lượng cả kỳ và chi phí trước khi đăng ký.';
 const verifiedPackages = getPackageRoutes().sort((a, b) =>
   a.durationDays - b.durationDays || a.priceVnd - b.priceVnd || a.code.localeCompare(b.code, 'vi')
 );
-const byDuration = new Map<string, typeof verifiedPackages>();
-for (const pkg of verifiedPackages) {
-  const key = pkg.durationDays === 1 ? 'Một ngày' :
-    pkg.durationDays < 30 ? '2–29 ngày' : pkg.durationDays === 30 ? '30 ngày' : 'Trên 30 ngày';
-  const list = byDuration.get(key) ?? [];
-  list.push(pkg);
-  byDuration.set(key, list);
-}
-const sections = Array.from(byDuration, ([title, plans], i) => ({ title, plans, id: 'ky-' + (i + 1) }));
+const sections = planSections(verifiedPackages);
+const oldAnchors = oldPeriodAnchors(verifiedPackages);
 const currency = new Intl.NumberFormat('vi-VN');
 const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
 
@@ -43,12 +37,18 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
     <h1 class="mt-2 text-3xl font-black text-slate-900">{title}</h1>
     <p class="mt-3 max-w-3xl leading-7 text-slate-600">{description}</p>
     {sections.length > 0 && (
-      <nav aria-label="Chọn thời hạn gói" class="mt-5 flex flex-wrap gap-2">
-        {sections.map(({ id, title, plans }) => (
-          <a href={'#' + id} class="inline-flex min-h-12 items-center rounded-full border border-red-200 bg-red-50 px-4 text-sm font-bold text-red-800 hover:bg-red-100">
-            {title} ({plans.length})
+      <nav aria-label="Chọn thời hạn gói" class="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+        {sections.map(({ id, title, daysLabel }) => (
+          <a href={'#' + id} class="group rounded-xl border border-slate-200 bg-white px-3 py-3 transition-colors hover:border-red-300 hover:bg-red-50">
+            <span class="flex items-center justify-between gap-1 font-bold text-red-800">{title}
+              <span aria-hidden="true" class="text-red-700">↓</span>
+            </span>
+            <span class="text-sm text-slate-600">{daysLabel}</span>
           </a>
         ))}
+        <a href="#chon-theo-nhu-cau" class="flex flex-col justify-center rounded-xl border border-teal-200 bg-teal-50 px-3 py-3 text-teal-900 hover:bg-teal-100 lg:hidden">
+          <strong>Lọc gói</strong><span class="text-sm">Giá và data</span>
+        </a>
       </nav>
     )}
 
@@ -74,12 +74,15 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
       <p class="mt-2 max-w-3xl text-sm leading-6 text-slate-600">
         Giá và thời hạn dưới đây dành cho thuê bao trả trước. Gói ghi GB/ngày có hạn mức riêng từng ngày. Gói ghi GB/kỳ dùng chung dung lượng trong kỳ. Chọn mã gói để xem chi tiết và điều kiện áp dụng. Nút đăng ký mở tin nhắn qua đại lý để bạn kiểm tra trước khi gửi. Viettel xét điều kiện của từng thuê bao.
       </p>
-      {sections.map(({ title, plans, id }) => (
-        <section aria-labelledby={id} class="mt-6">
-          <h3 id={id} class="scroll-mt-28 text-xl font-bold text-slate-900">{title}</h3>
+      {sections.map(({ title, plans, id, daysLabel }) => (
+        <section id={id} aria-labelledby={id+'-title'} class="mt-6 scroll-mt-32">
+          <div class="flex flex-wrap items-center justify-between gap-x-3">
+            <h3 id={id+'-title'} class="text-xl font-bold text-slate-900">{title} · {daysLabel}</h3>
+            <a href="#chon-theo-nhu-cau" class="inline-flex min-h-11 items-center text-sm font-bold text-teal-800 underline underline-offset-4">Lọc theo giá và data ↑</a>
+          </div>
           <div class="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {plans.map((pkg) => (
-          <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm"
+          <div id={oldAnchors.get(pkg.id)} class="scroll-mt-32 rounded-xl border border-slate-200 bg-white p-4 shadow-sm"
             data-find-code={pkg.code} data-price={pkg.priceVnd} data-days={pkg.durationDays} data-daily={pkg.dataPerDay}
             data-quota={pkg.dataPerDay ?? (pkg.dataAllowance + '/kỳ')}>
             <div class="flex flex-wrap items-center justify-between gap-2">

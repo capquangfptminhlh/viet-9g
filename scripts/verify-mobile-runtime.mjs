@@ -18,6 +18,16 @@ async function verify(path, ctas, imageRequired) {
     const response = await page.goto(origin + path, { waitUntil: 'load', timeout: 60000 });
     assert(response?.ok(), 'HOLD: page did not respond HTTP 2xx: ' + path + ' (HTTP ' + response?.status() + ')');
     await page.locator('h1').first().waitFor({ state: 'visible', timeout: 20000 });
+    if (path === '/tin-tuc') {
+      const cards = page.locator('#guide-cards article:visible');
+      await page.locator('#guide-query').waitFor({state:'visible'});
+      const firstDetail = cards.first().locator('a[href^="/posts/"]').first();
+      assert((await firstDetail.innerText()).includes('Đọc chi tiết'));
+      assert((await firstDetail.boundingBox())?.height >= 48, 'First guide needs a 48px tap target');
+      // Keep checking the same article as it moves beyond the first page of guides.
+      await page.locator('#guide-query').fill('5GIP200');
+      await cards.locator('a[href="/posts/5gip200-viettel-iphone"]').first().waitFor({state:'visible'});
+    }
     // Measure after the stylesheet, hero and web fonts have settled at this viewport.
     await page.evaluate(async () => { await document.fonts.ready; });
     const observed = await page.evaluate(({ctaSpecs, requireImage}) => {

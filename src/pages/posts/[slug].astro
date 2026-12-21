@@ -1,4 +1,5 @@
 ---
+import { topicFor } from '../../lib/guide-topics';
 import { hasCurrentReview } from '../../lib/plan-review';
 import { guidePlanOptions } from '../../lib/guide-plan-options';
 import PracticalAnswers from '../../components/PracticalAnswers.astro';
@@ -43,6 +44,7 @@ const questions = followups.filter(item => item.slug === entry.slug);
 const { Content, headings } = await entry.render();
 const sections = headings.filter((h: {depth:number}) => h.depth === 2);
 const info = articleInfo(entry);
+const topic = topicFor(entry.slug);
 const updated = entry.data.updatedDate;
 const modified = updated instanceof Date && (!entry.data.date || updated >= entry.data.date) ? updated : undefined;
 const offers = getVerifiedPackages(loadPackageCatalog());
@@ -160,6 +162,8 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
         <a href="/" class="hover:text-red-600 transition-colors">Trang chủ</a>
         <span>/</span>
         <a href="/tin-tuc" class="hover:text-red-600 transition-colors">Tin tức & Hướng dẫn</a>
+          <span aria-hidden="true">/</span>
+          <a href={'/tin-tuc/'+topic.id} class="hover:text-red-700 hover:underline">{topic.label}</a>
         <span>/</span>
         <span class="text-red-600 truncate max-w-[200px] sm:max-w-xs">{displayTitle}</span>
       </nav>
@@ -273,6 +277,7 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
             <p class="mt-2 text-sm leading-6 text-slate-600">Giá trả trước. Chọn mã để xem nguồn Viettel, điều kiện thuê bao và tính chi phí mỗi GB.</p>
           </aside>
         )}
+        <a class="mt-5 inline-flex min-h-12 items-center font-semibold text-red-800 hover:underline" href={'/tin-tuc/'+topic.id}>Xem chuyên mục {topic.label} →</a>
         {reading.length > 0 && (
           <nav aria-label="Hướng dẫn liên quan" class="mt-8 rounded-2xl bg-slate-50 p-5">
             <h2 class="text-lg font-bold text-slate-900">Hướng dẫn liên quan</h2>

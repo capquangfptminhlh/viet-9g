@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import '../index.css';
+import { topicFor } from '../lib/guide-topics';
 
 type JsonLd = Record<string, unknown>;
 type PageType = 'website' | 'article';
@@ -158,6 +159,7 @@ function buildBreadcrumb(): JsonLd | null {
 
   const segments = pathname.split('/').filter(Boolean);
   if (segments[0] === 'posts') {
+    const topic = topicFor(decodeURIComponent(segments[1]));
     items.push({
       '@type': 'ListItem',
       position: 2,
@@ -167,6 +169,12 @@ function buildBreadcrumb(): JsonLd | null {
     items.push({
       '@type': 'ListItem',
       position: 3,
+      name: topic.label,
+      item: new URL('/tin-tuc/'+topic.id, site).href,
+    });
+    items.push({
+      '@type': 'ListItem',
+      position: 4,
       name: cleanPageName,
       item: canonicalHref,
     });

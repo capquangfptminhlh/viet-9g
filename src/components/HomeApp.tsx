@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { VerifiedPackage } from '../data/verified-package';
 import Header from './Header';
+import { planSections } from '../lib/plan-navigation';
 import HeroCarousel from './HeroCarousel';
 import SimLookup from './SimLookup';
 import SmartRecommender from './SmartRecommender';
@@ -63,6 +64,15 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
               <a href="#goi-cuoc" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white">So sánh {packages.length} gói cước</a>
               {hasEstimate && <a href="/goi-cuoc/data#tinh-so-ngay" className="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4">Tính tiền data cho số ngày cần dùng</a>}
             </div>}
+            {hasCosts && packages.length > 0 && (
+              <nav className="mt-3 flex flex-wrap items-center gap-x-5 rounded-xl bg-slate-50 px-4 text-sm font-semibold text-red-800" aria-label="Chọn nhanh gói cước">
+                {planSections(packages).map(group => (
+                  <a key={group.id} className="inline-flex min-h-12 items-center hover:underline" href={'/goi-cuoc#'+group.id}>{group.title}</a>
+                ))}
+                <a className="inline-flex min-h-12 items-center hover:underline" href="/goi-cuoc#theo-gia">Theo giá</a>
+                <a className="inline-flex min-h-12 items-center hover:underline" href="/goi-cuoc#theo-data">Theo dung lượng</a>
+              </nav>
+            )}
             {latestPosts[0] && (
               <div className="mt-5 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm" aria-label="Bài mới nhất">
                 <span className="font-bold text-slate-700">Bài mới nhất{latestPosts[0].dateLabel ? ` · ${latestPosts[0].dateLabel}` : ''}:</span>
@@ -90,6 +100,13 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
               <a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra dung lượng data</a>
               <a href="/posts/kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra phút gọi</a>
               <a href="/tin-tuc" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Xem tất cả hướng dẫn</a>
+            </div>
+            <div className="mt-2 flex flex-wrap gap-x-5 border-t border-slate-200 text-sm font-semibold text-slate-800">
+              <a href="/tin-tuc/dang-ky" className="inline-flex min-h-12 items-center hover:underline">Hướng dẫn đăng ký</a>
+              <a href="/tin-tuc/kiem-tra" className="inline-flex min-h-12 items-center hover:underline">Tra cứu gói và cước</a>
+              <a href="/tin-tuc/huy-goi" className="inline-flex min-h-12 items-center hover:underline">Hủy và gia hạn</a>
+              <a href="/tin-tuc/sim" className="inline-flex min-h-12 items-center hover:underline">SIM và eSIM</a>
+              <a href="/tin-tuc/ket-noi" className="inline-flex min-h-12 items-center hover:underline">Sự cố kết nối</a>
             </div>
           </div>
         </section>
