@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-hai-dong-cung-so-viettel-imessage",
+  "article_sha256": "7daf75dfa44ae15fc887ce47256f1c825b1ab9804568aa634731f0c90cc0a602",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "iPhone hiện hai dòng cùng số Viettel, vì sao iMessage chưa nhận số?",
+      "src": "/images/guides/iphone-hai-dong-cung-so-viettel-imessage.svg",
+      "h1": "iPhone hiện hai dòng cùng số Viettel, vì sao iMessage chưa nhận số?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "iPhone hiện hai dòng cùng số Viettel, vì sao iMessage chưa nhận số?",
+      "src": "/images/guides/iphone-hai-dong-cung-so-viettel-imessage.svg",
+      "h1": "iPhone hiện hai dòng cùng số Viettel, vì sao iMessage chưa nhận số?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
