@@ -1,0 +1,32 @@
+{
+  "path": "/posts/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel",
+  "article_sha256": "146a8f549f29625adfc47067e1fb66ed13e773dba525081f5efc6a6999c1759e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Vì sao nút tiết kiệm dữ liệu Netflix bị mờ khi dùng 4G Viettel?",
+      "src": "/images/guides/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel.svg",
+      "h1": "Vì sao nút tiết kiệm dữ liệu Netflix bị mờ khi dùng 4G Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Vì sao nút tiết kiệm dữ liệu Netflix bị mờ khi dùng 4G Viettel?",
+      "src": "/images/guides/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel.svg",
+      "h1": "Vì sao nút tiết kiệm dữ liệu Netflix bị mờ khi dùng 4G Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
