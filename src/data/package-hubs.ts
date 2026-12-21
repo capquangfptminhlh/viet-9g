@@ -16,7 +16,7 @@ export const packageHubs: readonly PackageHub[] = [
   {
     slug: 'data',
     title: 'Gói data Viettel',
-    description: 'Gói cấp data mỗi ngày phù hợp nếu bạn dùng mạng đều đặn. Gói cấp một lần cho cả kỳ linh hoạt hơn khi bạn chỉ cần nhiều dữ liệu vào một vài ngày.',
+    description: 'Tra gói cước 4G Viettel theo số ngày cần mạng. So sánh tiền trả trước, hạn mức GB mỗi ngày và dung lượng dùng chung cả kỳ trước khi đăng ký.',
     question: 'Gói data tính theo ngày hay cả chu kỳ?',
     checks: ["Xem dung lượng được cấp mỗi ngày hay dùng chung trong cả kỳ.", "Đối chiếu thời điểm cấp lại và điều gì xảy ra khi dùng hết data.", "Kiểm tra gói đang dùng trước khi mua thêm để tránh trùng ưu đãi."],
     guides: [["cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại", "Kiểm tra data còn lại"], ["kiem-tra-toc-do-mang-my-viettel", "Đo tốc độ mạng bằng My Viettel"]],
@@ -34,7 +34,7 @@ export const packageHubs: readonly PackageHub[] = [
   {
     slug: 'combo',
     title: 'Gói combo Viettel',
-    description: 'Nếu vừa truy cập mạng vừa gọi điện thường xuyên, hãy so sánh riêng data, phút gọi nội mạng và phút gọi ngoại mạng. Tổng số phút có thể không áp dụng cho mọi cuộc gọi.',
+    description: 'Chọn gói cước data và gọi Viettel theo số phút nội mạng, ngoại mạng và lượng GB bạn dùng. Kiểm tra điều kiện từng cuộc gọi trước khi đổi gói.',
     question: 'Khi nào nên chọn combo thoại và data?',
     checks: ["Xác định bạn thường gọi trong mạng Viettel hay sang mạng khác.", "Xem giới hạn từng cuộc gọi và tổng phút trong cả kỳ.", "So sánh phần data còn lại với lượng bạn thường dùng trong tháng."],
     guides: [["kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195", "Kiểm tra số phút gọi còn lại"], ["viettel-co-4g-nhung-khong-goi-duoc-sau-tat-2g", "Có 4G nhưng không gọi được"]],

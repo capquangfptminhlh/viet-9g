@@ -1,5 +1,6 @@
 ---
 import { hasCurrentReview } from '../../lib/plan-review';
+import { guidePlanOptions } from '../../lib/guide-plan-options';
 import PracticalAnswers from '../../components/PracticalAnswers.astro';
 import followups from '../../data/guide-followups.json';
 import readingGroups from '../../data/guide-reading-groups.json';
@@ -45,6 +46,7 @@ const info = articleInfo(entry);
 const updated = entry.data.updatedDate;
 const modified = updated instanceof Date && (!entry.data.date || updated >= entry.data.date) ? updated : undefined;
 const offers = getVerifiedPackages(loadPackageCatalog());
+const options = guidePlanOptions(entry.slug, offers);
 const relatedPackageLinks = getGuidePackageLinks(entry.slug, offers);
 // Hypothetical balance and payment examples are not advertised rates.
 const priceText = (entry.body ?? '').replace(/^Giả sử (?=[^\r\n]*(?:tài khoản còn|ghi nợ))[^\r\n]*$/gm, '');
@@ -253,6 +255,24 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
           )}
           <PracticalAnswers path={'/posts/'+entry.slug} />
         </article>
+        {options && (
+          <aside aria-labelledby="doi-chieu-goi" class="mt-8 rounded-2xl border border-slate-200 bg-white p-5">
+            <h2 id="doi-chieu-goi" class="text-lg font-bold text-slate-900">{options.heading}</h2>
+            <p class="mt-2 text-sm leading-6 text-slate-700">{options.note}</p>
+            <ul class="mt-3 divide-y divide-slate-200">
+              {options.plans.map(plan => (
+                <li>
+                  <a class="flex min-h-12 flex-wrap items-center justify-between gap-x-4 gap-y-1 py-3 text-sm leading-6 text-slate-800 hover:bg-red-50"
+                    href={'/goi-cuoc/' + plan.id}>
+                    <strong class="text-red-800 underline underline-offset-4">{plan.code}</strong>
+                    <span>{plan.priceVnd.toLocaleString('vi-VN')}đ / {plan.durationDays} ngày · {plan.dataPerDay ?? plan.dataAllowance + '/kỳ'}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p class="mt-2 text-sm leading-6 text-slate-600">Giá trả trước. Chọn mã để xem nguồn Viettel, điều kiện thuê bao và tính chi phí mỗi GB.</p>
+          </aside>
+        )}
         {reading.length > 0 && (
           <nav aria-label="Hướng dẫn liên quan" class="mt-8 rounded-2xl bg-slate-50 p-5">
             <h2 class="text-lg font-bold text-slate-900">Hướng dẫn liên quan</h2>

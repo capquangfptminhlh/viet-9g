@@ -4,6 +4,8 @@ import type { VerifiedPackage } from '../data/verified-package';
 interface Props {
   hub: PackageHubDefinition;
   packages: readonly VerifiedPackage[];
+  hasEstimate?: boolean;
+  hasLegacyAnswer?: boolean;
 }
 
 const vnd = new Intl.NumberFormat('vi-VN', {
@@ -14,7 +16,7 @@ const vnd = new Intl.NumberFormat('vi-VN', {
 
 const date = new Intl.DateTimeFormat('vi-VN', {timeZone:'Asia/Ho_Chi_Minh'});
 
-export default function PackageHub({ hub, packages }: Props) {
+export default function PackageHub({ hub, packages, hasEstimate, hasLegacyAnswer }: Props) {
   return (
     <section className="mx-auto max-w-5xl px-4 py-10">
       <nav aria-label="Đường dẫn" className="mb-5 flex flex-wrap gap-3 text-sm font-semibold text-red-700">
@@ -23,6 +25,15 @@ export default function PackageHub({ hub, packages }: Props) {
       <h1 className="text-3xl font-black text-slate-900">{hub.title}</h1>
       <h2 className="mt-6 text-xl font-bold">{hub.question}</h2>
       <p className="mt-2 max-w-3xl leading-7 text-slate-700">{hub.description}</p>
+      {hasEstimate && <nav aria-label="Chọn và quản lý gói data" className="mt-3 flex flex-wrap gap-x-5 font-semibold text-red-800 underline underline-offset-4">
+        <a href="#tinh-so-ngay" className="inline-flex min-h-12 items-center">Tính tổng tiền cho số ngày cần dùng</a>
+        <a href="#giai-dap-2463" className="inline-flex min-h-12 items-center">Đăng ký 4G Viettel lần đầu</a>
+        <a href="/posts/cach-huy-gia-han-4g-viettel" className="inline-flex min-h-12 items-center">Cách hủy gia hạn gói 4G</a>
+      </nav>}
+      {hasLegacyAnswer && <p className="mt-4 max-w-3xl rounded-xl bg-slate-50 p-4 leading-7">
+        Bạn tìm <a href="#giai-dap-3009" className="font-semibold text-red-800 underline underline-offset-4">gói V200B Viettel</a>?
+        Nếu ứng dụng chỉ hiện mã khác cùng giá, hãy đối chiếu số phút ngoại mạng và thời hạn trước khi đổi. Xem lại mã gói trong tin nhắn gần nhất để tránh nhầm giữa gia hạn và đăng ký mới.
+      </p>}
       <ol className="my-5 list-decimal space-y-2 pl-6 leading-7 marker:font-bold marker:text-red-700">
         {hub.checks.map(item => <li key={item}>{item}</li>)}
       </ol>
