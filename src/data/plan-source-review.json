@@ -591,6 +591,13 @@
         "5G280B",
         "5G330B"
       ]
+    },
+    {
+      "slug": "tai-game-18gb-bang-4g-viettel",
+      "codes": [
+        "5G380B",
+        "5G480B"
+      ]
     }
   ]
 }
