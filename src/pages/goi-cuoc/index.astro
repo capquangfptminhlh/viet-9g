@@ -6,6 +6,7 @@ import PlanFinder from '../../components/PlanFinder.astro';
 import PlanComparisons from '../../components/PlanComparisons.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import PracticalAnswers from '../../components/PracticalAnswers.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { packageHubs } from '../../data/package-hubs';
 import { getPackageRoutes } from '../../data/package-routes';
@@ -112,6 +113,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
       </div>
     </section>
     <PlanReading />
+    <PracticalAnswers path="/goi-cuoc" />
   </main>
   <Footer />
 </BaseLayout>

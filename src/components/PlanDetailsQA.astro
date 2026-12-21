@@ -1,0 +1,34 @@
+---
+import { getPackageRoutes } from '../data/package-routes';
+import { planQuestions } from '../lib/plan-details-qa';
+
+interface Props { code: string }
+const { code } = Astro.props;
+const plan = getPackageRoutes().find(p=>p.code===code);
+const questions = plan ? planQuestions(plan) : [];
+---
+{plan && questions.length>0 && (
+  <section id="hoi-dap-thue-bao" aria-labelledby="ten-cau-hoi-goi" class="mx-auto my-8 max-w-3xl scroll-mt-24 px-4">
+    <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+      <h2 id="ten-cau-hoi-goi" class="text-xl font-extrabold text-slate-900">Tình huống sử dụng {code}</h2>
+      {questions.map(({id,question,answer,link}, i)=>(
+        <details open={i===0} class="border-b border-slate-200 text-base leading-7 text-slate-700">
+          <summary class="min-h-12 cursor-pointer py-3 font-bold text-slate-900">{question}</summary>
+          <div id={id} class="scroll-mt-40 pb-4">
+            <p>{answer}</p>
+            {link && <a class="inline-flex min-h-11 items-center text-red-700 underline underline-offset-4" href={link[0]}>{link[1]}</a>}
+          </div>
+        </details>
+      ))}
+      <p class="mt-4 text-sm leading-6 text-slate-600">
+        Nhu cầu sử dụng trong ví dụ là giả định. Đối chiếu ngày 21/12/2026 với
+        <a class="text-red-700 underline underline-offset-4" href={plan.sourceUrl}> thông tin {code} của Viettel</a>
+        và <a class="text-red-700 underline underline-offset-4" href="https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap">hướng dẫn kiểm tra thuê bao</a>.
+      </p>
+    </div>
+  </section>
+)}
+<style>
+  details:has(:target) summary {color:#b91c1c}
+  details:has(:target) {background:#fff8f8}
+</style>

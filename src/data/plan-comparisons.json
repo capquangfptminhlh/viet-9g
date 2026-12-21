@@ -278,5 +278,138 @@
     "first": "/goi-cuoc/c150s",
     "second": "/goi-cuoc/12c150s",
     "reason": "Công việc dựng phim theo mùa"
+  },
+  {
+    "q": "Mỗi ngày cần 4 GB trong bảy ngày, nên chọn 5G40 hay 5G70?",
+    "a": "Bảy ngày cần 28 GB. 5G40 có 15 GB cho cả kỳ nên thiếu 13 GB. Với 5G70, mức 8 GB mỗi ngày đủ cho lịch trên và còn khoảng 4 GB trong mỗi ngày.",
+    "first": "/goi-cuoc/5g40",
+    "second": "/goi-cuoc/5g70",
+    "reason": "So sánh 5G40 và 5G70"
+  },
+  {
+    "q": "Chỉ cần 2 GB/ngày trong 180 ngày, chọn 6SD100 hay 12SD100?",
+    "a": "6SD100 giá 600.000đ cho 180 ngày. 12SD100 giá 1.200.000đ cho 360 ngày. Cùng 2 GB/ngày, hai kỳ 6SD100 bằng tiền một kỳ 12SD100 nếu giá và điều kiện giữ nguyên. Kỳ ngắn giữ lại 600.000đ ban đầu.",
+    "first": "/goi-cuoc/6sd100",
+    "second": "/goi-cuoc/12sd100",
+    "reason": "So sánh 6SD100 và 12SD100"
+  },
+  {
+    "q": "Muốn có 4 GB/ngày trong một năm, 6SD150 và 12SD150 khác gì?",
+    "a": "Một kỳ 6SD150 giá 900.000đ cho 180 ngày, còn 12SD150 giá 1.800.000đ cho 360 ngày. Cả hai cùng cấp 4 GB/ngày trong nước. Với lịch 365 ngày, tính thêm năm ngày cuối dù chọn hai kỳ ngắn hay một kỳ dài.",
+    "first": "/goi-cuoc/6sd150",
+    "second": "/goi-cuoc/12sd150",
+    "reason": "So sánh 6SD150 và 12SD150"
+  },
+  {
+    "q": "SD120 hay ST150K nếu cần 3 GB/ngày và hay xem TV360?",
+    "a": "Với SIM trả trước, cả hai cùng có 3 GB/ngày trong 30 ngày. SD120 giá 120.000đ, ST150K giá 150.000đ. Khoản chênh 30.000đ không tăng hạn mức. Đối chiếu đúng chương trình muốn xem trên TV360 và hỏi riêng cách tính data trước khi chọn.",
+    "first": "/goi-cuoc/sd120",
+    "second": "/goi-cuoc/st150k",
+    "reason": "So sánh SD120 và ST150K"
+  },
+  {
+    "q": "Tra đường và gửi 20 ảnh đến tối, chọn ST5K hay 5G10?",
+    "a": "Nếu mỗi ảnh 10 MB và tra đường hết 150 MB, tổng khoảng 350 MB. Mức 500 MB của một lượt ST5K còn 150 MB. Thêm một tệp 400 MB sẽ vượt hạn mức này. 5G10 cấp 6 GB. Cả hai đều tính đến cuối ngày đăng ký.",
+    "first": "/goi-cuoc/st5k-1-ngay",
+    "second": "/goi-cuoc/5g10",
+    "reason": "So sánh ST5K và 5G10"
+  },
+  {
+    "q": "Dùng 1,5 GB/ngày suốt 360 ngày, SD90 hay 12SD90 rẻ hơn?",
+    "a": "Với SIM trả trước, 12 lần 90.000đ bằng 1.080.000đ cho 360 ngày, đúng bằng giá một kỳ 12SD90. Hai cách có cùng hạn mức ngày nếu các kỳ liên tiếp và giá giữ nguyên. Hãy chọn theo số tiền muốn trả ngay.",
+    "first": "/goi-cuoc/sd90",
+    "second": "/goi-cuoc/12sd90",
+    "reason": "So sánh SD90 và 12SD90"
+  },
+  {
+    "q": "Thuê bao trả trước cần mạng trong 180 ngày, chọn SD90 hay 6SD90?",
+    "a": "Sáu kỳ SD90 liên tiếp giá 90.000đ mỗi kỳ cộng thành 540.000đ, bằng một lần 6SD90. Cả hai cấp 1,5 GB/ngày. Nếu chỉ cần 120 ngày, bốn kỳ SD90 tốn 360.000đ theo giá hiện tại.",
+    "first": "/goi-cuoc/sd90",
+    "second": "/goi-cuoc/6sd90",
+    "reason": "So sánh SD90 và 6SD90"
+  },
+  {
+    "q": "Muốn ít phải theo dõi lần gia hạn, chọn 6SD90 hay 12SD90?",
+    "a": "Trong 360 ngày liên tục, 6SD90 cần hai kỳ 180 ngày, 12SD90 chỉ cần một kỳ. Tổng giá lần lượt là hai lần 540.000đ và một lần 1.080.000đ. Cả hai có 1,5 GB/ngày, cần kiểm tra gia hạn khi đến cuối kỳ.",
+    "first": "/goi-cuoc/6sd90",
+    "second": "/goi-cuoc/12sd90",
+    "reason": "So sánh 6SD90 và 12SD90"
+  },
+  {
+    "q": "Cần 6 GB mỗi ngày suốt ba ngày, chọn 5G20 hay 5G29?",
+    "a": "5G20 cấp 6 GB cho cả ba ngày. Nếu dùng đủ 6 GB ngày đầu, phần đó đã hết. 5G29 cấp 6 GB mỗi ngày nên đáp ứng lịch 6 GB, 6 GB và 6 GB trong ba ngày.",
+    "first": "/goi-cuoc/5g20",
+    "second": "/goi-cuoc/5g29",
+    "reason": "So sánh 5G20 và 5G29"
+  },
+  {
+    "q": "5G40 hay 5G50 khi cần tải lên 8 GB trong một ngày khảo sát?",
+    "a": "5G40 có 15 GB cho bảy ngày, đủ cho ngày 8 GB nếu trước đó chưa dùng quá 7 GB. 5G50 có 6 GB/ngày trong năm ngày, thiếu 2 GB hôm tải dồn nhưng đủ cho lịch 5 GB mỗi ngày suốt năm ngày.",
+    "first": "/goi-cuoc/5g40",
+    "second": "/goi-cuoc/5g50",
+    "reason": "So sánh 5G40 và 5G50"
+  },
+  {
+    "q": "Một tuần cần tổng 10 GB, ST30K hay 5G40 phù hợp?",
+    "a": "ST30K giá 30.000đ có 7 GB cho bảy ngày, thiếu 3 GB. 5G40 giá 40.000đ có 15 GB cùng thời hạn, còn 5 GB sau khi dùng 10 GB.",
+    "first": "/goi-cuoc/st30k",
+    "second": "/goi-cuoc/5g40",
+    "reason": "So sánh ST30K và 5G40"
+  },
+  {
+    "q": "ST15K hay 5G20 cho ba ngày cần tổng 4 GB?",
+    "a": "ST15K có 3 GB cho cả ba ngày nên thiếu 1 GB. Thêm 5.000đ từ mức 15.000đ lên 20.000đ cho 5G20, bạn có 6 GB cả kỳ và còn 2 GB theo dự tính.",
+    "first": "/goi-cuoc/st15k",
+    "second": "/goi-cuoc/5g20",
+    "reason": "So sánh ST15K và 5G20"
+  },
+  {
+    "q": "Mất mạng từ tối đến sáng hôm sau, chọn 5G10 hay 5G20?",
+    "a": "5G10 tính 6 GB đến 24 giờ ngày đăng ký. Nếu bắt đầu lúc 22 giờ thì kỳ đó chỉ còn khoảng hai tiếng. 5G20 có 6 GB dùng chung trong ba ngày, thuận tiện hơn cho buổi sáng kế tiếp.",
+    "first": "/goi-cuoc/5g10",
+    "second": "/goi-cuoc/5g20",
+    "reason": "So sánh 5G10 và 5G20"
+  },
+  {
+    "q": "SD120 hay 5G160 để phát Wi-Fi cho laptop đồng bộ ảnh?",
+    "a": "Giả sử điện thoại dùng 1 GB và máy tính tải 3,5 GB ảnh trong một ngày. Với tổng 4,5 GB, SD120 thiếu 1,5 GB so với nhu cầu. 5G160 cấp 6 GB/ngày, còn 1,5 GB trước các lần tải lại.",
+    "first": "/goi-cuoc/sd120",
+    "second": "/goi-cuoc/5g160",
+    "reason": "So sánh SD120 và 5G160"
+  },
+  {
+    "q": "Giao hàng từ ba đến năm ngày, chọn 5G29 hay 5G50?",
+    "a": "5G29 có 6 GB/ngày trong ba ngày và 10 phút ngoại mạng. 5G50 cùng mức data ngày nhưng dùng năm ngày và có 20 phút ngoại mạng. Gọi khách khác mạng ba phút mỗi ngày suốt năm ngày sẽ cần 15 phút.",
+    "first": "/goi-cuoc/5g29",
+    "second": "/goi-cuoc/5g50",
+    "reason": "So sánh 5G29 và 5G50"
+  },
+  {
+    "q": "Gọi video gia đình mỗi tối thì chọn SD90 hay SD100?",
+    "a": "Nếu máy dùng 900 MB ban ngày và cuộc gọi video thêm 800 MB, tổng khoảng 1,7 GB. SD90 cấp 1,5 GB/ngày nên thiếu 200 MB. SD100 cấp 2 GB/ngày nên còn khoảng 300 MB. Hãy đo cuộc gọi trên đúng ứng dụng.",
+    "first": "/goi-cuoc/sd90",
+    "second": "/goi-cuoc/sd100",
+    "reason": "So sánh SD90 và SD100"
+  },
+  {
+    "q": "SD100 hay SD120 khi học trực tuyến và nộp bài bằng video?",
+    "a": "Một buổi học dùng 1,6 GB và video bài tập 650 MB đưa tổng lên 2,25 GB. SD100 cấp 2 GB/ngày sẽ thiếu 250 MB. SD120 cấp 3 GB/ngày còn khoảng 750 MB trước các tác vụ khác.",
+    "first": "/goi-cuoc/sd100",
+    "second": "/goi-cuoc/sd120",
+    "reason": "So sánh SD100 và SD120"
+  },
+  {
+    "q": "Livestream hai ca mỗi ngày, chọn 5G160 hay 5GMAX200?",
+    "a": "Nếu mỗi ca phát dùng 3,2 GB và nhắn tin, gửi ảnh thêm 0,6 GB, tổng là 7 GB. 5G160 có 6 GB/ngày nên thiếu 1 GB. 5GMAX200 có 8 GB/ngày và còn 1 GB trong ví dụ này.",
+    "first": "/goi-cuoc/5g160",
+    "second": "/goi-cuoc/5gmax200",
+    "reason": "So sánh 5G160 và 5GMAX200"
+  },
+  {
+    "q": "SD90 hay SD120 khi có hôm dùng 2,4 GB?",
+    "a": "Với SIM trả trước, từ SD90 lên SD120 tăng 30.000đ mỗi 30 ngày. Hạn mức mỗi ngày tăng từ 1,5 GB lên 3 GB. Hôm dùng 2,4 GB, gói đầu thiếu 0,9 GB còn gói sau dư 0,6 GB.",
+    "first": "/goi-cuoc/sd90",
+    "second": "/goi-cuoc/sd120",
+    "reason": "So sánh SD90 và SD120"
   }
 ]

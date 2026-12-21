@@ -28,7 +28,7 @@ const choices = Array.from(new Set(available.flatMap(row => [codes.get(row.first
         {available.map(item => (
           <details data-plan-comparison data-pair={codes.get(item.first)+' '+codes.get(item.second)}>
             <summary class="min-h-12 cursor-pointer py-3 font-semibold text-slate-900">{item.q}</summary>
-            <p class="max-w-3xl text-slate-700 leading-relaxed">{item.a}</p>
+            <p id={'doi-chieu-'+codes.get(item.first)?.toLowerCase()+'-'+codes.get(item.second)?.toLowerCase()} class="scroll-mt-40 max-w-3xl text-slate-700 leading-relaxed">{item.a}</p>
             <div class="flex flex-wrap gap-x-6">
               {[item.first,item.second].map(path => <a href={path} class="inline-flex min-h-12 items-center font-bold text-red-700 underline underline-offset-4">Xem gói {codes.get(path)} →</a>)}
             </div>

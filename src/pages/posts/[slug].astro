@@ -1,5 +1,6 @@
 ---
 import { hasCurrentReview } from '../../lib/plan-review';
+import PracticalAnswers from '../../components/PracticalAnswers.astro';
 import followups from '../../data/guide-followups.json';
 import readingGroups from '../../data/guide-reading-groups.json';
 import { articleInfo } from '../../lib/article-info';
@@ -250,6 +251,7 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
               ))}
             </section>
           )}
+          <PracticalAnswers path={'/posts/'+entry.slug} />
         </article>
         {reading.length > 0 && (
           <nav aria-label="Hướng dẫn liên quan" class="mt-8 rounded-2xl bg-slate-50 p-5">

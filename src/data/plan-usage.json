@@ -1,0 +1,230 @@
+[
+  {
+    "code": "SD90",
+    "ref": "aa5ed32741ef06e9862cc4754a316eb6039a2ae58bca07280fecfc75199a1dbb",
+    "question": "Gọi video 30 phút mỗi tối có đủ data?",
+    "answer": "Giả sử gọi thử 10 phút tốn 160 MB. Nửa giờ ở cùng chất lượng sẽ dùng khoảng 480 MB. Nếu ban ngày đã dùng 1,2 GB, bạn chỉ còn khoảng 300 MB và sẽ thiếu khoảng 180 MB. Thử đo lại khi gọi nhóm."
+  },
+  {
+    "code": "SD100",
+    "ref": "634c764a8f30d144cd93bec5a4256035a74a7a69891b9358567ba5519fcfe720",
+    "question": "Ba tiết học và một bài nộp bằng video có vừa một ngày?",
+    "answer": "Ba tiết dùng 450 MB mỗi tiết cộng bài nộp 500 MB sẽ hết 1.850 MB, còn khoảng 150 MB. Nếu chuyển sang phát Wi-Fi cho máy tính, hãy tính thêm phần máy tự cập nhật."
+  },
+  {
+    "code": "SD120",
+    "ref": "5e2797d68835897b70ac6153d8103c6f6bf6424e5ad3cddf87885ed983fab659",
+    "question": "Phát mạng cho laptop hai buổi thì tính thế nào?",
+    "answer": "Đo trên điện thoại trước và sau mỗi buổi. Nếu buổi sáng dùng 1,1 GB và chiều dùng 1,6 GB, tổng là 2,7 GB. Còn khoảng 300 MB cho điện thoại trong ngày nếu chưa dùng cho việc khác."
+  },
+  {
+    "code": "SD150",
+    "ref": "f3b12c79d7aec5f7ff4ae9e9c8d24beaf4609c5ecad9e27475b8b05a0359bb95",
+    "question": "Vừa họp trực tuyến vừa đồng bộ ảnh có đủ?",
+    "answer": "Nếu họp hết 1,6 GB và thư mục ảnh còn 3 GB chưa tải, tổng nhu cầu là 4,6 GB, vượt 600 MB. Tạm dừng đồng bộ cho đến khi có Wi-Fi để ưu tiên đường truyền cuộc họp."
+  },
+  {
+    "code": "5G160",
+    "ref": "3ff960ca72b9eea82a5bb44191a0a57616243e34efe5f49ba539931869e8cafe",
+    "question": "Phát trực tiếp hai tiếng có vượt hạn mức?",
+    "answer": "Ở tốc độ gửi trung bình 5 megabit mỗi giây cho cả hình và tiếng, hai giờ dùng khoảng 4,5 GB. Còn khoảng 1,5 GB cho phần nhận về và các hoạt động khác. Nếu tăng lên 8 megabit mỗi giây, riêng phần gửi đã khoảng 7,2 GB."
+  },
+  {
+    "code": "5GMAX200",
+    "ref": "cc7e76dcfd4726488079edf2f0b9eb211ece48a0190b3936ce096d6b53a9f0ae",
+    "question": "Hai ca phát trực tiếp bán hàng có đủ data?",
+    "answer": "Nếu đo một ca hết 3,6 GB, hai ca tương tự sẽ tốn 7,2 GB và để lại khoảng 800 MB. Nếu một ca tăng lên 4,8 GB thì tổng là 8,4 GB. Nên đo cả lượt xem lại và phần gửi ảnh chốt đơn."
+  },
+  {
+    "code": "C150S",
+    "ref": "e7f256e9822a030bc0801934efaf1a8cc06579463d34c4ac426aeffbdbb0d55b",
+    "question": "Tải video gốc lên CapCut mỗi ngày có vừa gói?",
+    "answer": "Hai tệp gốc 900 MB chiếm khoảng 1,8 GB nếu tải đủ cả hai. Bản xuất 350 MB sẽ đẩy tổng lên 2,15 GB. Chọn tệp cần gửi trước, tránh tải đồng thời cả bản gốc và bản xuất qua mạng di động."
+  },
+  {
+    "code": "30N",
+    "ref": "04be14b0977337acc9762c7db160d42d17c956d5f09971859f289883f05d294a",
+    "question": "Gọi khách ngoại mạng 5 phút mỗi ngày có vượt gói?",
+    "answer": "Nếu mỗi ngày dùng đúng 5 phút theo số phút nhà mạng ghi nhận, 30 ngày vừa hết 150 phút. Một buổi gọi thêm sẽ vượt phần này. Kiểm tra số phút thực tế còn lại trước khi gọi dài."
+  },
+  {
+    "code": "ST120K",
+    "ref": "80c82f56109504fc50a448ca8a87eb4604deeeef5b8e6e941ec3171fd18f8ebc",
+    "question": "Hết data khi đang học trực tuyến thì làm gì?",
+    "answer": "Viettel ghi rõ hết 2 GB tốc độ cao trong ngày thì ngừng truy cập theo ST120K. Kiểm tra số dư và giờ cấp tiếp trước khi mua thêm. Nếu lớp đang điểm danh, chuyển sang Wi-Fi rồi kiểm tra đã vào lại đúng phòng."
+  },
+  {
+    "code": "ST150K",
+    "ref": "2f7ab48f2df316f86e04bdc6cfd0f07deb882398f3f4f4cae013193e2ae4dd65",
+    "question": "Làm việc hết 2 GB còn bao nhiêu để xem phim?",
+    "answer": "Nếu chưa dùng cho việc khác, bạn còn 1 GB trong ngày. Với mức thử 250 MB cho 15 phút xem, một giờ có thể dùng hết 1 GB. Đo lại khi thay đổi chất lượng hình và đối chiếu số dư trên thuê bao."
+  },
+  {
+    "code": "5G280B",
+    "ref": "34482092000e0dbfad8e6b6fd924a99ab448427c08ed646afbe675894cb39df5",
+    "question": "Gửi 8 GB video và gọi khách mỗi ngày được không?",
+    "answer": "Tải 8 GB để lại khoảng 2 GB trong ngày. Nếu gọi bằng ứng dụng thì tính tiếp vào nhu cầu data. Nếu gọi qua mạng di động sang mạng khác, 7 phút mỗi ngày trong 30 ngày thành 210 phút, vượt ưu đãi 10 phút."
+  },
+  {
+    "code": "5G330B",
+    "ref": "9d34fa9787ae7729f4652061202f28083af63e24173ac4ec6664bb2ecdc82c40",
+    "question": "Gọi ngoại mạng 10 phút mỗi ngày có đủ 30 ngày?",
+    "answer": "Ở mức 10 phút đã tính cước mỗi ngày, 30 ngày dùng vừa hết 300 phút ngoại mạng. Nếu tuần đầu đã dùng 100 phút, 23 ngày còn lại chỉ còn bình quân khoảng 8,7 phút mỗi ngày."
+  },
+  {
+    "code": "5G380B",
+    "ref": "e8189804f04f6ac07aa8718b08dfaa6d9e029f62a400af074db44f18eab75e86",
+    "question": "Gửi 12 GB hồ sơ còn bao nhiêu cho điện thoại?",
+    "answer": "Nếu toàn bộ tệp đã tải thành công trong một lượt, còn khoảng 3 GB cho ngày đó. Tải lại một phần 2 GB vì mất kết nối có thể làm phần còn lại giảm xuống 1 GB. Kiểm tra số dư trước khi thử lại."
+  },
+  {
+    "code": "5G480B",
+    "ref": "c0c5e5840adc6502c727853ecfae94ed93511920cceb453c855c76b5913d927a",
+    "question": "Mỗi ngày tải 18 GB dữ liệu công trình có đủ?",
+    "answer": "Với 18 GB trao đổi thành công trong ngày, bạn còn khoảng 2 GB. Nếu máy đồng bộ thêm bản sao 3 GB, tổng tăng lên 21 GB và vượt mức ngày 1 GB. Chọn đúng thư mục trước khi phát mạng cho máy tính."
+  },
+  {
+    "code": "ST5K",
+    "ref": "81b0962d2d6a8cac29107c63b99b1afb0173c2cee540ca603542a0fc80e94332",
+    "question": "Gửi 20 ảnh để xác nhận đơn hàng còn bao nhiêu để tra đường?",
+    "answer": "Nếu mỗi ảnh thực gửi 5 MB, 20 ảnh dùng khoảng 100 MB. Trong 500 MB ban đầu còn khoảng 400 MB, trước khi trừ bản đồ, tin nhắn và hoạt động nền. Phần ảnh tải lại có thể phát sinh thêm data."
+  },
+  {
+    "code": "5G10",
+    "ref": "c1f58a8f6132fb97b4e9c94a7c8cfdeda471be5d8804fcdf3d51f94677ac9225",
+    "question": "Mất mạng lúc 22 giờ, có dùng gói này họp sáng mai được không?",
+    "answer": "Lượt mua tối nay chỉ có hạn đến cuối ngày. Nếu buổi họp bắt đầu lúc 8 giờ sáng mai, hãy kiểm tra trên số của bạn rằng kỳ mới đã hoạt động, kể cả khi hôm trước chưa dùng hết 6 GB."
+  },
+  {
+    "code": "ST15K",
+    "ref": "cc9a56f47f90d1aa4126ae14268b48ae6e53e53418b33e0b0915d53b3444eb6c",
+    "question": "Cuối tuần dùng tổng cộng 2 GB có đủ?",
+    "answer": "Nếu cả chuyến nằm trong ba ngày hiệu lực và tổng thực dùng là 2 GB, bạn còn khoảng 1 GB. Cần xem số dư trước khi tải bản đồ ngoại tuyến cho chặng về, nhất là nếu đã dùng gói từ trước lúc khởi hành."
+  },
+  {
+    "code": "5G20",
+    "ref": "975662fb9c48ff65cc2e0f290f030763aadccbd9a11173f9c330eff5aa42ccaa",
+    "question": "Dùng dự phòng qua đêm và họp sáng hôm sau được không?",
+    "answer": "Nếu kỳ ba ngày còn hiệu lực qua buổi họp và đã dùng 4,5 GB trong đêm thì sáng còn khoảng 1,5 GB. Buổi họp 2 GB sẽ thiếu khoảng 500 MB ngay cả khi bạn chưa dùng mạng vào việc khác."
+  },
+  {
+    "code": "5G22",
+    "ref": "d66051f97a3bb0708a76d662eb5a718bc09b037a7d1d29caabb80944576ef165",
+    "question": "Gửi 5 GB ảnh ngày đầu còn bao nhiêu cho hai ngày sau?",
+    "answer": "Trong tổng 7 GB còn khoảng 2 GB dùng chung nếu chưa có lưu lượng khác. Nếu ngày thứ hai cần 1,5 GB cho bản đồ và gọi video thì ngày cuối chỉ còn khoảng 500 MB."
+  },
+  {
+    "code": "5G29",
+    "ref": "e07a1de7c78538ccec63a8e6640f5a629eb8e31ed82a10a628a1919de7d5cc0a",
+    "question": "Gọi khách ngoại mạng 4 phút mỗi ngày trong ba ngày có đủ?",
+    "answer": "Ba ngày dùng 12 phút, nhiều hơn phần ngoại mạng 2 phút. Số phút nội mạng còn dư không được tính vào dự toán này. Xem lại số đã gọi trước khi nhận thêm đơn cuối ngày thứ ba."
+  },
+  {
+    "code": "5G30",
+    "ref": "e9f99fb9b9c0a51e29e8fbdf80a14de129f0d9543414e44a8e309a73de405e45",
+    "question": "Đi quay ba ngày, mỗi ngày gửi 6 GB có đủ?",
+    "answer": "Gửi đều mỗi ngày còn khoảng 1 GB cho máy trong ngày đó. Nếu để dồn hai ngày video thành một lượt gửi 12 GB thì vượt mức ngày 5 GB, dù tổng video của chuyến đi chỉ là 18 GB."
+  },
+  {
+    "code": "ST30K",
+    "ref": "fb157838eb6ad4b51a03e78996b40becadada020fdc36cb93e52ae7513929639",
+    "question": "Đi một tuần, dùng tổng cộng 6 GB có vừa gói?",
+    "answer": "Với 7 GB cấp cho cả kỳ, nếu dùng 6 GB cho cả tuần thì còn khoảng 1 GB. Dùng hết 5 GB trong hai ngày đầu sẽ chỉ để lại 2 GB cho năm ngày cuối, bình quân khoảng 400 MB mỗi ngày."
+  },
+  {
+    "code": "5G40",
+    "ref": "e99d8f8fbfdf3db779586b417eccd693ccb230fa103e288ab9813a8305f18a3d",
+    "question": "Có thể tải bộ ảnh nghiệm thu 8 GB trong một ngày?",
+    "answer": "Có thể tính 8 GB vào hạn mức dùng chung 15 GB nếu gói còn đủ và còn hiệu lực. Sau lượt tải sẽ còn khoảng 7 GB cho các ngày tiếp theo. Kiểm tra kích thước của cả thư mục đã chọn trước khi đồng bộ."
+  },
+  {
+    "code": "5G50",
+    "ref": "30b7329be7cb26b34e1a1e24acbff414c919b8f109a0283684d23b594017efd9",
+    "question": "Năm ngày khảo sát, mỗi ngày gửi 4 GB hồ sơ có đủ?",
+    "answer": "Trong nước, nếu mỗi ngày gửi 4 GB thì còn khoảng 2 GB trong ngày cho bản đồ và liên lạc. Hai ngày không có sóng khiến bạn dồn 8 GB vào một ngày sẽ làm vượt hạn mức 2 GB."
+  },
+  {
+    "code": "5G70",
+    "ref": "a15d8cebb1b77459d3a65eabb0ae1d17d0ababcb0e3188e8771f9151eaf1acde",
+    "question": "Laptop dùng 5 GB trong ngày còn bao nhiêu cho điện thoại?",
+    "answer": "Nếu 5 GB đã gồm phần đồng bộ nền của laptop, bạn còn khoảng 3 GB từ gói hôm nay. Nếu điện thoại đã xem video hết 1,2 GB trước khi phát mạng, phần còn lại chỉ khoảng 1,8 GB."
+  },
+  {
+    "code": "5GVS80",
+    "ref": "6d8e373ed105988f09a9d1a31e1ffdf6a80036e9c8f18e3344d4f7fbe9e0be40",
+    "question": "Đi công tác muốn xem trọn trận bóng thì tính data thế nào?",
+    "answer": "Nếu chưa xác nhận được miễn lưu lượng, thử đo 10 phút trên đúng SIM và chất lượng hình dự kiến. Ví dụ 10 phút dùng 250 MB thì 120 phút có thể tốn khoảng 3 GB, còn 5 GB cho công việc nếu chưa dùng việc khác."
+  },
+  {
+    "code": "3T5G160",
+    "ref": "14ec5b04ecb83326188aa75559e63bf54ac2e27eea163f5d06f183b73d080f6e",
+    "question": "Đi thực tập 90 ngày, mỗi ngày cần 6 GB có đủ?",
+    "answer": "Nếu dùng đúng 6 GB mỗi ngày thì vừa chạm mức ngày. Mỗi ngày cần thêm 500 MB để sao lưu kết quả thực tập sẽ vượt mức đó. Đối chiếu ngày về với ngày hết hạn, nhất là nếu kích hoạt trước khi đi."
+  },
+  {
+    "code": "6SD90",
+    "ref": "f817f913c7f51dc498a3c85ea350748a3d5bac607342279c3a9487bd4daa088d",
+    "question": "Dùng SIM trong bốn tháng có nên trả trước 180 ngày?",
+    "answer": "Nếu chỉ cần 120 ngày, 60 ngày cuối chiếm một phần ba kỳ, tương đương 180.000đ khi phân bổ đều giá gói. Trước khi quyết định, so chi phí thực trả của phương án ngắn hơn cho đúng 120 ngày."
+  },
+  {
+    "code": "6SD100",
+    "ref": "c631e2d86e61ab7a98682a4d8598ebba0072ac1622996ba561665d5bf53c5139",
+    "question": "Học trực tuyến một học kỳ có đáng trả trước?",
+    "answer": "Nếu có 80 ngày học cần mạng trong cả kỳ 180 ngày và không dùng vào ngày khác, mỗi ngày học thực dùng tương đương 7.500đ. Nếu một buổi cần hơn 2 GB thì số ngày nghỉ cũng chưa giải quyết được nhu cầu ngày đó."
+  },
+  {
+    "code": "6SD150",
+    "ref": "68b76dd0149f1619c0936f65ca5f62992c0ab9d4be2a4c3a679a73fda807a475",
+    "question": "Dùng laptop ngoài văn phòng nửa năm có đủ data?",
+    "answer": "Trong nước, nếu họp hết 1,5 GB và tải hồ sơ 2 GB trong ngày, bạn còn khoảng 500 MB. Lịch làm việc kéo dài sáu tháng có thể vượt 180 ngày. Đối chiếu cả ngày bắt đầu lẫn ngày kết thúc hợp đồng."
+  },
+  {
+    "code": "6T5G150",
+    "ref": "802ade41b0910fa2e4a6911525bc498267529c37c173acb3255f47ba43594f6c",
+    "question": "Công tác 180 ngày, mỗi ngày gửi 5 GB hồ sơ có đủ?",
+    "answer": "Với hạn mức trong nước, mỗi ngày gửi 5 GB để lại khoảng 1 GB cho hoạt động khác. Nếu đi nước ngoài, hãy kiểm tra riêng phần chuyển vùng trước khi gửi. Bạn không thể dựa vào hạn mức trong nước để dự toán chuyến đi đó."
+  },
+  {
+    "code": "12SD90",
+    "ref": "7235c63de2dd2de2b58c12efd326e52dffa340bf51df0927cdc68b595973ef12",
+    "question": "Có nên trả trước cho SIM phụ dùng quanh năm?",
+    "answer": "Nếu chỉ dùng SIM phụ 90 ngày trong kỳ 360 ngày thì 1.080.000đ tương đương 12.000đ cho mỗi ngày thực dùng. Với 300 ngày sử dụng, con số giảm còn 3.600đ. Dù dùng ít hay nhiều, hãy dự trù các ngày sau khi gói hết hạn."
+  },
+  {
+    "code": "12SD100",
+    "ref": "3f775345d7351034e54ae8ed7a4f9a7dcdf613fcbbd40d44c1b1c67a8b77104f",
+    "question": "Học ba ngày mỗi tuần có dành data ngày nghỉ cho buổi học được không?",
+    "answer": "Hãy tính riêng từng ngày học theo mức 2 GB. Ví dụ thứ Hai không học và thứ Ba cần 3 GB, nên chuẩn bị thêm 1 GB hoặc Wi-Fi cho thứ Ba nếu thuê bao chưa được xác nhận cộng dồn."
+  },
+  {
+    "code": "12SD120",
+    "ref": "1d4405f4c0de887cbd288d1da83622bb1d2dfa844592720f318f833910db1d3e",
+    "question": "Cuối tuần cần 5 GB mỗi ngày thì thiếu bao nhiêu?",
+    "answer": "Với 3 GB mỗi ngày, thứ Bảy và Chủ nhật đều thiếu 2 GB nếu nhu cầu là 5 GB mỗi ngày. Hãy chuyển phần tải phim hoặc tài liệu lớn sang Wi-Fi trước cuối tuần."
+  },
+  {
+    "code": "12SD150",
+    "ref": "33e3c954d9f50863838a1b01f6980ab7f3ab2bbbfbe0a45e515c769fcbc0addd",
+    "question": "Họp hết 3 GB trong ngày còn gửi được bao nhiêu tài liệu?",
+    "answer": "Trong hạn mức sử dụng tại Việt Nam, bạn còn khoảng 1 GB nếu chưa dùng vào việc khác. Nếu tệp nén tới 1,2 GB, hãy chuẩn bị Wi-Fi vì riêng tệp đã vượt phần còn lại khoảng 200 MB."
+  },
+  {
+    "code": "12T5G150",
+    "ref": "676dcfd14d05a557957644ad9412b2968985875180b5278d9eaa0a50f047380e",
+    "question": "Dùng cho công việc quanh năm thì theo dõi mốc nào?",
+    "answer": "Đặt nhắc việc trước ngày kết thúc 360 ngày ghi trong xác nhận. Với kế hoạch làm việc 365 ngày, còn 5 ngày sau kỳ đầu cần tính tiếp. Nếu sang nước khác làm việc, kiểm tra riêng hạn mức chuyển vùng."
+  },
+  {
+    "code": "12C150S",
+    "ref": "7d111ea83ed19031567549d41b0e32d5ac95d56d6675d6c7e87479639467c66a",
+    "question": "Dùng CapCut Standard thường xuyên có đáng mua cả kỳ?",
+    "answer": "Nếu bạn đã trả phí riêng, kiểm tra ngày hết hạn tài khoản hiện tại và khả năng sử dụng quyền lợi mới trên cùng tài khoản. Khi so chi phí, chỉ tính khoản tiết kiệm từ các tháng thực sự tránh được thanh toán trùng."
+  },
+  {
+    "code": "12C230P",
+    "ref": "05b351c99983f78fdc2d5dc6843c21d4083978cd0c765d98e99d41799f30e9fa",
+    "question": "Tải lên CapCut Pro 3 GB mỗi ngày có đủ data?",
+    "answer": "Riêng 3 GB tải lên đã vượt mức 2 GB trong ngày khoảng 1 GB nếu lưu lượng đó được tính như data thông thường. Chuyển phần tải tệp gốc sang Wi-Fi và dành mạng di động cho việc gửi bản xem trước."
+  }
+]

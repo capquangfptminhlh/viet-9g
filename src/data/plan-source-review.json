@@ -409,6 +409,14 @@
         "SD150",
         "SD90"
       ]
+    },
+    {
+      "slug": "so-sanh-6sd100-va-12sd100-viettel",
+      "codes": [
+        "6SD100",
+        "12SD100",
+        "SD100"
+      ]
     }
   ]
 }

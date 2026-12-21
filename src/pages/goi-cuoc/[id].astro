@@ -1,5 +1,6 @@
 ---
 import PlanReading from '../../components/PlanReading.astro';
+import PlanDetailsQA from '../../components/PlanDetailsQA.astro';
 import PlanHelp from '../../components/PlanHelp.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header';
@@ -29,6 +30,7 @@ const description = `Tra cứu gói ${pkg.code} Viettel: ${pkg.priceVnd.toLocale
   <main>
     <DynamicPostPage pkg={pkg} />
     <PlanHelp path={'/goi-cuoc/'+pkg.id} pkg={pkg} />
+    <PlanDetailsQA code={pkg.code} />
     <PlanReading code={pkg.code} />
   </main>
   <Footer />
