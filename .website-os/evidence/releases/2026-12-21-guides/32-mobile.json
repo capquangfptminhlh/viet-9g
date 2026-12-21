@@ -1,0 +1,32 @@
+{
+  "path": "/posts/gui-video-goc-hay-nen-tiet-kiem-data",
+  "article_sha256": "b8204f997b4f27939fa385608ae03a2073f1ed437f51189a7a6910357c0837f1",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gửi video gốc hay video nén qua 4G tiết kiệm bao nhiêu data?",
+      "src": "/images/guides/gui-video-goc-hay-nen-tiet-kiem-data.svg",
+      "h1": "Gửi video gốc hay video nén qua 4G tiết kiệm bao nhiêu data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gửi video gốc hay video nén qua 4G tiết kiệm bao nhiêu data?",
+      "src": "/images/guides/gui-video-goc-hay-nen-tiet-kiem-data.svg",
+      "h1": "Gửi video gốc hay video nén qua 4G tiết kiệm bao nhiêu data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
