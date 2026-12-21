@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-10-ngay",
+  "article_sha256": "d9a76a6574eb505f488c8f05a74313f6ccba57e2aa818b27a6ef773c14f876b4",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Dùng 4G Viettel 10 ngày, chọn hai kỳ 5 ngày hay ghép 7 và 3 ngày?",
+      "src": "/images/guides/goi-4g-viettel-10-ngay.svg",
+      "h1": "Dùng 4G Viettel 10 ngày, chọn hai kỳ 5 ngày hay ghép 7 và 3 ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Dùng 4G Viettel 10 ngày, chọn hai kỳ 5 ngày hay ghép 7 và 3 ngày?",
+      "src": "/images/guides/goi-4g-viettel-10-ngay.svg",
+      "h1": "Dùng 4G Viettel 10 ngày, chọn hai kỳ 5 ngày hay ghép 7 và 3 ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
