@@ -513,6 +513,13 @@
         "ST5K",
         "5G10"
       ]
+    },
+    {
+      "slug": "5g160-hay-5gmax200-viettel",
+      "codes": [
+        "5G160",
+        "5GMAX200"
+      ]
     }
   ]
 }
