@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tra-cuu-lich-su-cuoc-goi-viettel",
+  "article_sha256": "9cb646247355e945bbec6d40d62d9c3d1994535d0d19cff5297e7a83cf6e3777",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Tra cứu lịch sử cuộc gọi Viettel để kiểm tra cước combo thế nào?",
+      "src": "/images/guides/tra-cuu-lich-su-cuoc-goi-viettel.svg",
+      "h1": "Tra cứu lịch sử cuộc gọi Viettel để kiểm tra cước combo thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Tra cứu lịch sử cuộc gọi Viettel để kiểm tra cước combo thế nào?",
+      "src": "/images/guides/tra-cuu-lich-su-cuoc-goi-viettel.svg",
+      "h1": "Tra cứu lịch sử cuộc gọi Viettel để kiểm tra cước combo thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
