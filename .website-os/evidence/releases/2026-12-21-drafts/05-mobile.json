@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chuyen-tien-viettel-i-share",
+  "article_sha256": "a1edb28fdaa98a5c3a34c63b1f45639f639209fd1f980670a0e08ed120b42609",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?",
+      "src": "/images/guides/chuyen-tien-viettel-i-share.svg",
+      "h1": "Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?",
+      "src": "/images/guides/chuyen-tien-viettel-i-share.svg",
+      "h1": "Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: chế độ dữ liệu thấp iphone viettel
+primary_keyword: chuyển tiền Viettel bằng I-Share
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/iphone-viettel-che-do-du-lieu-thap
+canonical_url: https://www.tracuugoicuoc.com/posts/chuyen-tien-viettel-i-share
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/iphone-viettel-che-do-du-lieu-thap.svg
+image_path: /images/guides/chuyen-tien-viettel-i-share.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/04-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/05-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/102433
-- https://support.apple.com/vi-vn/109323
-- https://support.apple.com/vi-vn/108383
-reason: Chọn đúng đường dây để giảm hoạt động nền và so mức sử dụng của từng ứng dụng trong hai khoảng thời gian tương đương.
-intent_review: Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?
+- https://hub.vietteltelecom.vn/vx/di-dong/dich-vu-vas/QXJ0aWNs15eb903ec9c21c
+reason: Tính số dư cần có để chuyển 20.000 hoặc 50.000 đồng giữa hai SIM Viettel. Kiểm tra điều kiện của từng SIM và cách xử lý khi bên nhận chưa thấy tiền.
+intent_review: Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 4a4f2114179ab9bfd2f72a38768557d7319c5edf4976f7486b774d4c99a07873
-markdown_sha256: cee0c9b0092f3899a332aba19876a93618365328e5172a3db480eea41086711c
+article_sha256: a1edb28fdaa98a5c3a34c63b1f45639f639209fd1f980670a0e08ed120b42609
+markdown_sha256: ec4415221d6102d822410bdc45f32edb94b61697ebba8f5038bdb8ce105a1dc3
 production_publication_status: PENDING_LIVE_CHECK
