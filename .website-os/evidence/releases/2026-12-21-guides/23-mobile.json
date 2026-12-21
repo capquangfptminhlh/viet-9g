@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dung-thanh-toan-tu-dong-cuoc-viettel",
+  "article_sha256": "1a94b63c32df8f1ba61aa7a9c22876e6b385a62973502191e61f8870f72d78e0",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cách dừng thanh toán tự động cước Viettel từ ngân hàng",
+      "src": "/images/guides/dung-thanh-toan-tu-dong-cuoc-viettel.svg",
+      "h1": "Cách dừng thanh toán tự động cước Viettel từ ngân hàng",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cách dừng thanh toán tự động cước Viettel từ ngân hàng",
+      "src": "/images/guides/dung-thanh-toan-tu-dong-cuoc-viettel.svg",
+      "h1": "Cách dừng thanh toán tự động cước Viettel từ ngân hàng",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
