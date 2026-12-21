@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-giu-so-viettel-dung-data-esim-du-lich",
+  "article_sha256": "67d069d23017d184adeecca0f352d309ead148466f0ebcb62b03e9bc0aa96030",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Làm sao dùng data eSIM du lịch mà vẫn giữ số Viettel trên iPhone?",
+      "src": "/images/guides/iphone-giu-so-viettel-dung-data-esim-du-lich.svg",
+      "h1": "Làm sao dùng data eSIM du lịch mà vẫn giữ số Viettel trên iPhone?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Làm sao dùng data eSIM du lịch mà vẫn giữ số Viettel trên iPhone?",
+      "src": "/images/guides/iphone-giu-so-viettel-dung-data-esim-du-lich.svg",
+      "h1": "Làm sao dùng data eSIM du lịch mà vẫn giữ số Viettel trên iPhone?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

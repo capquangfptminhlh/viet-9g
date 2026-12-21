@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: iPhone dùng Viettel nên chọn 5G tự động hay 5G bật
+primary_keyword: dùng eSIM du lịch giữ số Viettel trên iPhone
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/iphone-5g-tu-dong-hay-bat-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-giu-so-viettel-dung-data-esim-du-lich
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/iphone-5g-tu-dong-hay-bat-viettel.svg
+image_path: /images/guides/iphone-giu-so-viettel-dung-data-esim-du-lich.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/19-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/20-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/108383
-reason: So sánh ba lựa chọn mạng trên iPhone, thử mức tiêu hao pin trên cùng hành trình và phân biệt cài đặt ưu tiên sóng với chế độ dùng nhiều dữ liệu.
-intent_review: Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?
+- https://support.apple.com/vi-vn/118227
+- https://support.apple.com/vi-vn/109317
+- https://www.viettel.vn/tin-tuc/chi-tiet/10-thac-mac-nguoi-dung-thuong-gap-khi-tat-data-roaming/10900792
+reason: Chọn đúng đường dây dữ liệu trên iPhone khi ra nước ngoài, kiểm tra cài đặt chuyển vùng riêng từng SIM và biết khi nào số Viettel còn phát sinh cước.
+intent_review: Làm sao dùng data eSIM du lịch mà vẫn giữ số Viettel trên iPhone?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 382f6f2ea0a1fbb183507a0b3ea9656e61693787381e1d064cd23f12ea7f4993
-markdown_sha256: 2afb40934ceff301e084cf7838d11a17d8c1f7192f1346a789349eb88139e311
+article_sha256: 67d069d23017d184adeecca0f352d309ead148466f0ebcb62b03e9bc0aa96030
+markdown_sha256: fde96581841d582158cc6ffa06b98a2f75367a0d4c17626ef0ba34a8bf16db42
 production_publication_status: PENDING_LIVE_CHECK
