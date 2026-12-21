@@ -954,5 +954,1093 @@
       "https://098.viettel.vn/tin-tuc/chi-tiet/goi-100k-viettel-mxh100-co-30gbthang-mien-phi-truy-cap-mang-xa-hoi/16819500",
       "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
     ]
+  },
+  {
+    "id": "giai-dap-552",
+    "path": "/posts/goi-cuoc-data-la-gi",
+    "question": "Cùng ghi 6 GB, tại sao một gói đủ dùng ba ngày còn gói kia có thể hết sớm?",
+    "answer": "Thử ghi nhu cầu từng ngày, chẳng hạn 1 GB, 2 GB và 4 GB. Với 5G20 cấp 6 GB cả kỳ ba ngày, sau hai ngày đầu bạn còn 3 GB, thiếu 1 GB vào ngày cuối. Với 5G29 cấp 6 GB mỗi ngày, cả ba ngày đều nằm trong hạn mức. Đọc cả dòng thời hạn lẫn đơn vị bên cạnh số GB.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G29"
+    ]
+  },
+  {
+    "id": "giai-dap-559",
+    "path": "/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai",
+    "question": "Làm sao xem gói Viettel được phép đăng ký lần đầu nếu tôi đang có gói cũ?",
+    "answer": "Trong mục di động của Viettel Tammi, chọn đúng số, mở ưu đãi dành cho thuê bao rồi đọc điều kiện mua mới của mã đang cân nhắc. So với ngày kết thúc gói hiện có và kiểm tra hai gói có dùng cùng lúc được không. Nếu chỉ thấy nút gia hạn của gói cũ, đừng hủy thử để xem gói mới có xuất hiện.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648"
+    ]
+  },
+  {
+    "id": "giai-dap-772",
+    "path": "/goi-cuoc/5g",
+    "question": "Dung lượng data tốc độ cao có quyết định tải tệp nhanh đến đâu không?",
+    "answer": "Số GB cho biết lượng dữ liệu được cấp. Tốc độ tải tại chỗ còn phụ thuộc sóng, máy và thời điểm sử dụng. Nếu đã dùng 5 GB hôm nay và cần tải thêm tệp 2 GB, hạn mức 6 GB/ngày của 5G160 còn thiếu 1 GB. Mức 8 GB/ngày của 5GMAX200 đủ trong ví dụ này, nhưng chưa cho biết tệp tải xong sau bao lâu.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G160",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5GMAX200"
+    ]
+  },
+  {
+    "id": "giai-dap-2376",
+    "path": "/goi-cuoc/5g",
+    "question": "Tìm gói 5G Viettel mới nhất và đăng ký cho SIM đang dùng thế nào?",
+    "answer": "Xem danh sách đang mở bán cho chính số của bạn trên Viettel Tammi rồi kiểm tra ngày cập nhật, thời hạn và tổng phí trước khi chọn. Nếu cần 6 GB từ tối nay đến sáng mai, lưu ý 5G10 kết thúc lúc 24 giờ ngày đăng ký, còn 5G20 cấp 6 GB cho ba ngày. Chỉ xác nhận sau khi kiểm tra đúng SIM, mã gói và thời điểm bắt đầu.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G10",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
+    ]
+  },
+  {
+    "id": "giai-dap-1047",
+    "path": "/goi-cuoc/chu-ky-dai",
+    "question": "Mua gói Viettel sáu tháng cần trả bao nhiêu ngay từ đầu?",
+    "answer": "Với SIM trả trước, 6SD90 giá 540.000đ cho 180 ngày, cấp 1,5 GB/ngày. 6SD100 giá 600.000đ cho cùng thời hạn, cấp 2 GB/ngày. Trả thêm 60.000đ lúc đầu giúp tăng 500 MB mỗi ngày. Nếu chưa chắc sẽ dùng đủ 180 ngày, có thể so với SD90 giá 90.000đ mỗi 30 ngày. Sáu tháng theo lịch có thể dài hơn 180 ngày.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/6SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/6SD100",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90"
+    ]
+  },
+  {
+    "id": "giai-dap-1100",
+    "path": "/goi-cuoc/mang-xa-hoi",
+    "question": "Nên chọn gói mạng xã hội Viettel hay gói data thường nếu thường xuyên mở đường dẫn mua hàng?",
+    "answer": "Hãy xem riêng mức dùng của ứng dụng mạng xã hội và trình duyệt trong một ngày mua sắm. Nếu trình duyệt, bản đồ và ứng dụng giao hàng đã dùng 1,3 GB, một gói chỉ cấp 1 GB chung mỗi ngày có thể thiếu dù phần xem video được ưu đãi. Ưu tiên gói đủ data cho các việc ngoài mạng xã hội, sau đó mới so quyền lợi từng ứng dụng.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/goi-100k-viettel-mxh100-co-30gbthang-mien-phi-truy-cap-mang-xa-hoi/16819500",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
+    ]
+  },
+  {
+    "id": "giai-dap-1210",
+    "path": "/posts/b2-complete-04",
+    "question": "Đọc mẫu tin nhắn 191 thế nào để không gửi nhầm cú pháp SMS?",
+    "answer": "Trong ví dụ của Viettel, số sau chữ “gửi” là nơi nhận, còn phần phía trước là nội dung cần soạn. Đọc kỹ mục đích của ví dụ vì tin đăng ký, tin kiểm tra và tin dừng gia hạn có thể cùng dùng đầu số này. Nếu dùng nút đăng ký của đại lý, đối chiếu trọn mẫu hiển thị ở kênh đó. Đừng ghép nội dung của kênh này với số nhận của kênh kia.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G10",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-phan-mem-va-thiet-bi-ho-tro-ussd-khong-lo-gian-doan-dich-vu-khi-tat-song-2g/14894320"
+    ]
+  },
+  {
+    "id": "giai-dap-1225",
+    "path": "/posts/so-sanh-sd90-sd120-viettel",
+    "question": "Tháng trước dùng 42 GB thì chọn SD90 hay SD120?",
+    "answer": "42 GB chia 30 ngày là 1,4 GB/ngày. Nếu mỗi ngày đều dùng gần mức đó, SD90 cấp 1,5 GB/ngày có thể đủ. Nếu 10 ngày dùng 2,6 GB và 20 ngày dùng 0,8 GB, tổng vẫn là 42 GB nhưng SD90 thiếu 1,1 GB ở mỗi ngày cao điểm. SD120 cấp 3 GB/ngày phù hợp hơn với lịch thứ hai nếu không có Wi-Fi hỗ trợ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120"
+    ]
+  },
+  {
+    "id": "giai-dap-1359",
+    "path": "/posts/cai-dat-4g-5g-volte-iphone-viettel",
+    "question": "Bật VoLTE Viettel trên iPhone hai SIM ở đâu và thử thế nào?",
+    "answer": "Trong Cài đặt, mở Di động, chọn đường dây Viettel dùng để gọi rồi vào Thoại và dữ liệu. Chọn chế độ có 4G hoặc 5G và bật VoLTE nếu iOS hiển thị công tắc. Thử gọi từ chính số vừa chỉnh và nhờ người khác gọi lại. Nếu thiếu tùy chọn hoặc chỉ gọi được một chiều, hỏi Viettel kiểm tra dịch vụ thoại của số đó.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/huong-dan-bat-dich-vu-cuoc-goi-volte-goi-chat-luong-tot-hon-an-toan-hon/15298552",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/volte-dich-vu-thoai-chat-luong-cao-tren-ha-tang-mang-4g5g-viettel/13748208"
+    ]
+  },
+  {
+    "id": "giai-dap-1373",
+    "path": "/posts/chan-tin-nhan-lua-dao-imessage-rcs",
+    "question": "Chặn tin nhắn lừa đảo qua iMessage và RCS có cần bấm đường dẫn để hủy nhận không?",
+    "answer": "Không bấm đường dẫn trong tin đáng ngờ. Với iMessage, mở thông tin người gửi để chặn và dùng mục báo cáo tin rác nếu có. Trên Google Tin nhắn, chọn cuộc trò chuyện RCS rồi tìm tùy chọn chặn và báo cáo spam. Nếu tin báo khóa SIM hoặc nợ cước, tự mở ứng dụng Viettel để kiểm tra thay vì làm theo liên kết.",
+    "sources": [
+      "https://www.viettel.vn/tin-tuc/chi-tiet/canh-bao-bung-phat-tin-nhan-lua-dao-thong-qua-imessage-ios-va-rcs-android/15365660",
+      "https://support.apple.com/vi-vn/111104",
+      "https://support.google.com/messages/answer/7029021?co=GENIE.Platform%3DAndroid&hl=vi"
+    ]
+  },
+  {
+    "id": "giai-dap-1401",
+    "path": "/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh",
+    "question": "Mạng 4G Viettel nhảy ping sau vài trận, đổi sang gói nào mới có ích?",
+    "answer": "Đối chiếu thời điểm ping tăng với lúc gói gần hết data. Nếu nhiều lần cùng hết 2 GB trước trận cuối và tổng nhu cầu khoảng 2,5 GB/ngày, có thể so gói 3 GB/ngày với gói đang dùng. Nếu vẫn còn nhiều data nhưng chỉ giật vào giờ đông người, hãy ghi ping ở cùng vị trí vào hai khung giờ để báo Viettel. Mua thêm dung lượng chưa chắc cải thiện độ trễ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD100",
+      "https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/toc-do-mang-5g-nhanh-den-muc-do-nao/16860196",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120"
+    ]
+  },
+  {
+    "id": "giai-dap-1410",
+    "path": "/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong",
+    "question": "Đi làm 15 ngày, cả nhà và văn phòng đều có Wi-Fi, dùng gói ngày có rẻ hơn không?",
+    "answer": "Nếu mỗi ngày đi làm chỉ cần 400 MB, 15 lượt ST5K giá 5.000đ mỗi lượt hết 75.000đ, thấp hơn 15.000đ so với SD90 trả trước cho 30 ngày. Phép tính giả định chỉ trả tiền cho 15 ngày đó. Hãy kiểm tra tự gia hạn và mốc hết hiệu lực của gói ngày để tránh phát sinh tiền vào ngày nghỉ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST5K"
+    ]
+  },
+  {
+    "id": "giai-dap-2558",
+    "path": "/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong",
+    "question": "Làm việc online trên đường đi, chọn gói theo số giờ hay lượng dữ liệu?",
+    "answer": "Đo một buổi đi làm có cả họp và gửi tệp. Ví dụ cuộc họp dùng 650 MB, tài liệu gửi đi 250 MB, bản đồ và thư điện tử thêm 150 MB. Tổng khoảng 1,05 GB nên một lượt 500 MB sẽ thiếu. Với SD90 cấp 1,5 GB/ngày, bạn còn khoảng 450 MB trước chuyến về. Đừng quên phần dữ liệu laptop dùng khi phát Wi-Fi.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://support.apple.com/vi-vn/109323",
+      "https://support.google.com/pixelphone/answer/2819524?hl=vi"
+    ]
+  },
+  {
+    "id": "giai-dap-1417",
+    "path": "/posts/chuyen-tra-truoc-sang-tra-sau-viettel-online",
+    "question": "Chuyển thuê bao trả trước sang trả sau online có cần mua SIM mới không?",
+    "answer": "Nếu muốn giữ số đang dùng, tìm chức năng chuyển loại thuê bao của chính số đó trong phần MyViettel trên Tammi. Kiểm tra thông tin chủ số, cách xử lý số dư và ngày tính cước đầu tiên trước khi xác thực. Nếu ứng dụng chỉ đưa bạn đến màn hình chọn số mới, hãy quay lại hỏi Viettel về điều kiện chuyển đổi của số hiện tại.",
+    "sources": [
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chuyen-doi-tu-thue-bao-tra-truoc-sang-thue-bao-tra-sau-tren-ung-dung-my-viettel/10868840",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648"
+    ]
+  },
+  {
+    "id": "giai-dap-1425",
+    "path": "/posts/cách-ứng-data-4g-viettel-khi-hết-tiền",
+    "question": "Hết tiền, cần ứng data Viettel để đặt xe ngay thì bắt đầu từ đâu?",
+    "answer": "Nếu có Wi-Fi tạm thời, đăng nhập Viettel Tammi để xem số của bạn có đề nghị ứng data không. So lượng MB được cấp, hạn dùng và tổng số tiền phải hoàn sau khi nạp. Khi chỉ cần đặt xe một lần, kiểm tra thêm mục đổi điểm Viettel++ lấy data. Nếu cả hai lựa chọn đều vắng mặt, đừng gửi thử cú pháp chưa được xác nhận.",
+    "sources": [
+      "https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tinh-nang-doi-diem-tren-098-da-duoc-nang-cap-len-viettel-tammi/18325064",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-1524",
+    "path": "/posts/dien-thoai-ban-phim-4g-viettel-volte-tat-2g",
+    "question": "Máy phím bấm có 4G nhưng sau khi dừng 2G lại không gọi được, kiểm tra thế nào?",
+    "answer": "Đầu tiên, tra đúng mã máy xem có hỗ trợ VoLTE. Nếu có, bật cuộc gọi 4G khi máy cho phép rồi thử cả gọi đi lẫn nhận cuộc gọi. Nếu cùng SIM đó gọi được trên máy đã dùng VoLTE ổn định ở cùng vị trí, đề nghị nơi bán kiểm tra phần mềm và khả năng gọi 4G của máy phím bấm trước khi thay SIM.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/volte-dich-vu-thoai-chat-luong-cao-tren-ha-tang-mang-4g5g-viettel/13748208",
+      "https://mst.gov.vn/dung-he-thong-mang-di-dong-2g-gsm-tren-toan-quoc-tu-ngay-16-9-2026-197260916092813079.htm"
+    ]
+  },
+  {
+    "id": "giai-dap-1529",
+    "path": "/posts/dieu-kien-kich-hoat-esim-5g-viettel",
+    "question": "Máy đã quét được QR có đủ điều kiện kích hoạt eSIM Viettel và dùng 5G chưa?",
+    "answer": "Máy ảnh đọc được QR chưa chứng minh thiết bị hỗ trợ eSIM. Mở cài đặt SIM của đúng phiên bản máy, tìm mục Thêm eSIM rồi dùng chức năng quét mã do Viettel cấp trong lúc có Wi-Fi. Sau khi đường dây hoạt động, chọn nó làm SIM dữ liệu. Nếu máy chỉ hỗ trợ 4G thì cài eSIM thành công cũng không giúp máy bắt sóng 5G.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/esim-5g-viettel-loi-ich-thiet-bi-ho-tro-va-cach-kich-hoat/10391888",
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972"
+    ]
+  },
+  {
+    "id": "giai-dap-1535",
+    "path": "/posts/doi-diem-viettel-plus-sang-data",
+    "question": "Muốn đổi điểm Viettel++ lấy khoảng 1 GB thì cần bao nhiêu điểm?",
+    "answer": "Theo thể lệ năm 2026, nếu tài khoản hiện VTID1 ở mức 10 MB cho 100 điểm, khoảng 1.000 MB tương ứng 10.000 điểm. Với VTID2 cấp 20 MB cho 100 điểm, cùng lượng đó tương ứng 5.000 điểm nhưng phải dùng trong ngày đổi. Kiểm tra mức đổi tối đa và số điểm khả dụng trong Tammi trước khi xác nhận.",
+    "sources": [
+      "https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tinh-nang-doi-diem-tren-098-da-duoc-nang-cap-len-viettel-tammi/18325064",
+      "https://media.vietteltelecom.vn/upload/ckfinder/files/PL1_The%20le%20chuong%20trinh%20Viettel%2B%2B%20nam%202026.pdf#page=11"
+    ]
+  },
+  {
+    "id": "giai-dap-1541",
+    "path": "/posts/doi-esim-viettel-tren-my-viettel",
+    "question": "Muốn đổi SIM vật lý sang eSIM ngay trên Tammi mà giữ nguyên số, cần chọn mục nào?",
+    "answer": "Đăng nhập Viettel Tammi bằng số muốn chuyển, mở MyViettel và chọn Đổi eSIM. Nếu màn hình yêu cầu chọn một số điện thoại mới, quay lại kiểm tra vì có thể bạn đang ở mục hòa mạng. Trước khi xác thực, kiểm tra phí, máy nhận eSIM và cách nhận thông tin cài đặt. Sau khi cài, thử gọi và nhận SMS trên số cũ.",
+    "sources": [
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/viettel-giam-toi-hon-50-phi-chuyen-doi-esim-uu-dai-cao-hon-tren-ung-dung-viettel-tammi/17076372",
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972"
+    ]
+  },
+  {
+    "id": "giai-dap-1545",
+    "path": "/posts/doi-sim-4g-viettel-tren-my-viettel",
+    "question": "Nâng cấp SIM cũ lên SIM 4G mà vẫn dùng điện thoại phím bấm được không?",
+    "answer": "Kiểm tra trước mã máy phím bấm có hỗ trợ 4G và gọi VoLTE. Nếu máy chỉ có 2G, đổi phôi SIM không bổ sung được phần cứng còn thiếu. Nếu máy đáp ứng, hỏi Viettel về đổi SIM vật lý giữ số và kích thước phôi phù hợp. Sao chép các liên hệ đang lưu trên SIM cũ trước khi thay.",
+    "sources": [
+      "https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/huong-dan-doi-sim-4g-viettel-tren-ung-dung-my-viettel/10636480",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/volte-dich-vu-thoai-chat-luong-cao-tren-ha-tang-mang-4g5g-viettel/13748208"
+    ]
+  },
+  {
+    "id": "giai-dap-1550",
+    "path": "/posts/dung-esim-va-sim-vat-ly-viettel-cung-luc",
+    "question": "Một SIM vật lý và một eSIM cùng hoạt động, làm sao tránh gọi hoặc dùng data nhầm số?",
+    "answer": "Đặt nhãn theo mục đích như “Gọi khách” và “Lên mạng”. Trong cài đặt hai SIM, chọn riêng số mặc định cho cuộc gọi và số dùng dữ liệu. Nếu cần giữ chặt chi phí, kiểm tra tùy chọn tự chuyển dữ liệu giữa hai đường dây. Trước cuộc gọi đầu tiên tới một liên hệ cũ, xem lại nhãn SIM ngay trên màn hình quay số.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/giai-dap-mot-so-thac-mac-lien-quan-den-esim-viettel/19575384",
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "id": "giai-dap-1552",
+    "path": "/posts/esim-5g-kich-hoat-quet-qr",
+    "question": "Đã mua eSIM Viettel trên iPhone, vì sao không nhận được mã QR?",
+    "answer": "Từ 18/08/2026, Viettel triển khai kích hoạt tự động trên iOS cho giao dịch được hỗ trợ. Nếu màn hình sau xác thực có nút kích hoạt ngay, kết nối Wi-Fi và làm theo hướng dẫn trên iPhone đó. Mở Cài đặt → Di động xem số mới đã xuất hiện chưa. Nếu đơn hàng ghi nhận cấp QR mà chưa nhận được, liên hệ Viettel kèm mã đơn trước khi mua lại.",
+    "sources": [
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/esim-viettel-cham-la-ket-noi-kich-hoat-khong-can-ma-qr/13707592",
+      "https://support.apple.com/vi-vn/118669"
+    ]
+  },
+  {
+    "id": "giai-dap-1561",
+    "path": "/posts/esim-viettel-bi-khoa-chieu-nap-the",
+    "question": "eSIM bị khóa chiều nạp thẻ, tôi có nên mua thẻ khác để thử lại không?",
+    "answer": "Nếu thông báo ghi khóa chiều nạp sau nhiều lần sai mã, hãy dừng nhập thẻ khác. Giữ thẻ cũ, số sê-ri và giờ báo lỗi để nhờ Viettel kiểm tra tình trạng chiều nạp. Nếu bạn nạp qua ngân hàng và đã bị trừ tiền, dùng mã giao dịch để tra soát riêng. Đừng gửi ảnh lộ mã nạp lên diễn đàn.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/esim-viettel-co-bi-khoa-khong-cach-xu-ly-khi-bi-khoa/12519024",
+      "https://098.viettel.vn/ho-tro-khach-hang",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/mach-ban-cach-kiem-tra-tai-sao-dien-thoai-bi-tru-tien-qua-my-viettel/10785576"
+    ]
+  },
+  {
+    "id": "giai-dap-1566",
+    "path": "/posts/esim-viettel-bi-khoa-mot-chieu-khong-gui-duoc-sms",
+    "question": "Sau khi mở lại chiều gửi SMS trên eSIM, làm sao kiểm tra đã hoạt động chưa?",
+    "answer": "Khi Viettel xác nhận đã mở chiều gửi, chọn đúng eSIM và thử nhắn một SMS thông thường đến số quen biết. Đảm bảo bản thử không đi qua iMessage hoặc RCS. Nếu SMS thường đã gửi được nhưng tin đến một đầu số dịch vụ vẫn lỗi, ghi đầu số, thời gian và thông báo để Viettel kiểm tra riêng trường hợp đó.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-esim-viettel-khong-gui-duoc-tin-nhan-nhanh-chong/19495412",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-1569",
+    "path": "/posts/esim-viettel-bi-khoa-pin-cach-xu-ly",
+    "question": "Máy yêu cầu mở khóa eSIM khi bật nguồn, nhập mật mã mở máy được không?",
+    "answer": "Đọc tên ô yêu cầu. PIN của SIM bảo vệ đường dây và có thể khác mật mã mở màn hình. Nếu máy ghi PIN của SIM mà bạn chưa từng biết mã, dừng nhập và liên hệ Viettel. Khi màn hình đã chuyển sang yêu cầu PUK, đừng dùng lại PIN hay nhập mã lấy trên mạng.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/esim-viettel-co-bi-khoa-khong-cach-xu-ly-khi-bi-khoa/12519024",
+      "https://support.apple.com/vi-vn/118228"
+    ]
+  },
+  {
+    "id": "giai-dap-1573",
+    "path": "/posts/esim-viettel-bi-khoa-puk-cach-xu-ly",
+    "question": "Nhập sai PIN rồi máy hỏi PUK, có thể tra mã bằng số điện thoại ở đâu?",
+    "answer": "Hãy yêu cầu Viettel kiểm tra đúng hồ sơ eSIM qua kênh hỗ trợ chính thức. Biết số điện thoại chưa đủ để xác định PUK. Trên máy hai SIM, ghi lại nhãn đường dây đang bị khóa và chuẩn bị xác minh chủ số. Chỉ nhập mã được cấp cho đúng SIM đang báo lỗi, tránh thử PUK của phôi cũ hoặc số còn lại.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/esim-viettel-co-bi-khoa-khong-cach-xu-ly-khi-bi-khoa/12519024",
+      "https://esim.viettel.vn/",
+      "https://support.apple.com/vi-vn/118228"
+    ]
+  },
+  {
+    "id": "giai-dap-1575",
+    "path": "/posts/esim-viettel-cho-khach-quoc-te-den-viet-nam-hay-roaming",
+    "question": "Mua SIM du lịch Việt Nam nhưng vẫn cần OTP từ số nước ngoài, nên lắp hai số thế nào?",
+    "answer": "Chọn SIM du lịch làm đường dữ liệu. Giữ SIM cũ bật để nhận SMS nếu nhà mạng gốc hỗ trợ tại Việt Nam và tắt tự chuyển dữ liệu để tránh máy dùng nhầm SIM. Trước khi rời quầy, thử mở bản đồ bằng mạng nội địa và nhận một SMS thường trên số cũ. Với mã ngân hàng, chuẩn bị thêm cách xác thực dự phòng.",
+    "sources": [
+      "https://support.apple.com/vi-vn/118227",
+      "https://nine.vietteltelecom.vn/vx/tin-tuc/chi-tiet/viettel-esim-phone-number-how-to-get-a-new-number-find-it/16304128",
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "id": "giai-dap-1580",
+    "path": "/posts/esim-viettel-co-dung-duoc-4g-khong",
+    "question": "Điện thoại chỉ hỗ trợ LTE, đổi sang eSIM có dùng được data Viettel không?",
+    "answer": "Có thể dùng 4G nếu đúng phiên bản máy hỗ trợ eSIM và số đã kích hoạt truy cập dữ liệu. Sau khi cài, chọn đường Viettel trong phần dữ liệu di động, để chế độ LTE hoặc 4G rồi tắt Wi-Fi thử mở một trang mới. Việc thiếu tùy chọn 5G trên máy chỉ hỗ trợ LTE không phải dấu hiệu cài eSIM thất bại.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/giai-dap-mot-so-thac-mac-lien-quan-den-esim-viettel/19575384",
+      "https://esim.viettel.vn/"
+    ]
+  },
+  {
+    "id": "giai-dap-1591",
+    "path": "/posts/esim-viettel-doi-may-quet-lai-qr",
+    "question": "Đổi iPhone, nên chuyển eSIM Viettel trước hay sau khi xóa máy cũ?",
+    "answer": "Chuyển và kiểm tra đường dây trên iPhone mới trước khi xóa máy cũ. Giữ cả hai máy có kết nối, mở Thêm eSIM trên máy mới và kiểm tra phương thức chuyển mà Viettel hỗ trợ cho số của bạn. Nếu không hiện số cần chuyển, hãy hỏi thủ tục cấp lại. Chỉ bàn giao máy cũ sau khi đã thử gọi, nhận SMS và dùng data trên máy mới.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/co-can-thay-doi-esim-viettel-khi-chuyen-sang-dien-thoai-moi/12554480",
+      "https://support.apple.com/vi-vn/118669"
+    ]
+  },
+  {
+    "id": "giai-dap-1595",
+    "path": "/posts/esim-viettel-khong-gui-duoc-sms-do-het-tien",
+    "question": "Vẫn gọi Zalo được nhưng SMS báo không đủ số dư, cần kiểm tra khoản nào?",
+    "answer": "Kiểm tra số dư chính của eSIM được chọn để gửi tin và quyền lợi SMS còn lại. Ví dụ gói tặng SMS nội mạng nhưng bạn gửi đến số khác mạng thì số tin còn lại chưa chắc áp dụng. Nếu tin dài bị chia thành nhiều phần, thử soạn lại một tin ngắn và xem bộ đếm trước khi quyết định gửi.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-esim-viettel-khong-gui-duoc-tin-nhan-nhanh-chong/19495412",
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "id": "giai-dap-1599",
+    "path": "/posts/esim-viettel-khong-gui-duoc-sms-do-loi-he-thong",
+    "question": "Làm sao phân biệt sự cố SMS của Viettel với lỗi riêng trên eSIM?",
+    "answer": "Ghi xem lỗi xảy ra với một người nhận hay nhiều số. Hỏi một người dùng Viettel khác ở gần xem SMS thường có gửi được vào cùng thời điểm không. Nếu nhiều máy cùng lỗi, báo khu vực, giờ bắt đầu và chiều gửi hoặc nhận bị ảnh hưởng. Nếu chỉ một ứng dụng báo lỗi, thử đối chiếu với SMS thông thường trước khi thay eSIM.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-esim-viettel-khong-gui-duoc-tin-nhan-nhanh-chong/19495412",
+      "https://support.google.com/messages/answer/9077245?hl=vi"
+    ]
+  },
+  {
+    "id": "giai-dap-1601",
+    "path": "/posts/esim-viettel-sai-trung-tam-tin-nhan",
+    "question": "Điện thoại không có ô chỉnh SMSC thì kiểm tra số trung tâm tin nhắn bằng cách nào?",
+    "answer": "SMSC là số trung tâm tin nhắn mà máy dùng khi gửi SMS. Nếu ứng dụng nhắn tin có mục này, hãy ghi lại cấu hình hiện tại của SIM đang gặp lỗi. Khi không thấy mục SMSC, cung cấp tên máy, phiên bản phần mềm và đầu số gửi thất bại cho Viettel để đối chiếu. Tránh nhập mã kỹ thuật lấy từ máy khác.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/nguyen-nhan-va-cach-khac-phuc-esim-viettel-khong-gui-duoc-tin-nhan-nhanh-chong/19495412",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-1630",
+    "path": "/posts/goi-data-viettel-di-cong-trinh",
+    "question": "Làm việc ngoài trời năm ngày, gửi nhiều dữ liệu vào một hôm thì chọn gói nào?",
+    "answer": "Ví dụ bốn ngày khảo sát mỗi ngày gửi 1 GB, còn ngày nghiệm thu cần 8 GB. Tổng 12 GB nằm trong mức 15 GB dùng chung bảy ngày của 5G40. Với 5G50 cấp 6 GB/ngày, ngày nghiệm thu thiếu 2 GB. Trước khi ra hiện trường, thử gửi tệp mẫu tại đúng vị trí làm việc vì tốc độ tải lên ảnh hưởng thời gian bàn giao.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G40",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G50"
+    ]
+  },
+  {
+    "id": "giai-dap-1639",
+    "path": "/posts/goi-data-viettel-du-lich-trong-nuoc",
+    "question": "Đi chơi năm ngày, có nên mua đúng gói năm ngày không?",
+    "answer": "Nếu dự tính mỗi ngày dùng 1 GB cho bản đồ, ảnh và nhắn tin thì cả chuyến khoảng 5 GB. ST30K có 7 GB dùng bảy ngày với giá 30.000đ. Nếu mỗi ngày cần 4 GB thì tổng 20 GB vượt cả mức 15 GB của 5G40. Khi đó 5G50 cấp 6 GB/ngày cho năm ngày đáng cân nhắc. Kiểm tra giờ hết hạn so với chuyến về.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G40",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G50"
+    ]
+  },
+  {
+    "id": "giai-dap-1663",
+    "path": "/posts/goi-data-viettel-phat-wifi-cho-laptop",
+    "question": "Phát hotspot hai giờ mỗi tối, nên chọn gói Viettel bao nhiêu GB mỗi ngày?",
+    "answer": "Đo thử 20 phút với đúng các ứng dụng định dùng trên máy tính. Nếu điện thoại ghi nhận 450 MB, hai giờ tương tự cần khoảng 2,7 GB. Thêm 700 MB dùng riêng trên điện thoại là 3,4 GB/ngày. SD120 cấp 3 GB/ngày sẽ thiếu khoảng 400 MB. Nếu không thể giảm tải nền, có thể so với 5G160 cấp 6 GB/ngày trên SIM đủ điều kiện.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G160",
+      "https://support.apple.com/vi-vn/111785"
+    ]
+  },
+  {
+    "id": "giai-dap-1685",
+    "path": "/posts/goi-viettel-cho-tai-xe-giao-hang",
+    "question": "Shipper chạy hai ca có nên chọn gói theo dung lượng trung bình một ca không?",
+    "answer": "Cộng cả hai ca trong cùng ngày. Nếu ca sáng dùng 650 MB, ca tối 900 MB và lúc nghỉ dùng 200 MB, tổng là 1,75 GB. SD90 cấp 1,5 GB/ngày sẽ thiếu khoảng 250 MB, còn SD100 cấp 2 GB/ngày có thể đủ. Tính thêm tiền gọi khách nếu ứng dụng yêu cầu quay số điện thoại trực tiếp.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD100",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G29"
+    ]
+  },
+  {
+    "id": "giai-dap-1727",
+    "path": "/posts/gói-4g-viettel-rẻ-nhất-cho-học-sinh-sinh-viên",
+    "question": "Sinh viên có 90.000đ cho 30 ngày, học ở trường 12 ngày thì chọn gói nào?",
+    "answer": "Nếu đã có Wi-Fi ở trọ và chỉ dùng dưới 500 MB mỗi ngày lên lớp, 12 lượt ST5K hết 60.000đ khi mua đúng 12 ngày. Còn 30.000đ dự phòng. Nếu phải học qua video hoặc thường xuyên ra ngoài cả cuối tuần, SD90 trả trước cấp 1,5 GB/ngày với giá 90.000đ cho 30 ngày. Kiểm tra tự gia hạn trước khi chọn.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST5K"
+    ]
+  },
+  {
+    "id": "giai-dap-1729",
+    "path": "/posts/gói-combo-viettel-data-thoại-rẻ-nhất",
+    "question": "Gọi ngoại mạng 180 phút một tháng, gói combo giá thấp hơn có tiết kiệm hơn không?",
+    "answer": "Với SIM đủ điều kiện mua cả hai gói, 30N giá 300.000đ cho 30 ngày có 150 phút ngoại mạng nên thiếu 30 phút. 5G280B giá 280.000đ cho 30 ngày có 200 phút ngoại mạng, còn 20 phút và phí gói thấp hơn 20.000đ. Nếu bạn thường nhắn tin nội mạng, hãy so thêm chi phí SMS vì 30N có ưu đãi riêng cho nhu cầu này.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/30N",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G280B"
+    ]
+  },
+  {
+    "id": "giai-dap-1732",
+    "path": "/posts/gói-cước-4g-viettel-không-giới-hạn-dung-lượng",
+    "question": "Gói 4G Viettel ghi không giới hạn thì có dùng cả ngày ở tốc độ cao được không?",
+    "answer": "Xem gói có giới hạn số GB tốc độ cao hay chỉ ưu đãi một vài ứng dụng. Đọc thêm điều kiện khi hết phần data chung, chẳng hạn tạm ngừng truy cập hay chuyển sang cách tính khác. Nếu trang chỉ ghi 3 GB/ngày kèm quyền xem một dịch vụ video, chưa đủ căn cứ để tính cả tải tệp, phát Wi-Fi và gọi video ngoài ứng dụng là miễn lưu lượng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD150"
+    ]
+  },
+  {
+    "id": "giai-dap-1743",
+    "path": "/posts/huy-gia-han-yt1-viettel",
+    "question": "Đã gửi tin nhắn dừng gia hạn YT1 đến 191, làm sao biết yêu cầu thành công?",
+    "answer": "Mở cuộc trò chuyện với 191 trên đúng SIM vừa gửi. Tìm phản hồi có tên YT1 và kết quả dừng gia hạn. Trạng thái “đã gửi” trên điện thoại chỉ cho biết tin đi từ máy. Nếu nhà mạng yêu cầu xác nhận thêm, đọc kỹ thời hạn phản hồi và phần ưu đãi còn lại trước khi thực hiện.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/diem-danh-cac-goi-cuoc-data-viettel-xem-youtube-khong-gioi-han/10454296"
+    ]
+  },
+  {
+    "id": "giai-dap-1748",
+    "path": "/posts/huy-goi-data-roaming-viettel",
+    "question": "Đã tắt data quốc tế trên máy, có cần gửi SMS tới 191 để ngừng gói roaming không?",
+    "answer": "Tắt chuyển vùng dữ liệu chỉ thay đổi kết nối trên máy. Kiểm tra tin kích hoạt xem gói có tự gia hạn không và bạn còn cần giữ dịch vụ roaming để nhận SMS không. Nếu muốn hủy riêng gói thuộc hướng dẫn của Viettel, dùng đúng tên gói trong yêu cầu gửi 191. Xem phản hồi xác nhận đối tượng bị hủy trước khi đồng ý.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/diem-danh-cac-goi-data-roaming-khong-gioi-han-viettel/18303500",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cach-huy-chuyen-vung-quoc-te-viettel-nhanh-de-thuc-hien/10833616"
+    ]
+  },
+  {
+    "id": "giai-dap-1759",
+    "path": "/posts/huy-goi-fb7-viettel",
+    "question": "Muốn dùng nốt gói Facebook tuần FB7 tới Chủ nhật rồi dừng thì làm thế nào?",
+    "answer": "Kiểm tra giờ kích hoạt và ngày hết hạn thực tế của FB7. Chu kỳ bảy ngày có thể kết thúc trước Chủ nhật nếu gói được mua từ tuần trước. Chọn dừng gia hạn và đọc xác nhận rằng phần còn lại vẫn dùng được tới hết kỳ. Nếu hạn hiện tại không bao trùm cuối tuần, tính riêng phần data cần thêm.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/luot-facebook-khong-gioi-han-data-cung-viettel-voi-goi-cuoc-moi-fb7-va-fb30/17165624"
+    ]
+  },
+  {
+    "id": "giai-dap-1770",
+    "path": "/posts/iphone-hai-sim-vat-ly-co-dung-esim-viettel-khong",
+    "question": "Mua iPhone hai khe SIM từ nước ngoài, kiểm tra phiên bản thị trường thế nào trước khi nhận máy?",
+    "answer": "Yêu cầu người bán cho xem mã kiểu máy trong phần Giới thiệu và đối chiếu thông số SIM của đúng bản phân phối. Một số iPhone bán tại Hồng Kông, Ma Cao dùng hai nano SIM. Nếu bạn cần giữ một SIM vật lý và cài thêm eSIM Viettel, hãy kiểm tra trên chính máy có mục Thêm eSIM và có bị khóa nhà mạng khác không.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109317",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/lam-the-nao-de-biet-dien-thoai-co-su-dung-duoc-esim-viettel-hay-khong/19405300"
+    ]
+  },
+  {
+    "id": "giai-dap-1785",
+    "path": "/posts/kiem-tra-android-co-ho-tro-esim-viettel",
+    "question": "Trên Android, EID khác IMEI thế nào khi kiểm tra máy hỗ trợ eSIM Viettel?",
+    "answer": "Trong phần thông tin điện thoại, tìm dòng có nhãn EID. EID giúp nhận diện chip dùng cho eSIM, còn IMEI xác định thiết bị di động. Hai dòng IMEI trên máy hai SIM chưa trả lời được máy có eSIM hay không. Nếu thấy EID, kiểm tra tiếp mục Thêm eSIM và đối chiếu mã máy với danh sách thiết bị Viettel hỗ trợ.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/lam-the-nao-de-biet-dien-thoai-co-su-dung-duoc-esim-viettel-hay-khong/19405300",
+      "https://esim.viettel.vn/"
+    ]
+  },
+  {
+    "id": "giai-dap-1789",
+    "path": "/posts/kiem-tra-bieu-tuong-4g-lte-5g-iphone",
+    "question": "Thanh trạng thái iPhone vẫn hiện 4G khi bật Chế độ dữ liệu thấp, có phải bật sai không?",
+    "answer": "Ký hiệu 4G, LTE hay 5G cho biết mạng đang khả dụng. Chế độ dữ liệu thấp điều chỉnh hoạt động như làm mới ứng dụng nền và tải tự động, nên ký hiệu sóng có thể giữ nguyên. Muốn kiểm tra, mở Cài đặt → Di động, chọn đường đang dùng Internet và xem tùy chọn dữ liệu của chính đường đó.",
+    "sources": [
+      "https://support.apple.com/vi-vn/guide/iphone/-iphef7bb57dc/ios",
+      "https://support.apple.com/vi-vn/102433"
+    ]
+  },
+  {
+    "id": "giai-dap-1795",
+    "path": "/posts/kiem-tra-data-roaming-viettel",
+    "question": "Cách tách lưu lượng quốc tế khỏi số GB đã dùng trước khi đi nước ngoài?",
+    "answer": "Trước lúc khởi hành, ghi lại bộ đếm dữ liệu của SIM dự định chuyển vùng và tắt tự chuyển dữ liệu giữa hai SIM nếu có. Khi đến nơi, ghi chỉ số lần nữa sau khi máy bắt mạng đối tác. Phần chênh lệch chỉ giúp ước tính trên máy. Với gói roaming không giới hạn, đối chiếu thêm số liệu sử dụng do Viettel trả về theo hướng dẫn của gói.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/diem-danh-cac-goi-data-roaming-khong-gioi-han-viettel/18303500",
+      "https://support.apple.com/vi-vn/109323"
+    ]
+  },
+  {
+    "id": "giai-dap-1903",
+    "path": "/posts/loi-dang-ky-4g-viettel-khong-thanh-cong-va-cach-khac-phuc",
+    "question": "Đăng ký 4G Viettel không thành công, nên kiểm tra lỗi của máy hay điều kiện gói trước?",
+    "answer": "Nếu tin còn trong hộp thư đi, kiểm tra sóng và SIM gửi. Nếu nhận phản hồi “không thuộc đối tượng”, mở ưu đãi của đúng số thay vì nạp thêm tiền ngay. Nếu tiền đã bị trừ nhưng chưa thấy gói, ghi thời điểm, mã gói và số tiền để nhờ tra soát. Đừng gửi lặp lại khi chưa rõ kết quả lần đầu.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/thong-bao-thue-bao-viettel-bi-chan-do-chua-xac-thuc-thong-tin-huong-dan-cach-xu-ly/15333972",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-1945",
+    "path": "/posts/mua-sim-viettel-online-chon-so",
+    "question": "Đặt mua SIM Viettel online xong, làm sao biết số mới đã đăng ký chính chủ?",
+    "answer": "Mã đơn hàng giúp theo dõi việc mua SIM. Sau khi nhận và kích hoạt, đăng nhập ứng dụng chính thức bằng số mới rồi mở thông tin thuê bao để đối chiếu họ tên và giấy tờ của người sử dụng. Nếu còn yêu cầu xác thực hoặc thông tin khác hồ sơ đã gửi, liên hệ Viettel kèm mã đơn trước khi dùng số để nhận mã xác thực cho tài khoản quan trọng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/sim-so/",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/3-cach-kiem-tra-sim-chinh-chu-nhanh-hoan-toan-mien-phi/15860752"
+    ]
+  },
+  {
+    "id": "giai-dap-1958",
+    "path": "/posts/nap-tien-viettel-tra-truoc-online",
+    "question": "Nạp tiền Viettel trả trước online, tài khoản ngân hàng đã trừ mà SIM chưa có tiền thì sao?",
+    "answer": "Mở biên nhận và so lại số nhận, nhà mạng, loại thuê bao và trạng thái giao dịch. Kiểm tra số dư chính trên đúng SIM rồi xem có khoản tự gia hạn hoặc hoàn ứng nào phát sinh ngay sau khi nạp không. Nếu chưa khớp, giữ mã giao dịch để ngân hàng hoặc Viettel kiểm tra. Tạm dừng nạp thêm trong lúc chờ kết quả.",
+    "sources": [
+      "https://www.viettel.vn/vx/pay",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-1961",
+    "path": "/posts/oppo-find-x9-esim-viettel",
+    "question": "OPPO Find X9 mã CPH2797 dùng eSIM Viettel được không?",
+    "answer": "Thông số OPPO Việt Nam của Find X9 mã CPH2797 có liệt kê eSIM. Trên máy, vào phần thông tin thiết bị để so mã rồi kiểm tra tùy chọn thêm eSIM trong cài đặt mạng di động. Nếu mua bản nhập khẩu khác mã hoặc không thấy tùy chọn, nhờ Viettel đối chiếu trước khi đổi SIM. Chỉ quét QR trong quá trình cài đặt do nhà mạng hướng dẫn.",
+    "sources": [
+      "https://www.oppo.com/vn/smartphones/series-find-x/find-x9/specs/",
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972"
+    ]
+  },
+  {
+    "id": "giai-dap-1968",
+    "path": "/posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp",
+    "question": "Muốn lấy lại mật khẩu Viettel mà SIM không nhận OTP thì làm gì?",
+    "answer": "Trên cổng chính thức, kiểm tra số đã nhập trùng với đường dây đang bật và thử nhận một SMS thường. Nếu yêu cầu gửi lại mã, chỉ dùng mã còn hạn cho lần đặt lại đang mở. Khi SIM đã mất hoặc bị chặn, hãy liên hệ Viettel để khôi phục quyền nhận tin của số đó. Không chuyển tiếp OTP cho người tự nhận có thể đặt mật khẩu hộ.",
+    "sources": [
+      "https://www.vietteltelecom.vn/quen-mat-khau",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-1974",
+    "path": "/posts/redmi-note-17-pro-5g-esim-viettel",
+    "question": "Muốn dùng eSIM kép trên REDMI Note 17 Pro và Pro Max, cần nhìn dòng nào trong thông số?",
+    "answer": "Trong bảng Xiaomi Đài Loan, tìm cấu hình hai eSIM. Bản Pro Max 5G có mục eSIM + eSIM, còn bản Pro 5G nêu nano SIM + eSIM hoặc hai nano SIM. Nếu cần giữ hai số Viettel mà không dùng thẻ vật lý, kiểm tra lại đúng phiên bản máy bán cho bạn trước khi chuyển cả hai số.",
+    "sources": [
+      "https://www.mi.com/tw/product/redmi-note-17-pro-5g/specs/",
+      "https://www.mi.com/tw/product/redmi-note-17-pro-max-5g/specs/"
+    ]
+  },
+  {
+    "id": "giai-dap-2001",
+    "path": "/posts/samsung-galaxy-z-fold8-esim-viettel",
+    "question": "Galaxy Z Fold8 dùng eSIM Viettel có cần tháo SIM vật lý đang dùng không?",
+    "answer": "Samsung Việt Nam liệt kê cấu hình SIM 1 cùng eSIM trên Galaxy Z Fold8. Nếu đúng phiên bản máy hỗ trợ và bạn thêm một số Viettel khác, có thể giữ thẻ ở khe SIM 1. Nếu đang đổi chính số trên thẻ sang eSIM, hãy phân biệt với việc thêm số thứ hai. Kiểm tra gọi và nhận tin trên số vừa chuyển trước khi cất thẻ.",
+    "sources": [
+      "https://www.samsung.com/vn/smartphones/galaxy-z-fold8/specs/",
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/huong-dan-chi-tiet-5-buoc-doi-esim-tren-viettel-tammi-cuc-don-gian/18477972"
+    ]
+  },
+  {
+    "id": "giai-dap-2013",
+    "path": "/posts/sim-viettel-bi-chan-2-chieu-chua-xac-thuc",
+    "question": "SIM bị chặn hai chiều, tôi cần bổ sung thông tin thuê bao ở đâu?",
+    "answer": "Kiểm tra thông báo chính thức để biết số bị chặn vì thiếu xác thực hay nguyên nhân khác. Nếu còn đăng nhập Viettel Tammi, mở yêu cầu cập nhật thông tin của chính số đó và xem trường nào cần bổ sung. Nếu bước xác thực đòi SMS mà SIM đã mất chiều nhận, liên hệ điểm giao dịch Viettel để hỏi giấy tờ cần mang. Tránh gửi ảnh giấy tờ qua liên kết lạ.",
+    "sources": [
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/thong-bao-thue-bao-viettel-bi-chan-do-chua-xac-thuc-thong-tin-huong-dan-cach-xu-ly/15333972",
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/thong-bao-quan-trong-quy-dinh-bat-buoc-xac-thuc-lai-khuon-mat-khi-thay-doi-dien-thoai-ap-dung-tu-15062026/19138832"
+    ]
+  },
+  {
+    "id": "giai-dap-2022",
+    "path": "/posts/tat-song-2g-15-9-2026-viettel-volte",
+    "question": "Mốc ngừng 2G nào áp dụng cho máy chỉ có 2G và máy 4G từng dùng 2G để gọi?",
+    "answer": "Bộ Khoa học và Công nghệ nêu hai mốc. Giai đoạn ngừng phục vụ máy chỉ hỗ trợ 2G hoàn thành ngày 16/10/2024. Hệ thống GSM dừng từ 16/09/2026, trừ khu vực quần đảo Trường Sa, Hoàng Sa và các nhà giàn DK. Với điện thoại vẫn vào được 4G nhưng mất thoại, hãy kiểm tra VoLTE trên cả máy lẫn SIM.",
+    "sources": [
+      "https://mst.gov.vn/dung-he-thong-mang-di-dong-2g-gsm-tren-toan-quoc-tu-ngay-16-9-2026-197260916092813079.htm",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/volte-dich-vu-thoai-chat-luong-cao-tren-ha-tang-mang-4g5g-viettel/13748208"
+    ]
+  },
+  {
+    "id": "giai-dap-2023",
+    "path": "/posts/thanh-toan-cuoc-tra-sau-viettel-online",
+    "question": "Thanh toán cước trả sau Viettel online, chọn nợ cước hay cước tạm tính?",
+    "answer": "Nếu mục tiêu là trả hóa đơn đã chốt, đối chiếu số thuê bao, kỳ hóa đơn và mục nợ cước trên cổng Viettel. Ví dụ nợ cước còn 120.000đ, cước tạm tính kỳ mới là 45.000đ, hãy kiểm tra khoản định trả trước khi nhập số tiền. Lưu biên nhận để đối chiếu sau khi giao dịch hoàn tất.",
+    "sources": [
+      "https://www.viettel.vn/vx/pay",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/thanh-toan-online-cuoc-viettel-moi-luc-moi-noi-voi-my-viettel/12788340/"
+    ]
+  },
+  {
+    "id": "giai-dap-2028",
+    "path": "/posts/topic-b1-roaming-chon-mang-thu-cong",
+    "question": "Dò được nhiều mạng khi ra nước ngoài, chọn mạng nào để có sóng roaming đúng gói?",
+    "answer": "Tra tên nhà mạng đối tác được ghi cho nước đến và mã gói của bạn. Nếu máy tự nối mạng khác, mở phần chọn mạng của SIM Viettel, tắt tự động rồi chọn đúng tên trong danh sách. Trước khi bật data, kiểm tra lại vì có vạch sóng chưa bảo đảm lưu lượng nằm trong gói. Khi sang nước khác, bật lại tự động rồi đối chiếu danh sách mới.",
+    "sources": [
+      "https://media.vietteltelecom.vn/upload/InternationalMessagePrice/e2/99/9e/c4b3c6195f1625a2348d376cafac129dbdb253b3.pdf",
+      "https://support.apple.com/vi-vn/109037"
+    ]
+  },
+  {
+    "id": "giai-dap-2031",
+    "path": "/posts/topic-b2-5g-doi-sim",
+    "question": "Điện thoại 5G mới lắp SIM Viettel cũ chỉ hiện cuộc gọi khẩn cấp, có phải SIM không hỗ trợ 5G không?",
+    "answer": "Hãy thử tách lỗi nhận SIM khỏi lỗi chưa bắt được 5G. Xem máy có nhận tên SIM và cho bật đường dây hay không, sau đó thử chế độ mạng tự động có 4G tại nơi máy cũ từng hoạt động. Nếu SIM vẫn gọi được trên máy cũ nhưng máy mới không vào mạng, kiểm tra khóa nhà mạng của máy mới và thông báo xác thực sau đổi thiết bị.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cach-nang-cap-sim-4g-len-5g-viettel-tai-nha/16709056",
+      "https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/toc-do-mang-5g-nhanh-den-muc-do-nao/16860196",
+      "https://www.vietteltelecom.vn/tin-tuc/chi-tiet/thong-bao-quan-trong-quy-dinh-bat-buoc-xac-thuc-lai-khuon-mat-khi-thay-doi-dien-thoai-ap-dung-tu-15062026/19138832"
+    ]
+  },
+  {
+    "id": "giai-dap-2129",
+    "path": "/posts/tra-cuu-tien-do-chuyen-mang-giu-so-viettel",
+    "question": "Tra cứu tiến độ chuyển mạng giữ số Viettel, OTP gửi đến số nào?",
+    "answer": "Trên trang Tra cứu tiến độ yêu cầu CMGS, nhập số điện thoại đang làm thủ tục chuyển mạng. Giữ SIM của số đó hoạt động để nhận OTP, kể cả khi số vẫn đang ở nhà mạng cũ. Nhập mã trong phiên tra cứu vừa mở. Nếu hết hạn, dùng chức năng gửi lại trên trang. Không tạo hồ sơ chuyển mạng mới chỉ để kiểm tra kết quả.",
+    "sources": [
+      "https://www.vietteltelecom.vn/index.php/chuyenmanggiuso/tra-cuu"
+    ]
+  },
+  {
+    "id": "giai-dap-2161",
+    "path": "/posts/tv360-viettel-co-ton-data-4g-5g-khong",
+    "question": "Xem TV360 bằng tài khoản Free hoặc Basic có tốn data Viettel không?",
+    "answer": "Có. Theo chính sách từ 05/12/2025, Viettel tính lưu lượng xem TV360 ở hạng miễn phí và Cơ bản vào gói data di động đang dùng. Hãy mở thông tin tài khoản trong TV360 để kiểm tra hạng thực tế. Nếu số của bạn kèm dịch vụ truyền hình trong một gói khác, đối chiếu đúng tên combo với danh sách được miễn data trước khi xem.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/cap-nhat-chinh-sach-mien-phi-luu-luong-data-khi-truy-cap-tv360-tren-mang-di-dong-viettel/10261324"
+    ]
+  },
+  {
+    "id": "giai-dap-2162",
+    "path": "/posts/tv360-viettel-co-ton-data-4g-5g-khong",
+    "question": "Làm sao ước lượng data xem hết một bộ phim trên TV360?",
+    "answer": "Nếu tài khoản thuộc nhóm bị tính data, chọn chất lượng hình ảnh cố định và ghi số dư trước và sau 10 phút xem thử. Ví dụ mức dùng là 180 MB, phim 100 phút ở cùng chất lượng cần khoảng 1,8 GB. Nếu đã xem 10 phút đầu, dự trù khoảng 1,62 GB cho phần còn lại. Hạ chất lượng hoặc chuyển sang Wi-Fi khi số dư gần sát mức này.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/cap-nhat-chinh-sach-mien-phi-luu-luong-data-khi-truy-cap-tv360-tren-mang-di-dong-viettel/10261324",
+      "https://support.apple.com/vi-vn/109323"
+    ]
+  },
+  {
+    "id": "giai-dap-2166",
+    "path": "/posts/ung-tien-911-viettel",
+    "question": "Ứng tiền 911 Viettel còn hoạt động cho số trả trước của tôi trong năm 2026 không?",
+    "answer": "Thể lệ Viettel++ năm 2026 còn nhắc đến dịch vụ Ứng tiền 911. Để biết số của bạn có được ứng hôm nay, hãy hỏi Viettel về quyền ứng, số tiền nhận, phí và khoản sẽ trừ khi nạp lại. Đọc đúng tên dịch vụ trong phản hồi vì hướng dẫn cho 9118 không xác nhận điều kiện của 911.",
+    "sources": [
+      "https://media.vietteltelecom.vn/upload/ckfinder/files/File_The%20le%20chuong%20trinh%20Viettel%2B%2B%20nam%202026_up%281%29.pdf",
+      "https://media.vietteltelecom.vn/upload/ckfinder/files/Danh%20sach%20dich%20vu%20vien%20thong%20va%20Quy%20chuan%20chat%20luong%20ap%20dung.pdf",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-2209",
+    "path": "/posts/đăng-ký-mạng-viettel-tháng-ưu-đãi-khủng-nhất",
+    "question": "Ngân sách 100.000đ cho 30 ngày thì nên chọn mức data nào?",
+    "answer": "Nếu SIM trả trước thường dùng 1,8 GB/ngày, SD90 giá 90.000đ chỉ cấp 1,5 GB/ngày nên thiếu khoảng 300 MB vào ngày dùng mức đó. SD100 giá 100.000đ cấp 2 GB/ngày, còn dư khoảng 200 MB. Nếu chỉ có một buổi cần 3 GB, hãy thử tải trước qua Wi-Fi vì SD120 giá 120.000đ sẽ vượt ngân sách 20.000đ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD100",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120"
+    ]
+  },
+  {
+    "id": "giai-dap-2223",
+    "path": "/posts/đăng-ký-sd90-viettel",
+    "question": "SIM đã từng dùng SD90, vì sao bây giờ không đăng ký lại được?",
+    "answer": "Kiểm tra trạng thái hiện tại trên đúng số. Nếu SD90 còn hiệu lực, xem thời điểm gia hạn và có yêu cầu nào đang chờ xử lý không. Nếu đã hết hạn, mở danh sách gói được phép đăng ký mới. Tin nhắn kích hoạt của tháng trước chỉ xác nhận lần mua cũ. Ghi nguyên văn lý do bị từ chối để nhờ Viettel tra điều kiện của số này.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://www.viettel.vn/goi-data"
+    ]
+  },
+  {
+    "id": "giai-dap-2226",
+    "path": "/posts/đăng-ký-v120b-viettel",
+    "question": "Thông báo nào của nhà mạng cho biết yêu cầu mua V120B đã hoàn tất?",
+    "answer": "Tìm nội dung báo kích hoạt thành công kèm đúng mã V120B và thời hạn, rồi đối chiếu trong mục gói đang dùng. Nếu phản hồi mới yêu cầu xác nhận, đọc giá và điều kiện trước khi tiếp tục. Nếu phản hồi nêu thuê bao không thuộc đối tượng, mở danh sách ưu đãi trên chính số vừa gửi trước khi thử lại.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://098.viettel.vn/ho-tro-khach-hang"
+    ]
+  },
+  {
+    "id": "giai-dap-2235",
+    "path": "/tin-tuc",
+    "question": "Chỉ còn ít data mà vẫn cần dùng bản đồ và nhận tin, nên tắt gì trước?",
+    "answer": "Tạm dừng sao lưu ảnh, cập nhật ứng dụng và phát video tự động. Giữ quyền dùng dữ liệu cho ứng dụng bản đồ và liên lạc cần thiết. Ví dụ còn 300 MB đến tối mà tệp sao lưu đang chờ đã 250 MB, hãy chuyển riêng tệp này sang lúc có Wi-Fi. Kiểm tra số dư lại sau khi chỉnh.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109323",
+      "https://support.apple.com/vi-vn/102433",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/bat-mi-4-cach-kiem-tra-thong-tin-luu-luong-goi-cuoc-viettel/12831304/"
+    ]
+  },
+  {
+    "id": "giai-dap-2244",
+    "path": "/chinh-sach-bao-mat",
+    "question": "Làm sao bảo vệ quyền riêng tư khi nhờ kiểm tra một gói Viettel trên website này?",
+    "answer": "Để so sánh hai gói, bạn chỉ cần nêu mã, thời hạn và phần ưu đãi đang thắc mắc. Nếu cần gửi ảnh cho người hỗ trợ, hãy che số điện thoại, họ tên, mã giao dịch và các thông báo khác trên màn hình. Không đưa OTP hoặc QR cài eSIM vào ảnh. Muốn hạn chế cookie khi xem trang, dùng phần quyền riêng tư của trình duyệt.",
+    "sources": [
+      "https://www.viettel.vn/tin-tuc/chi-tiet/canh-bao-bung-phat-tin-nhan-lua-dao-thong-qua-imessage-ios-va-rcs-android/15365660"
+    ]
+  },
+  {
+    "id": "giai-dap-2247",
+    "path": "/dieu-khoan-su-dung",
+    "question": "Theo điều khoản TraCuuGoiCuoc.com, nếu giá trong tin phản hồi khác bài viết thì theo giá nào?",
+    "answer": "Giá và điều kiện do Viettel xác nhận cho số của bạn tại thời điểm giao dịch. Nếu phản hồi khác bài viết, hãy dừng trước khi xác nhận, so lại mã gói, loại thuê bao và thời hạn. Ví dụ cùng một mã có thể ghi giá cho 30 ngày trả trước và giá theo tháng trả sau. Khi chưa rõ khoản phải trả, hỏi Viettel trước khi mua.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90"
+    ]
+  },
+  {
+    "id": "giai-dap-2316",
+    "path": "/goi-cuoc",
+    "question": "Làm sao kiểm tra một gói Viettel giới thiệu năm 2026 còn cho đăng ký mới hôm nay?",
+    "answer": "Xem ngày đối chiếu trên trang gói, sau đó mở ưu đãi dành cho số của bạn trên Viettel Tammi. Đối chiếu cả hậu tố của mã, loại SIM và quyền mua mới. Một gói vẫn gia hạn cho người đang dùng có thể không xuất hiện khi một số khác tìm mua. Nếu chỉ thấy bài giới thiệu cũ, hãy xác nhận với Viettel trước khi bỏ gói hiện tại.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648"
+    ]
+  },
+  {
+    "id": "giai-dap-2463",
+    "path": "/goi-cuoc/data",
+    "question": "Đăng ký 4G Viettel lần đầu, cần kiểm tra những gì trước khi gửi tin?",
+    "answer": "Chọn lượng data và giờ cần dùng đến. Ví dụ cần 6 GB từ tối nay tới trưa mai thì xem gói nhiều ngày như 5G20, vì 5G10 chỉ dùng đến hết ngày đăng ký. Mở trang chi tiết của mã phù hợp với yêu cầu 4G của bạn, kiểm tra giá và quyền mua của số đang dùng. Nếu dùng nút soạn tin, kiểm tra SIM gửi cùng nội dung mẫu và đợi Viettel báo kích hoạt trước khi bật tải.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G10",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
+    ]
+  },
+  {
+    "id": "giai-dap-2540",
+    "path": "/posts/so-sanh-mxh100-mxh120-mxh150-viettel",
+    "question": "MXH100 ưu đãi những ứng dụng nào, gọi video trên Messenger có nằm trong đó không?",
+    "answer": "Bảng Viettel năm 2025 liệt kê Facebook, TikTok, YouTube và nhắn tin qua Messenger trong mục MXH100. Từ quyền lợi nhắn tin chưa thể kết luận cuộc gọi video cũng được miễn. Khi mở gói trên số của bạn, kiểm tra riêng dòng thoại và video qua ứng dụng cùng hạn mức nếu có. Nếu không rõ, hãy dự trù data chung cho cuộc gọi.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
+    ]
+  },
+  {
+    "id": "giai-dap-2541",
+    "path": "/posts/so-sanh-mxh100-mxh120-mxh150-viettel",
+    "question": "Vì sao bấm liên kết trong mạng xã hội lại có thể tốn data ngoài ứng dụng?",
+    "answer": "Trang mở trong cửa sổ của mạng xã hội vẫn có thể lấy dữ liệu từ máy chủ bên ngoài. Ví dụ bạn chạm đường dẫn tới tài liệu trên dịch vụ lưu trữ, rồi tải tệp 300 MB. Hãy dự trù ít nhất 300 MB data chung nếu điều khoản không ghi dịch vụ đó được ưu đãi. Nếu chỉ còn 150 MB, chờ Wi-Fi trước khi tải.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/bung-no-trai-nghiem-facebook-tiktok-messenger-voi-goi-cuoc-mxh120-cua-viettel/12122652",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2544",
+    "path": "/posts/so-sanh-mxh100-mxh120-mxh150-viettel",
+    "question": "MXH120 ghi 30 GB mỗi tháng, data mạng xã hội được tính vào dung lượng ngày thế nào?",
+    "answer": "Theo bảng MXH120 năm 2025, 30 GB chung là tổng của 1 GB mỗi ngày trong 30 ngày. Nếu hôm nay dùng 600 MB cho bản đồ và 300 MB cho trình duyệt thì còn khoảng 100 MB chung. Phần mạng xã hội phải kiểm tra theo từng ứng dụng và tính năng được ưu đãi. Đừng cộng toàn bộ phần đó vào số MB còn dùng được cho bản đồ.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/bung-no-trai-nghiem-facebook-tiktok-messenger-voi-goi-cuoc-mxh120-cua-viettel/12122652",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2549",
+    "path": "/posts/so-sanh-mxh100-mxh120-mxh150-viettel",
+    "question": "MXH150 có đủ cho người gọi ngoại mạng 2 phút mỗi ngày và dùng bản đồ không?",
+    "answer": "Trong 30 ngày, 2 phút mỗi ngày cần 60 phút ngoại mạng. Bảng MXH150 năm 2025 ghi 50 phút nên sẽ thiếu 10 phút nếu số của bạn vẫn có điều kiện đó. Về data, mức 1,5 GB/ngày còn khoảng 700 MB sau khi dùng 800 MB cho bản đồ. Hãy kiểm tra riêng hai hạn mức trên SIM trước khi so với gói combo khác.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
+    ]
+  },
+  {
+    "id": "giai-dap-2552",
+    "path": "/posts/cach-huy-goi-mxh120",
+    "question": "Đã yêu cầu hủy gia hạn MXH120 mà ứng dụng vẫn hiện gói, có cần gửi lại không?",
+    "answer": "Nếu tin phản hồi xác nhận đã dừng gia hạn, gói vẫn có thể xuất hiện trong thời gian còn hiệu lực. So ngày hết hạn và trạng thái gia hạn trên SIM trước khi gửi lại. Nếu bạn mới nhận yêu cầu xác nhận hoặc chưa rõ lệnh sẽ hủy ngay hay chỉ dừng kỳ sau, hãy hỏi Viettel trước khi tiếp tục để tránh mất ưu đãi đang dùng.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/bung-no-trai-nghiem-facebook-tiktok-messenger-voi-goi-cuoc-mxh120-cua-viettel/12122652",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2671",
+    "path": "/posts/so-sanh-goi-5g135n-va-5g150n-viettel",
+    "question": "Thấy 5G135N hoặc 5G150N trong chương trình game, có nghĩa là chơi game được miễn data không?",
+    "answer": "Việc một mã gói xuất hiện trong chương trình nhận vé hoặc quà tặng chỉ cho biết gói có liên quan đến chương trình đó. Muốn tính data khi chơi, hãy tìm tên trò chơi và quyền lợi lưu lượng trong chi tiết gói của chính SIM. Đối chiếu riêng lúc vào trận, trò chuyện thoại và tải tài nguyên. Nếu thiếu dòng xác nhận, dự trù các tác vụ này vào data chung.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/nhan-ma-mua-ve-som-chuong-trinh-2026-lck-team-roadshow-drx-homefront-presented-by-tv360/10415260",
+      "https://www.viettel.vn/vx/di-dong/sim-so?tab=simData"
+    ]
+  },
+  {
+    "id": "giai-dap-2249",
+    "path": "/posts/b4-review-01-a",
+    "question": "5G135 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Năm 2025, Viettel giới thiệu 5G135 ở mức 135.000 đồng cho 30 ngày, mỗi ngày 4 GB. Mốc này hữu ích nếu bạn thường dùng 3 GB để làm việc và muốn dành 1 GB cho buổi tối. Phần 20 GB trên MyBox là chỗ lưu tệp. Giá hiện tại phải tra theo SIM.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2329",
+    "path": "/posts/b4-review-01-a",
+    "question": "Làm sao biết SIM đăng ký được 5G135 hay chỉ được gia hạn?",
+    "answer": "Trong mục gói data trên My Viettel, tìm đủ chuỗi 5G135 rồi đọc đến ký tự cuối. Nếu chỉ thấy 5G135N hoặc 5G135T, hãy mở chi tiết mã đó. Đừng hủy 5G135 đang chạy cho tới khi Viettel xác nhận số này có quyền mua lại mã gốc.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G135",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2255",
+    "path": "/posts/b4-review-02-a",
+    "question": "5G150 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Bảng trả trước 2025 ghi 150.000 đồng cho 30 ngày với 6 GB mỗi ngày. Người thường tải khoảng 5 GB tài liệu trong một buổi còn khoảng 1 GB cho tác vụ khác trong ngày theo cấu hình này. Quyền xem TV360 Basic và 30 GB lưu trữ MyBox khi đó cần kiểm tra lại ở kỳ mới.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2330",
+    "path": "/posts/b4-review-02-a",
+    "question": "Làm sao biết SIM đăng ký được 5G150 hay chỉ được gia hạn?",
+    "answer": "Chọn số định dùng trên My Viettel rồi xem danh sách gói được mua mới. Đối chiếu 5G150 với tên trên màn hình xác nhận, nhất là khi kết quả có thêm chữ N hoặc E. Nếu chỉ có thông báo tự gia hạn, hỏi 198 về điều kiện đăng ký lại sau khi dừng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G150",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2260",
+    "path": "/posts/b4-review-03-a",
+    "question": "5G160B Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Theo công bố 2025, 5G160B có giá 160.000 đồng trong 30 ngày, mỗi ngày 4 GB và cả kỳ có 100 phút ngoại mạng. Nếu đã gọi ngoại mạng 85 phút thì còn 15 phút trong phần ưu đãi này. Đọc lại số phút thực có trên SIM trước cuộc gọi dài.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2331",
+    "path": "/posts/b4-review-03-a",
+    "question": "Làm sao biết SIM đăng ký được 5G160B hay chỉ được gia hạn?",
+    "answer": "Xem mã trên trang ưu đãi dành cho số đang đăng nhập. Nếu thấy 5G160 thiếu chữ B, hãy so cả mục thoại trước khi bấm mua. Khi chỉ có 5G160B trong danh sách đang sử dụng, giữ nguyên gói và hỏi 198 xem thuê bao có thể đăng ký lại sau khi hủy không.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G160B",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2263",
+    "path": "/posts/b4-review-04-a",
+    "question": "5G180B Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Viettel từng công bố 5G180B giá 180.000 đồng cho 30 ngày, có 6 GB mỗi ngày và 100 phút ngoại mạng mỗi kỳ vào năm 2025. So với 5G160B cùng bảng, khoản chênh 20.000 đồng tăng thêm 2 GB mỗi ngày, còn số phút ngoại mạng bằng nhau. Hãy xác nhận lại ưu đãi hiện có.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2332",
+    "path": "/posts/b4-review-04-a",
+    "question": "Làm sao biết SIM đăng ký được 5G180B hay chỉ được gia hạn?",
+    "answer": "Mở phần gói có thể mua trong My Viettel. Với 5G180B, hãy xem riêng thời hạn của quyền xem TV360, phút gọi và data. Nếu chỉ nhận được lời nhắc nạp đủ tiền để gia hạn, đừng dùng nội dung đó làm cú pháp đăng ký cho một SIM khác.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G180B",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2280",
+    "path": "/posts/b4-review-05-a",
+    "question": "SD70 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Bảng năm 2025 ghi SD70 ở mức 70.000 đồng cho 30 ngày, cấp 1 GB mỗi ngày. Tổng 30 GB được chia theo ngày, nên không thể dựa vào tổng đó để lên lịch tải tệp 2 GB trong một buổi. Hãy tra quyền mua mới theo số thuê bao.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2337",
+    "path": "/posts/b4-review-05-a",
+    "question": "Làm sao biết SIM đăng ký được SD70 hay chỉ được gia hạn?",
+    "answer": "Kiểm tra xem danh sách dành cho số của bạn có đúng SD70 và kỳ 30 ngày hay không. Nếu ứng dụng hiện 5G70 trong 7 ngày, dừng ở bước xem thông tin. Trường hợp SD70 cũ vẫn tự gia hạn, hãy hỏi 198 về khả năng khôi phục trước khi chuyển gói.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD70",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2277",
+    "path": "/posts/b4-review-08-a",
+    "question": "SD135 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Tài liệu trả trước năm 2025 mô tả SD135 giá 135.000 đồng trong 30 ngày với 5 GB mỗi ngày. Mỗi lần cấp như vậy đủ cho 4,5 GB tải xuống và 0,5 GB tác vụ khác nếu không có lưu lượng nền. Đừng áp mức này cho 5G135 hoặc một đề nghị mới chưa xem chi tiết.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2336",
+    "path": "/posts/b4-review-08-a",
+    "question": "Làm sao biết SIM đăng ký được SD135 hay chỉ được gia hạn?",
+    "answer": "Trên My Viettel, mở gói đang dùng để kiểm tra ngày hết hạn SD135, sau đó tìm trong danh sách mua mới. Nếu chỉ thấy nút quản lý gói đã có, hỏi Viettel về quyền đăng ký sau khi dừng. Không thay SD135 bằng một mã có cùng ba chữ số khi chưa đọc lượng cấp mỗi ngày.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD135",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2289",
+    "path": "/posts/b4-review-10-a",
+    "question": "V90B Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Trong bảng 2025, V90B có giá 90.000 đồng cho 30 ngày, gồm 1 GB mỗi ngày và 30 phút ngoại mạng cho cả kỳ. Mười cuộc ngoại mạng dài ba phút đã dùng hết phần này. Khi kiểm tra ưu đãi hiện tại, hãy xem riêng số phút gọi đến mạng khác.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2340",
+    "path": "/posts/b4-review-10-a",
+    "question": "Làm sao biết SIM đăng ký được V90B hay chỉ được gia hạn?",
+    "answer": "Chọn SIM nhận cuộc gọi trong My Viettel và tìm V90B tại phần đăng ký gói. Đừng dựa vào giá 90.000 đồng để chọn một mã khác nếu bạn cần cả phút gọi. Nếu tên gói chỉ xuất hiện trong lịch sử cước, hãy nhờ 198 tra quyền mua hiện tại.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/V90B",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2283",
+    "path": "/posts/b4-review-11-a",
+    "question": "V120B Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Tài liệu Viettel năm 2025 nêu V120B ở mức 120.000 đồng cho 30 ngày, 1,5 GB mỗi ngày và 50 phút ngoại mạng. Với 20 cuộc ngoại mạng dài hai phút, bạn dùng 40 trong 50 phút. Số phút còn lại trên SIM thực tế nằm ở chi tiết gói đang dùng.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2338",
+    "path": "/posts/b4-review-11-a",
+    "question": "Làm sao biết SIM đăng ký được V120B hay chỉ được gia hạn?",
+    "answer": "Đăng nhập đúng số và xem V120B có trong danh sách đăng ký hay chỉ hiện bên cạnh ngày gia hạn. Trước khi mua, mở điều kiện cho cuộc nội mạng dài trên mười phút. Nếu chưa rõ phần vượt được tính thế nào, hỏi 198 trước khi xác nhận.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/V120B",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2286",
+    "path": "/posts/b4-review-12-a",
+    "question": "V160B Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Năm 2025, V160B được giới thiệu với giá 160.000 đồng trong 30 ngày, cấp 4 GB mỗi ngày và 100 phút gọi ngoại mạng mỗi kỳ. Nếu bình quân gọi ngoại mạng bốn phút mỗi ngày thì 25 ngày đã dùng hết số phút đó. Đọc lại quyền lợi tại thời điểm mua.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2339",
+    "path": "/posts/b4-review-12-a",
+    "question": "Làm sao biết SIM đăng ký được V160B hay chỉ được gia hạn?",
+    "answer": "Trong mục gói dành cho thuê bao, đối chiếu từng ký tự của V160B. Nếu đang có V160B và muốn chuyển sang 5G160B, hãy kiểm tra cả phút gọi còn dư, thời điểm đổi và khả năng quay lại V160B. Tin gia hạn thành công của kỳ trước chưa chứng minh quyền mua mới.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/V160B",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2266",
+    "path": "/posts/b4-review-13-a",
+    "question": "MXH100 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Theo bảng năm 2025, MXH100 có giá 100.000 đồng cho 30 ngày, cấp 1 GB chung mỗi ngày cùng ưu đãi riêng cho một số ứng dụng. Khi mở trang bán hàng từ mạng xã hội, hãy tính dự phòng lưu lượng web vào 1 GB chung nếu chưa có xác nhận miễn data.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2333",
+    "path": "/posts/b4-review-13-a",
+    "question": "Làm sao biết SIM đăng ký được MXH100 hay chỉ được gia hạn?",
+    "answer": "Vào danh sách gói được đăng ký trên My Viettel và mở đúng MXH100. Xem cả số tháng phải trả trước để phân biệt với mã dài kỳ có cùng phần tên. Nếu chỉ thấy nút quản lý gia hạn, xác minh với 198 trước khi hủy để chuyển chu kỳ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/MXH100",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2270",
+    "path": "/posts/b4-review-14-a",
+    "question": "MXH120 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Với mức 120.000 đồng cho 30 ngày, tài liệu 2025 mô tả MXH120 có 1 GB mỗi ngày và 30 phút ngoại mạng trong kỳ. Đây là mốc để so cho người thường nhắn tin và thỉnh thoảng gọi số khác mạng. Cần xem riêng điều kiện cho cuộc gọi video trong ứng dụng trên SIM hiện tại.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2334",
+    "path": "/posts/b4-review-14-a",
+    "question": "Làm sao biết SIM đăng ký được MXH120 hay chỉ được gia hạn?",
+    "answer": "Mở ưu đãi dành cho SIM và kiểm tra cả phần gọi thoại của MXH120. Nếu đang dùng MXH100, hãy xem thời điểm chuyển và cách xử lý phần ưu đãi còn lại trước khi đăng ký. Hỏi 198 khi chỉ thấy MXH120 trong tin nhắc gia hạn mà không thấy tùy chọn mua.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/MXH120",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2274",
+    "path": "/posts/b4-review-15-a",
+    "question": "MXH150 Viettel từng có giá bao nhiêu, mỗi ngày được mấy GB?",
+    "answer": "Theo tài liệu 2025, MXH150 giá 150.000 đồng cho 30 ngày, có 1,5 GB chung mỗi ngày và 50 phút ngoại mạng mỗi kỳ. Nếu tra đường và gửi tệp hết 1,2 GB, mức còn lại theo ví dụ là 0,3 GB. Kiểm tra danh sách ứng dụng và giới hạn hiện hành trước khi xem video.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500"
+    ]
+  },
+  {
+    "id": "giai-dap-2335",
+    "path": "/posts/b4-review-15-a",
+    "question": "Làm sao biết SIM đăng ký được MXH150 hay chỉ được gia hạn?",
+    "answer": "Tìm MXH150 trong phần gói dành cho thuê bao rồi đọc hạn mức ứng dụng và thời điểm bắt đầu chu kỳ. Nếu ứng dụng chỉ hiển thị ưu đãi đang dùng, lưu ngày gia hạn và nhờ Viettel tra xem SIM có được mua lại sau khi ngừng hay không.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/MXH150",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2269",
+    "path": "/posts/so-sanh-mxh100-mxh120-mxh150-viettel",
+    "question": "Ba gói MXH khác nhau thế nào nếu chủ yếu gọi ngoại mạng?",
+    "answer": "Theo bảng năm 2025, MXH100 và MXH120 cùng có 1 GB chung mỗi ngày. MXH120 ghi thêm 30 phút ngoại mạng, MXH150 có 50 phút và 1,5 GB mỗi ngày. Người cần 45 phút sẽ vượt mức 30 phút khoảng 15 phút. Hãy so tiền gọi phần vượt với chênh lệch giá thực tế trên SIM.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500",
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-1239",
+    "path": "/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai",
+    "question": "Vì sao không thấy SD135 trên My Viettel dù người khác vẫn dùng?",
+    "answer": "My Viettel hiển thị gói theo số đăng nhập. Chọn đúng thuê bao rồi so danh sách được đăng ký với mục đang sử dụng. Một số khác có thể đang gia hạn từ kỳ trước. Khi không thấy SD135, hãy hỏi 198 xem số của bạn được mua mới hay chỉ được giữ gói cũ. Chưa có căn cứ kết luận do tỉnh hay tuổi SIM.",
+    "sources": [
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD135"
+    ]
+  },
+  {
+    "id": "giai-dap-2293",
+    "path": "/posts/so-sanh-sd135-va-5g135-viettel",
+    "question": "Gói Viettel 135K có phải luôn là gói 5G135?",
+    "answer": "Có hai mã cùng giá trong tài liệu năm 2025. SD135 ghi 5 GB mỗi ngày, còn 5G135 ghi 4 GB. Cả hai từng có kỳ 30 ngày. Với ngân sách 135.000 đồng, nếu không thấy mã nào trên SIM hãy đối chiếu SD120 ở mức 120.000 đồng, 3 GB mỗi ngày trong 30 ngày trả trước.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120"
+    ]
+  },
+  {
+    "id": "giai-dap-2319",
+    "path": "/posts/goi-4g-viettel-50k-70k-mot-thang",
+    "question": "Muốn đăng ký đúng 70K một tháng thì tra SD70 hay 5G70?",
+    "answer": "Tra SD70 trong ưu đãi của số đang dùng. Mốc 70.000 đồng cho 30 ngày của SD70 thuộc tài liệu năm 2025, chưa xác nhận quyền mua hôm nay. 5G70 được niêm yết cho 7 ngày. Nếu SIM chỉ có 5G70 và cần cả tháng, hãy so với chi phí trọn kỳ 30 ngày trước khi quyết định.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G70"
+    ]
+  },
+  {
+    "id": "giai-dap-2451",
+    "path": "/posts/goi-4g-viettel-1gb-moi-ngay",
+    "question": "Gói nào cấp đúng 1 GB mỗi ngày cho SIM Viettel?",
+    "answer": "SD70 và V90B từng có mức 1 GB mỗi ngày trong bảng trả trước 2025. Chưa xác nhận được quyền mua mới cho từng số. Nếu cần ít nhất 1 GB mỗi ngày, SD90 đang được niêm yết ở mức 1,5 GB mỗi ngày trong 30 ngày trả trước. ST30K cấp 7 GB cho cả tuần, cách sử dụng khác nhau.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K"
+    ]
+  },
+  {
+    "id": "giai-dap-2466",
+    "path": "/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data",
+    "question": "Gói YouTube Viettel nào phù hợp để xem video mỗi ngày?",
+    "answer": "Nếu cần xem ngoại tuyến, hãy kiểm tra quyền tải của tài khoản YouTube. Nếu cần data, đọc phần lưu lượng được miễn trong chi tiết gói trên My Viettel. Khi chưa thấy quyền miễn, hãy đo một đoạn 10 phút rồi nhân với số đoạn định xem, cộng thêm data dành cho ứng dụng khác.",
+    "sources": [
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap",
+      "https://support.google.com/youtube/answer/11977233?hl=vi"
+    ]
+  },
+  {
+    "id": "giai-dap-2502",
+    "path": "/lien-he",
+    "question": "Báo sai giá gói Viettel cần ghi những gì?",
+    "answer": "Ghi đường dẫn bài, mã đủ hậu tố, giá cho một chu kỳ, số ngày và ngày bạn tra trên My Viettel. Ví dụ, một nơi ghi giá theo tháng, nơi khác ghi tổng tiền sáu kỳ thì cần đối chiếu cùng kỳ trước. Nếu đã bị trừ tiền, liên hệ 198 để tra giao dịch.",
+    "sources": [
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
+  },
+  {
+    "id": "giai-dap-2503",
+    "path": "/lien-he",
+    "question": "Làm thế nào để góp ý nội dung mà không lộ thông tin thuê bao?",
+    "answer": "Dùng mẫu bên dưới để ghi tên bài, câu cần sửa và nguồn công khai. Không ghi số điện thoại, số SIM, mã xác thực hay ảnh tài khoản. Bạn có thể sao chép mẫu để lưu lại. Trang này chưa có hộp thư nhận góp ý trực tiếp.",
+    "sources": []
+  },
+  {
+    "id": "giai-dap-2504",
+    "path": "/lien-he",
+    "question": "Liên hệ TraCuuGoiCuoc.com hay Viettel khi cần xử lý cước?",
+    "answer": "TraCuuGoiCuoc.com là trang tra cứu độc lập và chưa công bố địa chỉ nhận thư biên tập. Với yêu cầu tra cước, hoàn tiền hoặc kiểm tra quyền đăng ký, hãy gọi 198 từ SIM Viettel. Tổng đài xử lý dịch vụ của nhà mạng và không tiếp nhận thay cho ban biên tập trang này.",
+    "sources": [
+      "https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap"
+    ]
   }
 ]

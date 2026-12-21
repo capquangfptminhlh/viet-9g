@@ -520,6 +520,14 @@
         "5G160",
         "5GMAX200"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-2-ngay-cuoi-tuan",
+      "codes": [
+        "ST15K",
+        "5G20",
+        "5G10"
+      ]
     }
   ]
 }
