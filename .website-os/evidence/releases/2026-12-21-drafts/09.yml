@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: mua sim data viettel 12 chu kỳ
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/mua-sim-data-viettel-12-chu-ky
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/mua-sim-data-viettel-12-chu-ky.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/09-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://hub.vietteltelecom.vn/vx/tin-tuc/chi-tiet/huong-dan-mua-sim-data-tron-goi-1-nam-tren-my-viettel/11818240
+- https://www.vietteltelecom.vn/vx/di-dong/sim-so?tab=simData
+reason: Theo dõi một đơn hàng từ lúc chọn số tới lúc nhận SIM và xác minh gói đã được cấp đúng.
+intent_review: Mua SIM data Viettel 12 chu kỳ cần kiểm tra gì trước khi trả tiền?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: df1d6158ca5b5f1879f6d0e887e99306a051fed1be4603517bebf92115fccc85
+markdown_sha256: 708b827adb6696b8ed3095a9e28a039463bc2b38d82b1013b87c45a595fd8e66
+production_publication_status: PENDING_LIVE_CHECK
