@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chieu-phim-len-tv-qua-diem-phat-co-ton-data",
+  "article_sha256": "9bbcdbdba3c01f361e3ee88b01f86d56cc2dc097a7f63d2ce1d64036f7ce22d9",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chiếu phim từ điện thoại lên TV qua điểm phát có tốn gấp đôi data?",
+      "src": "/images/guides/chieu-phim-len-tv-qua-diem-phat-co-ton-data.svg",
+      "h1": "Chiếu phim từ điện thoại lên TV qua điểm phát có tốn gấp đôi data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chiếu phim từ điện thoại lên TV qua điểm phát có tốn gấp đôi data?",
+      "src": "/images/guides/chieu-phim-len-tv-qua-diem-phat-co-ton-data.svg",
+      "h1": "Chiếu phim từ điện thoại lên TV qua điểm phát có tốn gấp đôi data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
