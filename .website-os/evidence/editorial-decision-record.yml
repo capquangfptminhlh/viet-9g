@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: gói 4G Viettel cho hai người 200k mỗi tháng
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/hai-sim-viettel-200k-moi-thang
+primary_keyword: xem TikTok 1 giờ tốn bao nhiêu GB 4G Viettel
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/xem-tiktok-mot-gio-ton-bao-nhieu-data-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/hai-sim-viettel-200k-moi-thang.svg
+image_path: /images/guides/xem-tiktok-mot-gio-ton-bao-nhieu-data-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/06-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/07-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -24,10 +24,10 @@ quality_reviews:
 source_references:
 - https://www.viettel.vn/vx/di-dong/goi-data/SD90
 - https://www.viettel.vn/vx/di-dong/goi-data/SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
-reason: Tính tổng tiền cho hai số đăng ký độc lập có nhu cầu khác nhau, tách khỏi phương án dùng chung điểm phát.
-intent_review: Có 200K cho hai SIM Viettel, chọn gói 4G nào cho mỗi người?
+- https://support.apple.com/vi-vn/109323
+reason: Đo lượng truyền qua ứng dụng, phân biệt với hạn mức nhà mạng và tính phần cần cho các tác vụ khác trong ngày.
+intent_review: Xem TikTok một giờ tốn bao nhiêu data 4G Viettel?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: c5e41ef293713e85bc3e2696e059dff2cac8958d830eb853ddacb55337820ae0
-markdown_sha256: ec9bf53e10c0d08d14eb2993e9afbf1f31f9eacd291dfbaf4e8d663c659cdb19
+article_sha256: b9d018c305a392ee25c597266ceb1aac8fa770397b3e9c0b18b9c764010b5221
+markdown_sha256: f14e74e25149942ede0403948fb639822bf8a19d04a3f202976dc99f06fdd42f
 production_publication_status: PENDING_LIVE_CHECK

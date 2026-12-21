@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: xem TikTok 1 giờ tốn bao nhiêu GB 4G Viettel
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/xem-tiktok-mot-gio-ton-bao-nhieu-data-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/xem-tiktok-mot-gio-ton-bao-nhieu-data-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/07-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+- https://support.apple.com/vi-vn/109323
+reason: Đo lượng truyền qua ứng dụng, phân biệt với hạn mức nhà mạng và tính phần cần cho các tác vụ khác trong ngày.
+intent_review: Xem TikTok một giờ tốn bao nhiêu data 4G Viettel?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: b9d018c305a392ee25c597266ceb1aac8fa770397b3e9c0b18b9c764010b5221
+markdown_sha256: f14e74e25149942ede0403948fb639822bf8a19d04a3f202976dc99f06fdd42f
+production_publication_status: PENDING_LIVE_CHECK
