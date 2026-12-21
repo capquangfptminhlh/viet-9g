@@ -484,6 +484,13 @@
         "5G380B",
         "5G480B"
       ]
+    },
+    {
+      "slug": "30n-hay-5g280b-goi-khach-hang",
+      "codes": [
+        "30N",
+        "5G280B"
+      ]
     }
   ]
 }
