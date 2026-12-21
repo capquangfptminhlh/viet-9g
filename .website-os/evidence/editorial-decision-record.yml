@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: nạp nhầm số điện thoại Viettel phải làm sao
+primary_keyword: xem khuyến mại nạp tiền trên Viettel Money
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/nap-nham-so-dien-thoai-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/xem-khuyen-mai-nap-tien-viettel-money
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/nap-nham-so-dien-thoai-viettel.svg
+image_path: /images/guides/xem-khuyen-mai-nap-tien-viettel-money.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/12-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/13-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
+- https://shop.viettel.vn/tin-tuc/chi-tiet/cach-tra-cuu-danh-muc-cac-khuyen-mai-hien-co-tren-viettel-money/19185192
 - https://shop.viettel.vn/tin-tuc/chi-tiet/6-luu-y-quan-trong-khi-nap-tien-dien-thoai-online-ban-can-biet/11116092
-- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-tra-cuu-lich-su-nap-tien-dien-thoai-tren-my-viettel/11043892
-reason: Xem số nhận trên biên nhận, phân biệt nạp nhầm với giao dịch chờ xử lý và chuẩn bị thông tin để yêu cầu tra soát khi SIM sắp gia hạn data.
-intent_review: Nạp nhầm số điện thoại Viettel khi cần mua 4G thì xử lý thế nào?
+reason: Tìm thể lệ trên Viettel Money, kiểm tra nguồn tiền, số nhận và loại giao dịch để tránh nhầm ưu đãi thanh toán với ưu đãi mua gói data.
+intent_review: Xem khuyến mại nạp tiền trên Viettel Money trước khi mua 4G ở đâu?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: ab3d9488af121ed0ee095382f1356781a317f7593597ad89d77d1e48680e0a2e
-markdown_sha256: 2635f968bbcdb62115b1ec05c49ec72cae5142804784951a33aad63f95795e8e
+article_sha256: a19511958f7eaa0b9e74033dba1f9abb7e7f301ab659311da9cedb2cfbc46e2c
+markdown_sha256: 89cf8306a86c0dd2a23185c71ceb084c48900d82fa16a9b14a337e5fad30a715
 production_publication_status: PENDING_LIVE_CHECK
