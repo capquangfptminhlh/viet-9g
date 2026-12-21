@@ -1,0 +1,32 @@
+{
+  "path": "/posts/xem-khuyen-mai-nap-tien-viettel-money",
+  "article_sha256": "a19511958f7eaa0b9e74033dba1f9abb7e7f301ab659311da9cedb2cfbc46e2c",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Xem khuyến mại nạp tiền trên Viettel Money trước khi mua 4G ở đâu?",
+      "src": "/images/guides/xem-khuyen-mai-nap-tien-viettel-money.svg",
+      "h1": "Xem khuyến mại nạp tiền trên Viettel Money trước khi mua 4G ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Xem khuyến mại nạp tiền trên Viettel Money trước khi mua 4G ở đâu?",
+      "src": "/images/guides/xem-khuyen-mai-nap-tien-viettel-money.svg",
+      "h1": "Xem khuyến mại nạp tiền trên Viettel Money trước khi mua 4G ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
