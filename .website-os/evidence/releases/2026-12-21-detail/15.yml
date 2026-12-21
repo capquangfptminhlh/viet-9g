@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: so sánh 5G160 và 5GMAX200
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/5g160-hay-5gmax200-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/5g160-hay-5gmax200-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/15-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G160
+- https://www.viettel.vn/vx/di-dong/goi-data/5GMAX200
+reason: Tính giá phần data tăng thêm theo số ngày thực sự cần, kiểm tra lượng tải lên và phân biệt hết hạn mức với tín hiệu yếu.
+intent_review: 5G160 hay 5GMAX200 khi thường dùng quá 6 GB vào cuối ngày?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: fc742e7f2f3398cc7afdfcfaebb0859d8ab22bbe7aa46fdec27e05dff87f4f1d
+markdown_sha256: fbd85a0cab8cd7cfff419b027b973e92cb7e189e57309ee666c75866740446d9
+production_publication_status: PENDING_LIVE_CHECK
