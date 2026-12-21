@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: gói 4G Viettel 4 ngày có phút gọi
+primary_keyword: gói 4G Viettel 10 ngày
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-di-cong-tac-4-ngay
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-10-ngay
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/goi-4g-viettel-di-cong-tac-4-ngay.svg
+image_path: /images/guides/goi-4g-viettel-10-ngay.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/02-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/03-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,13 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G50
 - https://www.viettel.vn/vx/di-dong/goi-data/5G40
-reason: Chọn gói theo lịch bốn ngày có nhu cầu thoại và data không đều.
-intent_review: Công tác 4 ngày nên chọn gói Viettel nào nếu phải gọi khách?
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+reason: So số tiền hai kỳ cùng mã với hai kỳ khác mã và mức cấp cần cho ngày bận nhất trong mười ngày.
+intent_review: Dùng 4G Viettel 10 ngày, chọn hai kỳ 5 ngày hay ghép 7 và 3 ngày?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: bafb1fe56ffcbee497182b25f450831ec04ec8c653eb31c9175e9580969a6faa
-markdown_sha256: b31aa68ad719e4c49d92a7af29263490dac2aca3e96583da61df590636029464
+article_sha256: d9a76a6574eb505f488c8f05a74313f6ccba57e2aa818b27a6ef773c14f876b4
+markdown_sha256: 436dd680f8214458d74aa2fa9e066a472ba19f33fbc0a104ed1d9a99fe502242
 production_publication_status: PENDING_LIVE_CHECK
