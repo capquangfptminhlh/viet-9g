@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sim-dinh-vi-xe-ton-bao-nhieu-data",
+  "article_sha256": "605379f262c742f46fd3dc96d9b1ec6c18fd958c9783582eff0b6d2928fd532b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SIM định vị xe tốn bao nhiêu data khi gửi tọa độ định kỳ?",
+      "src": "/images/guides/sim-dinh-vi-xe-ton-bao-nhieu-data.svg",
+      "h1": "SIM định vị xe tốn bao nhiêu data khi gửi tọa độ định kỳ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SIM định vị xe tốn bao nhiêu data khi gửi tọa độ định kỳ?",
+      "src": "/images/guides/sim-dinh-vi-xe-ton-bao-nhieu-data.svg",
+      "h1": "SIM định vị xe tốn bao nhiêu data khi gửi tọa độ định kỳ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
