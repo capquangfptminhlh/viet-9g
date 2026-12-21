@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data",
+  "article_sha256": "243943b6ddfe5830afbb7217124dee51bcc11ebc050f9ed6b6fa504b8bc75c18",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?",
+      "src": "/images/guides/goi-youtube-viettel-xem-video-ton-bao-nhieu-data.svg",
+      "h1": "Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?",
+      "src": "/images/guides/goi-youtube-viettel-xem-video-ton-bao-nhieu-data.svg",
+      "h1": "Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

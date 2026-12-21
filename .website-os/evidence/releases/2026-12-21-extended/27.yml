@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: gói YouTube Viettel xem một giờ hết bao nhiêu data
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-youtube-viettel-xem-video-ton-bao-nhieu-data.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/27-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+- https://support.google.com/youtube/answer/91449?hl=vi
+- https://support.google.com/youtube/answer/11977233?hl=vi
+reason: Đo trên điện thoại trong mười phút, dự tính cho một giờ và tách quyền YouTube Premium khỏi lưu lượng 4G được ưu đãi.
+intent_review: Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 243943b6ddfe5830afbb7217124dee51bcc11ebc050f9ed6b6fa504b8bc75c18
+markdown_sha256: e6b2bd96808be3520968a589e8d509a0807aca103eee8d3e4fd74a904d71706c
+production_publication_status: PENDING_LIVE_CHECK
