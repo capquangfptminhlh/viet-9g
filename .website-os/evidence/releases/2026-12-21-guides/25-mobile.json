@@ -1,0 +1,32 @@
+{
+  "path": "/posts/hoan-tien-don-mua-sim-viettel-online-bi-huy",
+  "article_sha256": "449ef83c1204faf0e2f35369d5dd600fec3498b89352ca1f2280d96822153eff",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đơn mua SIM Viettel online bị hủy, tra hoàn tiền ở đâu?",
+      "src": "/images/guides/hoan-tien-don-mua-sim-viettel-online-bi-huy.svg",
+      "h1": "Đơn mua SIM Viettel online bị hủy, tra hoàn tiền ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đơn mua SIM Viettel online bị hủy, tra hoàn tiền ở đâu?",
+      "src": "/images/guides/hoan-tien-don-mua-sim-viettel-online-bi-huy.svg",
+      "h1": "Đơn mua SIM Viettel online bị hủy, tra hoàn tiền ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
