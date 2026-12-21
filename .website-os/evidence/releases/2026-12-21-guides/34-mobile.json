@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dieu-khien-may-tinh-tu-xa-qua-4g-ton-data",
+  "article_sha256": "1e015eabc77ca704c6d0c70623bea7fd59101186713eb574b9340dcf40566bff",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Điều khiển máy tính từ xa qua 4G tốn bao nhiêu data mỗi giờ?",
+      "src": "/images/guides/dieu-khien-may-tinh-tu-xa-qua-4g-ton-data.svg",
+      "h1": "Điều khiển máy tính từ xa qua 4G tốn bao nhiêu data mỗi giờ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Điều khiển máy tính từ xa qua 4G tốn bao nhiêu data mỗi giờ?",
+      "src": "/images/guides/dieu-khien-may-tinh-tu-xa-qua-4g-ton-data.svg",
+      "h1": "Điều khiển máy tính từ xa qua 4G tốn bao nhiêu data mỗi giờ?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
