@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: đổi iPhone sang Android không nhận tin nhắn
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/doi-iphone-sang-android-khong-nhan-tin-nhan
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/doi-iphone-sang-android-khong-nhan-tin-nhan.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/12-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.apple.com/vi-vn/102455
+reason: Kiểm tra tình trạng liên kết số với iMessage sau khi đổi nền tảng và hướng dẫn xác nhận lại đường nhận tin.
+intent_review: Đổi iPhone sang Android rồi không nhận được tin từ người dùng iPhone, xử lý thế nào?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 34921a98f100890ce56eda1a32377234c0bdfe60cf8ee06c5a2c4452bd043f39
+markdown_sha256: 3767ac531853afef093a5edfdcbbf5b3d6eaaa86e0d6d17bd2547a83414eec8f
+production_publication_status: PENDING_LIVE_CHECK

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/doi-iphone-sang-android-khong-nhan-tin-nhan",
+  "article_sha256": "34921a98f100890ce56eda1a32377234c0bdfe60cf8ee06c5a2c4452bd043f39",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đổi iPhone sang Android không nhận tin từ iPhone, làm sao?",
+      "src": "/images/guides/doi-iphone-sang-android-khong-nhan-tin-nhan.svg",
+      "h1": "Đổi iPhone sang Android không nhận tin từ iPhone, làm sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đổi iPhone sang Android không nhận tin từ iPhone, làm sao?",
+      "src": "/images/guides/doi-iphone-sang-android-khong-nhan-tin-nhan.svg",
+      "h1": "Đổi iPhone sang Android không nhận tin từ iPhone, làm sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
