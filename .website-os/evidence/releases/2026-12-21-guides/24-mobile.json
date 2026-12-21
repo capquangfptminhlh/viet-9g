@@ -1,0 +1,32 @@
+{
+  "path": "/posts/viettel-tra-sau-bi-chan-truoc-han",
+  "article_sha256": "0210b100acaf7b061e2b317d43b2c73a4a3315b501119d49153b010f3d2a39a0",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SIM Viettel trả sau bị chặn trước hạn có phải do hạn mức?",
+      "src": "/images/guides/viettel-tra-sau-bi-chan-truoc-han.svg",
+      "h1": "SIM Viettel trả sau bị chặn trước hạn có phải do hạn mức?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SIM Viettel trả sau bị chặn trước hạn có phải do hạn mức?",
+      "src": "/images/guides/viettel-tra-sau-bi-chan-truoc-han.svg",
+      "h1": "SIM Viettel trả sau bị chặn trước hạn có phải do hạn mức?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
