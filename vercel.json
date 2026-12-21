@@ -161,6 +161,21 @@
       "source": "/posts/dang-ky-sd70-viettel",
       "destination": "/goi-cuoc/sd70",
       "permanent": true
+    },
+    {
+      "source": "/posts/chon-goi-viettel-3-ngay",
+      "destination": "/posts/dang-ky-4g-viettel-3-ngay",
+      "permanent": true
+    },
+    {
+      "source": "/posts/goi-viettel-7-ngay-data-theo-lich-su-dung",
+      "destination": "/posts/dang-ky-4g-viettel-7-ngay",
+      "permanent": true
+    },
+    {
+      "source": "/posts/iphone-viettel-5g-tu-dong-hay-5g-bat",
+      "destination": "/posts/iphone-5g-tu-dong-hay-bat-viettel",
+      "permanent": true
     }
   ],
   "buildCommand": "npm test && npm run k0:check && npm run build"
