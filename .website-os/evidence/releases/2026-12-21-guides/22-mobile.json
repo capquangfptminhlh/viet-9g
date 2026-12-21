@@ -1,0 +1,32 @@
+{
+  "path": "/posts/thanh-toan-trung-cuoc-tra-sau-viettel",
+  "article_sha256": "2f7cd1d8ec008993f4a0cf8af4df708d43ebf117ba6b1fd5bad99b4a0881d031",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Thanh toán trùng cước trả sau Viettel, tra soát thế nào?",
+      "src": "/images/guides/thanh-toan-trung-cuoc-tra-sau-viettel.svg",
+      "h1": "Thanh toán trùng cước trả sau Viettel, tra soát thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Thanh toán trùng cước trả sau Viettel, tra soát thế nào?",
+      "src": "/images/guides/thanh-toan-trung-cuoc-tra-sau-viettel.svg",
+      "h1": "Thanh toán trùng cước trả sau Viettel, tra soát thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

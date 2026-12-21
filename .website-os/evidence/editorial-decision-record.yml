@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: router tự chuyển sang SIM khi mất cáp quang
+primary_keyword: thanh toán trùng cước trả sau Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/router-tu-chuyen-sang-sim-khi-mat-cap-quang
+canonical_url: https://www.tracuugoicuoc.com/posts/thanh-toan-trung-cuoc-tra-sau-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/router-tu-chuyen-sang-sim-khi-mat-cap-quang.svg
+image_path: /images/guides/thanh-toan-trung-cuoc-tra-sau-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/21-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/22-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://service-provider.tp-link.com/faq/839/
-reason: Xem khả năng chuyển đường truyền dự phòng và cách thử chuyển lại mà không tiêu data ngoài dự kiến.
-intent_review: Có thể cho bộ định tuyến tự chuyển sang SIM khi mất cáp quang rồi tự trở về không?
+- https://098.viettel.vn/tin-tuc/chi-tiet/thanh-toan-cuoc-la-gi-huong-dan-thanh-toan-va-dat-lich-thanh-toan-cuoc-tu-dong/12506116
+- https://098.viettel.vn/tin-tuc/chi-tiet/tra-cuu-cuoc-viettel-tren-my-viettel-%E2%80%93-kiem-tra-nhanh-chi-trong-1-phut/12774960/
+reason: Đối chiếu các mã giao dịch riêng với số dư và khoản thanh toán thừa, phân biệt giao dịch giữ tiền với đã thu.
+intent_review: Bị ghi nhận hai giao dịch thanh toán cho cùng kỳ cước trả sau thì đề nghị xử lý thế nào?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 4da05d5a6edabec3ad21dfd2bc44cf6b001745268a467a7edc680c7149792092
-markdown_sha256: 7c181db677990fd96cfd0c57f82df420ed6d4646b1ac0cbae540b8321fdcb561
+article_sha256: 2f7cd1d8ec008993f4a0cf8af4df708d43ebf117ba6b1fd5bad99b4a0881d031
+markdown_sha256: 8a0ed4d31fd12a88ab5283cb50c2d7d10014213a2c461b028764ff3f5575b266
 production_publication_status: PENDING_LIVE_CHECK
