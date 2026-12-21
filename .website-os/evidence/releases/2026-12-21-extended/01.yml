@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: gói 4G Viettel 2 ngày cuối tuần
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-2-ngay-cuoi-tuan
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-4g-viettel-2-ngay-cuoi-tuan.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/01-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/ST15K
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+- https://www.viettel.vn/vx/di-dong/goi-data/5G10
+reason: Đối chiếu hai lần mua gói ngày với một gói ba ngày khi đi qua nửa đêm.
+intent_review: Đi chơi hai ngày cuối tuần nên mua gói 4G Viettel nào?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: fac073a0e9559688d0addbd7aed60d93e3544f2ab15409faf3be58931efaf758
+markdown_sha256: 51b0395252b0814912d4ed94996f2b510149fddbaaa768c536dc76e6fca3f682
+production_publication_status: PENDING_LIVE_CHECK

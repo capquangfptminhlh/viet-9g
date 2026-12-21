@@ -13,7 +13,7 @@ import Footer from '../components/Footer';
     
     <div class="space-y-6 text-gray-700 leading-relaxed">
       <p>
-        Nếu bạn gặp khó khăn trong quá trình tra cứu thông tin hoặc cần hỗ trợ kiểm tra nguyên nhân đăng ký gói cước không thành công, hãy liên hệ với hệ thống để được tư vấn và giải đáp kịp thời.
+        TraCuuGoiCuoc.com là trang tra cứu độc lập. Khi cần kiểm tra cước đã trừ hoặc yêu cầu hỗ trợ đăng ký, hãy liên hệ Viettel bằng chính số gặp sự cố.
       </p>
 
       <div class="bg-[#f3f4f6] rounded-md p-6 my-6 border border-gray-200 shadow-sm">
@@ -36,6 +36,38 @@ import Footer from '../components/Footer';
       </section>
     </div>
     <PracticalAnswers path="/lien-he" />
+    <section id="ghi-chu" class="mt-8 rounded-2xl bg-slate-50 p-5 text-slate-800">
+      <h2 class="text-xl font-bold">Mẫu ghi nhận thông tin cần sửa</h2>
+      <p class="my-2 text-sm leading-6">Bạn có thể sửa và sao chép ghi chú này trên máy. Trang không gửi nội dung đi. Chỉ dùng đường dẫn công khai, không điền thông tin cá nhân.</p>
+      <label for="ban-ghi" class="block py-2 font-semibold">Nội dung ghi chú</label>
+      <textarea class="w-full rounded-lg border border-slate-400 p-3" id="ban-ghi" rows="7" autocomplete="off" spellcheck="false" maxlength="1200">Đường dẫn bài viết
+Mã gói và chu kỳ
+Thông tin đang hiển thị
+Thông tin cần đối chiếu
+Nguồn công khai
+Ngày kiểm tra</textarea>
+      <button type="button" id="chep-ghi-chu" hidden class="mt-2 min-h-12 rounded-lg bg-red-700 px-4 font-semibold text-white">Sao chép ghi chú</button>
+      <p id="bao-da-chep" role="status" class="mt-2 text-sm"></p>
+    </section>
+    <script>
+      const copy = document.querySelector<HTMLButtonElement>('#chep-ghi-chu');
+      const note = document.querySelector<HTMLTextAreaElement>('#ban-ghi');
+      const message = document.querySelector('#bao-da-chep');
+      if (copy && note && message) {
+        copy.hidden = false;
+        note.addEventListener('input', () => { message.textContent = '' });
+        copy.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(note.value);
+            message.textContent = 'Đã sao chép vào bộ nhớ tạm trên máy.';
+          } catch {
+            note.focus();
+            note.select();
+            message.textContent = 'Đã chọn văn bản. Hãy dùng lệnh Sao chép trên thiết bị.';
+          }
+        });
+      }
+    </script>
   </main>
 
   <Footer />

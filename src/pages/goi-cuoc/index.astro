@@ -2,6 +2,7 @@
 import { buildSmsSyntax, buildSmsUri, SMS_NUMBER } from '../../config/agent-code';
 import PlanReading from '../../components/PlanReading.astro';
 import PlanHelp from '../../components/PlanHelp.astro';
+import DataEstimator from '../../components/DataEstimator.astro';
 import PlanFinder from '../../components/PlanFinder.astro';
 import PlanComparisons from '../../components/PlanComparisons.astro';
 import Header from '../../components/Header';
@@ -51,6 +52,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
     )}
 
     {verifiedPackages.length>0 && <PlanFinder plans={verifiedPackages} />}
+    {verifiedPackages.length>0 && <DataEstimator plans={verifiedPackages} />}
     <section class="mt-8" aria-labelledby="package-groups">
       <h2 id="package-groups" class="text-2xl font-black text-slate-900">Chọn nhóm gói cước</h2>
       <nav class="mt-4 grid gap-4 sm:grid-cols-2" aria-label="Danh mục gói cước">

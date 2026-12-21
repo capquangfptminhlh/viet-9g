@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-2-ngay-cuoi-tuan",
+  "article_sha256": "fac073a0e9559688d0addbd7aed60d93e3544f2ab15409faf3be58931efaf758",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đi chơi hai ngày cuối tuần nên mua gói 4G Viettel nào?",
+      "src": "/images/guides/goi-4g-viettel-2-ngay-cuoi-tuan.svg",
+      "h1": "Đi chơi hai ngày cuối tuần nên mua gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đi chơi hai ngày cuối tuần nên mua gói 4G Viettel nào?",
+      "src": "/images/guides/goi-4g-viettel-2-ngay-cuoi-tuan.svg",
+      "h1": "Đi chơi hai ngày cuối tuần nên mua gói 4G Viettel nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

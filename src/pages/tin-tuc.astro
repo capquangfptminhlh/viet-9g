@@ -1,4 +1,5 @@
 ---
+import PracticalAnswers from '../components/PracticalAnswers.astro';
 import GuideAnswers from '../components/GuideAnswers.astro';
 import { articleInfo } from '../lib/article-info';
 import { getCollection } from 'astro:content';
@@ -162,6 +163,7 @@ const formattedPosts = posts.map((post) => {
         </a>
       </div>
     </div>
+    <PracticalAnswers path="/tin-tuc" />
   </main>
 
   <Footer />
