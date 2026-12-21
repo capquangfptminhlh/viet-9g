@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc",
+  "article_sha256": "3fb674be34dbaa72a465026f83a1afbc78fc055be62d400a941b05b53c8a7d0d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SIM Viettel công ty cấp cho nhân viên thì ai xác thực?",
+      "src": "/images/guides/sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc.svg",
+      "h1": "SIM Viettel công ty cấp cho nhân viên thì ai xác thực?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SIM Viettel công ty cấp cho nhân viên thì ai xác thực?",
+      "src": "/images/guides/sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc.svg",
+      "h1": "SIM Viettel công ty cấp cho nhân viên thì ai xác thực?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

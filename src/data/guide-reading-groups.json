@@ -344,5 +344,9 @@
   [
     "mat-sim-viettel-lam-lai-cap-lai-sim",
     "sim-viettel-lau-khong-dung-con-giu-so-khong"
+  ],
+  [
+    "kiem-tra-sim-viettel-chinh-chu",
+    "sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc"
   ]
 ]
