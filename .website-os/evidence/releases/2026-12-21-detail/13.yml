@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: 3T5G160 hay 6T5G150 cho 6GB mỗi ngày
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-3t5g160-6t5g150-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/so-sanh-3t5g160-6t5g150-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/13-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/3T5G160
+- https://www.viettel.vn/vx/di-dong/goi-data/6T5G150
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+reason: Đặt hai gói 6 GB mỗi ngày lên lịch công tác 90, 100 và 180 ngày. Tính cả phương án mua gói ngắn cho những ngày phát sinh.
+intent_review: Công tác 90 đến 180 ngày, chọn 3T5G160 hay 6T5G150?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 82611d3bcb8296bcae1a7b6324206f1bf859f004ca3daae078f47965607d9c0e
+markdown_sha256: 08024515732a916f4519c9c807baf6274e52044747d53fc54df1a6e2aa9bd386
+production_publication_status: PENDING_LIVE_CHECK
