@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-150k-mot-thang",
+  "article_sha256": "d18f8ade45a9315426edebb79b0c0b7a1bcab912cf42c7462313d508d20f614b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel 150k một tháng chọn SD150, ST150K hay C150S?",
+      "src": "/images/guides/goi-4g-viettel-150k-mot-thang.svg",
+      "h1": "Đăng ký 4G Viettel 150k một tháng chọn SD150, ST150K hay C150S?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel 150k một tháng chọn SD150, ST150K hay C150S?",
+      "src": "/images/guides/goi-4g-viettel-150k-mot-thang.svg",
+      "h1": "Đăng ký 4G Viettel 150k một tháng chọn SD150, ST150K hay C150S?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
