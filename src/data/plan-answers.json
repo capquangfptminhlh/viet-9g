@@ -1,0 +1,519 @@
+[
+  {
+    "path": "/goi-cuoc/sd90",
+    "question": "Đăng ký SD90 được 45 GB một tháng thì có dùng 3 GB vào ngày đầu được không?",
+    "answer": "Với SIM trả trước, 45 GB là phép cộng 1,5 GB mỗi ngày trong 30 ngày. Nếu bạn đã dùng 1 GB buổi sáng, phần SD90 còn lại trong hạn mức hôm đó là 0,5 GB. Một cuộc họp cần thêm 2 GB sẽ vượt phần còn lại khoảng 1,5 GB. Hãy kiểm tra dung lượng trước giờ họp và chuẩn bị Wi-Fi nếu cần.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90"
+    ],
+    "key": "gói 4G Viettel 90k 1 tháng 45GB",
+    "id": "chon-goi-1"
+  },
+  {
+    "path": "/goi-cuoc/sd100",
+    "question": "SD100 có đủ cho hai buổi học trực tuyến trong ngày với ngân sách 100.000đ không?",
+    "answer": "SD100 có giá 100.000đ cho 30 ngày, cấp 2 GB mỗi ngày. Bạn hãy đo một buổi học trên máy của mình. Nếu buổi sáng dùng 0,8 GB và buổi chiều dùng 0,9 GB, bạn còn khoảng 0,3 GB cho việc nộp bài, nhắn tin và đồng bộ tệp. Nếu có tiết bật camera lâu hơn, hãy đo thêm tiết đó trước khi quyết định.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD100"
+    ],
+    "key": "4G Viettel 100k 1 tháng 2GB mỗi ngày",
+    "id": "chon-goi-2"
+  },
+  {
+    "path": "/goi-cuoc/sd120",
+    "question": "Vì sao tôi thấy hai mức 2 GB và 3 GB một ngày khi tìm gói SD120?",
+    "answer": "Trang SD120 của Viettel ghi 3 GB/ngày. Một số bảng giá cũ còn ghi 2 GB/ngày. Gói ST120K có tên gần giống, cùng mức 120.000đ cho 30 ngày trả trước nhưng cấp 2 GB/ngày. Khi kiểm tra ưu đãi, đối chiếu từng chữ của mã gói và xem tin nhắn xác nhận. Nếu gói đang dùng ghi khác, hãy hỏi Viettel về quyền lợi của chính số đó.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD120",
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST120K"
+    ],
+    "key": "SD120 Viettel 2GB hay 3GB một ngày",
+    "id": "chon-goi-3"
+  },
+  {
+    "path": "/goi-cuoc/sd150",
+    "question": "Thuê bao trả sau đăng ký SD150 ngày 21 phải trả đủ 150.000đ không?",
+    "answer": "Viettel ghi mức 50% cước khi thuê bao trả sau đăng ký SD150 từ ngày 21. Với giá 150.000đ/tháng, tiền gói kỳ đầu theo điều kiện này là 75.000đ. Gói gia hạn khi hết tháng. Hãy đối chiếu riêng dòng tiền gói trong hóa đơn vì tổng cước của thuê bao có thể bao gồm các dịch vụ khác. SIM trả trước có chu kỳ 30 ngày riêng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD150"
+    ],
+    "key": "SD150 trả sau đăng ký ngày 21",
+    "id": "chon-goi-4"
+  },
+  {
+    "path": "/goi-cuoc/5g160",
+    "question": "Thấy gói 5G160 có MCA, tôi được miễn bao nhiêu phút gọi?",
+    "answer": "MCA trong mô tả 5G160 là dịch vụ thông báo cuộc gọi nhỡ. Trang gói nêu 6 GB/ngày, quyền lợi TV360 và MCA, không nêu số phút gọi miễn phí. Nếu thường xuyên gọi lại cho khách, hãy xem số phút thoại còn lại trong các gói khác trên thuê bao. Khi so chi phí, tính thêm tiền gọi dự kiến bên cạnh 160.000đ cho 30 ngày.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G160"
+    ],
+    "key": "5G160 có miễn phí gọi điện không",
+    "id": "chon-goi-5"
+  },
+  {
+    "path": "/goi-cuoc/5gmax200",
+    "question": "Gói 5GMAX200 được ưu tiên kết nối thì có thể tải 10 GB trong một ngày không?",
+    "answer": "Quyền ưu tiên kết nối không làm tăng hạn mức 8 GB/ngày của 5GMAX200. Nếu cần tải 10 GB trong hôm nay và chưa dùng data, riêng gói này còn thiếu 2 GB. Nếu đã dùng 1 GB, phần thiếu tăng thành 3 GB. Hãy chuyển một phần tệp sang Wi-Fi hoặc chia lần tải theo mốc cấp lại dung lượng hiển thị trên thuê bao.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5GMAX200"
+    ],
+    "key": "5GMAX200 tốc độ có giới hạn dung lượng không",
+    "id": "chon-goi-6"
+  },
+  {
+    "path": "/goi-cuoc/c150s",
+    "question": "Đã có CapCut Standard qua C150S, tải video lên đám mây có tính vào 2 GB/ngày không?",
+    "answer": "Mô tả C150S nêu quyền dùng một tài khoản CapCut Standard và 2 GB/ngày. Trang gói không ghi miễn data cho mọi lần tải tệp từ CapCut. Khi tính dung lượng, hãy dự trù cả tệp nguồn lẫn bản xuất. Nếu cần tải xuống 1,2 GB và gửi đi 0,9 GB, tổng dự kiến đã là 2,1 GB. Kiểm tra lại mức trừ thực tế sau lần gửi nhỏ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/C150S"
+    ],
+    "key": "C150S CapCut Standard tải video tốn data không",
+    "id": "chon-goi-7"
+  },
+  {
+    "path": "/goi-cuoc/30n",
+    "question": "Dùng gói 30N để nhắn SMS cho khách hàng khác mạng có được miễn phí không?",
+    "answer": "Viettel nêu ưu đãi nhắn tin nội mạng cho 30N. Phần 150 phút ngoại mạng dùng cho cuộc gọi, không thể lấy con số đó làm hạn mức SMS gửi sang mạng khác. Nếu cần gửi tin xác nhận đơn hàng, hãy kiểm tra cước SMS ngoại mạng của thuê bao và điều kiện sử dụng. Với số đã chuyển mạng giữ số, đừng chỉ dựa vào đầu số để phân loại.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/30N"
+    ],
+    "key": "30N Viettel ưu đãi tin nhắn nội mạng",
+    "id": "chon-goi-8"
+  },
+  {
+    "path": "/goi-cuoc/st120k",
+    "question": "ST120K ngừng truy cập khi đang gửi hồ sơ, nên làm gì để tránh gửi trùng?",
+    "answer": "ST120K cấp 2 GB tốc độ cao mỗi ngày và ngừng truy cập khi hết lưu lượng theo điều kiện gói. Hãy kết nối Wi-Fi rồi kiểm tra lịch sử nộp hồ sơ, mã biên nhận hoặc email xác nhận trước khi bấm gửi lại. Nếu chưa có kết quả, xem dung lượng tệp và phần data còn lại trên đúng SIM. Dùng Wi-Fi cho lần gửi tiếp nếu tệp vượt hạn mức.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST120K"
+    ],
+    "key": "ST120K hết 2GB bị ngắt mạng",
+    "id": "chon-goi-9"
+  },
+  {
+    "path": "/goi-cuoc/st150k",
+    "question": "Hai số đăng ký ST150K cùng ngày, vì sao một số có thể đến hạn sớm hơn?",
+    "answer": "ST150K gia hạn sau 30 ngày với thuê bao trả trước và khi hết tháng với thuê bao trả sau. Hai số kích hoạt cùng ngày giữa tháng có thể có mốc gia hạn khác nhau dù cùng được cấp 3 GB/ngày. Nếu bạn quản lý cả hai số, hãy lưu riêng ngày hết hạn từ tin xác nhận và kiểm tra loại thuê bao trước khi nạp tiền.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST150K"
+    ],
+    "key": "ST150K Viettel trả trước và trả sau",
+    "id": "chon-goi-10"
+  },
+  {
+    "path": "/goi-cuoc/5g280b",
+    "question": "Gọi nội mạng một cuộc 25 phút bằng 5G280B thì cả 25 phút có được miễn không?",
+    "answer": "Khi còn đủ hạn mức, 5G280B miễn 20 phút đầu của mỗi cuộc nội mạng và giới hạn tổng ưu đãi ở 1.000 phút. Trong cuộc gọi 25 phút, 5 phút cuối nằm ngoài phần 20 phút đầu. Hãy kiểm tra biểu cước áp dụng cho phần vượt và những ưu đãi khác của SIM. 200 phút ngoại mạng được tính riêng cho cuộc gọi sang mạng khác.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G280B"
+    ],
+    "key": "5G280B gọi nội mạng quá 20 phút",
+    "id": "chon-goi-11"
+  },
+  {
+    "path": "/goi-cuoc/5g330b",
+    "question": "Đi Nhật Bản một tuần, tôi được dùng 12 GB/ngày của 5G330B khi chuyển vùng không?",
+    "answer": "Nhật Bản nằm trong danh sách địa bàn có ưu đãi chuyển vùng của 5G330B. Viettel ghi riêng 1 GB cho 30 ngày chuyển vùng. Khi lên kế hoạch cho một tuần, hãy xem phần còn lại của 1 GB này và thời hạn trên thuê bao. Kiểm tra dịch vụ chuyển vùng, mạng đối tác và cước khi hết ưu đãi trước khi bật dữ liệu ở nước ngoài.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G330B"
+    ],
+    "key": "5G330B có bao nhiêu GB roaming",
+    "id": "chon-goi-12"
+  },
+  {
+    "path": "/goi-cuoc/5g380b",
+    "question": "Dùng 5G380B, mỗi ngày gọi ngoại mạng 15 phút trong 22 ngày làm việc có đủ không?",
+    "answer": "Bạn cần 330 phút cho 22 ngày làm việc. Gói 5G380B có 300 phút gọi ngoại mạng, đủ cho 20 ngày nếu mỗi ngày dùng đúng 15 phút và không phát sinh cuộc gọi khác mạng nào nữa. Còn thiếu 30 phút cho hai ngày cuối. Hãy xem mức cước phần vượt và kiểm tra số phút còn lại sau tuần đầu để điều chỉnh dự toán.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G380B"
+    ],
+    "key": "5G380B 300 phút ngoại mạng dùng được bao lâu",
+    "id": "chon-goi-13"
+  },
+  {
+    "path": "/goi-cuoc/5g480b",
+    "question": "Dùng 5G480B cho một nhóm thì có thể chia 600 GB theo từng máy không?",
+    "answer": "Viettel ghi 600 GB trong 30 ngày, phân bổ 20 GB mỗi ngày. Nếu thuê bao và thiết bị cho phép phát Wi-Fi, hãy tính tổng lưu lượng đi qua SIM. Hai máy tính mỗi máy dùng 7 GB và điện thoại dùng 3 GB thì cả nhóm đã dùng 17 GB, còn khoảng 3 GB hôm đó. Hãy tạm dừng tải bản cập nhật lớn khi sắp hết hạn mức.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G480B"
+    ],
+    "key": "5G480B 600GB phát wifi cho nhiều máy",
+    "id": "chon-goi-14"
+  },
+  {
+    "path": "/goi-cuoc/st5k-1-ngay",
+    "question": "Ưu đãi mua 2 tặng 1 của ST5K tính theo ngày hay cộng từ hôm trước?",
+    "answer": "Viettel mô tả hai lần đăng ký ST5K trong cùng ngày được tặng thêm 500 MB, dùng đến 24 giờ hôm đó. Một lần hôm qua và một lần hôm nay không đáp ứng điều kiện cùng ngày. Với giá 5.000đ mỗi lần, nếu cả hai lượt đều thành công và được áp dụng ưu đãi, bạn có tổng cộng 1.500 MB. Hãy kiểm tra tin xác nhận trước khi tính phần tặng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST5K"
+    ],
+    "key": "ST5K Viettel 5k mua 2 tặng 1",
+    "id": "chon-goi-15"
+  },
+  {
+    "path": "/goi-cuoc/5g10",
+    "question": "Cần 6 GB từ 22 giờ đến 2 giờ sáng, mua gói 5G10 một lần có đủ không?",
+    "answer": "Một lượt 5G10 có 6 GB giá 10.000đ, dùng đến 24 giờ ngày đăng ký. Nếu kích hoạt lúc 22 giờ, thời gian còn lại của lượt đó chỉ khoảng hai tiếng. Việc dùng mạng sau nửa đêm phụ thuộc vào trạng thái gia hạn hoặc gói khác. Nếu cần họp xuyên đêm, hãy kiểm tra thời hạn thực tế và so với gói nhiều ngày trước khi đăng ký.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G10"
+    ],
+    "key": "đăng ký 4G Viettel 1 ngày 10k 6GB",
+    "id": "chon-goi-16"
+  },
+  {
+    "path": "/goi-cuoc/st15k",
+    "question": "Gói ST15K còn 800 MB lúc hết ba ngày thì phần này được giữ lại khi nào?",
+    "answer": "Viettel nêu điều kiện bảo lưu dung lượng còn lại khi ST15K gia hạn thành công. Nếu bạn còn 800 MB, hãy kiểm tra kết quả gia hạn và số dư data sau thời điểm chuyển kỳ. Khi chỉ có thông báo sắp gia hạn hoặc chưa đủ tiền, chưa nên tính 800 MB vào kế hoạch dùng mạng cho kỳ tiếp theo.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST15K"
+    ],
+    "key": "ST15K Viettel 15k 3 ngày có bảo lưu data không",
+    "id": "chon-goi-17"
+  },
+  {
+    "path": "/goi-cuoc/5g20",
+    "question": "Gói 5G20 có đủ tải 4 GB ngày đầu rồi dùng tiếp hai ngày không?",
+    "answer": "5G20 có 6 GB cho ba ngày, giá 20.000đ. Sau khi tải 4 GB bằng dung lượng của gói, bạn còn khoảng 2 GB dùng chung cho hai ngày tiếp theo nếu chưa phát sinh lưu lượng khác. Hãy kiểm tra lại lượng data được ghi nhận sau khi tải. Nếu vẫn cần 1,5 GB mỗi ngày còn lại, dự toán sẽ thiếu khoảng 1 GB.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20"
+    ],
+    "key": "đăng ký 4G Viettel 20k 3 ngày 6GB",
+    "id": "chon-goi-18"
+  },
+  {
+    "path": "/goi-cuoc/5g22",
+    "question": "Đăng ký 5G22 có Imuzik thì được nghe nhạc trực tuyến miễn data không?",
+    "answer": "Quyền lợi Viettel nêu cho 5G22 là dịch vụ nhạc chờ Imuzik cùng 7 GB trong ba ngày. Nhạc chờ là âm thanh người gọi nghe khi chờ bạn bắt máy. Khi dự tính lượng data cho chuyến đi, vẫn cần tính phần nghe nhạc qua ứng dụng khác. Nếu ứng dụng hỗ trợ nghe ngoại tuyến, tải trước danh sách nhạc bằng Wi-Fi để dành data cho bản đồ.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G22"
+    ],
+    "key": "gói 5G22 Viettel có nhạc chờ Imuzik",
+    "id": "chon-goi-19"
+  },
+  {
+    "path": "/goi-cuoc/5g29",
+    "question": "5G29 có 80 phút gọi, tôi dùng 25 phút để gọi sang mạng khác được không?",
+    "answer": "Trong 80 phút gọi của 5G29, có 70 phút nội mạng và 10 phút ngoại mạng. Nếu cần gọi sang mạng khác 25 phút trong ba ngày, bạn vượt phần ngoại mạng 15 phút dù chưa gọi nội mạng. Gói còn nêu 80 SMS nội mạng. Hãy kiểm tra riêng cước gọi vượt ưu đãi và cước gửi tin nhắn cho người nhận ở mạng khác.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G29"
+    ],
+    "key": "gói 5G29 bao nhiêu phút ngoại mạng và SMS",
+    "id": "chon-goi-20"
+  },
+  {
+    "path": "/goi-cuoc/5g30",
+    "question": "Mua 5G30 để phát trực tiếp hai buổi trong ngày, 21 GB có đủ không?",
+    "answer": "Hãy cộng lưu lượng của cả hai buổi trong cùng ngày. Gói 5G30 có 21 GB trong ba ngày, cấp 7 GB/ngày. Nếu buổi sáng bạn dùng 4 GB, buổi tối dự kiến dùng thêm 4 GB thì tổng là 8 GB, vượt phần hôm đó 1 GB. Hãy phát thử ở chất lượng dự kiến và kiểm tra mức tiêu thụ trước buổi thứ hai.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G30"
+    ],
+    "key": "5G30 Viettel 30k 3 ngày 21GB",
+    "id": "chon-goi-21"
+  },
+  {
+    "path": "/goi-cuoc/st30k",
+    "question": "ST30K hết 7 GB vào ngày thứ tư, ba ngày còn lại dùng mạng bằng gói nào?",
+    "answer": "ST30K cấp 7 GB chung cho bảy ngày. Khi dùng hết, Viettel cho biết truy cập tiếp theo sẽ theo gói Mobile Internet đang có, nếu có. Trước khi mở lại video, hãy xem số của mình còn gói nào hoạt động, dung lượng và cước áp dụng. Ngày thứ năm vẫn nằm trong kỳ bảy ngày nên đừng dự tính gói sẽ cấp thêm 1 GB sáng hôm đó.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K"
+    ],
+    "key": "gói ST30K Viettel 30k 7 ngày dùng hết trước hạn",
+    "id": "chon-goi-22"
+  },
+  {
+    "path": "/goi-cuoc/5g40",
+    "question": "Gói 5G40 đủ cho một tuần công tác nếu phải gửi nhiều tệp ngay ngày đầu không?",
+    "answer": "Với 40.000đ, 5G40 cấp 15 GB cho bảy ngày. Nếu ngày đầu bạn gửi bản vẽ và ảnh hết 9 GB, phần còn lại khoảng 6 GB cho sáu ngày, tương đương ngân sách tự đặt 1 GB/ngày. Bạn có thể điều chỉnh theo lịch làm việc. Hãy dành một phần cho tải lại tệp lỗi, đồng bộ thư mục và cuộc gọi video đột xuất.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G40"
+    ],
+    "key": "gói 5G40 Viettel 40k 7 ngày 15GB",
+    "id": "chon-goi-23"
+  },
+  {
+    "path": "/goi-cuoc/5g50",
+    "question": "Gói 5G50 cho chuyến đi năm ngày có đủ để gửi 30 SMS mỗi ngày không?",
+    "answer": "5G50 có 150 SMS nội mạng trong năm ngày. Nếu mỗi ngày bạn gửi 30 SMS được tính đúng 30 đơn vị và tất cả đều đủ điều kiện nội mạng, tổng cộng vừa đủ 150 SMS. Với nội dung dài, hãy kiểm tra bộ đếm số phần trước khi gửi. Dự trù riêng tin nhắn ngoại mạng và phân biệt tin SMS với tin gửi qua ứng dụng dùng data.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G50"
+    ],
+    "key": "5G50 Viettel 5 ngày 150 SMS",
+    "id": "chon-goi-24"
+  },
+  {
+    "path": "/goi-cuoc/5g70",
+    "question": "5G70 có phải gói Viettel 70.000đ dùng cả tháng không?",
+    "answer": "5G70 có giá 70.000đ cho bảy ngày và cấp 8 GB/ngày. Bốn kỳ liên tiếp tương ứng 28 ngày, tổng cộng 280.000đ nếu giá giữ nguyên và tất cả các kỳ đều gia hạn thành công. Khi chỉ cần mạng trong một tuần đi xa, hãy đặt nhắc lịch kiểm tra gói trước ngày về. Nếu cần dùng đều cả tháng, hãy so lại tổng tiền theo cùng thời gian.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G70"
+    ],
+    "key": "5G70 Viettel 70k 7 ngày hay 1 tháng",
+    "id": "chon-goi-25"
+  },
+  {
+    "path": "/goi-cuoc/5gvs80",
+    "question": "Mua 5GVS80 để xem hai trận bóng cách nhau một tuần, cần kiểm tra gì?",
+    "answer": "5GVS80 có thời hạn bảy ngày và quyền xem một số giải bóng đá trên TV360. Hai trận cùng giờ ở hai ngày Chủ nhật liên tiếp cách nhau trọn bảy ngày. Nếu kích hoạt trước trận đầu, hãy đối chiếu mốc hết hạn vì trận sau có thể thuộc kỳ mới. Xem lịch phát sóng của từng trận và kiểm tra quyền xem bằng số đã đăng ký.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5GVS80"
+    ],
+    "key": "5GVS80 Viettel xem bóng đá trên TV360",
+    "id": "chon-goi-26"
+  },
+  {
+    "path": "/goi-cuoc/3t5g160",
+    "question": "Đăng ký 3T5G160 đầu tháng 7 thì có phủ hết ba tháng hè đến cuối tháng 9 không?",
+    "answer": "Gói 3T5G160 dùng 90 ngày. Tháng 7 có 31 ngày, tháng 8 có 31 ngày và tháng 9 có 30 ngày, tổng là 92 ngày. Nếu cần kết nối suốt cả ba tháng này, dự toán còn thiếu hai ngày dù tên gói có chữ 3T. Hãy lấy mốc hết hạn trong thông báo kích hoạt để sắp xếp mạng cho những ngày cuối.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/3T5G160"
+    ],
+    "key": "gói 5G Viettel 3 tháng 3T5G160 90 ngày",
+    "id": "chon-goi-27"
+  },
+  {
+    "path": "/goi-cuoc/6sd90",
+    "question": "Dùng 6SD90 cho con học mỗi ngày 1 GB, còn đủ data gửi bài không?",
+    "answer": "6SD90 có 270 GB trong 180 ngày, cấp 1,5 GB/ngày. Nếu buổi học dùng đúng 1 GB, còn khoảng 0,5 GB cho hôm đó. Một tệp bài tập 300 MB có thể vừa phần còn lại nếu ứng dụng khác chưa dùng nhiều. Trước buổi học thử, tắt Wi-Fi, ghi lại lượng data đã dùng và đối chiếu sau khi gửi bài thành công.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/6SD90"
+    ],
+    "key": "gói 6SD90 Viettel cho học sinh 6 tháng",
+    "id": "chon-goi-28"
+  },
+  {
+    "path": "/goi-cuoc/6sd100",
+    "question": "Chỉ học xa nhà bốn tháng thì trả trước 600.000đ cho 6SD100 có hợp lý không?",
+    "answer": "Nếu bạn chỉ cần mạng trong 120 ngày và hai mã đều đăng ký được, bốn kỳ SD100 giá 100.000đ mỗi kỳ cộng lại là 400.000đ. Gói 6SD100 giá 600.000đ dùng 180 ngày. Cả hai cấp 2 GB/ngày. Hãy cân nhắc bạn còn cần dùng SIM trong 60 ngày cuối của kỳ sáu tháng hay sẽ chủ yếu dùng Wi-Fi ở nhà.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/6SD100",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD100"
+    ],
+    "key": "6SD100 Viettel 6 tháng 600k có phù hợp học kỳ",
+    "id": "chon-goi-29"
+  },
+  {
+    "path": "/goi-cuoc/6sd150",
+    "question": "Có thể dùng hết 6 GB chuyển vùng của 6SD150 trong chuyến đi Thái Lan đầu tiên không?",
+    "answer": "Thái Lan thuộc danh sách ưu đãi chuyển vùng của 6SD150. Tổng 6 GB được chia theo mức 1 GB mỗi 30 ngày trong thời hạn 180 ngày. Nếu cả chuyến đi nằm trong một kỳ cấp data, hãy tính theo phần còn lại của 1 GB kỳ đó. Kiểm tra mốc cấp, mạng đối tác và cước ngoài ưu đãi trước khi dùng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/6SD150"
+    ],
+    "key": "6SD150 có 6GB roaming dùng ở Thái Lan",
+    "id": "chon-goi-30"
+  },
+  {
+    "path": "/goi-cuoc/6t5g150",
+    "question": "Tài khoản có 150.000đ có đủ thanh toán một lần cho 6T5G150 không?",
+    "answer": "Giá niêm yết của 6T5G150 là 900.000đ cho 180 ngày. Chia cho sáu kỳ 30 ngày sẽ ra 150.000đ mỗi kỳ để so chi phí. Nếu bạn thanh toán cả gói từ số dư 150.000đ, còn thiếu 750.000đ. Trước khi nạp thêm, hãy xác nhận số của bạn có ưu đãi này và xem số tiền cần thanh toán ngay trên kênh đăng ký.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/6T5G150"
+    ],
+    "key": "gói 6T5G150 150k hay 900k",
+    "id": "chon-goi-31"
+  },
+  {
+    "path": "/goi-cuoc/12sd90",
+    "question": "Muốn dùng 4G cả năm với chi phí dưới 100.000đ mỗi kỳ, cần chuẩn bị bao nhiêu cho 12SD90?",
+    "answer": "12SD90 có giá 1.080.000đ cho 360 ngày, tương đương 90.000đ mỗi 30 ngày. Với hạn mức 1,5 GB/ngày, hãy kiểm tra ngày cần dùng nhiều nhất trong tháng trước khi thanh toán. Nếu bạn tính ngân sách từ ngày đầu năm đến hết năm, hãy dành thêm chi phí cho năm hoặc sáu ngày ngoài kỳ 360 ngày, tùy năm thường hay năm nhuận.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12SD90"
+    ],
+    "key": "gói 4G Viettel 1 năm dưới 100.000đ mỗi tháng",
+    "id": "chon-goi-32"
+  },
+  {
+    "path": "/goi-cuoc/12sd100",
+    "question": "Chỉ dùng mạng vào ngày đi làm thì 12SD100 tốn bao nhiêu cho mỗi ngày thực sự sử dụng?",
+    "answer": "Giá 12SD100 là 1.200.000đ cho 360 ngày. Nếu dự tính có 240 ngày dùng mạng di động, lấy 1.200.000 chia 240 sẽ được 5.000đ mỗi ngày thực dùng. Gói vẫn cấp 2 GB/ngày. Khi cân nhắc gói khác, hãy so cả lượng data cần trong một ngày đi làm, ngày nghỉ đột xuất và khoản tiền phải thanh toán ban đầu.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12SD100"
+    ],
+    "key": "12SD100 Viettel dùng 2GB một ngày cả năm",
+    "id": "chon-goi-33"
+  },
+  {
+    "path": "/goi-cuoc/12sd120",
+    "question": "Dùng 12SD120 để theo dõi camera, một ngày xem 3,5 GB có vượt gói không?",
+    "answer": "12SD120 ghi 1.080 GB trong 360 ngày và cấp 3 GB mỗi ngày. Nếu điện thoại dùng SIM này để xem camera qua mạng di động hết 3,5 GB trong một ngày, bạn đã vượt hạn mức 0,5 GB. Hãy đo riêng dung lượng khi xem trực tiếp và khi tải bản ghi về máy. Chuyển các lượt tải dài sang Wi-Fi nếu có thể.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12SD120"
+    ],
+    "key": "12SD120 Viettel 1080GB xem camera cả ngày",
+    "id": "chon-goi-34"
+  },
+  {
+    "path": "/goi-cuoc/12sd150",
+    "question": "Dùng 12SD150 đi cả Nhật Bản và Hàn Quốc trong tháng có được 1 GB riêng ở mỗi nước không?",
+    "answer": "Viettel liệt kê cả Nhật Bản và Hàn Quốc trong phạm vi ưu đãi, với mức 1 GB mỗi 30 ngày. Trang gói không nêu cấp riêng 1 GB cho từng nước. Nếu bạn đã dùng 0,7 GB ở Nhật Bản và vẫn trong cùng kỳ, nên dự trù khoảng 0,3 GB cho chặng tiếp theo. Kiểm tra dung lượng chuyển vùng thực tế và mạng đối tác khi đến nơi.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12SD150"
+    ],
+    "key": "12SD150 Viettel roaming nhiều nước cùng kỳ",
+    "id": "chon-goi-35"
+  },
+  {
+    "path": "/goi-cuoc/12t5g150",
+    "question": "Dùng 12T5G150 ở Lào, nên nhìn vào mục data nào để tránh phát sinh cước?",
+    "answer": "Khi dùng chuyển vùng tại Lào, hãy xem dung lượng roaming còn lại của 12T5G150. Viettel nêu mức 1 GB mỗi 30 ngày cho ưu đãi này, tổng 12 GB trong 360 ngày. Hạn mức 6 GB/ngày trong nước không phải lượng bạn được dùng mỗi ngày ở Lào. Kiểm tra trạng thái dịch vụ và cước áp dụng khi hết phần roaming trước khi bật mạng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12T5G150"
+    ],
+    "key": "12T5G150 có 6GB mỗi ngày hay 12GB roaming",
+    "id": "chon-goi-36"
+  },
+  {
+    "path": "/goi-cuoc/12c150s",
+    "question": "Hai người cùng dựng video có được cấp hai tài khoản CapCut khi đăng ký 12C150S không?",
+    "answer": "12C150S kèm một tài khoản CapCut Standard theo mô tả của Viettel. Nếu hai người cần tài khoản riêng, hãy tính thêm chi phí cho tài khoản thứ hai và kiểm tra bản quyền các tính năng cần dùng. Gói có 2 GB/ngày trên SIM đăng ký. Khi dựng chung dự án, hãy dự trù dung lượng tải xuống và tải lên mỗi khi trao đổi bản chỉnh sửa.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12C150S"
+    ],
+    "key": "12C150S Viettel 1 năm tặng tài khoản CapCut Standard",
+    "id": "chon-goi-37"
+  },
+  {
+    "path": "/goi-cuoc/12c230p",
+    "question": "Đang trả phí CapCut Pro riêng, tôi có thể dùng 12C230P để thay thế ngay không?",
+    "answer": "12C230P kèm một tài khoản CapCut Pro với giá gói 1.800.000đ cho 360 ngày, bình quân 150.000đ mỗi 30 ngày. Hãy kiểm tra cách nhận quyền lợi, tài khoản được áp dụng và ngày hết hạn của thuê bao CapCut cũ. Đừng mặc định đăng ký gói Viettel sẽ tự dừng khoản thanh toán đang có ở kênh khác. Xác nhận quyền Pro trên đúng tài khoản trước khi quyết định.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/12C230P"
+    ],
+    "key": "12C230P CapCut Pro Viettel chi phí theo tháng",
+    "id": "chon-goi-38"
+  },
+  {
+    "path": "/goi-cuoc",
+    "question": "Chỉ có 50.000đ hoặc 70.000đ, tìm gói 4G Viettel một tháng thế nào?",
+    "answer": "Hãy mở ưu đãi dành cho đúng số trên Viettel Tammi và kiểm tra thời hạn từng mã trước khi so giá. Chẳng hạn, 5G50 có giá 50.000đ cho năm ngày và 5G70 có giá 70.000đ cho bảy ngày. Nếu muốn trả một lần để dùng cả tháng, hãy tìm mục ghi rõ 30 ngày hoặc tháng. Ưu đãi hiển thị trên một số khác có thể không áp dụng cho bạn.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G50",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G70",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648"
+    ],
+    "key": "đăng ký 4G Viettel 1 tháng 50k 70k",
+    "id": "chon-goi-39"
+  },
+  {
+    "path": "/goi-cuoc",
+    "question": "Bạn tôi đăng ký được gói 4G giá rẻ, tại sao điện thoại tôi không thấy cùng gói?",
+    "answer": "Danh sách gói có thể đăng ký phụ thuộc vào thuê bao. Hai số dùng cùng dòng điện thoại và ở cùng địa chỉ vẫn cần kiểm tra riêng. Vào Viettel Tammi, xác nhận số đang quản lý rồi xem ưu đãi dành cho số đó. Nếu nhận được lời mời qua tin nhắn, hãy đối chiếu đầy đủ tên mã, thời hạn áp dụng và điều kiện về loại thuê bao.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://shop.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648"
+    ],
+    "key": "gói 4G Viettel cho mọi thuê bao",
+    "id": "chon-goi-40"
+  },
+  {
+    "path": "/goi-cuoc/data",
+    "question": "Chỉ cần gửi một tệp 800 MB hôm nay, nên mua gói 5.000đ hay 10.000đ?",
+    "answer": "Một lượt ST5K có 500 MB, thiếu khoảng 300 MB cho riêng tệp đó. Một lượt 5G10 giá 10.000đ có 6 GB, đủ cho tệp và còn chỗ cho dữ liệu phát sinh khi tải lại. Cả hai dùng đến 24 giờ ngày đăng ký và có gia hạn. Hãy xem số của bạn còn dung lượng nào khác trước khi mua thêm.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST5K",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G10"
+    ],
+    "key": "gói cước 4G Viettel 1 ngày 5k và 10k",
+    "id": "chon-goi-41"
+  },
+  {
+    "path": "/goi-cuoc/data",
+    "question": "Cần 10 GB trong một tuần, tăng ngân sách từ 30.000đ lên 40.000đ có ích gì?",
+    "answer": "ST30K cấp 7 GB cho bảy ngày, thiếu 3 GB so với kế hoạch. Với 40.000đ, 5G40 có 15 GB cho bảy ngày, dư khoảng 5 GB nếu bạn dùng đúng 10 GB. Phần dự phòng đáng cân nhắc khi bạn cần gửi ảnh gốc và không biết trước ngày nào có Wi-Fi. Hãy kiểm tra hai mã trên chính số cần dùng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G40"
+    ],
+    "key": "gói 4G Viettel 1 tuần 30k 40k",
+    "id": "chon-goi-42"
+  },
+  {
+    "path": "/goi-cuoc/data",
+    "question": "Sinh viên có 100.000đ cho 30 ngày, khi nào nên dành thêm 10.000đ để chọn SD100?",
+    "answer": "Giả sử bạn đang dùng SIM trả trước và có thể đăng ký cả hai gói. SD90 giá 90.000đ cấp 1,5 GB/ngày, còn SD100 giá 100.000đ cấp 2 GB/ngày. Nếu thường dùng 1,8 GB vào ngày có tiết học trực tuyến, SD90 sẽ thiếu 0,3 GB hôm đó. Hãy xem ưu đãi riêng cho thuê bao sinh viên của bạn trước khi so với hai phương án này.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/SD100",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/19-goi-cuoc-viettel-phu-hop-voi-sinh-vien-bung-no-data-tha-ga-hoc-tap-giai-tri/13353320/"
+    ],
+    "key": "gói 4G Viettel sinh viên dưới 100k một tháng",
+    "id": "chon-goi-43"
+  },
+  {
+    "path": "/goi-cuoc/5g",
+    "question": "Cần 6 GB chia đều cho ba ngày, chọn 5G10 mỗi ngày hay mua một lần 5G20?",
+    "answer": "Nếu cả ba ngày chỉ cần tổng cộng 6 GB, 5G20 giá 20.000đ đủ cho kế hoạch. Ba lượt 5G10 giá 10.000đ mỗi lượt có tổng chi phí 30.000đ, mỗi ngày được dùng đến 6 GB trong thời hạn của lượt đó. Khoản chênh 10.000đ đáng cân nhắc khi bạn có khả năng dùng nhiều hơn 6 GB trong cả chuyến đi.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G10",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20"
+    ],
+    "key": "đăng ký 5G Viettel 1 ngày hay 3 ngày",
+    "id": "chon-goi-44"
+  },
+  {
+    "path": "/goi-cuoc/5g",
+    "question": "Dùng khoảng 7 GB/ngày trên SIM trả trước, thêm 40.000đ từ 5G160 lên 5GMAX200 được gì?",
+    "answer": "Với nhu cầu 7 GB/ngày, mức 6 GB/ngày của 5G160 sẽ thiếu khoảng 1 GB mỗi ngày. Gói 5GMAX200 có 8 GB/ngày, dư khoảng 1 GB. Trong 30 ngày trả trước, mức giá tăng từ 160.000đ lên 200.000đ. Nếu chỉ có một vài ngày dùng nhiều, hãy xem bạn có thể chuyển các lượt tải lớn sang Wi-Fi để giảm chi phí hay không.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G160",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5GMAX200"
+    ],
+    "key": "gói 5G Viettel 1 tháng 6GB 8GB mỗi ngày",
+    "id": "chon-goi-45"
+  },
+  {
+    "path": "/goi-cuoc/combo",
+    "question": "Cần nhắn SMS và gọi nội mạng nhiều, chỉ so số phút ngoại mạng có đủ để chọn combo không?",
+    "answer": "Hãy tách ba nhu cầu gồm nhắn SMS, gọi nội mạng và gọi ngoại mạng. Với 30N, Viettel nêu ưu đãi SMS nội mạng, 20 phút mỗi cuộc nội mạng và 150 phút ngoại mạng. Với 5G280B, hãy lưu ý giới hạn 1.000 phút nội mạng cùng điều kiện 20 phút đầu mỗi cuộc. Kiểm tra ưu đãi SMS của chính mã bạn định chọn trước khi so tổng chi phí.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/30N",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G280B"
+    ],
+    "key": "gói 4G Viettel gọi nội mạng nhiều và SMS",
+    "id": "chon-goi-46"
+  },
+  {
+    "path": "/goi-cuoc/combo",
+    "question": "Đi hội chợ ba ngày, cần gọi 60 phút nội mạng và 15 phút ngoại mạng thì chọn gói nào?",
+    "answer": "5G29 có 70 phút nội mạng và 10 phút ngoại mạng, còn thiếu 5 phút ngoại mạng theo nhu cầu trên. Gói 5G50 có 130 phút nội mạng và 20 phút ngoại mạng trong năm ngày. Nếu chỉ tham gia ba ngày, hãy so chi phí năm phút gọi thêm theo biểu cước của SIM với chênh lệch 21.000đ giữa hai gói trước khi chọn.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G29",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G50"
+    ],
+    "key": "gói Viettel gọi nội ngoại mạng 3 ngày",
+    "id": "chon-goi-47"
+  },
+  {
+    "path": "/goi-cuoc/mang-xa-hoi",
+    "question": "Thấy quảng cáo MXH100 miễn data mạng xã hội, làm sao biết YouTube có trong ưu đãi của tôi?",
+    "answer": "Hãy tìm tên YouTube trong danh sách ứng dụng được ưu đãi trên chính số của bạn. Một hướng dẫn của Viettel về MXH100 liệt kê Facebook, Messenger, Instagram và TikTok ở phần chi tiết. Vì chương trình có thể thay đổi, chỉ dự tính miễn data cho YouTube khi điều kiện hiện áp dụng ghi rõ. Xem thêm giới hạn dung lượng và các hoạt động được tính ưu đãi.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/goi-100k-viettel-mxh100-co-30gbthang-mien-phi-truy-cap-mang-xa-hoi/16819500",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672"
+    ],
+    "key": "gói MXH100 Viettel có miễn phí YouTube không",
+    "id": "chon-goi-48"
+  },
+  {
+    "path": "/goi-cuoc/mang-xa-hoi",
+    "question": "Gói ưu đãi xem video có áp dụng khi tôi phát trực tiếp để bán hàng không?",
+    "answer": "Hãy kiểm tra điều kiện dành cho phát trực tiếp và tải video lên. Việc tên ứng dụng xuất hiện trong ưu đãi xem video chưa đủ để xác nhận toàn bộ dữ liệu phát đi cũng được miễn. Khi chưa rõ, hỏi Viettel về đúng mã gói và hoạt động bạn cần. Thử một buổi ngắn, ghi mức data chung trước và sau phiên phát, rồi đối chiếu trên thuê bao.",
+    "sources": [
+      "https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672",
+      "https://098.viettel.vn/tin-tuc/chi-tiet/bat-mi-4-cach-kiem-tra-thong-tin-luu-luong-goi-cuoc-viettel/12831304/"
+    ],
+    "key": "gói 4G livestream TikTok Facebook miễn data tải lên",
+    "id": "chon-goi-49"
+  },
+  {
+    "path": "/goi-cuoc/chu-ky-dai",
+    "question": "Trả hai lần cho 6SD90 và trả một lần cho 12SD90, cách nào giữ lại nhiều tiền hơn lúc đầu?",
+    "answer": "Một kỳ 6SD90 giá 540.000đ trong 180 ngày. Nếu gia hạn thêm một kỳ cùng giá, tổng cộng là 1.080.000đ, bằng giá 12SD90 cho 360 ngày. Cả hai đều cấp 1,5 GB/ngày. Chọn sáu tháng giúp giữ lại 540.000đ lúc đầu, nhưng bạn cần kiểm tra lại điều kiện và giá vào thời điểm gia hạn để chắc chắn dự toán vẫn đúng.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/6SD90",
+      "https://www.viettel.vn/vx/di-dong/goi-data/12SD90"
+    ],
+    "key": "đăng ký 4G Viettel 6 tháng hay 1 năm",
+    "id": "chon-goi-50"
+  }
+]

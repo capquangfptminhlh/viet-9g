@@ -1,4 +1,5 @@
 ---
+import { hasCurrentReview } from '../../lib/plan-review';
 import followups from '../../data/guide-followups.json';
 import readingGroups from '../../data/guide-reading-groups.json';
 import { articleInfo } from '../../lib/article-info';
@@ -48,7 +49,8 @@ const relatedPackageLinks = getGuidePackageLinks(entry.slug, offers);
 const priceText = (entry.body ?? '').replace(/^Giả sử (?=[^\r\n]*(?:tài khoản còn|ghi nợ))[^\r\n]*$/gm, '');
 const hasFigures = /(?:\d[.\d]*\s*(?:đồng|vnđ|đ)(?!\p{L})|\d\s*GB\s*\/)/iu.test(priceText);
 // A recommendation does not attest to the price or allowance in the guide.
-const showArchiveNote = info.archive || (hasFigures && !citesCurrentOffers(entry.body, modified, offers));
+const showArchiveNote = info.archive || (hasFigures && !citesCurrentOffers(entry.body, modified, offers)
+  && !hasCurrentReview(entry.slug, info.citations, offers));
 
 const displayTitle = info.title;
 const seoTitle = entry.data?.title || displayTitle;
@@ -239,9 +241,9 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
               <h2>Câu hỏi liên quan</h2>
               {questions.map(({id, question, answer, sources}) => (
                 <section>
-                  <h3 id={id}>{question}</h3>
+                  <h3 id={id} class="scroll-mt-28">{question}</h3>
                   <p>{answer}</p>
-                  <p class="text-sm">Đọc thêm {sources.map((url, i) => (
+                  <p class="text-sm">{id.startsWith('bo-sung-') && 'Đối chiếu ngày 21/12/2026 · '}Đọc thêm {sources.map((url, i) => (
                     <>{i > 0 && ' · '}<a href={url}>{new URL(url).hostname}</a></>
                   ))}</p>
                 </section>

@@ -1,0 +1,126 @@
+---
+import type { VerifiedPackage } from '../data/verified-package';
+import { dailyGB } from '../lib/plan-match';
+
+interface Props { plans: VerifiedPackage[] }
+const { plans } = Astro.props;
+const unique = (list: number[]) => Array.from(new Set(list)).sort((a,b) => a-b);
+const price = (amount: number) => amount.toLocaleString('vi-VN') + 'đ';
+const money = unique([50000, 70000, 90000, 100000, 120000, 135000, 150000, ...plans.map(p=>p.priceVnd)]);
+const periods = unique(plans.map(p=>p.durationDays));
+const quotas = unique([1, ...plans.flatMap(p=>dailyGB(p.dataPerDay) ?? [])]);
+const monthly = plans.filter(p=>p.durationDays===30);
+const rows = [
+  {name:'Theo giá một kỳ', text:'Kiểm tra thời hạn bên cạnh mã. Cùng số tiền có thể mua gói ngắn ngày hoặc gói dài hơn.',
+    items:money.map(n=>({id:'gia-'+n/1000+'k', label:n/1000+'K', matches:plans.filter(p=>p.priceVnd===n)}))},
+  {name:'Theo GB mỗi ngày', text:'Chỉ tính gói cấp theo ngày. Dữ liệu dùng chung cho cả kỳ không được chia đều để xếp vào bảng này.',
+    items:quotas.map(n=>({id:'gb-'+String(n).replace('.','-'),label:n.toLocaleString('vi-VN')+' GB/ngày',matches:plans.filter(p=>dailyGB(p.dataPerDay)===n)}))},
+  {name:'Theo thời gian sử dụng', text:'Đối chiếu số ngày thực tế. Các gói thường gọi là một năm trong danh mục này có chu kỳ 360 ngày.',
+    items:periods.map(n=>({id:'ky-'+n+'-ngay',label:n+' ngày',matches:plans.filter(p=>p.durationDays===n)}))}
+];
+---
+<section class="mt-7 scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6" id="chon-theo-nhu-cau" aria-labelledby="tim-goi">
+  <h2 id="tim-goi" class="text-xl font-black text-slate-900">Tìm gói 4G Viettel theo giá, số ngày và dung lượng</h2>
+  <p class="mt-2 max-w-3xl leading-6 text-sm text-slate-700">Giá cho một lần đăng ký trả trước. Chọn thời hạn trước nếu bạn muốn tìm gói trọn tháng. Hãy xem thêm điều kiện của số đang dùng trước khi đăng ký.</p>
+  <form id="loc-goi" hidden>
+    <div class="mt-5 grid gap-3 sm:grid-cols-3">
+      <label>Thời hạn
+        <select name="days"><option value="0">Mọi thời hạn</option>
+          {periods.map(n=><option value={n}>{n} ngày{n===30?' · gói tháng':''}</option>)}
+        </select>
+      </label>
+      <label>Ngân sách tối đa
+        <select name="budget"><option value="0">Mọi mức giá</option>
+          {money.map(n=><option value={n}>{price(n)}</option>)}
+        </select>
+      </label>
+      <label>Data tối thiểu mỗi ngày
+        <select name="daily"><option value="0">Gồm cả gói theo kỳ</option>
+          {quotas.map(n=><option value={n}>{n.toLocaleString('vi-VN')} GB/ngày</option>)}
+        </select>
+      </label>
+    </div>
+    <div class="flex items-center justify-between gap-3 mt-3">
+      <p id="so-ket-qua" role="status" class="font-bold text-slate-800"></p>
+      <button type="reset" class="min-h-12 shrink-0 px-2 font-bold text-red-700 underline underline-offset-4">Xóa bộ lọc</button>
+    </div>
+    <p class="text-sm leading-6 text-slate-600" id="goi-y-loc"></p>
+    <div id="goi-phu-hop" class="mt-2 grid gap-2 sm:grid-cols-2"></div>
+  </form>
+  <div class="mt-4 divide-y divide-slate-200">
+    {rows.map(row=>(
+      <details data-plan-index>
+        <summary class="min-h-12 cursor-pointer py-3 font-bold text-slate-900">{row.name}</summary>
+        <p class="text-sm leading-6 text-slate-600 mb-2">{row.text}</p>
+        <dl>
+          {row.items.map(item=>(
+            <div id={item.id} class="scroll-mt-24 rounded-lg py-2 px-2 odd:bg-slate-50 sm:flex sm:gap-4 target:bg-amber-50">
+              <dt class="font-bold min-w-32 py-2">{item.label}</dt>
+              <dd class="flex flex-wrap items-center gap-x-3">
+                {item.matches.length ? item.matches.map(p=>(
+                  <a href={'/goi-cuoc/'+p.id} class="inline-flex items-center min-h-11 text-sm text-red-800 underline underline-offset-4">
+                    {p.code} · {p.durationDays} ngày · {price(p.priceVnd)} · {p.dataLimit}{!p.dataPerDay && '/kỳ'}
+                  </a>
+                )) : <span class="text-sm text-slate-700">Chưa có gói đúng mức này trong danh mục đã đối chiếu. Xem thêm các mức liền kề hoặc kiểm tra ưu đãi trên SIM.</span>}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </details>
+    ))}
+  </div>
+  {monthly.length>0 && <p class="mt-3 text-sm leading-6 text-slate-700">Trong {monthly.length} gói 30 ngày trả trước được liệt kê, mức giá thấp nhất là <strong>{price(Math.min(...monthly.map(p=>p.priceVnd)))}</strong>. Ưu đãi riêng của thuê bao có thể khác.</p>}
+</section>
+<style>
+  label {font-weight:700;color:#334155;font-size:0.9rem;min-width:0}
+  select {display:block;width:100%;min-height:48px;margin-top:6px;border:1px solid #64748b;background:white;border-radius:10px;padding:0 10px;font-size:1rem;font-weight:500;color:#0f172a}
+  #goi-phu-hop :global(a) {display:flex;align-items:center;min-height:48px;background:#fff1f2;padding:10px 14px;border-radius:10px;color:#9f1239;line-height:1.5;font-weight:700;font-size:.9rem}
+  #goi-phu-hop :global(a:hover) {text-decoration:underline}
+</style>
+<script>
+  import { matchesPlan } from '../lib/plan-match';
+  const form = document.querySelector<HTMLFormElement>('#loc-goi');
+  if (form) {
+    const count = document.querySelector('#so-ket-qua')!;
+    const hint = document.querySelector('#goi-y-loc')!;
+    const list = document.querySelector('#goi-phu-hop')!;
+    const cards = [...document.querySelectorAll<HTMLElement>('[data-find-code]')].map(el=>({
+      code:el.dataset.findCode!, href:el.querySelector('a')!.getAttribute('href')!,
+      dataPerDay:el.dataset.daily, quota:el.dataset.quota!, priceVnd:Number(el.dataset.price), durationDays:Number(el.dataset.days)
+    })).sort((a,b)=>a.priceVnd-b.priceVnd || b.durationDays-a.durationDays);
+    function refresh() {
+      const data = new FormData(form!);
+      const days = Number(data.get('days')), budget = Number(data.get('budget')), daily = Number(data.get('daily'));
+      const results = cards.filter(p=>matchesPlan(p,{days,budget,daily}));
+      list.replaceChildren();
+      count.textContent = results.length + ' gói phù hợp';
+      hint.textContent = daily ? 'Đang lọc theo hạn mức ngày. Gói dùng chung cả kỳ được tách riêng.' : '';
+      if (!results.length) {
+        const viable = cards.find(p=>matchesPlan(p,{days,budget:0,daily}));
+        hint.textContent = viable ? 'Gói đáp ứng thời hạn và dung lượng có giá từ '+viable.priceVnd.toLocaleString('vi-VN')+'đ. Thử tăng ngân sách hoặc xem ưu đãi riêng trên SIM.' : 'Thử giảm mức GB mỗi ngày hoặc chọn gồm cả gói theo kỳ.';
+      }
+      if (!(days || budget || daily)) {
+        hint.textContent = 'Chọn một tiêu chí để xem kết quả tại đây hoặc mở bảng bên dưới.';
+        return;
+      }
+      for (const p of results) {
+        const a = document.createElement('a');
+        a.href=p.href;
+        a.textContent=[p.code, p.priceVnd.toLocaleString('vi-VN')+'đ', p.durationDays+' ngày', p.quota].join(' · ');
+        list.appendChild(a);
+      }
+    }
+    function reveal() {
+      const target = document.getElementById(location.hash.slice(1));
+      const parent = target?.closest<HTMLDetailsElement>('details[data-plan-index]');
+      if (target && parent) {parent.open = true; target.scrollIntoView();}
+    }
+    form.addEventListener('change',refresh);
+    form.addEventListener('submit',event=>{event.preventDefault();refresh();});
+    form.addEventListener('reset',()=>requestAnimationFrame(refresh));
+    window.addEventListener('hashchange',reveal);
+    form.hidden=false;
+    refresh();
+    reveal();
+  }
+</script>

@@ -1,4 +1,5 @@
 ---
+import PlanHelp from '../../components/PlanHelp.astro';
 import PackageHub from '../../components/PackageHub';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -37,6 +38,7 @@ const itemListJsonLd = {
   <Header />
   <main>
     <PackageHub hub={hub} packages={packages} />
+    <PlanHelp path={'/goi-cuoc/'+hub.slug} />
   </main>
   <Footer />
 </BaseLayout>

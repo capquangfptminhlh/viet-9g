@@ -1,0 +1,65 @@
+---
+import type { VerifiedPackage } from '../data/verified-package';
+import { dailyGB, availableAnswer } from '../lib/plan-match';
+import { getPackageRoutes } from '../data/package-routes';
+import answers from '../data/plan-answers.json';
+import { reviewedCatalog } from '../lib/plan-review';
+interface Props { path:string; pkg?: VerifiedPackage }
+const { path, pkg } = Astro.props;
+const plans = getPackageRoutes();
+const active = new Set(plans.map(p=>p.sourceUrl));
+const entries = reviewedCatalog ? answers.filter(a=>a.path === path && availableAnswer(a.sources,active)) : [];
+const daily = dailyGB(pkg?.dataPerDay);
+const total = daily && pkg ? daily * pkg.durationDays : null;
+const voice = pkg?.benefits.some(b=>b.includes('phút'));
+const tv = pkg?.benefits.some(b=>b.includes('TV360'));
+const parallel = plans.filter(p=>p.durationDays===pkg?.durationDays && p.code!==pkg.code)
+  .sort((a,b)=>Math.abs(a.priceVnd-pkg!.priceVnd)-Math.abs(b.priceVnd-pkg!.priceVnd)).slice(0,2);
+const hasHour = pkg?.eligibility.some(t=>t.includes('24 giờ')) || pkg?.benefits.some(t=>t.includes('24 giờ'));
+---
+{(entries.length>0 || pkg) && (
+  <section id="quan-ly-goi" aria-labelledby="tieu-de-ho-tro" class:list={['scroll-mt-24 mx-auto my-8 px-4',pkg?'max-w-3xl':'max-w-5xl']}>
+    <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+      <h2 id="tieu-de-ho-tro" class="text-xl font-extrabold text-slate-900">{pkg?'Dùng '+pkg.code+' và quản lý gia hạn':'Câu hỏi khi chọn gói Viettel'}</h2>
+      {entries.map(row=>(
+        <section class="mt-5">
+          <h3 id={row.id} class="scroll-mt-24 font-bold text-slate-900">{row.question}</h3>
+          <p class="mt-2 text-base leading-7 text-slate-700">{row.answer}</p>
+          <div class="flex flex-wrap items-center gap-x-4 text-sm text-slate-600">
+            <span>Đối chiếu 21/12/2026</span>
+            {row.sources.map(url=><a href={url} class="inline-flex min-h-11 items-center text-red-700 underline underline-offset-4">{url.includes('/goi-data/') ? 'Viettel · '+url.split('/').pop() : new URL(url).hostname}</a>)}
+          </div>
+        </section>
+      ))}
+      {pkg && (
+        <div class="mt-4 border-t border-slate-200 text-sm leading-6 text-slate-700">
+          <details>
+            <summary class="cursor-pointer font-bold py-3 min-h-12">Dùng hết data {pkg.code} thì làm gì?</summary>
+            {total ? <p>Với chu kỳ trả trước, {pkg.dataPerDay} trong {pkg.durationDays} ngày tương ứng {total.toLocaleString('vi-VN')} GB nếu dùng hết từng ngày. Không thể lấy tổng quy đổi làm số GB được cấp ngay ngày đầu. Xem giờ cấp tiếp theo trong thông báo của gói.</p> :
+            <p>{pkg.dataAllowance} là lượng dùng chung trong kỳ. {hasHour ? 'Lưu ý hạn dùng đến 24 giờ của ngày đăng ký.' : 'Kiểm tra lượng còn lại trước khi tải tệp lớn. Không mặc định mỗi sáng sẽ có thêm data.'}</p>}
+            <p class="mt-2">Mở ứng dụng Viettel và <a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại">kiểm tra dung lượng còn lại</a> của từng gói. Nếu chưa rõ máy sẽ ngừng truy cập hay tiếp tục dùng gói khác, hãy tắt dữ liệu di động khi kiểm tra. Xem <a href={pkg.sourceUrl}>quy định của {pkg.code}</a> trước khi kết nối lại.</p>
+            {tv && <p class="mt-2">Có quyền xem TV360 chưa đủ để kết luận mọi lưu lượng xem đều được miễn. Xem <a href="/posts/tv360-viettel-co-ton-data-4g-5g-khong">cách kiểm tra data khi xem TV360</a>.</p>}
+            {voice && <p class="mt-2">Nếu bạn gọi điện, hãy <a href="/posts/kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195">kiểm tra riêng phút thoại</a> và giới hạn của từng cuộc.</p>}
+          </details>
+          <details>
+            <summary class="cursor-pointer font-bold py-3 min-h-12">Có thể mua thêm data hoặc chuyển sang gói khác không?</summary>
+            <p>Kiểm tra trên đúng số đang dùng {pkg.code}. Hỏi gói nào được dùng chung, dung lượng nào bị trừ trước và phần dư có được giữ nếu đổi ngay hay không. Nếu cần dùng tạm, xem <a href="/posts/mua-them-data-ngay-giu-goi-chinh-viettel">cách tìm gói bổ sung</a> trước khi hủy gói chính.</p>
+            {parallel.length>0 && <p class="mt-2">So chi phí cho cùng {pkg.durationDays} ngày trả trước với {parallel.map((p,i)=><>{i>0 && ' hoặc '}<a href={'/goi-cuoc/'+p.id}>{p.code} ({p.priceVnd.toLocaleString('vi-VN')}đ, {p.dataLimit}{!p.dataPerDay && '/kỳ'})</a></>)}. Kiểm tra điều kiện dùng riêng của mỗi mã.</p>}
+          </details>
+          <details>
+            <summary class="cursor-pointer font-bold py-3 min-h-12">Kiểm tra gia hạn {pkg.code} và số dư thế nào?</summary>
+            <p>Ghi mốc gia hạn trong thông báo kích hoạt. Nếu giá kỳ tiếp theo vẫn là {pkg.priceVnd.toLocaleString('vi-VN')}đ, hãy <a href="/posts/cach-kiem-tra-tai-khoan-chinh">đối chiếu số dư trả trước</a> và các khoản khác sắp trừ. Nếu thiếu tiền, kiểm tra trạng thái trước khi đăng ký lại. Không suy ra gói đã hủy từ việc tài khoản chưa bị trừ.</p>
+            <p class="mt-2">Muốn dùng hết phần còn lại rồi dừng? Hãy xem <a href="/posts/cach-huy-gia-han-4g-viettel">cách phân biệt hủy gia hạn với hủy ngay</a>. Chờ xác nhận và kiểm tra lại ngày hết hạn.</p>
+          </details>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+<style>
+  details {border-bottom:1px solid #e2e8f0}
+  details:last-child {border:0}
+  details[open] {padding-bottom:1rem}
+  details a {color:#b91c1c;text-decoration:underline;text-underline-offset:3px}
+  summary {color:#0f172a}
+</style>
