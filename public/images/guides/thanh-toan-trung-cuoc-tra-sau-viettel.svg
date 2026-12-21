@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-weight="700" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Một kỳ cước có hai giao dịch?</title><desc id="desc">Mở lịch sử thanh toán, Đọc trạng thái từng khoản. So cùng kỳ cước, Đối chiếu số thuê bao. Gửi yêu cầu tra soát, Lưu mã tiếp nhận. Kiểm tra cả hai mã giao dịch trước khi trả thêm.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFAF0" stroke="none" stroke-width="0"/>
+<rect x="48" y="51" width="14" height="66" rx="7" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<text x="87" y="106" fill="#102E39" font-size="64" text-anchor="start">Một kỳ cước có hai giao dịch?</text>
+<path d="M1174 101l14 -35" fill="none" stroke="#FFCA54" stroke-width="12"/>
+<path d="M1198 101l14 -35" fill="none" stroke="#FF7669" stroke-width="12"/>
+<path d="M1222 101l14 -35" fill="none" stroke="#006D69" stroke-width="12"/>
+<g transform="translate(48 166)">
+<rect x="0" y="0" width="400" height="400" rx="44" fill="#0A4147" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="45" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="60" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="49" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="75" cy="64" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="345" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="360" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="328" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="375" cy="343" r="3" fill="#47908E" stroke="none" stroke-width="0"/>
+<circle cx="201" cy="201" r="149" fill="#125459" stroke="none" stroke-width="0"/>
+<path d="M338 54v28m-14 -14h28 M50 318v22m-11 -11h22" fill="none" stroke="#FFCA54" stroke-width="7"/>
+<rect x="61" y="60" width="194" height="214" rx="18" fill="#81E2CF" stroke="none" stroke-width="0"/>
+<rect x="84" y="92" width="150" height="13" rx="6" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<rect x="84" y="135" width="123" height="13" rx="6" fill="#0A4147" stroke="none" stroke-width="0"/>
+<rect x="84" y="178" width="150" height="13" rx="6" fill="#0A4147" stroke="none" stroke-width="0"/>
+<rect x="84" y="221" width="123" height="13" rx="6" fill="#0A4147" stroke="none" stroke-width="0"/>
+<circle cx="83" cy="251" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="113" cy="251" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="143" cy="251" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="173" cy="251" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="203" cy="251" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="233" cy="251" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<rect x="145" y="125" width="194" height="214" rx="18" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="168" y="157" width="150" height="13" rx="6" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<rect x="168" y="200" width="123" height="13" rx="6" fill="#0A4147" stroke="none" stroke-width="0"/>
+<rect x="168" y="243" width="150" height="13" rx="6" fill="#0A4147" stroke="none" stroke-width="0"/>
+<rect x="168" y="286" width="123" height="13" rx="6" fill="#0A4147" stroke="none" stroke-width="0"/>
+<circle cx="167" cy="316" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="197" cy="316" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="227" cy="316" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="257" cy="316" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="287" cy="316" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<circle cx="317" cy="316" r="5" fill="#006D69" stroke="none" stroke-width="0"/>
+<path d="M253 223l65 71" fill="none" stroke="#FFCA54" stroke-width="24"/>
+<circle cx="218" cy="185" r="64" fill="#0A4147" stroke="#FFCA54" stroke-width="12"/>
+<path d="M197 185l15 15 28 -32" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+</g>
+<path d="M553 224V510" fill="none" stroke="#93C3B4" stroke-width="7"/>
+<circle cx="553" cy="222" r="39" fill="#C92C3E" stroke="none" stroke-width="0"/>
+<text x="553" y="238" fill="#FFFFFF" font-size="45" text-anchor="middle">1</text>
+<text x="621" y="211" fill="#102E39" font-size="48" text-anchor="start">Mở lịch sử thanh toán</text>
+<text x="621" y="276" fill="#006D69" font-size="43" text-anchor="start">Đọc trạng thái từng khoản</text>
+<circle cx="553" cy="365" r="39" fill="#006D69" stroke="none" stroke-width="0"/>
+<text x="553" y="381" fill="#FFFFFF" font-size="45" text-anchor="middle">2</text>
+<text x="621" y="354" fill="#102E39" font-size="48" text-anchor="start">So cùng kỳ cước</text>
+<text x="621" y="419" fill="#006D69" font-size="43" text-anchor="start">Đối chiếu số thuê bao</text>
+<circle cx="553" cy="508" r="39" fill="#006D69" stroke="none" stroke-width="0"/>
+<text x="553" y="524" fill="#FFFFFF" font-size="45" text-anchor="middle">3</text>
+<text x="621" y="497" fill="#102E39" font-size="48" text-anchor="start">Gửi yêu cầu tra soát</text>
+<text x="621" y="562" fill="#006D69" font-size="43" text-anchor="start">Lưu mã tiếp nhận</text>
+<rect x="48" y="605" width="1184" height="86" rx="29" fill="#DDEEE9" stroke="none" stroke-width="0"/>
+<circle cx="94" cy="648" r="23" fill="#006D69" stroke="none" stroke-width="0"/>
+<path d="M84 648l7 7 13 -15" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<text x="139" y="663" fill="#102E39" font-size="45" text-anchor="start">Kiểm tra cả hai mã giao dịch trước khi trả thêm.</text>
+</svg>
