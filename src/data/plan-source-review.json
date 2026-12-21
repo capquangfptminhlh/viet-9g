@@ -446,6 +446,15 @@
         "5G40",
         "SD100"
       ]
+    },
+    {
+      "slug": "kiem-tra-kenh-phim-tv360-theo-goi-viettel",
+      "codes": [
+        "5G29",
+        "5GVS80",
+        "5G160",
+        "SD100"
+      ]
     }
   ]
 }

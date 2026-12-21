@@ -1,0 +1,32 @@
+{
+  "path": "/posts/kiem-tra-kenh-phim-tv360-theo-goi-viettel",
+  "article_sha256": "3eb47fe542bd23105e5eb5f2df72837ac952332501c7a7bb62f9d05d3599bbb6",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?",
+      "src": "/images/guides/kiem-tra-kenh-phim-tv360-theo-goi-viettel.svg",
+      "h1": "Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?",
+      "src": "/images/guides/kiem-tra-kenh-phim-tv360-theo-goi-viettel.svg",
+      "h1": "Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
