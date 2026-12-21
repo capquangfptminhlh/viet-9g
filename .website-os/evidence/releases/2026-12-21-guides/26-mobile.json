@@ -1,0 +1,32 @@
+{
+  "path": "/posts/kiem-tra-roaming-viettel-gan-bien-gioi",
+  "article_sha256": "769649a6a3719973907baa2dbb09e78accd87f639e5b41e1f72c34745a6aa17f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Ở gần biên giới, cách biết SIM Viettel có bắt mạng nước ngoài",
+      "src": "/images/guides/kiem-tra-roaming-viettel-gan-bien-gioi.svg",
+      "h1": "Ở gần biên giới, cách biết SIM Viettel có bắt mạng nước ngoài",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Ở gần biên giới, cách biết SIM Viettel có bắt mạng nước ngoài",
+      "src": "/images/guides/kiem-tra-roaming-viettel-gan-bien-gioi.svg",
+      "h1": "Ở gần biên giới, cách biết SIM Viettel có bắt mạng nước ngoài",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
