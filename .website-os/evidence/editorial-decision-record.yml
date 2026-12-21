@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: Windows 11 lỗi proxy khi dùng điểm phát Viettel
+primary_keyword: ngắt thiết bị kết nối điểm phát 4G Viettel trên iPhone
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/windows-11-loi-proxy-khi-phat-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-ngat-may-ket-noi-diem-phat-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/windows-11-loi-proxy-khi-phat-4g-viettel.svg
+image_path: /images/guides/iphone-ngat-may-ket-noi-diem-phat-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/22-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/23-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.microsoft.com/vi-vn/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
-reason: Kiểm tra trường hợp chỉ laptop Windows lỗi proxy khi dùng 4G từ điện thoại. Tách lỗi máy cá nhân khỏi cấu hình mạng do công ty quản lý.
-intent_review: Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?
+- https://support.apple.com/vi-vn/111785
+- https://support.apple.com/vi-vn/109323
+reason: Ngắt chia sẻ Internet sau khi cho mượn mạng, đổi mật khẩu Wi-Fi trên iPhone và kiểm tra các kết nối qua gia đình, Bluetooth hoặc dây USB.
+intent_review: Làm sao ngắt máy đã dùng nhờ điểm phát 4G Viettel trên iPhone?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 05fd8bae352f9d7ba7b9f208e9af580ddb7e1039c9a3b596e97a0150d9f1ba72
-markdown_sha256: 0e365553e621c760ce8266aa102f357fd06f3c459998566b68a6616b0ca29261
+article_sha256: f5b7ccb2b06c160c61d427de2525819959c9f9465fd06e97ab533896116601af
+markdown_sha256: aef4e3e1009e0a32d20d69a65f0063a06999185d27ac6c9128b0c64f1e2ec8b2
 production_publication_status: PENDING_LIVE_CHECK
