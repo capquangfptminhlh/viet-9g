@@ -562,6 +562,14 @@
         "5G160",
         "3T5G160"
       ]
+    },
+    {
+      "slug": "hai-sim-viettel-200k-moi-thang",
+      "codes": [
+        "SD90",
+        "SD100",
+        "SD120"
+      ]
     }
   ]
 }
