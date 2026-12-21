@@ -1,0 +1,32 @@
+{
+  "path": "/posts/router-tu-chuyen-sang-sim-khi-mat-cap-quang",
+  "article_sha256": "4da05d5a6edabec3ad21dfd2bc44cf6b001745268a467a7edc680c7149792092",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Router tự chuyển sang SIM Viettel khi mất cáp quang được không?",
+      "src": "/images/guides/router-tu-chuyen-sang-sim-khi-mat-cap-quang.svg",
+      "h1": "Router tự chuyển sang SIM Viettel khi mất cáp quang được không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Router tự chuyển sang SIM Viettel khi mất cáp quang được không?",
+      "src": "/images/guides/router-tu-chuyen-sang-sim-khi-mat-cap-quang.svg",
+      "h1": "Router tự chuyển sang SIM Viettel khi mất cáp quang được không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

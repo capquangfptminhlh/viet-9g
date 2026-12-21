@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: router tự chuyển sang SIM khi mất cáp quang
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/router-tu-chuyen-sang-sim-khi-mat-cap-quang
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/router-tu-chuyen-sang-sim-khi-mat-cap-quang.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/21-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://service-provider.tp-link.com/faq/839/
+reason: Xem khả năng chuyển đường truyền dự phòng và cách thử chuyển lại mà không tiêu data ngoài dự kiến.
+intent_review: Có thể cho bộ định tuyến tự chuyển sang SIM khi mất cáp quang rồi tự trở về không?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 4da05d5a6edabec3ad21dfd2bc44cf6b001745268a467a7edc680c7149792092
+markdown_sha256: 7c181db677990fd96cfd0c57f82df420ed6d4646b1ac0cbae540b8321fdcb561
+production_publication_status: PENDING_LIVE_CHECK
