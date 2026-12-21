@@ -1,0 +1,32 @@
+{
+  "path": "/posts/gui-video-cham-du-tai-xuong-nhanh-4g-viettel",
+  "article_sha256": "0d1c5788351bfbbfd6ac05ff9947448cb1d2608ab16e0bf22501eba889f627de",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Vì sao gửi video qua 4G Viettel chậm dù tải xuống nhanh?",
+      "src": "/images/guides/gui-video-cham-du-tai-xuong-nhanh-4g-viettel.svg",
+      "h1": "Vì sao gửi video qua 4G Viettel chậm dù tải xuống nhanh?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Vì sao gửi video qua 4G Viettel chậm dù tải xuống nhanh?",
+      "src": "/images/guides/gui-video-cham-du-tai-xuong-nhanh-4g-viettel.svg",
+      "h1": "Vì sao gửi video qua 4G Viettel chậm dù tải xuống nhanh?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

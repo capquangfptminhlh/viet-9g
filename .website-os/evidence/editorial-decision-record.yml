@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: ứng dụng không vào được 4G Viettel
+primary_keyword: gửi video qua 4G Viettel chậm
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/ung-dung-khong-vao-duoc-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/gui-video-cham-du-tai-xuong-nhanh-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/ung-dung-khong-vao-duoc-4g-viettel.svg
+image_path: /images/guides/gui-video-cham-du-tai-xuong-nhanh-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/01-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/02-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.apple.com/vi-vn/109323
-- https://support.google.com/pixelphone/answer/2819524/
-reason: Khoanh vùng quyền dùng dữ liệu di động của riêng ứng dụng qua phép thử cùng tài khoản trên Wi-Fi và mạng SIM.
-intent_review: Điện thoại vào web được nhưng chỉ một ứng dụng không hoạt động khi dùng 4G, kiểm tra gì?
+- https://speedtest.vn/thong-so-do
+- https://support.apple.com/vi-vn/127765
+reason: Phân biệt tốc độ tải lên với tải xuống và kiểm tra bằng cùng một tệp trên các kết nối khác nhau.
+intent_review: Vì sao tải xuống nhanh nhưng gửi video qua mạng di động lại rất chậm?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 7b5bbcbb1c42af857161da52a86cc5b86b0dee63ea58274d8fdf9ce09f2193d8
-markdown_sha256: d3f4cb91af1f6b7350eb104b0e30bb3596714e0b839d66868c416635003fd50b
+article_sha256: 0d1c5788351bfbbfd6ac05ff9947448cb1d2608ab16e0bf22501eba889f627de
+markdown_sha256: f2f4721b8b35add060dd9ed06bafaa9e945a7849ec428d3317de4b864a0ca293
 production_publication_status: PENDING_LIVE_CHECK
