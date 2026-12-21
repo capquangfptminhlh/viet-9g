@@ -1,0 +1,32 @@
+{
+  "path": "/posts/kiem-tra-the-cao-viettel-da-nap-bang-seri",
+  "article_sha256": "e383aafea83ffef3d31c1547727e22f601a9205d9092fd61028a2c4498ac17c5",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Kiểm tra thẻ cào Viettel đã nạp chưa bằng số seri thế nào?",
+      "src": "/images/guides/kiem-tra-the-cao-viettel-da-nap-bang-seri.svg",
+      "h1": "Kiểm tra thẻ cào Viettel đã nạp chưa bằng số seri thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Kiểm tra thẻ cào Viettel đã nạp chưa bằng số seri thế nào?",
+      "src": "/images/guides/kiem-tra-the-cao-viettel-da-nap-bang-seri.svg",
+      "h1": "Kiểm tra thẻ cào Viettel đã nạp chưa bằng số seri thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
