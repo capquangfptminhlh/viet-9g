@@ -455,6 +455,12 @@
         "5G160",
         "SD100"
       ]
+    },
+    {
+      "slug": "het-goi-5g22-imuzik-co-tinh-phi-khong",
+      "codes": [
+        "5G22"
+      ]
     }
   ]
 }
