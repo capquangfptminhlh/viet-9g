@@ -528,6 +528,13 @@
         "5G20",
         "5G10"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-di-cong-tac-4-ngay",
+      "codes": [
+        "5G50",
+        "5G40"
+      ]
     }
   ]
 }
