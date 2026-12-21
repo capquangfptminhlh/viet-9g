@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: gói 4G Viettel 60 ngày
+primary_keyword: gói 4G Viettel cho hai người 200k mỗi tháng
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-60-ngay
+canonical_url: https://www.tracuugoicuoc.com/posts/hai-sim-viettel-200k-moi-thang
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/goi-4g-viettel-60-ngay.svg
+image_path: /images/guides/hai-sim-viettel-200k-moi-thang.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/05-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/06-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,13 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
 - https://www.viettel.vn/vx/di-dong/goi-data/SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/5G160
-- https://www.viettel.vn/vx/di-dong/goi-data/3T5G160
-reason: Xử lý nhu cầu thay đổi sau tháng đầu khi chỉ cần dùng SIM trong 60 ngày.
-intent_review: Cần 4G Viettel trong 60 ngày, có nên trả trước cả 90 ngày?
+- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+reason: Tính tổng tiền cho hai số đăng ký độc lập có nhu cầu khác nhau, tách khỏi phương án dùng chung điểm phát.
+intent_review: Có 200K cho hai SIM Viettel, chọn gói 4G nào cho mỗi người?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 26a7cd4c29e7e7d309f801d72735c0faf0c5782f6cf9339da9a26367450f7e47
-markdown_sha256: fba9033582c88122aa6d34c338d6065c948fdbb79c2fb26898788358ba6ebb90
+article_sha256: c5e41ef293713e85bc3e2696e059dff2cac8958d830eb853ddacb55337820ae0
+markdown_sha256: ec9bf53e10c0d08d14eb2993e9afbf1f31f9eacd291dfbaf4e8d663c659cdb19
 production_publication_status: PENDING_LIVE_CHECK
