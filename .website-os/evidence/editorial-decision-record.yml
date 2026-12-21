@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: dừng dịch vụ nội dung Viettel trừ tiền
+primary_keyword: mua thêm data Viettel giữ gói chính
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/dung-dich-vu-noi-dung-viettel-tru-tien
+canonical_url: https://www.tracuugoicuoc.com/posts/mua-them-data-ngay-giu-goi-chinh-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/dung-dich-vu-noi-dung-viettel-tru-tien.svg
+image_path: /images/guides/mua-them-data-ngay-giu-goi-chinh-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/15-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/16-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://international.viettel.vn/customer/news/detail/viettel-lam-gi-de-bao-ve-khach-hang
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
 - https://098.viettel.vn/tin-tuc/chi-tiet/tra-cuu-cuoc-viettel-tren-my-viettel-%E2%80%93-kiem-tra-nhanh-chi-trong-1-phut/12774960/
-reason: Tìm tên dịch vụ giá trị gia tăng và nhà cung cấp trước khi tra quy trình hủy, tách khỏi dừng gói Internet.
-intent_review: Làm thế nào để kiểm tra và dừng dịch vụ nội dung đang tự trừ tiền ngoài gói data?
+reason: Xác định khả năng mua dung lượng bổ sung, thời hạn dùng và nguy cơ thay thế gói đang có.
+intent_review: Data theo ngày đã hết nhưng cần gửi tài liệu gấp thì có cách mua thêm mà vẫn giữ gói chính không?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 655149bba81a662d0fe5865608b0572f06907bd9f8e3873543298aaa51b6e7ba
-markdown_sha256: 1e8908e4b755a51db41f664c51d124a9a853915ed1dc2b7e21643216a1b99be0
+article_sha256: f6fcddfe99ce0aaa1950e65bfe83d37c258215c67ef3559e72bfb1a8a5489fd1
+markdown_sha256: dcaea83d6eb991f2bdc57c431c451204cff0c71c64f5d2280b728e5989fedd3e
 production_publication_status: PENDING_LIVE_CHECK

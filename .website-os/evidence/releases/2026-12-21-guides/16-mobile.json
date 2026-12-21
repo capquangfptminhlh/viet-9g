@@ -1,0 +1,32 @@
+{
+  "path": "/posts/mua-them-data-ngay-giu-goi-chinh-viettel",
+  "article_sha256": "f6fcddfe99ce0aaa1950e65bfe83d37c258215c67ef3559e72bfb1a8a5489fd1",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Hết data trong ngày, mua thêm thế nào để giữ gói Viettel?",
+      "src": "/images/guides/mua-them-data-ngay-giu-goi-chinh-viettel.svg",
+      "h1": "Hết data trong ngày, mua thêm thế nào để giữ gói Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Hết data trong ngày, mua thêm thế nào để giữ gói Viettel?",
+      "src": "/images/guides/mua-them-data-ngay-giu-goi-chinh-viettel.svg",
+      "h1": "Hết data trong ngày, mua thêm thế nào để giữ gói Viettel?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
