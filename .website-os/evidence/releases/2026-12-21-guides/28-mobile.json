@@ -1,0 +1,32 @@
+{
+  "path": "/posts/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen",
+  "article_sha256": "5f23bc946c6b18347be55cc38145bc7eb0831036c8bc5059368282e00accc942",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?",
+      "src": "/images/guides/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen.svg",
+      "h1": "Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?",
+      "src": "/images/guides/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen.svg",
+      "h1": "Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
