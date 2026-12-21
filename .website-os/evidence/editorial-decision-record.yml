@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: data 4G Viettel không dùng hết có cộng dồn sang ngày mai không
-primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/data-viettel-con-du-co-cong-don-sang-ngay-mai
+primary_keyword: so sánh gói Viettel 7 ngày và 30 ngày
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-goi-viettel-7-ngay-va-30-ngay
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/data-viettel-con-du-co-cong-don-sang-ngay-mai.svg
+image_path: /images/guides/so-sanh-goi-viettel-7-ngay-va-30-ngay.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/04-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/05-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G40
 - https://www.viettel.vn/vx/di-dong/goi-data/SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/5G20
-- https://www.viettel.vn/vx/di-dong/goi-data/ST30K
-reason: Tách chuyển ngày, dùng tiếp trong kỳ và giữ phần còn lại khi gia hạn để tránh cộng nhầm data.
-intent_review: Data Viettel còn dư hôm nay có cộng dồn sang ngày mai không?
+reason: So các đợt cần dùng 4G rời nhau bằng số kỳ bảy ngày thực sự phải trả tiền và lượng dùng ngày cao nhất.
+intent_review: Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 29e80c0eb14294ab249f6ddd656b0ed12d59dd957e5d4d503f63d78606a4f09b
-markdown_sha256: 6874705a1760ada892f95d2b532de4a9bc618c6fef52d27fa35e010339ab2e72
+article_sha256: 719d4786c119f83727056426d08b825d1c9e8ce9744071b0635edbd14efbc82f
+markdown_sha256: e3ebe7acc74a45842ec6dea8b7263d3208f44d602838a7a1196e48c4aaccf6df
 production_publication_status: PENDING_LIVE_CHECK
