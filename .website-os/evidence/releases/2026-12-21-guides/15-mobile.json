@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dung-dich-vu-noi-dung-viettel-tru-tien",
+  "article_sha256": "655149bba81a662d0fe5865608b0572f06907bd9f8e3873543298aaa51b6e7ba",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cách tìm và dừng dịch vụ nội dung Viettel đang trừ tiền",
+      "src": "/images/guides/dung-dich-vu-noi-dung-viettel-tru-tien.svg",
+      "h1": "Cách tìm và dừng dịch vụ nội dung Viettel đang trừ tiền",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cách tìm và dừng dịch vụ nội dung Viettel đang trừ tiền",
+      "src": "/images/guides/dung-dich-vu-noi-dung-viettel-tru-tien.svg",
+      "h1": "Cách tìm và dừng dịch vụ nội dung Viettel đang trừ tiền",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
