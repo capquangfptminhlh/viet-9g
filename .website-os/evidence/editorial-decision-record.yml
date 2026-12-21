@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: gói 4G Viettel gửi tệp 8 GB một lần
+primary_keyword: đăng ký 4g viettel 100k 1 tháng
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/gui-tep-8gb-bang-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-100k-mot-thang
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/gui-tep-8gb-bang-4g-viettel.svg
+image_path: /images/guides/goi-4g-viettel-100k-mot-thang.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/30-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/01-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G40
-- https://www.viettel.vn/vx/di-dong/goi-data/5G70
-- https://www.viettel.vn/vx/di-dong/goi-data/5G30
-reason: Tính thời gian tải lên theo Mbps, chừa dung lượng thử lại và chọn gói đủ cho một phiên gửi tệp lớn trong ngày.
-intent_review: Cần gửi tệp 8 GB một lần qua 4G Viettel, chọn gói nào và mất bao lâu?
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+reason: So khoản tiền giữ lại trên SIM với nhu cầu data nhỉnh hơn 1,5 GB vào nhiều ngày trong kỳ.
+intent_review: Có 100k đăng ký 4G Viettel một tháng nên chọn SD90 hay SD100?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 0c1b7575b91dd93f2e567c3ab7e5e24a4b6c3a871e20a4a68a6c812899c3fcd5
-markdown_sha256: 5bf95e897125d1532ecae0dc213191f93f8909192dd75fe55614c570570630d9
+article_sha256: 8d290e4072c7a122a4f21f0ef6099b061eff33a9d901c5257b58bf881ea353f9
+markdown_sha256: 607aab8e5813fee70d8280ec80a85f9f6ef284ef9de06952e9a6a389d687c41a
 production_publication_status: PENDING_LIVE_CHECK
