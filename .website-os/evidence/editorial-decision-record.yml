@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: SIM Viettel bắt mạng nước ngoài gần biên giới
+primary_keyword: tra soát cước roaming Viettel sau khi về nước
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/kiem-tra-roaming-viettel-gan-bien-gioi
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/kiem-tra-roaming-viettel-gan-bien-gioi.svg
+image_path: /images/guides/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/26-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/27-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://098.viettel.vn/tin-tuc/chi-tiet/4-cac-buoc-chuyen-vung-quoc-te-khi-o-nuoc-ngoai/10798356
+- https://098.viettel.vn/tin-tuc/chi-tiet/quy-dinh-cho-thue-bao-chuyen-vung-quoc-te-viettel-tra-sau/10874796
 - https://shop.viettel.vn/tin-tuc/chi-tiet/tong-hop-thong-tin-ve-dich-vu-chuyen-vung-quoc-te-cua-viettel/16948020
-reason: Kiểm tra tên mạng đang đăng ký, cảnh báo chuyển vùng và lựa chọn mạng trong nước khi vẫn ở Việt Nam.
-intent_review: Ở sát biên giới, làm sao kiểm tra máy có đang dùng nhầm mạng nước ngoài không?
+reason: Phân biệt thời điểm phát sinh ở nước ngoài với ngày ghi nhận và cần giữ thông tin nào để yêu cầu đối soát.
+intent_review: Về nước rồi mới thấy khoản cước roaming trên hóa đơn thì tra soát theo ngày nào?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 769649a6a3719973907baa2dbb09e78accd87f639e5b41e1f72c34745a6aa17f
-markdown_sha256: e6f87d8874453fae96795983175a2734d623583c9b5fe5a01bced48c44ff6a57
+article_sha256: 50143efbdfdb7ffde9a4dc83377972afb90029c913daf03032f700ab6b8b7c04
+markdown_sha256: 30f28125c4cb377dfb27d756dcc37c6d4758f9f55a0e9a1070d8ece4c48dc91c
 production_publication_status: PENDING_LIVE_CHECK

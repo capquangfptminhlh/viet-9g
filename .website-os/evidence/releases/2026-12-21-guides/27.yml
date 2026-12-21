@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: tra soát cước roaming Viettel sau khi về nước
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/27-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/quy-dinh-cho-thue-bao-chuyen-vung-quoc-te-viettel-tra-sau/10874796
+- https://shop.viettel.vn/tin-tuc/chi-tiet/tong-hop-thong-tin-ve-dich-vu-chuyen-vung-quoc-te-cua-viettel/16948020
+reason: Phân biệt thời điểm phát sinh ở nước ngoài với ngày ghi nhận và cần giữ thông tin nào để yêu cầu đối soát.
+intent_review: Về nước rồi mới thấy khoản cước roaming trên hóa đơn thì tra soát theo ngày nào?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 50143efbdfdb7ffde9a4dc83377972afb90029c913daf03032f700ab6b8b7c04
+markdown_sha256: 30f28125c4cb377dfb27d756dcc37c6d4758f9f55a0e9a1070d8ece4c48dc91c
+production_publication_status: PENDING_LIVE_CHECK

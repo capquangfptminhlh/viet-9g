@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc",
+  "article_sha256": "50143efbdfdb7ffde9a4dc83377972afb90029c913daf03032f700ab6b8b7c04",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Về nước mới thấy cước roaming Viettel, tra soát theo ngày nào?",
+      "src": "/images/guides/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc.svg",
+      "h1": "Về nước mới thấy cước roaming Viettel, tra soát theo ngày nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Về nước mới thấy cước roaming Viettel, tra soát theo ngày nào?",
+      "src": "/images/guides/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc.svg",
+      "h1": "Về nước mới thấy cước roaming Viettel, tra soát theo ngày nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
