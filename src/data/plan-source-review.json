@@ -729,6 +729,14 @@
         "5G50",
         "30N"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-100gb-mot-thang",
+      "codes": [
+        "SD150",
+        "5G160",
+        "5GMAX200"
+      ]
     }
   ]
 }
