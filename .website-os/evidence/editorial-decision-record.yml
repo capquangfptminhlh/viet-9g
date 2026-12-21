@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh SD120 và ST120K
+primary_keyword: so sánh 5G70 và 5GVS80
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/sd120-hay-st120k-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/5g70-hay-5gvs80-xem-bong-da
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/sd120-hay-st120k-viettel.svg
+image_path: /images/guides/5g70-hay-5gvs80-xem-bong-da.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/08-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/09-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
-- https://www.viettel.vn/vx/di-dong/goi-data/ST120K
-reason: So hạn mức từng ngày, quyền lợi lưu trữ, cách xử lý khi hết data và kỳ cước đầu của hai gói có số 120 trong tên.
-intent_review: SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?
+- https://www.viettel.vn/vx/di-dong/goi-data/5G70
+- https://www.viettel.vn/vx/di-dong/goi-data/5GVS80
+reason: Tách quyền xem trận đấu trên TV360 khỏi lượng mạng di động tiêu thụ và tính chi phí cho hai trận ở hai tuần khác nhau.
+intent_review: 5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 0b131511047437a60c8e2f043a96a93ba7769e0f2c2f73d3e8c7b436f27a1291
-markdown_sha256: eff817c7303d4c4bd571e74e5e40cad114f771ce0ba353d9e7565085b5239f39
+article_sha256: 7af99aa1d810f245e67f17f4d9163e5ec309a406ea441f11c4970987dd8e4e81
+markdown_sha256: e10a312d6174780cb33136c85770b4cae18cf7f5a1dad0d9bb2a192bece3723f
 production_publication_status: PENDING_LIVE_CHECK

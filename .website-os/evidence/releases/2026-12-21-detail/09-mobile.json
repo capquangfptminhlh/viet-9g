@@ -1,0 +1,32 @@
+{
+  "path": "/posts/5g70-hay-5gvs80-xem-bong-da",
+  "article_sha256": "7af99aa1d810f245e67f17f4d9163e5ec309a406ea441f11c4970987dd8e4e81",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?",
+      "src": "/images/guides/5g70-hay-5gvs80-xem-bong-da.svg",
+      "h1": "5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?",
+      "src": "/images/guides/5g70-hay-5gvs80-xem-bong-da.svg",
+      "h1": "5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
