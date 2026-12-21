@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dien-thoai-het-data-qua-dem",
+  "article_sha256": "3ea729db782b98f9e4ded0cb07f85222755a3c274ea446085a13e6f87dab9453",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Điện thoại hết data qua đêm, tìm ứng dụng dùng nhiều thế nào?",
+      "src": "/images/guides/dien-thoai-het-data-qua-dem.svg",
+      "h1": "Điện thoại hết data qua đêm, tìm ứng dụng dùng nhiều thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Điện thoại hết data qua đêm, tìm ứng dụng dùng nhiều thế nào?",
+      "src": "/images/guides/dien-thoai-het-data-qua-dem.svg",
+      "h1": "Điện thoại hết data qua đêm, tìm ứng dụng dùng nhiều thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
