@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh gói Viettel 7 ngày và 30 ngày
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-goi-viettel-7-ngay-va-30-ngay
+primary_keyword: cách kiểm tra gói Viettel xem được những nội dung nào trên TV360
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/kiem-tra-kenh-phim-tv360-theo-goi-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/so-sanh-goi-viettel-7-ngay-va-30-ngay.svg
+image_path: /images/guides/kiem-tra-kenh-phim-tv360-theo-goi-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/05-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/06-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,13 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G40
+- https://www.viettel.vn/vx/di-dong/goi-data/5G29
+- https://www.viettel.vn/vx/di-dong/goi-data/5GVS80
+- https://www.viettel.vn/vx/di-dong/goi-data/5G160
 - https://www.viettel.vn/vx/di-dong/goi-data/SD100
-reason: So các đợt cần dùng 4G rời nhau bằng số kỳ bảy ngày thực sự phải trả tiền và lượng dùng ngày cao nhất.
-intent_review: Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?
+reason: Xác định phạm vi nội dung đi kèm theo tài khoản và thiết bị trước khi trả thêm phí xem một bộ phim hoặc trận đấu.
+intent_review: Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 719d4786c119f83727056426d08b825d1c9e8ce9744071b0635edbd14efbc82f
-markdown_sha256: e3ebe7acc74a45842ec6dea8b7263d3208f44d602838a7a1196e48c4aaccf6df
+article_sha256: 3eb47fe542bd23105e5eb5f2df72837ac952332501c7a7bb62f9d05d3599bbb6
+markdown_sha256: 3a1e462d4d0b5a119370638359b71c2e0d4fa87913c48b02e7a06071ca16a88e
 production_publication_status: PENDING_LIVE_CHECK
