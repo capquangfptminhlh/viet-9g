@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh 30N và 5G280B Viettel
+primary_keyword: 12C150S và 12C230P khác nhau thế nào
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/30n-hay-5g280b-goi-khach-hang
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-12c150s-12c230p-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/30n-hay-5g280b-goi-khach-hang.svg
+image_path: /images/guides/so-sanh-12c150s-12c230p-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/11-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/12-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/30N
-- https://www.viettel.vn/vx/di-dong/goi-data/5G280B
-reason: Đối chiếu SMS nội mạng, cuộc gọi dài và số phút gọi khác mạng của hai gói theo lịch làm việc 22 ngày.
-intent_review: 30N hay 5G280B khi thường nhắn tin và gọi khách hàng?
+- https://www.viettel.vn/vx/di-dong/goi-data/12C150S
+- https://www.viettel.vn/vx/di-dong/goi-data/12C230P
+reason: Tính khoản chênh cho mỗi 30 ngày, kiểm tra loại tài khoản CapCut và cân nhắc lịch gia hạn phần mềm trước khi mua gói 360 ngày.
+intent_review: 12C150S hay 12C230P khi đã có tài khoản CapCut?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: c2d89c00caf7299ad8432cda4f78af72ac52b37104a06ac6673384223bdd0c23
-markdown_sha256: 0cf4256c2e84ce6a45df207a28ad88cfddce57413d9cbda75bfea7330db1bd03
+article_sha256: b90d6a09cc6e4e9b226d2dc184e670e01116f73e037f92738af1d49b30389889
+markdown_sha256: 25b26ab0a33177be4cfa1bb2eaa0311ddb67561b8506eeb78e5a31b98278b315
 production_publication_status: PENDING_LIVE_CHECK

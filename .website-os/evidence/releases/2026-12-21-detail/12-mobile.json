@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-12c150s-12c230p-viettel",
+  "article_sha256": "b90d6a09cc6e4e9b226d2dc184e670e01116f73e037f92738af1d49b30389889",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "12C150S hay 12C230P khi đã có tài khoản CapCut?",
+      "src": "/images/guides/so-sanh-12c150s-12c230p-viettel.svg",
+      "h1": "12C150S hay 12C230P khi đã có tài khoản CapCut?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "12C150S hay 12C230P khi đã có tài khoản CapCut?",
+      "src": "/images/guides/so-sanh-12c150s-12c230p-viettel.svg",
+      "h1": "12C150S hay 12C230P khi đã có tài khoản CapCut?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
