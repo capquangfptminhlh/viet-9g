@@ -1,0 +1,32 @@
+{
+  "path": "/posts/chon-sim-viettel-dung-data-dien-thoai-2-sim",
+  "article_sha256": "a16ecb8c4e03ef9139879088bd68a983206452aa06fcd31a799c88cc46769ca7",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chọn SIM Viettel dùng data và giữ SIM kia nghe gọi thế nào?",
+      "src": "/images/guides/chon-sim-viettel-dung-data-dien-thoai-2-sim.svg",
+      "h1": "Chọn SIM Viettel dùng data và giữ SIM kia nghe gọi thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chọn SIM Viettel dùng data và giữ SIM kia nghe gọi thế nào?",
+      "src": "/images/guides/chon-sim-viettel-dung-data-dien-thoai-2-sim.svg",
+      "h1": "Chọn SIM Viettel dùng data và giữ SIM kia nghe gọi thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

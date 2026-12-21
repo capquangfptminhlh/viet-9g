@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: bật metered connection Windows 11 khi phát 4G Viettel
+primary_keyword: chọn sim viettel dùng data trên điện thoại 2 sim
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/windows-11-ket-noi-do-luu-luong-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/chon-sim-viettel-dung-data-dien-thoai-2-sim
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/windows-11-ket-noi-do-luu-luong-4g-viettel.svg
+image_path: /images/guides/chon-sim-viettel-dung-data-dien-thoai-2-sim.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/21-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/01-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.microsoft.com/vi-vn/windows/experience/connectivity-networking/metered-connections-in-windows
-reason: Đặt mạng Wi-Fi từ điện thoại thành kết nối tính theo lưu lượng trên Windows 11. Kiểm tra Windows Update và xử lý tùy chọn bị mờ trên máy công ty.
-intent_review: Windows 11 dùng Wi-Fi phát từ 4G Viettel, bật Metered connection ở đâu?
+- https://support.apple.com/vi-vn/109317
+- https://www.samsung.com/us/smartphones/dual-sim-psim-esim-phones/
+reason: Phân biệt số mặc định cho cuộc gọi với số cấp Internet rồi kiểm tra hiện tượng chuyển dữ liệu trong cuộc gọi.
+intent_review: Chọn SIM Viettel dùng data và giữ SIM kia nghe gọi thế nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 6cc9c821f619859c465eeea67540387ee1e750f2f54ec934783170054af2f697
-markdown_sha256: bb515b45a1e1dd801669f275b336a795d8caabb4c9441eb28efb53e1bdad7305
+article_sha256: a16ecb8c4e03ef9139879088bd68a983206452aa06fcd31a799c88cc46769ca7
+markdown_sha256: 8ea740b6ce85573b93c03a36962a03d1b089624f4b48caec31933e3843ac37f0
 production_publication_status: PENDING_LIVE_CHECK

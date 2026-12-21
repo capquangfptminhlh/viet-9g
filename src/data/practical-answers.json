@@ -2329,5 +2329,66 @@
     "sources": [
       "https://www.viettel.vn/vx/di-dong/goi-data/ST15K"
     ]
+  },
+  {
+    "id": "giai-dap-3101",
+    "path": "/posts/dang-ky-4g-viettel-3-ngay",
+    "question": "Ba ngày có Wi-Fi ở khách sạn thì nên mua ST15K hay 5G20?",
+    "answer": "Chỉ cộng phần dự kiến dùng ngoài Wi-Fi. Nếu đi đường ngày đầu hết 0,5 GB, ngày hai hết 0,7 GB và ngày về hết 0,6 GB, bạn cần 1,8 GB. ST15K có 3 GB cho cả ba ngày, còn dư khoảng 1,2 GB. Nếu phải dùng điện thoại phát mạng để tải thêm tệp 2 GB, tổng sẽ lên 3,8 GB. Khi đó hãy xem 5G20 với 6 GB cho cả kỳ. Kiểm tra dung lượng gói đang dùng và giờ hết hạn trên SIM trước khi mua thêm.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST15K",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20"
+    ]
+  },
+  {
+    "id": "giai-dap-3102",
+    "path": "/posts/dang-ky-4g-viettel-3-ngay",
+    "question": "Cần tải 4 GB ngay ngày đầu thì gói 3 ngày có phải chia đều data không?",
+    "answer": "5G20 cho dùng chung 6 GB trong ba ngày. Tải 4 GB ngày đầu, dùng thêm 0,5 GB ngày hai và 1 GB ngày cuối thì bạn còn khoảng 0,5 GB. Nếu lịch đổi thành 5 GB, 6 GB và 4 GB, hãy xem 5G30 với 7 GB mỗi ngày. Riêng ngày cần 9 GB sẽ vượt mức 7 GB dù hai ngày kia dùng ít. Nên tải trước một phần qua Wi-Fi.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G20",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G30"
+    ]
+  },
+  {
+    "id": "giai-dap-3103",
+    "path": "/posts/dang-ky-4g-viettel-7-ngay",
+    "question": "Dùng ít sáu ngày và phát Wi-Fi một ngày nên chọn ST30K hay 5G40?",
+    "answer": "Sáu ngày mỗi ngày 0,5 GB cộng với 5 GB phát mạng cuối tuần là 8 GB. ST30K có 7 GB cho cả tuần nên thiếu khoảng 1 GB. Với 5G40, bạn trả thêm 10.000 đồng để có 15 GB trong bảy ngày. Phần chênh 8 GB là cho cả kỳ. Nếu có thể chuyển 2 GB sang Wi-Fi cố định thì tổng còn 6 GB, nằm trong mức của ST30K.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G40"
+    ]
+  },
+  {
+    "id": "giai-dap-3104",
+    "path": "/posts/dang-ky-4g-viettel-7-ngay",
+    "question": "Một ngày dùng 5 GB liên tục cả tuần thì chi phí data bình quân là bao nhiêu?",
+    "answer": "Bảy ngày như vậy cần 35 GB. Chia tiền gói cho bảy, ST30K khoảng 4.286 đồng mỗi ngày và 5G40 khoảng 5.714 đồng mỗi ngày, nhưng hai gói chỉ có lần lượt 7 GB và 15 GB cho cả tuần. Nếu SIM đủ điều kiện dùng 5G70, giá 70.000 đồng tương đương 10.000 đồng mỗi ngày, với mức 8 GB mỗi ngày. Đây là phép chia để so sánh, bạn vẫn cần tính đủ tiền mua cả gói.",
+    "sources": [
+      "https://www.viettel.vn/vx/di-dong/goi-data/ST30K",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G40",
+      "https://www.viettel.vn/vx/di-dong/goi-data/5G70"
+    ]
+  },
+  {
+    "id": "giai-dap-3105",
+    "path": "/posts/iphone-5g-tu-dong-hay-bat-viettel",
+    "question": "iPhone hai SIM đã bật 5G cho Viettel nhưng vẫn dùng dữ liệu của SIM kia thì chỉnh ở đâu?",
+    "answer": "Trong Cài đặt, mở Di động rồi vào Dữ liệu di động để xem số nào đang cấp mạng. Chọn số Viettel nếu muốn dùng data của số này. Quay lại Di động, chạm đúng số Viettel rồi mở Thoại & dữ liệu để chọn 5G tự động hoặc 5G bật. Chọn LTE ở đây chỉ đổi loại mạng cho đường dây đó. Muốn biết gói còn hạn hay còn gia hạn, hãy kiểm tra trên My Viettel bằng chính số vừa chọn.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108383",
+      "https://support.apple.com/vi-vn/109317"
+    ]
+  },
+  {
+    "id": "giai-dap-3106",
+    "path": "/posts/iphone-5g-tu-dong-hay-bat-viettel",
+    "question": "Vì sao iPhone đã chọn 5G bật mà khi biểu tượng pin chuyển vàng lại hiện LTE?",
+    "answer": "Khi biểu tượng pin màu vàng, hãy kiểm tra Chế độ nguồn điện thấp. Theo Apple, chế độ này có thể tắt 5G trên iPhone 12 và iPhone 13, trừ một số tác vụ như phát video trực tuyến và tải tệp lớn. Khi pin đủ, thử tắt chế độ đó rồi kiểm tra lại tại cùng vị trí. Với 5G tự động, máy còn có thể chuyển sang LTE khi 5G không cải thiện đáng kể tốc độ.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108383",
+      "https://support.apple.com/vi-vn/120745"
+    ]
   }
 ]
