@@ -27,6 +27,6 @@ source_references:
 reason: Đối chiếu các mã giao dịch riêng với số dư và khoản thanh toán thừa, phân biệt giao dịch giữ tiền với đã thu.
 intent_review: Bị ghi nhận hai giao dịch thanh toán cho cùng kỳ cước trả sau thì đề nghị xử lý thế nào?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 2f7cd1d8ec008993f4a0cf8af4df708d43ebf117ba6b1fd5bad99b4a0881d031
+article_sha256: 0f5ab2a4a2c8bb12892a1743811ca22f8d1662cd2b7d82224c94386d2dedd468
 markdown_sha256: 8a0ed4d31fd12a88ab5283cb50c2d7d10014213a2c461b028764ff3f5575b266
 production_publication_status: PENDING_LIVE_CHECK
