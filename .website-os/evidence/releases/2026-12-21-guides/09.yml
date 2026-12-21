@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: SIM Viettel gọi đi được nhưng gọi đến báo bận
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/sim-viettel-goi-di-duoc-goi-den-bao-ban
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/sim-viettel-goi-di-duoc-goi-den-bao-ban.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/09-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.apple.com/vi-vn/118427
+- https://support.apple.com/vi-vn/guide/personal-safety/ips07e9f4def/web
+reason: Phân loại theo một người gọi hay mọi số, kiểm tra chặn số, chuyển tiếp và trạng thái thuê bao.
+intent_review: Gọi đi vẫn được nhưng người khác gọi đến luôn báo bận thì kiểm tra gì?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 59a7d613407e4fb16e2c491f17014d2ece95669f76900516d9e9a6a723e56de9
+markdown_sha256: 7d7a7a8b8b30eec416b484ff348d51b811e62881aad469886a6415cc0b71574f
+production_publication_status: PENDING_LIVE_CHECK

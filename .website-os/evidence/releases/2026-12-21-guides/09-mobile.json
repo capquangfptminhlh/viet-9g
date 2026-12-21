@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sim-viettel-goi-di-duoc-goi-den-bao-ban",
+  "article_sha256": "59a7d613407e4fb16e2c491f17014d2ece95669f76900516d9e9a6a723e56de9",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SIM Viettel gọi đi được nhưng gọi đến báo bận, xử lý sao?",
+      "src": "/images/guides/sim-viettel-goi-di-duoc-goi-den-bao-ban.svg",
+      "h1": "SIM Viettel gọi đi được nhưng gọi đến báo bận, xử lý sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SIM Viettel gọi đi được nhưng gọi đến báo bận, xử lý sao?",
+      "src": "/images/guides/sim-viettel-goi-di-duoc-goi-den-bao-ban.svg",
+      "h1": "SIM Viettel gọi đi được nhưng gọi đến báo bận, xử lý sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
