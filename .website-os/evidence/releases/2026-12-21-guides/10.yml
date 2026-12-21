@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: gọi số chuyển mạng giữ số tính nội hay ngoại mạng
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-so-chuyen-mang-giu-so-noi-hay-ngoai-mang
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-so-chuyen-mang-giu-so-noi-hay-ngoai-mang.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/10-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/tin-tuc/chi-tiet/tinh-nang-phan-biet-noi-ngoai-mang-sau-chuyen-mang-giu-so-nhan-duoc-su-huong-ung-lon/10938524
+- https://098.viettel.vn/tin-tuc/chi-tiet/tra-cuu-cuoc-viettel-tren-my-viettel-%E2%80%93-kiem-tra-nhanh-chi-trong-1-phut/12774960/
+reason: Tách nhận diện qua đầu số với nhà mạng thực tế và kiểm tra loại trừ của gói thoại.
+intent_review: Có cách nào biết cuộc gọi đến một số đã chuyển mạng sẽ tính nội hay ngoại mạng không?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: c32d62a3811bdc947d7caea703ad592d6d49ca7d9f8489f294dda503e4c3f0b5
+markdown_sha256: 114430d6f9100edf8f3aad59f05ea58abab4f3c1158149e10ddc89e1c30751d2
+production_publication_status: PENDING_LIVE_CHECK
