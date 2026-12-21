@@ -382,6 +382,14 @@
     {
       "slug": "so-sanh-mxh100-mxh120-mxh150-viettel",
       "codes": []
+    },
+    {
+      "slug": "so-sanh-sd90-sd120-viettel",
+      "codes": [
+        "SD90",
+        "SD100",
+        "SD120"
+      ]
     }
   ]
 }
