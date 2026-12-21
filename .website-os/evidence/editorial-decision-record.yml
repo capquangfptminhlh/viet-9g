@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh SD120 và ST150K Viettel
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-sd120-va-st150k-viettel
+primary_keyword: data 4G Viettel không dùng hết có cộng dồn sang ngày mai không
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/data-viettel-con-du-co-cong-don-sang-ngay-mai
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/so-sanh-sd120-va-st150k-viettel.svg
+image_path: /images/guides/data-viettel-con-du-co-cong-don-sang-ngay-mai.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/03-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/04-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
-- https://www.viettel.vn/vx/di-dong/goi-data/ST150K
-reason: Phân tích chênh lệch số tiền khi cùng có 3 GB/ngày và người dùng cần xem một chương trình cụ thể.
-intent_review: SD120 hay ST150K khi cùng có 3 GB mỗi ngày và TV360?
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+- https://www.viettel.vn/vx/di-dong/goi-data/5G20
+- https://www.viettel.vn/vx/di-dong/goi-data/ST30K
+reason: Tách chuyển ngày, dùng tiếp trong kỳ và giữ phần còn lại khi gia hạn để tránh cộng nhầm data.
+intent_review: Data Viettel còn dư hôm nay có cộng dồn sang ngày mai không?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: eb109676b53c0da1d4ebff17f5d1e39634e9fd19194b374b19e2ab22bb3a6f6f
-markdown_sha256: 966ed8a73e73d5c96cfcd376597b9c666928407fa900b1d593a4ff6bca36af81
+article_sha256: 29e80c0eb14294ab249f6ddd656b0ed12d59dd957e5d4d503f63d78606a4f09b
+markdown_sha256: 6874705a1760ada892f95d2b532de4a9bc618c6fef52d27fa35e010339ab2e72
 production_publication_status: PENDING_LIVE_CHECK

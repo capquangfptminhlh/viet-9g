@@ -431,6 +431,14 @@
         "SD120",
         "ST150K"
       ]
+    },
+    {
+      "slug": "data-viettel-con-du-co-cong-don-sang-ngay-mai",
+      "codes": [
+        "SD100",
+        "5G20",
+        "ST30K"
+      ]
     }
   ]
 }
