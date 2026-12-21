@@ -1,0 +1,32 @@
+{
+  "path": "/posts/con-data-viettel-van-bi-tru-tien",
+  "article_sha256": "fe42fe278fe43bbc630f2aaffb3fe3358b33d902f4ca17027e97f8a6e75e3378",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Còn nhiều data Viettel mà tài khoản chính vẫn bị trừ tiền?",
+      "src": "/images/guides/con-data-viettel-van-bi-tru-tien.svg",
+      "h1": "Còn nhiều data Viettel mà tài khoản chính vẫn bị trừ tiền?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Còn nhiều data Viettel mà tài khoản chính vẫn bị trừ tiền?",
+      "src": "/images/guides/con-data-viettel-van-bi-tru-tien.svg",
+      "h1": "Còn nhiều data Viettel mà tài khoản chính vẫn bị trừ tiền?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
