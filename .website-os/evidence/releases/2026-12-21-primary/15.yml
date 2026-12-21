@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: tắt sao lưu thư mục Google Photos qua 4G Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/google-photos-sao-luu-thu-muc-qua-4g-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/google-photos-sao-luu-thu-muc-qua-4g-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/15-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&hl=vi
+reason: Chọn lại thư mục được Google Photos sao lưu trên Android, kiểm tra ảnh vừa nhận và đặt giới hạn để tránh tốn data khi đang dùng 4G Viettel.
+intent_review: Google Photos tải cả ảnh trong máy lên bằng 4G Viettel, sửa sao?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 4570b367058dce36a28e8844e32754b4311a074ea6e2dc50c9a10ac0c977fe2c
+markdown_sha256: 37a4eeafe5dc7ee0fa6944ee9b7b504df570aa9ee0a718bfcfbf15b166bc8f5e
+production_publication_status: PENDING_LIVE_CHECK
