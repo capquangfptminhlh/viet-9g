@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-sd135-va-5g135-viettel",
+  "article_sha256": "296ea464a499351a6795c17033a39125765f4cdb514cfe9a3c59b299acdc4a8d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cùng giá 135K, SD135 và 5G135 từng khác nhau ở điểm nào?",
+      "src": "/images/guides/so-sanh-sd135-va-5g135-viettel.svg",
+      "h1": "Cùng giá 135K, SD135 và 5G135 từng khác nhau ở điểm nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cùng giá 135K, SD135 và 5G135 từng khác nhau ở điểm nào?",
+      "src": "/images/guides/so-sanh-sd135-va-5g135-viettel.svg",
+      "h1": "Cùng giá 135K, SD135 và 5G135 từng khác nhau ở điểm nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

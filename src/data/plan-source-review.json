@@ -660,6 +660,13 @@
     {
       "slug": "android-khong-gui-duoc-anh-mms-viettel",
       "codes": []
+    },
+    {
+      "slug": "so-sanh-sd135-va-5g135-viettel",
+      "codes": [
+        "SD120",
+        "SD150"
+      ]
     }
   ]
 }
