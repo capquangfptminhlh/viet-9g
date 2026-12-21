@@ -1,0 +1,32 @@
+{
+  "path": "/posts/khoi-phuc-goi-fb30-viettel",
+  "article_sha256": "d6a1e87e838492dbe9e907ab81bbb1e01c2aa979596e3127a92bdde511d17f7b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "FB30 gia hạn thất bại, thuê bao trả trước cần kiểm tra gì?",
+      "src": "/images/guides/khoi-phuc-goi-fb30-viettel.svg",
+      "h1": "FB30 gia hạn thất bại, thuê bao trả trước cần kiểm tra gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "FB30 gia hạn thất bại, thuê bao trả trước cần kiểm tra gì?",
+      "src": "/images/guides/khoi-phuc-goi-fb30-viettel.svg",
+      "h1": "FB30 gia hạn thất bại, thuê bao trả trước cần kiểm tra gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
