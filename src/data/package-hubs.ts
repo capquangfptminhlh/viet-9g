@@ -15,10 +15,14 @@ export interface PackageHub {
 export const packageHubs: readonly PackageHub[] = [
   {
     slug: 'data',
-    title: 'Gói data Viettel',
-    description: 'Tra gói cước 4G Viettel theo số ngày cần mạng. So sánh tiền trả trước, hạn mức GB mỗi ngày và dung lượng dùng chung cả kỳ trước khi đăng ký.',
-    question: 'Gói data tính theo ngày hay cả chu kỳ?',
-    checks: ["Xem dung lượng được cấp mỗi ngày hay dùng chung trong cả kỳ.", "Đối chiếu thời điểm cấp lại và điều gì xảy ra khi dùng hết data.", "Kiểm tra gói đang dùng trước khi mua thêm để tránh trùng ưu đãi."],
+    title: 'Gói cước 4G Viettel theo ngày, tuần, tháng và cách đăng ký',
+    description: 'So sánh giá và dung lượng gói 4G Viettel 1 ngày, 1 tuần và 1 tháng (30 ngày). Tính chi phí theo số ngày cần dùng và kiểm tra điều kiện trước khi đăng ký.',
+    question: 'Cách đăng ký 4G Viettel qua tin nhắn',
+    checks: [
+      'Mở My Viettel bằng số cần dùng. Kiểm tra gói đang có, data còn lại và những gói số này được đăng ký.',
+      'Chọn mã gói trong bảng. Đối chiếu giá, giờ hết hạn và điều kiện gia hạn. Xem hạn mức tính theo ngày hay dùng chung cả kỳ.',
+      'Nếu có nút soạn tin qua đại lý, kiểm tra SIM gửi và nội dung mẫu trước khi gửi. Chờ Viettel xác nhận kích hoạt rồi mới dùng data.',
+    ],
     guides: [["cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại", "Kiểm tra data còn lại"], ["kiem-tra-toc-do-mang-my-viettel", "Đo tốc độ mạng bằng My Viettel"]],
     matches: (pkg) => pkg.category === 'data',
   },

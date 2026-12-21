@@ -1,0 +1,200 @@
+[
+  {
+    "id": "dang-ky",
+    "keyword": "hướng dẫn đăng ký gói Viettel",
+    "secondary": [
+      "đăng ký gói Viettel cần kiểm tra gì",
+      "cách đăng ký gói Viettel khi dùng hai SIM",
+      "lần đầu đăng ký gói Viettel cần làm gì",
+      "làm sao biết đã đăng ký đúng gói Viettel"
+    ],
+    "title": "Hướng dẫn đăng ký gói Viettel và kiểm tra xác nhận",
+    "question": "Cần kiểm tra gì trước và sau khi đăng ký?",
+    "answer": "Chọn đúng SIM, kiểm tra điều kiện của gói trên số đó và đợi Viettel xác nhận thành công trước khi dùng data. Nếu chưa có phản hồi, hãy tra cứu gói đang dùng trước khi gửi lại.",
+    "steps": [
+      "Trên máy hai SIM, đối chiếu số dùng để gửi tin với số bạn muốn đăng ký data.",
+      "Đọc kỹ mã gói, giá, thời hạn và điều khoản gia hạn trong thông tin dành cho thuê bao.",
+      "Khi có tin xác nhận, so lại mã gói và thời điểm bắt đầu sử dụng. Nếu thông tin khác với dự định, liên hệ Viettel để kiểm tra."
+    ]
+  },
+  {
+    "id": "chon-goi",
+    "keyword": "kinh nghiệm chọn gói Viettel",
+    "secondary": [
+      "chọn gói Viettel theo thói quen sử dụng",
+      "chọn gói Viettel khi dùng data không đều",
+      "cách so sánh hai gói Viettel khác chu kỳ",
+      "nên chọn gói có phút gọi hay chỉ có data"
+    ],
+    "title": "Kinh nghiệm chọn gói Viettel theo data và phút gọi",
+    "question": "Hai gói gần bằng giá thì nên chọn thế nào?",
+    "answer": "Hãy so lượng data vào ngày bạn dùng nhiều nhất, số phút gọi và chi phí cho cùng số ngày. Nếu chủ yếu dùng Wi-Fi, hãy xem bạn cần bao nhiêu data lúc ra ngoài.",
+    "steps": [
+      "Xem mức dùng data di động trong một ngày bình thường và một ngày bận rộn.",
+      "Đối chiếu cách cấp data theo ngày hay theo cả chu kỳ. Kiểm tra số phút gọi có áp dụng cho các mạng bạn hay gọi không.",
+      "Chia giá từng gói cho số ngày sử dụng để so chi phí mỗi ngày, rồi kiểm tra số tiền cần trả ngay khi đăng ký."
+    ]
+  },
+  {
+    "id": "kiem-tra",
+    "keyword": "tra cứu thông tin gói Viettel",
+    "secondary": [
+      "xem tên gói và hạn dùng Viettel",
+      "tra cứu data và phút gọi còn lại Viettel",
+      "kiểm tra gói Viettel trước khi nạp tiền",
+      "xem số dư và ưu đãi còn lại của SIM Viettel"
+    ],
+    "title": "Tra cứu thông tin gói Viettel, số dư và hạn dùng",
+    "question": "Còn tiền trong tài khoản thì có còn data không?",
+    "answer": "Số dư tài khoản và dung lượng còn lại là hai thông tin riêng. Hãy mở đúng số thuê bao trong My Viettel, xem tên gói đang hoạt động rồi kiểm tra từng ưu đãi và hạn dùng.",
+    "steps": [
+      "Nếu quản lý nhiều số, so số đang tra cứu với SIM được chọn để dùng mạng.",
+      "Xem riêng số GB, phút gọi còn lại và thời điểm hết hạn của từng ưu đãi.",
+      "Nếu đang kiểm tra một khoản trừ tiền, đối chiếu lịch sử cước cùng thời điểm với tin nhắn báo đăng ký hoặc gia hạn."
+    ]
+  },
+  {
+    "id": "huy-goi",
+    "keyword": "hủy gói và gia hạn Viettel",
+    "secondary": [
+      "muốn dùng hết data rồi dừng gói Viettel",
+      "hủy gói hay tắt tự động gia hạn Viettel",
+      "kiểm tra gói Viettel đã dừng gia hạn chưa",
+      "cần làm gì trước khi hủy gói Viettel"
+    ],
+    "title": "Hủy gói và gia hạn Viettel khi muốn ngừng sử dụng",
+    "question": "Muốn dùng đến cuối kỳ thì nên làm gì?",
+    "answer": "Tìm tùy chọn dừng gia hạn của đúng gói và đọc kỹ thời điểm có hiệu lực. Nếu thông báo ghi ưu đãi sẽ mất ngay, hãy dừng thao tác và kiểm tra lại với Viettel.",
+    "steps": [
+      "Tra tên gói, ngày hết hạn và dung lượng còn lại của kỳ hiện tại.",
+      "Kiểm tra hướng dẫn dành riêng cho mã gói. Phân biệt lựa chọn dừng kỳ sau với hủy ngay.",
+      "Đọc phản hồi cuối cùng để biết yêu cầu đã được xử lý chưa và bạn còn dùng được ưu đãi đến khi nào."
+    ]
+  },
+  {
+    "id": "sim",
+    "keyword": "hướng dẫn dùng SIM và eSIM Viettel",
+    "secondary": [
+      "chuẩn bị gì khi chuyển SIM Viettel sang máy mới",
+      "đổi máy khi dùng SIM vật lý và eSIM Viettel",
+      "kiểm tra SIM Viettel trước khi đổi điện thoại",
+      "cách giữ số Viettel khi đổi hoặc mất máy"
+    ],
+    "title": "Hướng dẫn dùng SIM và eSIM Viettel khi đổi máy",
+    "question": "Nên làm gì trước khi xóa dữ liệu trên máy cũ?",
+    "answer": "Kiểm tra số thuê bao và loại SIM đang dùng. Với eSIM, hãy xác minh cách chuyển số sang thiết bị mới với Viettel trước khi xóa hồ sơ eSIM trên máy cũ.",
+    "steps": [
+      "Ghi lại số cần giữ, kiểm tra thông tin chính chủ và khả năng hỗ trợ loại SIM đó trên máy mới.",
+      "Sau khi chuyển, thử nhận cuộc gọi, tin nhắn và dùng data trên đúng số trước khi bàn giao máy cũ.",
+      "Nếu đã mất máy, ưu tiên liên hệ Viettel để khóa SIM và hỏi thủ tục cấp lại số."
+    ]
+  },
+  {
+    "id": "ket-noi",
+    "keyword": "khắc phục lỗi mạng di động Viettel",
+    "secondary": [
+      "cách tìm nguyên nhân mạng Viettel chập chờn",
+      "kiểm tra lỗi mạng Viettel do máy hay do SIM",
+      "điện thoại có sóng Viettel nhưng không dùng được data",
+      "cần kiểm tra gì khi mạng Viettel yếu"
+    ],
+    "title": "Khắc phục lỗi mạng di động Viettel trên điện thoại",
+    "question": "Làm sao khoanh vùng lỗi khi không vào được mạng?",
+    "answer": "Tắt Wi-Fi, kiểm tra SIM đang cấp data và thử mở hai trang khác nhau. Nếu vẫn gọi được nhưng mọi trang đều lỗi, hãy kiểm tra dung lượng còn lại và cài đặt dữ liệu di động.",
+    "steps": [
+      "Nếu chỉ một ứng dụng gặp lỗi, kiểm tra quyền dùng dữ liệu di động của ứng dụng đó.",
+      "Nếu máy mất cả sóng gọi, thử lại ở vị trí khác và so với một máy dùng Viettel gần đó.",
+      "Nếu điện thoại vào mạng được nhưng laptop không kết nối, kiểm tra điểm phát Wi-Fi và thiết bị nhận."
+    ]
+  },
+  {
+    "id": "quoc-te",
+    "keyword": "dùng SIM Viettel khi đi nước ngoài",
+    "secondary": [
+      "chuẩn bị SIM Viettel trước chuyến đi quốc tế",
+      "kiểm tra roaming Viettel trước khi bay",
+      "đi nước ngoài dùng SIM Viettel nhận tin nhắn hay dùng data",
+      "kiểm tra mạng và cước Viettel ở nước đến"
+    ],
+    "title": "Dùng SIM Viettel khi đi nước ngoài và kiểm tra roaming",
+    "question": "Chỉ cần nhận tin nhắn thì chuẩn bị gì trước khi bay?",
+    "answer": "Kiểm tra với Viettel xem thuê bao có thể nhận SMS tại nước đến và cước áp dụng ra sao. Nếu chỉ dùng Wi-Fi, hãy tắt chuyển vùng dữ liệu trên SIM Viettel để tránh dùng nhầm data.",
+    "steps": [
+      "Liệt kê cả nước quá cảnh nếu bạn cần liên lạc khi chờ nối chuyến.",
+      "Lưu tên mạng đối tác, điều kiện sử dụng và cách liên hệ hỗ trợ để có thể xem khi chưa vào mạng.",
+      "Nếu cần dùng data, đối chiếu quốc gia, mạng áp dụng và thời hạn của gói trước khi bật chuyển vùng dữ liệu."
+    ]
+  },
+  {
+    "id": "dung-luong",
+    "keyword": "cách tính nhu cầu data di động",
+    "secondary": [
+      "ước tính số GB cần dùng mỗi ngày",
+      "tính data khi vừa xem video vừa phát Wi-Fi",
+      "cách tính dung lượng cho một tuần đi công tác",
+      "dựa vào mức dùng data cũ để chọn gói Viettel"
+    ],
+    "title": "Cách tính nhu cầu data di động theo ngày và theo tuần",
+    "question": "Làm sao ước tính số GB cho một tuần đi công tác?",
+    "answer": "Lấy lượng data di động trung bình của một ngày tương tự nhân với số ngày đi. Cộng thêm dung lượng cho những việc phát sinh như họp video hoặc phát Wi-Fi cho laptop.",
+    "steps": [
+      "Chọn khoảng thời gian đã biết trong phần thống kê dữ liệu di động của điện thoại và chia tổng dung lượng cho số ngày.",
+      "Ước tính riêng ngày họp nhiều hoặc tải tệp lớn. Chỉ cộng phần phát sinh chưa có trong mức trung bình.",
+      "So mức dùng cao nhất với hạn mức theo ngày và tổng nhu cầu cả chuyến với dung lượng theo chu kỳ."
+    ]
+  },
+  {
+    "id": "tai-khoan",
+    "keyword": "nạp tiền và thanh toán cước Viettel",
+    "secondary": [
+      "nạp tiền trả trước hay thanh toán trả sau Viettel",
+      "kiểm tra số Viettel trước khi chuyển tiền",
+      "đối chiếu giao dịch nạp tiền Viettel",
+      "xem lại khoản thanh toán cước điện thoại Viettel"
+    ],
+    "title": "Nạp tiền và thanh toán cước Viettel đúng thuê bao",
+    "question": "Đã trừ tiền nhưng thuê bao chưa ghi nhận thì làm gì?",
+    "answer": "Kiểm tra trạng thái giao dịch tại nơi thanh toán, số nhận và loại thuê bao. Nếu giao dịch còn chờ xử lý, hãy lưu mã tham chiếu và tra soát trước khi thanh toán lại.",
+    "steps": [
+      "Kiểm tra biên nhận ghi nạp tiền trả trước hay thanh toán cước trả sau.",
+      "Đối chiếu số dư trả trước hoặc khoản cước còn phải trả của đúng thuê bao với thời điểm giao dịch.",
+      "Khi cần hỗ trợ, dùng kênh chính thức của bên thanh toán. Giữ riêng mật khẩu, mã OTP và mã thẻ chưa sử dụng."
+    ]
+  },
+  {
+    "id": "dich-vu",
+    "keyword": "tiện ích và dịch vụ Viettel",
+    "secondary": [
+      "kiểm tra quyền lợi đi kèm gói Viettel",
+      "cách dùng tiện ích trên ứng dụng Viettel",
+      "đổi điểm hay dùng ưu đãi sẵn có Viettel",
+      "xem phí dịch vụ đi kèm gói data Viettel"
+    ],
+    "title": "Tiện ích và dịch vụ Viettel từ đổi điểm đến xem TV",
+    "question": "Có quyền xem nội dung thì có được miễn data không?",
+    "answer": "Quyền xem nội dung và ưu đãi data có điều kiện riêng. Hãy kiểm tra tài khoản được cấp quyền, ứng dụng áp dụng và cách tính data trước khi xem bằng mạng di động.",
+    "steps": [
+      "Xem quyền lợi đã có trong gói hay cần đổi điểm hoặc kích hoạt thêm.",
+      "Đối chiếu số đăng nhập ứng dụng với số được hưởng ưu đãi và kiểm tra thời hạn sử dụng.",
+      "Nếu có yêu cầu xác nhận trả phí, đọc giá và điều kiện gia hạn trước khi đồng ý."
+    ]
+  },
+  {
+    "id": "tu-lieu",
+    "keyword": "tra cứu gói Viettel cũ",
+    "secondary": [
+      "tìm lại thông tin ưu đãi Viettel trước đây",
+      "gói Viettel trong bài viết cũ còn đăng ký được không",
+      "đối chiếu gói Viettel cũ với gói hiện hành",
+      "kiểm tra thời gian áp dụng khuyến mãi Viettel cũ"
+    ],
+    "title": "Tra cứu gói Viettel cũ và đối chiếu ưu đãi hiện hành",
+    "question": "Có thể đăng ký theo hướng dẫn trong bài cũ không?",
+    "answer": "Các bài lưu trữ phản ánh thông tin tại thời điểm viết. Trước khi đăng ký, hãy kiểm tra mã gói còn áp dụng cho số của bạn và đối chiếu điều kiện hiện tại trên My Viettel.",
+    "steps": [
+      "Tìm ngày đăng, thời gian chương trình và nhóm thuê bao được nhắc đến trong bài.",
+      "So lại giá, chu kỳ và quyền lợi hiện hành dù mã gói vẫn giống nhau.",
+      "Nếu chưa thấy gói trên số đang dùng, hỏi Viettel về khả năng đăng ký mới hoặc duy trì gói cũ trước khi thay đổi."
+    ]
+  }
+]

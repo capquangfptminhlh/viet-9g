@@ -8,6 +8,66 @@
       "permanent": true
     },
     {
+      "source": "/goi-cuoc/5g135",
+      "destination": "/posts/b4-review-01-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/5g150",
+      "destination": "/posts/b4-review-02-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/5g160b",
+      "destination": "/posts/b4-review-03-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/5g180b",
+      "destination": "/posts/b4-review-04-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/sd70",
+      "destination": "/posts/b4-review-05-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/sd135",
+      "destination": "/posts/b4-review-08-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/v90b",
+      "destination": "/posts/b4-review-10-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/v120b",
+      "destination": "/posts/b4-review-11-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/v160b",
+      "destination": "/posts/b4-review-12-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/mxh100",
+      "destination": "/posts/b4-review-13-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/mxh120",
+      "destination": "/posts/b4-review-14-a",
+      "permanent": true
+    },
+    {
+      "source": "/goi-cuoc/mxh150",
+      "destination": "/posts/b4-review-15-a",
+      "permanent": true
+    },
+    {
       "source": "/goi-cuoc/12mxh120",
       "destination": "/goi-cuoc/mang-xa-hoi",
       "permanent": true
@@ -159,7 +219,7 @@
     },
     {
       "source": "/posts/dang-ky-sd70-viettel",
-      "destination": "/goi-cuoc/sd70",
+      "destination": "/posts/b4-review-05-a",
       "permanent": true
     },
     {

@@ -1,5 +1,669 @@
 [
   {
+    "path": "/posts/ung-dung-khong-vao-duoc-4g-viettel",
+    "label": "Vào web được nhưng một ứng dụng mất mạng 4G Viettel",
+    "terms": [
+      "ung dung khong vao duoc 4g viettel",
+      "dien thoai vao web duoc nhung chi mot ung dung khong hoat dong khi dung 4g kiem tra gi"
+    ]
+  },
+  {
+    "path": "/posts/gui-video-cham-du-tai-xuong-nhanh-4g-viettel",
+    "label": "Vì sao gửi video qua 4G Viettel chậm dù tải xuống nhanh?",
+    "terms": [
+      "gui video qua 4g viettel cham",
+      "vi sao tai xuong nhanh nhung gui video qua mang di dong lai rat cham"
+    ]
+  },
+  {
+    "path": "/posts/loi-mang-4g-sau-khi-doi-ngay-gio",
+    "label": "Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?",
+    "terms": [
+      "loi mang 4g sau khi doi ngay gio",
+      "dien thoai bao chua co internet sau khi doi ngay gio he thong lam sao kiem tra"
+    ]
+  },
+  {
+    "path": "/posts/may-tinh-bang-khong-thay-du-lieu-di-dong",
+    "label": "Máy tính bảng có khe SIM nhưng thiếu mục dữ liệu di động",
+    "terms": [
+      "may tinh bang khong thay du lieu di dong",
+      "lap sim viettel vao may tinh bang co khe sim nhung khong thay tuy chon du lieu thi kiem tra gi"
+    ]
+  },
+  {
+    "path": "/posts/dien-thoai-bao-khong-co-sim-viettel",
+    "label": "Máy báo “Không có SIM” dù đã lắp SIM Viettel vào khay",
+    "terms": [
+      "dien thoai bao khong co sim viettel",
+      "may bao khong co sim trong khi sim van o trong khay thi kiem tra theo thu tu nao"
+    ]
+  },
+  {
+    "path": "/posts/sim-viettel-lau-khong-dung-con-giu-so-khong",
+    "label": "SIM Viettel lâu không dùng còn giữ được số cũ không?",
+    "terms": [
+      "sim viettel lau khong dung con giu so khong",
+      "sim viettel lau khong dung co con giu duoc so cu khong"
+    ]
+  },
+  {
+    "path": "/posts/sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc",
+    "label": "SIM Viettel công ty cấp cho nhân viên thì ai xác thực?",
+    "terms": [
+      "xac thuc sim viettel cong ty cap cho nhan vien",
+      "so cong ty cap cho nhan vien phai xac minh nguoi su dung va chu hop dong the nao"
+    ]
+  },
+  {
+    "path": "/posts/esim-viettel-dang-kich-hoat-iphone-co-wifi",
+    "label": "eSIM Viettel trên iPhone cứ báo đang kích hoạt dù có Wi-Fi",
+    "terms": [
+      "esim viettel dang kich hoat tren iphone",
+      "cai esim cu dung o trang thai dang kich hoat du da co wi fi thi xu ly ra sao"
+    ]
+  },
+  {
+    "path": "/posts/sim-viettel-goi-di-duoc-goi-den-bao-ban",
+    "label": "SIM Viettel gọi đi được nhưng gọi đến báo bận, xử lý sao?",
+    "terms": [
+      "sim viettel goi di duoc nhung goi den bao ban",
+      "goi di van duoc nhung nguoi khac goi den luon bao ban thi kiem tra gi"
+    ]
+  },
+  {
+    "path": "/posts/goi-so-chuyen-mang-giu-so-noi-hay-ngoai-mang",
+    "label": "Gọi số đã chuyển mạng giữ số tính nội hay ngoại mạng?",
+    "terms": [
+      "goi so chuyen mang giu so tinh noi hay ngoai mang",
+      "co cach nao biet cuoc goi den mot so da chuyen mang se tinh noi hay ngoai mang khong"
+    ]
+  },
+  {
+    "path": "/posts/android-khong-gui-duoc-sms-den-dau-so-dich-vu",
+    "label": "Android gửi SMS thường được nhưng lỗi khi nhắn đầu số dịch vụ",
+    "terms": [
+      "android khong gui duoc sms den dau so dich vu",
+      "nhan tin binh thuong nhung khong gui duoc toi dau so dich vu tren android thi kiem tra gi"
+    ]
+  },
+  {
+    "path": "/posts/doi-iphone-sang-android-khong-nhan-tin-nhan",
+    "label": "Đổi iPhone sang Android không nhận tin từ iPhone, làm sao?",
+    "terms": [
+      "doi iphone sang android khong nhan tin nhan",
+      "doi iphone sang android roi khong nhan duoc tin tu nguoi dung iphone xu ly the nao"
+    ]
+  },
+  {
+    "path": "/posts/sms-tieng-viet-bi-tinh-nhieu-tin",
+    "label": "Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?",
+    "terms": [
+      "sms tieng viet bi tinh nhieu tin",
+      "tai sao gui mot doan tin tieng viet dai lai phat sinh nhieu khoan cuoc sms"
+    ]
+  },
+  {
+    "path": "/posts/con-data-viettel-van-bi-tru-tien",
+    "label": "Còn nhiều data Viettel mà tài khoản chính vẫn bị trừ tiền?",
+    "terms": [
+      "con data viettel van bi tru tien",
+      "data con nhieu nhung tai khoan chinh van giam tra khoan nao truoc"
+    ]
+  },
+  {
+    "path": "/posts/dung-dich-vu-noi-dung-viettel-tru-tien",
+    "label": "Cách tìm và dừng dịch vụ nội dung Viettel đang trừ tiền",
+    "terms": [
+      "dung dich vu noi dung viettel tru tien",
+      "lam the nao de kiem tra va dung dich vu noi dung dang tu tru tien ngoai goi data"
+    ]
+  },
+  {
+    "path": "/posts/mua-them-data-ngay-giu-goi-chinh-viettel",
+    "label": "Hết data trong ngày, mua thêm thế nào để giữ gói Viettel?",
+    "terms": [
+      "mua them data viettel giu goi chinh",
+      "data theo ngay da het nhung can gui tai lieu gap thi co cach mua them ma van giu goi chinh khong"
+    ]
+  },
+  {
+    "path": "/posts/tang-goi-data-viettel-cho-nguoi-than",
+    "label": "Tặng gói data Viettel cho người thân cần điều kiện gì?",
+    "terms": [
+      "tang goi data viettel cho nguoi than",
+      "muon mua goi data tang nguoi than thi kiem tra dieu kien cua so gui va so nhan o dau"
+    ]
+  },
+  {
+    "path": "/posts/laptop-khong-thay-wifi-dien-thoai",
+    "label": "Laptop không thấy Wi-Fi điện thoại nhưng máy khác vẫn thấy",
+    "terms": [
+      "laptop khong thay wi fi dien thoai",
+      "laptop khong thay ten diem phat wi fi tu dien thoai trong khi may khac van thay thi lam gi"
+    ]
+  },
+  {
+    "path": "/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh",
+    "label": "Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi",
+    "terms": [
+      "chia se mang viettel qua usb",
+      "may tinh khong co wi fi co the dung mang viettel tu dien thoai qua cap usb khong"
+    ]
+  },
+  {
+    "path": "/posts/sim-viettel-cho-bo-phat-wifi-di-dong",
+    "label": "Lắp SIM Viettel vào bộ phát Wi-Fi di động cần kiểm tra gì?",
+    "terms": [
+      "sim viettel cho bo phat wi fi di dong",
+      "muon dung sim viettel trong bo phat wi fi di dong thi can kiem tra tuong thich gi"
+    ]
+  },
+  {
+    "path": "/posts/router-tu-chuyen-sang-sim-khi-mat-cap-quang",
+    "label": "Router tự chuyển sang SIM Viettel khi mất cáp quang được không?",
+    "terms": [
+      "router tu chuyen sang sim khi mat cap quang",
+      "co the cho bo dinh tuyen tu chuyen sang sim khi mat cap quang roi tu tro ve khong"
+    ]
+  },
+  {
+    "path": "/posts/thanh-toan-trung-cuoc-tra-sau-viettel",
+    "label": "Thanh toán trùng cước trả sau Viettel, tra soát thế nào?",
+    "terms": [
+      "thanh toan trung cuoc tra sau viettel",
+      "bi ghi nhan hai giao dich thanh toan cho cung ky cuoc tra sau thi de nghi xu ly the nao"
+    ]
+  },
+  {
+    "path": "/posts/dung-thanh-toan-tu-dong-cuoc-viettel",
+    "label": "Cách dừng thanh toán tự động cước Viettel từ ngân hàng",
+    "terms": [
+      "dung thanh toan tu dong cuoc viettel",
+      "muon ngung tu dong thanh toan cuoc dien thoai tu tai khoan ngan hang thi huy o dau"
+    ]
+  },
+  {
+    "path": "/posts/viettel-tra-sau-bi-chan-truoc-han",
+    "label": "SIM Viettel trả sau bị chặn trước hạn có phải do hạn mức?",
+    "terms": [
+      "viettel tra sau bi chan truoc han",
+      "thue bao tra sau bi chan truoc han thanh toan co phai da cham han muc su dung khong"
+    ]
+  },
+  {
+    "path": "/posts/hoan-tien-don-mua-sim-viettel-online-bi-huy",
+    "label": "Đơn mua SIM Viettel online bị hủy, tra hoàn tiền ở đâu?",
+    "terms": [
+      "hoan tien don mua sim viettel online bi huy",
+      "don mua sim online da thanh toan nhung bi huy thi theo doi hoan tien o dau"
+    ]
+  },
+  {
+    "path": "/posts/kiem-tra-roaming-viettel-gan-bien-gioi",
+    "label": "Ở gần biên giới, cách biết SIM Viettel có bắt mạng nước ngoài",
+    "terms": [
+      "sim viettel bat mang nuoc ngoai gan bien gioi",
+      "o sat bien gioi lam sao kiem tra may co dang dung nham mang nuoc ngoai khong"
+    ]
+  },
+  {
+    "path": "/posts/tra-soat-cuoc-roaming-viettel-sau-khi-ve-nuoc",
+    "label": "Về nước mới thấy cước roaming Viettel, tra soát theo ngày nào?",
+    "terms": [
+      "tra soat cuoc roaming viettel sau khi ve nuoc",
+      "ve nuoc roi moi thay khoan cuoc roaming tren hoa don thi tra soat theo ngay nao"
+    ]
+  },
+  {
+    "path": "/posts/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen",
+    "label": "Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?",
+    "terms": [
+      "di tau mat mang",
+      "di tau duong dai bi mat mang tung doan thi nen chuan bi ve ban do va lien lac the nao"
+    ]
+  },
+  {
+    "path": "/posts/dien-thoai-het-data-qua-dem",
+    "label": "Điện thoại hết data qua đêm, tìm ứng dụng dùng nhiều thế nào?",
+    "terms": [
+      "dien thoai het data qua dem",
+      "dien thoai de qua dem khong dung ma sang ra da het data lam sao tim ung dung dung nhieu nhat"
+    ]
+  },
+  {
+    "path": "/posts/dat-canh-bao-data-theo-ngay-android",
+    "label": "Cách đặt cảnh báo data theo ngày trên Android để vẫn làm việc",
+    "terms": [
+      "dat canh bao data theo ngay tren android",
+      "co the dat canh bao gan het data theo ngay tren android ma van giu ket noi cho cong viec khong"
+    ]
+  },
+  {
+    "path": "/posts/chieu-phim-len-tv-qua-diem-phat-co-ton-data",
+    "label": "Chiếu phim từ điện thoại lên TV qua điểm phát có tốn gấp đôi data?",
+    "terms": [
+      "chieu phim len tv qua diem phat co ton data",
+      "chieu phim tu dien thoai len tv qua diem phat co dung them data tren thiet bi khac khong"
+    ]
+  },
+  {
+    "path": "/posts/gui-video-goc-hay-nen-tiet-kiem-data",
+    "label": "Gửi video gốc hay video nén qua 4G tiết kiệm bao nhiêu data?",
+    "terms": [
+      "gui video goc hay video nen qua 4g",
+      "gui video cho nguoi than duoi dang tep goc hay video nen se khac nhau the nao ve data"
+    ]
+  },
+  {
+    "path": "/posts/sim-dinh-vi-xe-ton-bao-nhieu-data",
+    "label": "SIM định vị xe tốn bao nhiêu data khi gửi tọa độ định kỳ?",
+    "terms": [
+      "sim dinh vi xe ton bao nhieu data",
+      "dung sim cho thiet bi dinh vi xe gui toa do dinh ky thi uoc tinh data ra sao"
+    ]
+  },
+  {
+    "path": "/posts/dieu-khien-may-tinh-tu-xa-qua-4g-ton-data",
+    "label": "Điều khiển máy tính từ xa qua 4G tốn bao nhiêu data mỗi giờ?",
+    "terms": [
+      "dieu khien may tinh tu xa qua 4g ton bao nhieu data",
+      "lam viec tu xa qua man hinh may tinh dieu khien bang 4g thi nen do data theo cach nao"
+    ]
+  },
+  {
+    "path": "/posts/nghe-nhac-tren-xe-het-bao-nhieu-data",
+    "label": "Nghe nhạc trên xe hết bao nhiêu data và khi nào nên tải trước?",
+    "terms": [
+      "nghe nhac tren xe het bao nhieu data",
+      "nghe nhac bang sim khi lai xe thi chat luong am thanh va tai ngoai tuyen anh huong den data the nao"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-50k-70k-mot-thang",
+    "label": "Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?",
+    "terms": [
+      "goi 4g viettel 50k 70k 1 thang",
+      "co goi 4g viettel 50k hoac 70k dung tron mot thang khong"
+    ]
+  },
+  {
+    "path": "/posts/dang-ky-4g-viettel-3-ngay",
+    "label": "Đăng ký 4G Viettel 3 ngày, nên chọn gói nào cho chuyến đi?",
+    "terms": [
+      "dang ky 4g viettel 3 ngay",
+      "dang ky 4g viettel 3 ngay nen chon goi nao cho chuyen di"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-mxh100-mxh120-mxh150-viettel",
+    "label": "So sánh MXH100, MXH120 và MXH150 trên chính SIM Viettel",
+    "terms": [
+      "so sanh mxh100 mxh120 mxh150 viettel",
+      "so sanh mxh100 mxh120 va mxh150 tren chinh sim viettel"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-6sd100-va-12sd100-viettel",
+    "label": "Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?",
+    "terms": [
+      "so sanh 6sd100 va 12sd100 viettel",
+      "chi can 2 gb moi ngay trong sau thang chon 6sd100 hay 12sd100"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-6sd150-va-12sd150-viettel",
+    "label": "6SD150 và 12SD150 khác nhau thế nào khi đi nước ngoài?",
+    "terms": [
+      "so sanh 6sd150 va 12sd150 viettel",
+      "6sd150 va 12sd150 khac nhau the nao khi di nuoc ngoai"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-sd120-va-st150k-viettel",
+    "label": "SD120 hay ST150K khi cùng có 3 GB mỗi ngày và TV360?",
+    "terms": [
+      "so sanh sd120 va st150k viettel",
+      "sd120 hay st150k khi cung co 3 gb moi ngay va tv360"
+    ]
+  },
+  {
+    "path": "/posts/data-viettel-con-du-co-cong-don-sang-ngay-mai",
+    "label": "Data Viettel còn dư hôm nay có cộng dồn sang ngày mai không?",
+    "terms": [
+      "data 4g viettel khong dung het co cong don sang ngay mai khong",
+      "data viettel con du hom nay co cong don sang ngay mai khong"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-goi-viettel-7-ngay-va-30-ngay",
+    "label": "Gói Viettel 7 ngày hay 30 ngày rẻ hơn nếu chỉ đi xa cuối tuần?",
+    "terms": [
+      "so sanh goi viettel 7 ngay va 30 ngay",
+      "goi viettel 7 ngay hay 30 ngay re hon neu chi di xa cuoi tuan"
+    ]
+  },
+  {
+    "path": "/posts/kiem-tra-kenh-phim-tv360-theo-goi-viettel",
+    "label": "Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?",
+    "terms": [
+      "cach kiem tra goi viettel xem duoc nhung noi dung nao tren tv360",
+      "goi viettel kem tv360 xem duoc kenh phim va tran dau nao"
+    ]
+  },
+  {
+    "path": "/posts/het-goi-5g22-imuzik-co-tinh-phi-khong",
+    "label": "Hết gói 5G22, nhạc chờ Imuzik có tiếp tục tính phí không?",
+    "terms": [
+      "het goi 5g22 thi imuzik co tiep tuc tinh phi khong",
+      "het goi 5g22 nhac cho imuzik co tiep tuc tinh phi khong"
+    ]
+  },
+  {
+    "path": "/posts/sd120-hay-st120k-viettel",
+    "label": "SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?",
+    "terms": [
+      "so sanh sd120 va st120k",
+      "sd120 va st120k cung gia 120 000 dong chon goi nao"
+    ]
+  },
+  {
+    "path": "/posts/5g70-hay-5gvs80-xem-bong-da",
+    "label": "5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?",
+    "terms": [
+      "so sanh 5g70 va 5gvs80",
+      "5g70 va 5gvs80 deu co 8 gb ngay xem bong da nen chon gi"
+    ]
+  },
+  {
+    "path": "/posts/goi-5g-viettel-10-den-20gb-moi-ngay",
+    "label": "Chọn gói Viettel từ 10 đến 20 GB/ngày khi cần tải nhiều tệp",
+    "terms": [
+      "goi viettel 10gb 12gb 15gb 20gb moi ngay",
+      "chon goi viettel tu 10 den 20 gb ngay khi can tai nhieu tep"
+    ]
+  },
+  {
+    "path": "/posts/30n-hay-5g280b-goi-khach-hang",
+    "label": "30N hay 5G280B khi thường nhắn tin và gọi khách hàng?",
+    "terms": [
+      "so sanh 30n va 5g280b viettel",
+      "30n hay 5g280b khi thuong nhan tin va goi khach hang"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-12c150s-12c230p-viettel",
+    "label": "12C150S hay 12C230P khi đã có tài khoản CapCut?",
+    "terms": [
+      "12c150s va 12c230p khac nhau the nao",
+      "12c150s hay 12c230p khi da co tai khoan capcut"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-3t5g160-6t5g150-viettel",
+    "label": "Công tác 90 đến 180 ngày, chọn 3T5G160 hay 6T5G150?",
+    "terms": [
+      "3t5g160 hay 6t5g150 cho 6gb moi ngay",
+      "cong tac 90 den 180 ngay chon 3t5g160 hay 6t5g150"
+    ]
+  },
+  {
+    "path": "/posts/st5k-hay-5g10-mot-ngay",
+    "label": "ST5K hay 5G10 khi chỉ cần 4G Viettel đến tối?",
+    "terms": [
+      "st5k hay 5g10 viettel",
+      "st5k hay 5g10 khi chi can 4g viettel den toi"
+    ]
+  },
+  {
+    "path": "/posts/5g160-hay-5gmax200-viettel",
+    "label": "5G160 hay 5GMAX200 khi thường dùng quá 6 GB vào cuối ngày?",
+    "terms": [
+      "so sanh 5g160 va 5gmax200",
+      "5g160 hay 5gmax200 khi thuong dung qua 6 gb vao cuoi ngay"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-2-ngay-cuoi-tuan",
+    "label": "Đi chơi hai ngày cuối tuần nên mua gói 4G Viettel nào?",
+    "terms": [
+      "goi 4g viettel 2 ngay cuoi tuan",
+      "di choi hai ngay cuoi tuan nen mua goi 4g viettel nao"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-di-cong-tac-4-ngay",
+    "label": "Công tác 4 ngày nên chọn gói Viettel nào nếu phải gọi khách?",
+    "terms": [
+      "goi 4g viettel 4 ngay co phut goi",
+      "cong tac 4 ngay nen chon goi viettel nao neu phai goi khach"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-10-ngay",
+    "label": "Dùng 4G Viettel 10 ngày, chọn hai kỳ 5 ngày hay ghép 7 và 3 ngày?",
+    "terms": [
+      "goi 4g viettel 10 ngay",
+      "dung 4g viettel 10 ngay chon hai ky 5 ngay hay ghep 7 va 3 ngay"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-15-ngay",
+    "label": "Cần mạng Viettel 15 ngày, mua gói nửa tháng thế nào cho đủ?",
+    "terms": [
+      "goi 4g viettel 15 ngay",
+      "can mang viettel 15 ngay mua goi nua thang the nao cho du"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-60-ngay",
+    "label": "Cần 4G Viettel trong 60 ngày, có nên trả trước cả 90 ngày?",
+    "terms": [
+      "goi 4g viettel 60 ngay",
+      "can 4g viettel trong 60 ngay co nen tra truoc ca 90 ngay"
+    ]
+  },
+  {
+    "path": "/posts/hai-sim-viettel-200k-moi-thang",
+    "label": "Có 200K cho hai SIM Viettel, chọn gói 4G nào cho mỗi người?",
+    "terms": [
+      "goi 4g viettel cho hai nguoi 200k moi thang",
+      "co 200k cho hai sim viettel chon goi 4g nao cho moi nguoi"
+    ]
+  },
+  {
+    "path": "/posts/xem-tiktok-mot-gio-ton-bao-nhieu-data-viettel",
+    "label": "Xem TikTok một giờ tốn bao nhiêu data 4G Viettel?",
+    "terms": [
+      "xem tiktok 1 gio ton bao nhieu gb 4g viettel",
+      "xem tiktok mot gio ton bao nhieu data 4g viettel"
+    ]
+  },
+  {
+    "path": "/posts/xem-bong-da-90-phut-ton-bao-nhieu-data-4g",
+    "label": "Xem bóng đá 90 phút bằng 4G Viettel tốn bao nhiêu GB?",
+    "terms": [
+      "xem bong da 90 phut ton bao nhieu gb 4g viettel",
+      "xem bong da 90 phut bang 4g viettel ton bao nhieu gb"
+    ]
+  },
+  {
+    "path": "/posts/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb",
+    "label": "Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?",
+    "terms": [
+      "camera 4g viettel ghi hinh lien tuc len dam may ton bao nhieu data",
+      "camera 4g gui video len dam may 24 24 ton bao nhieu gb"
+    ]
+  },
+  {
+    "path": "/posts/tai-game-18gb-bang-4g-viettel",
+    "label": "Tải game 18 GB bằng 4G Viettel trong một ngày có đủ data?",
+    "terms": [
+      "tai game 18gb bang 4g viettel",
+      "tai game 18 gb bang 4g viettel trong mot ngay co du data"
+    ]
+  },
+  {
+    "path": "/posts/gui-album-anh-cuoi-bang-4g-viettel",
+    "label": "Gửi album ảnh cưới bằng 4G Viettel cần bao nhiêu GB?",
+    "terms": [
+      "gui album anh cuoi bang 4g viettel",
+      "gui album anh cuoi bang 4g viettel can bao nhieu gb"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-cho-quay-ban-hang-hoi-cho",
+    "label": "Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?",
+    "terms": [
+      "goi 4g viettel cho quay ban hang hoi cho",
+      "quay ban hang o hoi cho ba ngay can goi 4g viettel nao"
+    ]
+  },
+  {
+    "path": "/posts/iphone-chon-sim-gui-tin-dang-ky-viettel",
+    "label": "iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?",
+    "terms": [
+      "chon sim viettel gui sms dang ky tren iphone",
+      "iphone hai sim lam sao chon dung so gui tin dang ky 4g viettel"
+    ]
+  },
+  {
+    "path": "/posts/android-tim-sms-xac-nhan-goi-viettel-bi-chan",
+    "label": "Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?",
+    "terms": [
+      "khong thay tin nhan xac nhan goi viettel tren android",
+      "android khong thay sms xac nhan goi viettel tim o dau"
+    ]
+  },
+  {
+    "path": "/posts/pixel-hai-sim-mat-data-khi-goi-so-khac",
+    "label": "Vì sao Pixel đang dùng 4G Viettel lại mất mạng khi gọi bằng SIM kia?",
+    "terms": [
+      "pixel mat mang viettel khi goi sim khac",
+      "vi sao pixel dang dung 4g viettel lai mat mang khi goi bang sim kia"
+    ]
+  },
+  {
+    "path": "/posts/iphone-hai-dong-cung-so-viettel-imessage",
+    "label": "iPhone hiện hai dòng cùng số Viettel, vì sao iMessage chưa nhận số?",
+    "terms": [
+      "imessage hien hai so giong nhau sau doi esim viettel",
+      "iphone hien hai dong cung so viettel vi sao imessage chua nhan so"
+    ]
+  },
+  {
+    "path": "/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel",
+    "label": "iPhone nhập khẩu không nhận SIM Viettel, kiểm tra khóa mạng ở đâu?",
+    "terms": [
+      "iphone nhap khau khoa mang khong nhan sim viettel",
+      "iphone nhap khau khong nhan sim viettel kiem tra khoa mang o dau"
+    ]
+  },
+  {
+    "path": "/posts/iphone-dung-wifi-van-hao-data-viettel",
+    "label": "iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?",
+    "terms": [
+      "iphone co wi fi van dung data viettel",
+      "iphone da noi wi fi vi sao dung luong 4g viettel van giam"
+    ]
+  },
+  {
+    "path": "/posts/cap-nhat-thong-so-nha-mang-viettel-iphone",
+    "label": "Đổi SIM Viettel, iPhone báo cập nhật nhà mạng thì kiểm tra gì?",
+    "terms": [
+      "cap nhat cai dat nha mang viettel tren iphone",
+      "doi sim viettel iphone bao cap nhat nha mang thi kiem tra gi"
+    ]
+  },
+  {
+    "path": "/posts/gmail-android-chi-nhan-thu-khi-mo-ung-dung-4g",
+    "label": "Gmail chỉ nhận thư khi mở ứng dụng trên 4G Viettel, sửa thế nào?",
+    "terms": [
+      "gmail khong tu nhan thu khi dung 4g viettel",
+      "gmail chi nhan thu khi mo ung dung tren 4g viettel sua the nao"
+    ]
+  },
+  {
+    "path": "/posts/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh",
+    "label": "Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?",
+    "terms": [
+      "diem truy cap tu dong samsung chia se 4g viettel",
+      "may tinh bang galaxy tu noi 4g viettel tu dien thoai bang cach nao"
+    ]
+  },
+  {
+    "path": "/posts/windows-11-loi-proxy-khi-phat-4g-viettel",
+    "label": "Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?",
+    "terms": [
+      "windows 11 loi proxy khi dung diem phat viettel",
+      "windows 11 bao loi proxy khi noi diem phat 4g viettel lam gi"
+    ]
+  },
+  {
+    "path": "/posts/iphone-ngat-may-ket-noi-diem-phat-4g-viettel",
+    "label": "Làm sao ngắt máy đã dùng nhờ điểm phát 4G Viettel trên iPhone?",
+    "terms": [
+      "ngat thiet bi ket noi diem phat 4g viettel tren iphone",
+      "lam sao ngat may da dung nho diem phat 4g viettel tren iphone"
+    ]
+  },
+  {
+    "path": "/posts/android-khong-gui-duoc-anh-mms-viettel",
+    "label": "Android gửi SMS được nhưng gửi ảnh MMS bằng SIM Viettel lại lỗi?",
+    "terms": [
+      "android khong gui duoc anh mms viettel",
+      "android gui sms duoc nhung gui anh mms bang sim viettel lai loi"
+    ]
+  },
+  {
+    "path": "/posts/so-sanh-sd135-va-5g135-viettel",
+    "label": "Cùng giá 135K, SD135 và 5G135 từng khác nhau ở điểm nào?",
+    "terms": [
+      "so sanh sd135 va 5g135 viettel",
+      "cung gia 135k sd135 va 5g135 tung khac nhau o diem nao"
+    ]
+  },
+  {
+    "path": "/posts/goi-4g-viettel-1gb-moi-ngay",
+    "label": "Cần 1 GB mỗi ngày, chọn gói 4G Viettel nào khi không thấy SD70?",
+    "terms": [
+      "goi 4g viettel 1gb moi ngay",
+      "can 1 gb moi ngay chon goi 4g viettel nao khi khong thay sd70"
+    ]
+  },
+  {
+    "path": "/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data",
+    "label": "Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?",
+    "terms": [
+      "goi youtube viettel xem mot gio het bao nhieu data",
+      "xem youtube mot gio ton bao nhieu data viettel va nen chon goi nao"
+    ]
+  },
+  {
+    "path": "/posts/gia-moi-gb-4g-viettel-thuc-dung",
+    "label": "Tính giá 1 GB 4G Viettel thế nào nếu tháng nào cũng dư data?",
+    "terms": [
+      "gia 1 gb 4g viettel thuc dung",
+      "tinh gia 1 gb 4g viettel the nao neu thang nao cung du data"
+    ]
+  },
+  {
+    "path": "/posts/goi-viettel-chi-dung-thu-bay-chu-nhat",
+    "label": "Chỉ dùng 4G Viettel vào cuối tuần, mua từng đợt hay cả tháng?",
+    "terms": [
+      "goi 4g viettel chi dung thu bay chu nhat",
+      "chi dung 4g viettel vao cuoi tuan mua tung dot hay ca thang"
+    ]
+  },
+  {
+    "path": "/posts/gui-tep-8gb-bang-4g-viettel",
+    "label": "Cần gửi tệp 8 GB một lần qua 4G Viettel, chọn gói nào và mất bao lâu?",
+    "terms": [
+      "goi 4g viettel gui tep 8 gb mot lan",
+      "can gui tep 8 gb mot lan qua 4g viettel chon goi nao va mat bao lau"
+    ]
+  },
+  {
     "path": "/goi-cuoc",
     "label": "Gói cước Viettel 4G/5G: Data, Combo, Mạng Xã Hội",
     "terms": [
@@ -1733,7 +2397,8 @@
       "cach huy goi mxh120 viettel",
       "dung gia han",
       "huy mxh120 qua 191",
-      "huy mxh120"
+      "huy mxh120",
+      "cach huy goi mxh120"
     ]
   },
   {
@@ -1791,7 +2456,8 @@
     "label": "Chọn gói gọi nội mạng và ngoại mạng Viettel theo lịch sử gọi",
     "terms": [
       "goi cuoc goi viettel",
-      "goi cuoc nghe goi cua viettel"
+      "goi cuoc nghe goi cua viettel",
+      "chon goi goi noi mang va ngoai mang viettel theo lich su goi"
     ]
   },
   {
@@ -3364,7 +4030,8 @@
     "path": "/goi-cuoc/mang-xa-hoi",
     "label": "Gói mạng xã hội Viettel",
     "terms": [
-      "xem video tren di dong"
+      "xem video tren di dong",
+      "goi youtube viettel"
     ]
   },
   {
@@ -3828,7 +4495,9 @@
     "path": "/posts/so-sanh-sd90-sd120-viettel",
     "label": "SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?",
     "terms": [
-      "sd90 dung co du khong"
+      "sd90 dung co du khong",
+      "so sanh sd90 va sd120 viettel",
+      "sd90 hay sd120 viettel khi nao dang tra them 30 000 dong"
     ]
   },
   {
@@ -3862,7 +4531,9 @@
       "sd120 tra sau tu ngay 21",
       "ky hoa don",
       "sd150 tra sau",
-      "chu ky gia han sd150"
+      "chu ky gia han sd150",
+      "dang ky 4g viettel tra sau cuoi thang",
+      "dang ky 4g viettel tra sau cuoi thang tinh cuoc the nao"
     ]
   },
   {
@@ -3922,7 +4593,9 @@
     "path": "/posts/chon-goi-viettel-theo-gb-moi-ngay",
     "label": "Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?",
     "terms": [
-      "data 4 gb"
+      "data 4 gb",
+      "goi viettel theo gb moi ngay",
+      "dung 1 den 6 gb moi ngay nen chon goi 4g viettel nao"
     ]
   },
   {
@@ -4035,7 +4708,8 @@
     "terms": [
       "dung gia han qua 191",
       "huy gia han goi viettel",
-      "cach huy goi 4g viettel"
+      "cach huy goi 4g viettel",
+      "ngung gia han viettel"
     ]
   },
   {
@@ -4606,7 +5280,11 @@
     "label": "eSIM Viettel không cần quét QR trên iPhone: cách kích hoạt mới 2026",
     "terms": [
       "ma kich hoat",
-      "them esim ios"
+      "them esim ios",
+      "esim 5g viettel",
+      "esim viettel",
+      "kich hoat esim viettel qr",
+      "esim co dung 5g viettel khong"
     ]
   },
   {
@@ -5579,7 +6257,11 @@
     "terms": [
       "wi fi calling",
       "cai dat nha mang",
-      "iphone khong hien cuoc goi wi fi viettel"
+      "iphone khong hien cuoc goi wi fi viettel",
+      "iphone viettel khong thay cuoc goi wi fi",
+      "iphone viettel khong co wi fi calling",
+      "khong bat duoc wi fi calling viettel iphone",
+      "vi sao iphone khong thay cuoc goi wi fi"
     ]
   },
   {
@@ -5596,7 +6278,9 @@
       "fb30 gia han that bai",
       "fb30 khong gia han do thieu tien thi khi nao duoc khoi phuc",
       "khoi phuc goi fb30 viettel",
-      "thoi han nap bu"
+      "thoi han nap bu",
+      "khoi phuc fb30 viettel sau khi gia han that bai",
+      "fb30 gia han that bai thue bao tra truoc can kiem tra gi"
     ]
   },
   {
@@ -7154,7 +7838,9 @@
       "tra cuu viettel theo dia phuong",
       "ten huyen cu",
       "tinh moi",
-      "xa phuong hien nay"
+      "xa phuong hien nay",
+      "tra dia danh cu",
+      "kiem tra ma goi theo dia phuong"
     ]
   },
   {
@@ -7353,7 +8039,9 @@
     "label": "Đăng ký 4G Viettel 7 ngày, chọn gói tuần 30K, 40K hay 70K?",
     "terms": [
       "goi 4g viettel 7 ngay",
-      "goi viettel 7 ngay"
+      "goi viettel 7 ngay",
+      "dang ky 4g viettel 7 ngay",
+      "dang ky 4g viettel 7 ngay chon goi tuan 30k 40k hay 70k"
     ]
   },
   {
@@ -8177,7 +8865,8 @@
       "goi sd100 hon sd90 bao nhieu data moi thang",
       "dung 40 gb mot thang mua sd90 co du khong",
       "co dung 100k trong tai khoan mua sd100 xong con tien goi khong",
-      "lam sao biet so cua minh dang ky duoc ca sd90 va sd100"
+      "lam sao biet so cua minh dang ky duoc ca sd90 va sd100",
+      "co 100k dang ky 4g viettel mot thang nen chon sd90 hay sd100"
     ]
   },
   {
@@ -8188,7 +8877,8 @@
       "goi viettel 150k co bao nhieu gb trong 30 ngay",
       "dung capcut nhung gui video o ngoai troi nen chon goi nao",
       "c150s co tang capcut pro hay mien data tai video khong",
-      "muon xem truyen hinh va dung 2 5 gb moi ngay thi chon ma nao"
+      "muon xem truyen hinh va dung 2 5 gb moi ngay thi chon ma nao",
+      "dang ky 4g viettel 150k mot thang chon sd150 st150k hay c150s"
     ]
   },
   {
@@ -8199,7 +8889,8 @@
       "nhan lich cho 36 nguoi thi goi 80 sms co du khong",
       "goi nao co 150 tin nhan noi mang va data moi ngay",
       "sms noi mang co dung de nhan sang mang khac duoc khong",
-      "nhan tin qua zalo co bi tru vao 150 sms cua 5g50 khong"
+      "nhan tin qua zalo co bi tru vao 150 sms cua 5g50 khong",
+      "goi 4g viettel nao co ca data va tin nhan sms noi mang"
     ]
   },
   {
@@ -8210,7 +8901,8 @@
       "dung 100 gb mot thang trung binh moi ngay bao nhieu",
       "goi 120 gb trong 30 ngay co du neu cuoi tuan dung nhieu",
       "co cach nao dung 5g160 ma van giu lich cuoi tuan khong",
-      "muon lay 100 gb dung tuy ngay thi chon goi nao trong ba goi"
+      "muon lay 100 gb dung tuy ngay thi chon goi nao trong ba goi",
+      "dung 100 gb mot thang nen dang ky goi 4g viettel nao"
     ]
   },
   {
@@ -8221,7 +8913,8 @@
       "co goi viettel nao kem mca dung duoc ba thang",
       "can bao cuoc goi nho va goi lai so ngoai mang nen mua goi nao",
       "goi co mca co mien phi moi cuoc goi lai khong",
-      "dang dang ky mca rieng thi co can huy truoc khi mua goi data"
+      "dang dang ky mca rieng thi co can huy truoc khi mua goi data",
+      "goi data viettel nao co thong bao cuoc goi nho mca"
     ]
   },
   {
@@ -8232,7 +8925,8 @@
       "doi goi data viettel giua ky co mat uu dai cu khong",
       "muon chuyen tu sd100 sang sd120 thi lam the nao",
       "doi tu goi 100k len 120k chi can tra them 20k phai khong",
-      "chi thieu data mot buoi co can doi goi thang khong"
+      "chi thieu data mot buoi co can doi goi thang khong",
+      "cach doi goi 4g viettel dang dung khi muon tang hoac giam data"
     ]
   },
   {
@@ -8243,7 +8937,8 @@
       "goi 4g viettel mot nam co nhung muc dung luong nao",
       "cung gia 1 8 trieu nen chon 12sd150 hay 12t5g150",
       "cung duoc 2 gb moi ngay thi 12c150s hon 12sd100 o dau",
-      "mua goi mot nam hom nay co dung toi dung ngay nay nam sau khong"
+      "mua goi mot nam hom nay co dung toi dung ngay nay nam sau khong",
+      "dang ky 4g viettel mot nam cho sim tra truoc nen chon goi nao"
     ]
   },
   {
@@ -8254,7 +8949,8 @@
       "lich su nap tien viettel nam o dau tren dien thoai",
       "lam sao biet lan truoc minh nap the cao hay nap online",
       "nap hai lan cung menh gia thi kiem tra the nao",
-      "vi sao tong tien da nap khac so du dung de mua goi 4g"
+      "vi sao tong tien da nap khac so du dung de mua goi 4g",
+      "lam sao xem lai lich su nap tien viettel truoc khi gia han 4g"
     ]
   },
   {
@@ -8265,7 +8961,8 @@
       "tra cuu the cao viettel bang so seri o dau",
       "the cao bi mo ma nap con kiem tra duoc khong",
       "the viettel bao da nap thi biet tien vao sim nao khong",
-      "vi sao khong tra duoc trang thai the cao nhieu lan"
+      "vi sao khong tra duoc trang thai the cao nhieu lan",
+      "kiem tra the cao viettel da nap chua bang so seri the nao"
     ]
   },
   {
@@ -8276,7 +8973,8 @@
       "xem ngay het han goi data viettel o dau tren ung dung",
       "khong cai ung dung thi xem han goi viettel tren web the nao",
       "ngay cap lai data co phai ngay het han goi khong",
-      "co hai ngay het han tren cung sim thi theo ngay nao"
+      "co hai ngay het han tren cung sim thi theo ngay nao",
+      "lam sao kiem tra ngay het han goi 4g viettel khi mat tin nhan"
     ]
   },
   {
@@ -8287,7 +8985,8 @@
       "xem cuoc tung cuoc goi viettel o dau",
       "xoa nhat ky tren dien thoai con tra duoc cuoc goi khong",
       "con phut goi viettel ma van mat tien thi kiem tra gi",
-      "cach doi chieu hai cuoc goi cung so nhung khac cuoc ra sao"
+      "cach doi chieu hai cuoc goi cung so nhung khac cuoc ra sao",
+      "tra cuu lich su cuoc goi viettel de kiem tra cuoc combo the nao"
     ]
   },
   {
@@ -8298,7 +8997,8 @@
       "lam sao biet nap nham so hay tien chua vao sim viettel",
       "nap nham tien dien thoai qua ung dung ngan hang thi lien he ai",
       "nap nham so viettel da thanh cong co duoc hoan tien khong",
-      "sap gia han 4g ma nap sai so thi lam gi truoc"
+      "sap gia han 4g ma nap sai so thi lam gi truoc",
+      "nap nham so dien thoai viettel khi can mua 4g thi xu ly the nao"
     ]
   },
   {
@@ -8309,7 +9009,8 @@
       "tim danh sach khuyen mai viettel money o dau",
       "nap tien ho nguoi khac co duoc huong khuyen mai viettel money khong",
       "mua goi 4g co duoc tinh la nap tien dien thoai khong",
-      "tien hoan tren viettel money co dung ngay de gia han data duoc khong"
+      "tien hoan tren viettel money co dung ngay de gia han data duoc khong",
+      "xem khuyen mai nap tien tren viettel money truoc khi mua 4g o dau"
     ]
   },
   {
@@ -8320,7 +9021,8 @@
       "xem bang ke cuoc viettel tra sau tung thang tren web o dau",
       "tra cuoc tra sau viettel xem duoc nhung khoan nao",
       "vi sao tien dien thoai tang du cuoc data khong doi",
-      "khong thay ky cuoc viettel cu trong ung dung thi lam sao"
+      "khong thay ky cuoc viettel cu trong ung dung thi lam sao",
+      "tra cuu cuoc chi tiet viettel tra sau de tach tien 4g the nao"
     ]
   },
   {
@@ -8331,7 +9033,8 @@
       "vi sao google photos tu sao luu anh tu ung dung khac",
       "lam sao chi sao luu anh chup bang may anh tren android",
       "xem mot anh da sao luu len google photos o dau",
-      "gioi han sao luu google photos co chan het data tren dien thoai khong"
+      "gioi han sao luu google photos co chan het data tren dien thoai khong",
+      "google photos tai ca anh trong may len bang 4g viettel sua sao"
     ]
   },
   {
@@ -8342,7 +9045,8 @@
       "cai ch play chi tu cap nhat qua wi fi o dau",
       "cap nhat bang du lieu di dong han che dung bao nhieu mb",
       "co the tat tu cap nhat rieng mot tro choi tren ch play khong",
-      "chi muon cap nhat mot ung dung luc co wi fi thi lam the nao"
+      "chi muon cap nhat mot ung dung luc co wi fi thi lam the nao",
+      "lam sao de ch play chi cap nhat ung dung qua wi fi"
     ]
   },
   {
@@ -8353,7 +9057,8 @@
       "tat che do tu dong dung data cua netflix o dau",
       "xem hai tap netflix moi tap 45 phut het bao nhieu mb",
       "da bat tai phim bang wi fi thi netflix con phat qua 4g khong",
-      "cai tiet kiem tren dien thoai co giam data khi tv tu mo netflix khong"
+      "cai tiet kiem tren dien thoai co giam data khi tv tu mo netflix khong",
+      "vi sao nut tiet kiem du lieu netflix bi mo khi dung 4g viettel"
     ]
   },
   {
@@ -8364,7 +9069,8 @@
       "xem anh tren iphone con cho dong bo o dau",
       "che do du lieu thap co lam dung cap nhat anh icloud khong",
       "vi sao iphone con pin ma anh van bao tam dung",
-      "mua them data viettel co giai quyet duoc loi icloud day khong"
+      "mua them data viettel co giai quyet duoc loi icloud day khong",
+      "iphone con 4g viettel ma anh icloud tam dung dong bo vi sao"
     ]
   },
   {
@@ -8375,7 +9081,8 @@
       "chuyen tu 5g bat sang 5g tu dong tren iphone o dau",
       "dat 5g tu dong roi thay lte co phai mat goi viettel khong",
       "lam sao so pin khi dung 4g va 5g tren cung mot iphone",
-      "chon 5g tu dong co tu giam chat luong video de tiet kiem gb khong"
+      "chon 5g tu dong co tu giam chat luong video de tiet kiem gb khong",
+      "dung viettel tren iphone chon 5g tu dong hay 5g bat de do hao pin"
     ]
   },
   {
@@ -8386,7 +9093,8 @@
       "truoc khi mua esim nuoc ngoai can kiem tra gi tren iphone",
       "chon esim du lich lam sim dung mang tren iphone the nao",
       "tat data roaming viettel co het moi khoan cuoc o nuoc ngoai khong",
-      "ve viet nam ma iphone van dung esim du lich thi lam gi"
+      "ve viet nam ma iphone van dung esim du lich thi lam gi",
+      "lam sao dung data esim du lich ma van giu so viettel tren iphone"
     ]
   },
   {
@@ -8397,7 +9105,8 @@
       "vi sao may tinh dung wi fi dien thoai ma van tai ban cap nhat lon",
       "dat ket noi tinh theo luu luong cho rieng diem phat wi fi nhu the nao",
       "bat metered connection co chan toan bo windows update khong",
-      "vi sao may cong ty khong cho tat hoac bat metered connection"
+      "vi sao may cong ty khong cho tat hoac bat metered connection",
+      "windows 11 dung wi fi phat tu 4g viettel bat metered connection o dau"
     ]
   },
   {
@@ -8799,7 +9508,8 @@
       "chon sim viettel dung mang tren iphone hai sim o dau",
       "samsung co tach sim goi va sim dung 4g duoc khong",
       "vi sao iphone mat mang khi nghe may o sim con lai",
-      "lam sao kiem tra may dang dung dung goi cua sim viettel"
+      "lam sao kiem tra may dang dung dung goi cua sim viettel",
+      "chon sim viettel dung data va giu sim kia nghe goi the nao"
     ]
   },
   {
@@ -8810,7 +9520,8 @@
       "tren xiaomi chon uu tien 5g cho sim viettel o dau",
       "oppo hai sim bat 5g cho sim 1 hay sim 2",
       "huawei can chon sim du lieu mac dinh truoc khi bat 5g the nao",
-      "da chon 5g tu dong ma may van hien 4g thi kiem tra gi"
+      "da chon 5g tu dong ma may van hien 4g thi kiem tra gi",
+      "bat 5g viettel tren xiaomi oppo va huawei o dau"
     ]
   },
   {
@@ -8821,7 +9532,8 @@
       "may chua hien ten mang doi tac co nen sua apn viettel khong",
       "kiem tra v internet tren iphone khi o nuoc ngoai bang cach nao",
       "android co nhieu diem truy cap thi xem dong nao khi roaming",
-      "dung esim du lich co can doi apn cua so viettel de nhan tin khong"
+      "dung esim du lich co can doi apn cua so viettel de nhan tin khong",
+      "khi roaming co song nhung mat mang cai apn viettel the nao"
     ]
   },
   {
@@ -8832,7 +9544,8 @@
       "iphone hai sim bat che do du lieu thap rieng cho viettel duoc khong",
       "bat du lieu thap co lam iphone mat 5g khong",
       "vi sao anh icloud tam dung sau khi bat du lieu thap",
-      "lam sao do luong data iphone tiet kiem duoc sau khi bat"
+      "lam sao do luong data iphone tiet kiem duoc sau khi bat",
+      "bat che do du lieu thap cho sim viettel tren iphone the nao"
     ]
   },
   {
@@ -8843,7 +9556,8 @@
       "hai sim viettel can dap ung dieu kien gi de chuyen tien",
       "muon ban 50 000 dong viettel thi tai khoan phai co bao nhieu",
       "dung menu 136 tren dien thoai hai sim the nao de tranh gui nham",
-      "i share da tru tien nhung sim nhan chua co them data thi lam gi"
+      "i share da tru tien nhung sim nhan chua co them data thi lam gi",
+      "chuyen tien viettel bang i share mat bao nhieu phi"
     ]
   },
   {
@@ -8854,7 +9568,8 @@
       "tv360 vip youtube co gi khac goi data xem youtube",
       "dang ky tv360 vip youtube va nhan lien ket kich hoat o dau",
       "nen chon email nao de nhan premium neu co nhieu tai khoan google",
-      "vi sao dien thoai co youtube premium ma tivi van hien loi moi mua"
+      "vi sao dien thoai co youtube premium ma tivi van hien loi moi mua",
+      "mua tv360 vip youtube roi kich hoat premium the nao"
     ]
   },
   {
@@ -8865,7 +9580,8 @@
       "co 12 000 15 000 hoac 20 000 diem viettel thi doi duoc goi tv360 nao",
       "doi diem lay tv360 tren viettel tammi o dau",
       "co 27 000 diem thi doi ca vip mobile va standard trong mot thang duoc khong",
-      "doi goi tv360 co giup giam cuoc truyen hinh hoac tang data 4g khong"
+      "doi goi tv360 co giup giam cuoc truyen hinh hoac tang data 4g khong",
+      "doi diem viettel lay goi tv360 nam 2026 can bao nhieu diem"
     ]
   },
   {
@@ -8876,7 +9592,8 @@
       "may tinh bang co can mua sim data rieng khong",
       "dung may theo mua nen tinh tien sim data the nao",
       "mua sim data 12 chu ky co re hon tra tung thang khong",
-      "may tinh bang da co sim thi nen gia han hay mua sim data moi"
+      "may tinh bang da co sim thi nen gia han hay mua sim data moi",
+      "nen mua sim data viettel 1 nam hay theo thang cho may tinh bang"
     ]
   },
   {
@@ -8887,7 +9604,8 @@
       "mua sim data 12 chu ky o dau de xem dung don hang",
       "sim data 12 chu ky co dung du 365 ngay khong",
       "chon sim vat ly hay esim khi dat sim data cho nguoi than",
-      "nhan sim data roi lam sao biet da co du 12 ky"
+      "nhan sim data roi lam sao biet da co du 12 ky",
+      "mua sim data viettel 12 chu ky can kiem tra gi truoc khi tra tien"
     ]
   },
   {
@@ -8898,7 +9616,8 @@
       "tai tep 4 gb bang 4g mat bao lau",
       "dang ky 5g10 luc 23 gio co du thoi gian tai khong",
       "goi 5g20 co 6 gb moi ngay de tai tep khong",
-      "tai lai tep bi loi co the vuot 6 gb khong"
+      "tai lai tep bi loi co the vuot 6 gb khong",
+      "tai tep 4 gb qua 4g viettel luc 23 gio nen chon 5g10 hay 5g20"
     ]
   },
   {
@@ -8909,7 +9628,129 @@
       "5g29 va 5g50 khac nhau bao nhieu phut goi",
       "di cong tac ba ngay goi 60 phut co du voi 5g29 khong",
       "thieu nam phut ngoai mang co dang mua 5g50 khong",
-      "di nam ngay thi 5g50 co du phut ngoai mang khong"
+      "di nam ngay thi 5g50 co du phut ngoai mang khong",
+      "di cong tac goi nhieu nen chon 5g29 hay 5g50 viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/dang-ky",
+    "label": "Hướng dẫn đăng ký gói Viettel và kiểm tra xác nhận",
+    "terms": [
+      "huong dan dang ky goi viettel",
+      "dang ky goi viettel can kiem tra gi",
+      "cach dang ky goi viettel khi dung hai sim",
+      "lan dau dang ky goi viettel can lam gi",
+      "lam sao biet da dang ky dung goi viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/chon-goi",
+    "label": "Kinh nghiệm chọn gói Viettel theo data và phút gọi",
+    "terms": [
+      "kinh nghiem chon goi viettel",
+      "chon goi viettel theo thoi quen su dung",
+      "chon goi viettel khi dung data khong deu",
+      "cach so sanh hai goi viettel khac chu ky",
+      "nen chon goi co phut goi hay chi co data"
+    ]
+  },
+  {
+    "path": "/tin-tuc/kiem-tra",
+    "label": "Tra cứu thông tin gói Viettel, số dư và hạn dùng",
+    "terms": [
+      "tra cuu thong tin goi viettel",
+      "xem ten goi va han dung viettel",
+      "tra cuu data va phut goi con lai viettel",
+      "kiem tra goi viettel truoc khi nap tien",
+      "xem so du va uu dai con lai cua sim viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/huy-goi",
+    "label": "Hủy gói và gia hạn Viettel khi muốn ngừng sử dụng",
+    "terms": [
+      "huy goi va gia han viettel",
+      "muon dung het data roi dung goi viettel",
+      "huy goi hay tat tu dong gia han viettel",
+      "kiem tra goi viettel da dung gia han chua",
+      "can lam gi truoc khi huy goi viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/sim",
+    "label": "Hướng dẫn dùng SIM và eSIM Viettel khi đổi máy",
+    "terms": [
+      "huong dan dung sim va esim viettel",
+      "chuan bi gi khi chuyen sim viettel sang may moi",
+      "doi may khi dung sim vat ly va esim viettel",
+      "kiem tra sim viettel truoc khi doi dien thoai",
+      "cach giu so viettel khi doi hoac mat may"
+    ]
+  },
+  {
+    "path": "/tin-tuc/ket-noi",
+    "label": "Khắc phục lỗi mạng di động Viettel trên điện thoại",
+    "terms": [
+      "khac phuc loi mang di dong viettel",
+      "cach tim nguyen nhan mang viettel chap chon",
+      "kiem tra loi mang viettel do may hay do sim",
+      "dien thoai co song viettel nhung khong dung duoc data",
+      "can kiem tra gi khi mang viettel yeu"
+    ]
+  },
+  {
+    "path": "/tin-tuc/quoc-te",
+    "label": "Dùng SIM Viettel khi đi nước ngoài và kiểm tra roaming",
+    "terms": [
+      "dung sim viettel khi di nuoc ngoai",
+      "chuan bi sim viettel truoc chuyen di quoc te",
+      "kiem tra roaming viettel truoc khi bay",
+      "di nuoc ngoai dung sim viettel nhan tin nhan hay dung data",
+      "kiem tra mang va cuoc viettel o nuoc den"
+    ]
+  },
+  {
+    "path": "/tin-tuc/dung-luong",
+    "label": "Cách tính nhu cầu data di động theo ngày và theo tuần",
+    "terms": [
+      "cach tinh nhu cau data di dong",
+      "uoc tinh so gb can dung moi ngay",
+      "tinh data khi vua xem video vua phat wi fi",
+      "cach tinh dung luong cho mot tuan di cong tac",
+      "dua vao muc dung data cu de chon goi viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/tai-khoan",
+    "label": "Nạp tiền và thanh toán cước Viettel đúng thuê bao",
+    "terms": [
+      "nap tien va thanh toan cuoc viettel",
+      "nap tien tra truoc hay thanh toan tra sau viettel",
+      "kiem tra so viettel truoc khi chuyen tien",
+      "doi chieu giao dich nap tien viettel",
+      "xem lai khoan thanh toan cuoc dien thoai viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/dich-vu",
+    "label": "Tiện ích và dịch vụ Viettel từ đổi điểm đến xem TV",
+    "terms": [
+      "tien ich va dich vu viettel",
+      "kiem tra quyen loi di kem goi viettel",
+      "cach dung tien ich tren ung dung viettel",
+      "doi diem hay dung uu dai san co viettel",
+      "xem phi dich vu di kem goi data viettel"
+    ]
+  },
+  {
+    "path": "/tin-tuc/tu-lieu",
+    "label": "Tra cứu gói Viettel cũ và đối chiếu ưu đãi hiện hành",
+    "terms": [
+      "tra cuu goi viettel cu",
+      "tim lai thong tin uu dai viettel truoc day",
+      "goi viettel trong bai viet cu con dang ky duoc khong",
+      "doi chieu goi viettel cu voi goi hien hanh",
+      "kiem tra thoi gian ap dung khuyen mai viettel cu"
     ]
   }
 ]
