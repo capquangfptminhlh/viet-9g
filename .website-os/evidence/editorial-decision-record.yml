@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: camera 4G Viettel ghi hình liên tục lên đám mây tốn bao nhiêu data
+primary_keyword: tải game 18GB bằng 4G Viettel
 primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb
+canonical_url: https://www.tracuugoicuoc.com/posts/tai-game-18gb-bang-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb.svg
+image_path: /images/guides/tai-game-18gb-bang-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/09-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/10-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G280B
-- https://www.viettel.vn/vx/di-dong/goi-data/5G330B
-- https://support.reolink.com/articles/360008997773-How-Much-Data-Do-Reolink-4G-Cameras-Need-in-Normal-Usage/?slug=sim-card
-reason: Tính lưu lượng tải liên tục theo thời gian truyền thực tế, tách khỏi cách tính theo số clip có chuyển động.
-intent_review: Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?
+- https://www.viettel.vn/vx/di-dong/goi-data/5G380B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G480B
+reason: Chia lần cài game dung lượng lớn theo hạn mức còn lại trước khi tải.
+intent_review: Tải game 18 GB bằng 4G Viettel trong một ngày có đủ data?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 518313279d66f05add0a5e338e964e12ad926fc05e3ea51aa40dde2f2871e368
-markdown_sha256: 46156140e750d3e51a57b750f42662379b6c3550ffc8c19eb6ced4265fe5b8dc
+article_sha256: 0a72aeaf52b0ba3c7917f15283c5ec9ffca0349fc1100c2d7804ad30f9a2636e
+markdown_sha256: 0598b13f14f6f2a008b9265cf19583d3541edd15b36beb9bd12d3e4089e220c7
 production_publication_status: PENDING_LIVE_CHECK

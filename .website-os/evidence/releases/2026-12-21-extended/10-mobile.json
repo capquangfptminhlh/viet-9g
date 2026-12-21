@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tai-game-18gb-bang-4g-viettel",
+  "article_sha256": "0a72aeaf52b0ba3c7917f15283c5ec9ffca0349fc1100c2d7804ad30f9a2636e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Tải game 18 GB bằng 4G Viettel trong một ngày có đủ data?",
+      "src": "/images/guides/tai-game-18gb-bang-4g-viettel.svg",
+      "h1": "Tải game 18 GB bằng 4G Viettel trong một ngày có đủ data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Tải game 18 GB bằng 4G Viettel trong một ngày có đủ data?",
+      "src": "/images/guides/tai-game-18gb-bang-4g-viettel.svg",
+      "h1": "Tải game 18 GB bằng 4G Viettel trong một ngày có đủ data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
