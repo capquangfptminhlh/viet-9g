@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sim-viettel-cho-bo-phat-wifi-di-dong",
+  "article_sha256": "76a85e0ddc9bec040c410f5714d66c378a3a07bb5abf3bcb5e27267e7f4dc8b5",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Lắp SIM Viettel vào bộ phát Wi-Fi di động cần kiểm tra gì?",
+      "src": "/images/guides/sim-viettel-cho-bo-phat-wifi-di-dong.svg",
+      "h1": "Lắp SIM Viettel vào bộ phát Wi-Fi di động cần kiểm tra gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Lắp SIM Viettel vào bộ phát Wi-Fi di động cần kiểm tra gì?",
+      "src": "/images/guides/sim-viettel-cho-bo-phat-wifi-di-dong.svg",
+      "h1": "Lắp SIM Viettel vào bộ phát Wi-Fi di động cần kiểm tra gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
