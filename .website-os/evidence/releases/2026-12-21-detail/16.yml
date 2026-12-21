@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: khôi phục FB30 Viettel sau khi gia hạn thất bại
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/khoi-phuc-goi-fb30-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/khoi-phuc-goi-fb30-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/16-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://shop.viettel.vn/tin-tuc/chi-tiet/luot-facebook-khong-gioi-han-data-cung-viettel-voi-goi-cuoc-moi-fb7-va-fb30/17165624
+reason: Hiểu mốc 90 ngày trong thông báo cũ về FB30, tra lại tình trạng gói và tránh đăng ký lặp khi vừa nạp tiền.
+intent_review: FB30 gia hạn thất bại, thuê bao trả trước cần kiểm tra gì?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: d6a1e87e838492dbe9e907ab81bbb1e01c2aa979596e3127a92bdde511d17f7b
+markdown_sha256: e7be0736dca1017c8d589782ef3bcb7f128fecad487698cecd07d0cb090391b2
+production_publication_status: PENDING_LIVE_CHECK
