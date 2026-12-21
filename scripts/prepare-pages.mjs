@@ -35,17 +35,13 @@ for (const [from, to] of Object.entries(guideRedirects)) {
   assert(!files.has(source.slice(1) + '.html') && files.has(target.slice(1) + '.html'), 'Invalid guide redirect ' + source);
   for (const path of [source, source + '/']) rules.set(path, target + ' 308');
 }
-// The previous host redirects to this absent detail page. Keep its old
-// redirect intact, with a temporary fallback only while the page is missing.
-if (!files.has('goi-cuoc/sd70.html')) {
-  assert(files.has('goi-cuoc/data.html'));
-  rules.set('/goi-cuoc/sd70', '/goi-cuoc/data 302');
-  rules.set('/goi-cuoc/sd70/', '/goi-cuoc/data 302');
-}
 for (const {source, destination, permanent} of conf.redirects) {
   assert(permanent === true);
   assert([source,destination].every(s => /^\/(?!\/)[^\s?#*:]+$/u.test(s)));
-  assert(files.has(destination.slice(1)) || files.has(destination.slice(1) + '.html') || rules.has(destination), 'Missing ' + destination);
+  // Never mask a reactivated package or send a retired URL through another redirect.
+  const oldPath = decodeURIComponent(source.slice(1));
+  assert(!files.has(oldPath) && !files.has(oldPath + '.html'), 'Redirect shadows a page ' + source);
+  assert(files.has(destination.slice(1)) || files.has(destination.slice(1) + '.html'), 'Missing ' + destination);
   for (const path of [source, source + '/']) {
     assert(!rules.has(path) && path !== destination);
     rules.set(path, destination + ' 308');

@@ -2,7 +2,6 @@
 import PlanHelp from '../../components/PlanHelp.astro';
 import PackageHub from '../../components/PackageHub';
 import PeriodCost from '../../components/PeriodCost.astro';
-import { reviewedBasis } from '../../lib/reviewed-cost';
 import { reviewedCatalog } from '../../lib/plan-review';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -41,7 +40,7 @@ const itemListJsonLd = {
 >
   <Header />
   <main>
-    <PackageHub hub={hub} packages={packages} hasEstimate={hub.slug === 'data' && packages.some(p=>reviewedBasis(p))} hasLegacyAnswer={hub.slug === 'combo' && reviewedCatalog} />
+    <PackageHub hub={hub} packages={packages} hasLegacyAnswer={hub.slug === 'combo' && reviewedCatalog} />
     {hub.slug === 'data' && <PeriodCost plans={packages} />}
     <PlanHelp path={'/goi-cuoc/'+hub.slug} />
     <PracticalAnswers path={'/goi-cuoc/'+hub.slug} />

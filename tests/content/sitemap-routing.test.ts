@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { getPackageRoutes } from '../../src/data/package-routes';
+import { guideRedirects } from '../../src/data/guide-redirects.mjs';
 
 describe('sitemap and canonical routing', () => {
   it('redirects the legacy sitemap URL to the generated Astro sitemap index', () => {
@@ -51,7 +53,7 @@ describe('sitemap and canonical routing', () => {
       ['/posts/đăng-ký-sd135-viettel', '/posts/dang-ky-sd135-viettel'],
       ['/posts/cách-đăng-ký-mạng-viettel-cho-sim-mới-kích-hoạt', '/posts/cach-dang-ky-mang-viettel-cho-sim-moi-kich-hoat'],
       ['/posts/lỗi-đăng-ký-4g-viettel-không-thành-công-và-cách-khắc-phục', '/posts/loi-dang-ky-4g-viettel-khong-thanh-cong-va-cach-khac-phuc'],
-      ['/posts/dang-ky-sd70-viettel', '/goi-cuoc/sd70'],
+      ['/posts/dang-ky-sd70-viettel', '/posts/b4-review-05-a'],
     ];
 
     for (const [source, destination] of expected) {
@@ -79,6 +81,32 @@ describe('sitemap and canonical routing', () => {
     for (const [source, destination] of expected) {
       expect(vercel.redirects).toContainEqual({ source: encodeURI(source), destination, permanent: true });
     }
+  });
+
+  it('routes historical plan URLs directly to the primary guide for that exact code', () => {
+    const { redirects } = JSON.parse(fs.readFileSync(path.resolve('vercel.json'), 'utf8'));
+    const sources = new Set(redirects.map(({ source }) => source));
+    const codes = ['5g135', '5g150', '5g160b', '5g180b', 'sd70', 'sd135', 'v90b', 'v120b', 'v160b', 'mxh100', 'mxh120', 'mxh150'];
+    for (const code of codes) {
+      const matches = redirects.filter(({ source }) => source === `/goi-cuoc/${code}`);
+      expect(matches).toHaveLength(1);
+      const [{ destination, permanent }] = matches;
+      expect(permanent).toBe(true);
+      expect(destination).toMatch(/^\/posts\/b4-review-\d{2}-a$/);
+      expect(sources.has(destination)).toBe(false);
+      expect(Object.hasOwn(guideRedirects, destination.slice('/posts/'.length))).toBe(false);
+      const article = fs.readFileSync(path.resolve('src/content', destination.slice(1) + '.md'), 'utf8');
+      expect(article).toMatch(new RegExp(`^title:.*\\b${code}\\b`, 'im'));
+    }
+    for (const { destination } of redirects) expect(sources.has(destination)).toBe(false);
+  });
+
+  it('never redirects a live package detail page', () => {
+    const { redirects } = JSON.parse(fs.readFileSync(path.resolve('vercel.json'), 'utf8'));
+    const active = getPackageRoutes(undefined, new Date('2026-12-21T07:00:00Z'));
+    expect(active.length).toBeGreaterThan(0);
+    const sources = new Set(redirects.map(({ source }) => source));
+    for (const { id } of active) expect(sources.has(`/goi-cuoc/${id.toLowerCase()}`)).toBe(false);
   });
 
   it('keeps the migrated GSC support owners as ASCII canonical source files', () => {
