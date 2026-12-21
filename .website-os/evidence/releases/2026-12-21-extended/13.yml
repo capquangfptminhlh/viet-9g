@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: chọn SIM Viettel gửi SMS đăng ký trên iPhone
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-chon-sim-gui-tin-dang-ky-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/iphone-chon-sim-gui-tin-dang-ky-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/13-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.apple.com/vi-vn/109317
+- https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap
+reason: Kiểm tra số gửi trong Tin nhắn trước khi đăng ký gói Viettel, kể cả khi bản nháp đã có sẵn. Biết cách đối chiếu nếu lỡ gửi bằng SIM khác.
+intent_review: iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: e8b4763fe2ce1c894b6c19e09f50d30678076701672ca4b745927d0e38166c8d
+markdown_sha256: 9a2c4e9d5b891a0363b5c16fe80acc7c3ee5f7975b9ac4265fe3f4aa36ef6478
+production_publication_status: PENDING_LIVE_CHECK
