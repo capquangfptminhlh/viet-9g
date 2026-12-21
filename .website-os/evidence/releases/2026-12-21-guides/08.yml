@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: eSIM Viettel đang kích hoạt trên iPhone
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/esim-viettel-dang-kich-hoat-iphone-co-wifi
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/esim-viettel-dang-kich-hoat-iphone-co-wifi.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/08-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.apple.com/vi-vn/102478
+reason: Phân biệt hồ sơ đang tải, đã cài nhưng chưa đăng ký mạng và lỗi kích hoạt cần nhà mạng kiểm tra.
+intent_review: Cài eSIM cứ dừng ở trạng thái Đang kích hoạt dù đã có Wi-Fi thì xử lý ra sao?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 0564ce00718042753a7798eddebb5831ffca637367c2144d22f98e4b191e0544
+markdown_sha256: 2b101e0a51fe5a78205dab037168e85cd4df6644d387415a9a0879df1d7da689
+production_publication_status: PENDING_LIVE_CHECK
