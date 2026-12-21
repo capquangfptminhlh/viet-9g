@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tai-tep-lon-qua-4g-viettel-5g10-5g20",
+  "article_sha256": "da72688660810f2b205a70f2893b39eb51120e3d903e0e264f24e820bd6c9576",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Tải tệp 4 GB qua 4G Viettel lúc 23 giờ nên chọn 5G10 hay 5G20?",
+      "src": "/images/guides/tai-tep-lon-qua-4g-viettel-5g10-5g20.svg",
+      "h1": "Tải tệp 4 GB qua 4G Viettel lúc 23 giờ nên chọn 5G10 hay 5G20?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Tải tệp 4 GB qua 4G Viettel lúc 23 giờ nên chọn 5G10 hay 5G20?",
+      "src": "/images/guides/tai-tep-lon-qua-4g-viettel-5g10-5g20.svg",
+      "h1": "Tải tệp 4 GB qua 4G Viettel lúc 23 giờ nên chọn 5G10 hay 5G20?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
