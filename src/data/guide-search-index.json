@@ -56,7 +56,8 @@
       "goi cuoc mang",
       "viettel goi cuoc data",
       "data viettel",
-      "goi 4g viettel"
+      "goi 4g viettel",
+      "4g viettel"
     ]
   },
   {
@@ -1456,7 +1457,8 @@
       "sd90",
       "sd90 bao nhieu gb",
       "sd90 gia bao nhieu",
-      "goi sd90"
+      "goi sd90",
+      "goi 4g viettel 90k thang"
     ]
   },
   {
@@ -1663,7 +1665,8 @@
       "goi viettel 5k 1 ngay",
       "goi data viettel 1 ngay gia bao nhieu",
       "dang ky mang viettel dung 1 ngay",
-      "goi viettel 500 mb ca ky dung 1 ngay"
+      "goi viettel 500 mb ca ky dung 1 ngay",
+      "dang ky 4g viettel 1 ngay 5k"
     ]
   },
   {
@@ -1758,7 +1761,8 @@
       "tra data my viettel",
       "kttk gui 191",
       "kiem tra data viettel",
-      "kiem tra dung luong viettel"
+      "kiem tra dung luong viettel",
+      "kiem tra dung luong 4g viettel"
     ]
   },
   {
@@ -4030,7 +4034,8 @@
     "label": "Cách hủy gia hạn gói Viettel qua 191 và My Viettel",
     "terms": [
       "dung gia han qua 191",
-      "huy gia han goi viettel"
+      "huy gia han goi viettel",
+      "cach huy goi 4g viettel"
     ]
   },
   {
@@ -5404,7 +5409,8 @@
     "label": "Gói 4G Viettel không giới hạn dung lượng áp dụng cho những gì?",
     "terms": [
       "data khong gioi han",
-      "han muc toc do cao"
+      "han muc toc do cao",
+      "goi 4g viettel khong gioi han dung luong"
     ]
   },
   {
@@ -7384,7 +7390,8 @@
     "path": "/posts/goi-4g-viettel-50k-70k-mot-thang#giai-dap-2319",
     "label": "Muốn đăng ký đúng 70K một tháng thì tra SD70 hay 5G70?",
     "terms": [
-      "goi viettel 70k 1 thang"
+      "goi viettel 70k 1 thang",
+      "goi 4g viettel 1 thang 70k"
     ]
   },
   {
@@ -8733,6 +8740,13 @@
       "12c230p gia moi gb",
       "12c230p tinh ra bao nhieu tien mot ngay",
       "dung het nua dung luong 12c230p thi mot gb gia bao nhieu"
+    ]
+  },
+  {
+    "path": "/goi-cuoc/data#tinh-so-ngay",
+    "label": "Tính chi phí gói 4G Viettel cho một tháng",
+    "terms": [
+      "goi 4g viettel 1 thang"
     ]
   }
 ]

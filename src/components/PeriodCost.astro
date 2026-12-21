@@ -1,0 +1,103 @@
+---
+import type { VerifiedPackage } from '../data/verified-package';
+import { reviewedBasis } from '../lib/reviewed-cost';
+import { comparePeriods } from '../lib/period-cost';
+interface Props { plans: VerifiedPackage[] }
+const rows = Astro.props.plans.flatMap(plan => {
+  const reviewed = reviewedBasis(plan);
+  if (!reviewed) return [];
+  const {code, days, quota, price, path} = reviewed;
+  return [{ code, days, quota, price, path }];
+});
+const price = (n:number) => n.toLocaleString('vi-VN') + 'đ';
+const month = comparePeriods(rows,30,70000);
+const day = comparePeriods(rows,1,5000);
+const cheapest = month[0];
+const week = month.find(p=>p.days === 7 && p.price === 70000);
+const monthly = month.find(p=>p.days === 30 && p.price === 90000);
+const one = day.find(p=>p.days === 1 && p.price === 5000);
+---
+{cheapest && (
+  <section id="tinh-so-ngay" class="mx-auto my-6 max-w-5xl scroll-mt-28 px-4" aria-labelledby="tinh-so-ngay-title">
+    <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+      <h2 id="tinh-so-ngay-title" class="text-xl font-black text-slate-900">Dùng 4G Viettel trong một tháng hết bao nhiêu tiền?</h2>
+      <p class="mt-3 leading-7">Với 30 ngày liên tiếp, phương án có tổng tiền thấp nhất trong {rows.length} gói data đã đối chiếu là
+        <a href={cheapest.path}>{cheapest.code}</a> với <strong>{price(cheapest.total)}</strong> cho {cheapest.count} kỳ.
+        Kết quả chỉ so tiền gói. Hãy xem dung lượng có đủ cho từng ngày hay không.</p>
+      {week && monthly && <p class="mt-3 leading-7">
+        Nếu bạn tìm gói 70K một tháng, lưu ý <a href={week.path}>{week.code}</a> có hạn {week.days} ngày.
+        Để dùng 30 ngày với riêng mã này cần {week.count} kỳ, tổng {price(week.total)}.
+        Với 90K, <a href={monthly.path}>{monthly.code}</a> có {monthly.quota} trong {monthly.days} ngày.
+        <a href="/posts/goi-4g-viettel-50k-70k-mot-thang">Cách kiểm tra ưu đãi tháng cho SIM của bạn</a>.
+      </p>}
+      {one && <p class="mt-3 leading-7">Chỉ dùng hôm nay với 5K? <a href={one.path}>{one.code}</a> có {one.quota}.
+        Hãy xem <a href="/posts/st5k-hay-5g10-mot-ngay">giờ hết hạn của gói một ngày</a> nếu bạn cần mạng qua nửa đêm.</p>}
+      <form id="du-toan" data-plans={JSON.stringify(rows)} hidden class="mt-5 rounded-xl bg-slate-50 p-4">
+        <div class="grid gap-3 sm:grid-cols-2">
+          <label>Số ngày cần mạng
+            <input id="so-ngay-dung" type="number" min="1" max="365" step="1" inputmode="numeric" required value="30" />
+          </label>
+          <label>Ngân sách cả đợt (đồng)
+            <input id="tien-du-kien" type="number" min="0" max="999999999" step="1" inputmode="numeric" required value="70000" />
+          </label>
+        </div>
+        <p role="status" id="tong-du-toan" class="mt-4 font-bold text-slate-900"></p>
+        <ol id="ket-qua-du-toan" class="mt-2 grid gap-2"></ol>
+      </form>
+      <p class="mt-4 text-sm leading-6 text-slate-600">Cách tính cho mỗi mã là làm tròn lên số kỳ cần mua, rồi nhân với giá một kỳ. Ví dụ giả định bạn bắt đầu từ đầu ngày, đủ điều kiện mua liên tiếp và giá giữ nguyên. Chưa tính phí ngoài gói. Hãy kiểm tra giờ hết hạn, gia hạn và ưu đãi trong ứng dụng Viettel trước khi mua.</p>
+      <p class="mt-3 flex flex-wrap gap-x-6"><a class="inline-flex min-h-12 items-center" href="/goi-cuoc#uoc-tinh-data">Ước tính GB cần mỗi ngày</a><a class="inline-flex min-h-12 items-center" href="/ve-chung-toi#bang-chi-phi">Đối chiếu nguồn và tải bảng giá</a></p>
+    </div>
+  </section>
+)}
+<style>
+  #tinh-so-ngay :global(a) {color:#991b1b;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+  label {font-size:.9rem;font-weight:600;min-width:0}
+  input {display:block;min-height:48px;width:100%;margin-top:6px;padding:8px 12px;font-size:1rem;background:white;border:1px solid #64748b;border-radius:8px}
+  #ket-qua-du-toan :global(a) {display:grid;gap:4px;padding:12px;line-height:1.5;min-height:48px;background:white;border:1px solid #e2e8f0;border-radius:10px;text-decoration:none}
+  #ket-qua-du-toan :global(a:hover) {border-color:#991b1b}
+  #ket-qua-du-toan :global(strong) {display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between}
+  #ket-qua-du-toan :global(b) {text-decoration:underline;text-underline-offset:3px}
+  #ket-qua-du-toan :global(small) {font-size:.875rem;color:#475569;font-weight:500}
+</style>
+<script>
+  import {comparePeriods, type PeriodPlan} from '../lib/period-cost';
+  const form=document.querySelector<HTMLFormElement>('#du-toan');
+  if (form) {
+    const plans:PeriodPlan[]=JSON.parse(form.dataset.plans!);
+    const days=form.querySelector<HTMLInputElement>('#so-ngay-dung')!;
+    const budget=form.querySelector<HTMLInputElement>('#tien-du-kien')!;
+    const summary=form.querySelector('#tong-du-toan')!;
+    const list=form.querySelector('#ket-qua-du-toan')!;
+    const money=(n:number)=>n.toLocaleString('vi-VN')+'đ';
+    function refresh() {
+      list.replaceChildren();
+      if (!days.validity.valid || !budget.validity.valid) {
+        summary.textContent='Nhập số ngày nguyên từ 1 đến 365 và ngân sách nguyên từ 0 đến 999.999.999 đồng.';
+        return;
+      }
+      const results=comparePeriods(plans,days.valueAsNumber,budget.valueAsNumber);
+      const within=results.filter(p=>p.balance>=0);
+      const shortlist=(within.length ? within : results).slice(0,3);
+      summary.textContent=within.length
+        ? within.length+' trong '+results.length+' gói nằm trong ngân sách. Hiển thị '+shortlist.length+' phương án ít tốn tiền nhất.'
+        : 'Chưa có gói trong ngân sách. Cần thêm ít nhất '+money(-results[0].balance)+'.';
+      for (const p of shortlist) {
+        const li=document.createElement('li'), a=document.createElement('a');
+        a.href=p.path;
+        const headline=document.createElement('strong'), code=document.createElement('b');
+        code.textContent=p.code;
+        headline.append(code,money(p.total));
+        const quota=document.createElement('small'), cost=document.createElement('small');
+        quota.textContent=p.quota+' · '+p.days+' ngày/kỳ';
+        cost.textContent=p.count+' kỳ × '+money(p.price)+(p.unused ? ' (dư '+p.unused+' ngày)' : '');
+        a.append(headline,quota,cost);
+        li.appendChild(a);
+        list.appendChild(li);
+      }
+    }
+    form.addEventListener('input',refresh);
+    form.addEventListener('submit',e=>{e.preventDefault();refresh()});
+    refresh();
+    form.hidden=false;
+  }
+</script>

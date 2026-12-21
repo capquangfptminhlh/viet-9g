@@ -11,6 +11,7 @@ import PracticalAnswers from '../../components/PracticalAnswers.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { packageHubs } from '../../data/package-hubs';
 import { getPackageRoutes } from '../../data/package-routes';
+import { reviewedBasis } from '../../lib/reviewed-cost';
 
 const title = 'Gói cước Viettel 4G/5G: Data, Combo, Mạng Xã Hội';
 const description = 'Tra cứu giá gói cước Viettel 4G, 5G theo số ngày sử dụng. So sánh data mỗi ngày, dung lượng cả kỳ và chi phí trước khi đăng ký.';
@@ -90,6 +91,11 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
             <p class="mt-1 text-sm text-slate-700">{pkg.dataPerDay ?? (pkg.dataAllowance + '/kỳ')}</p>
             <p class="mt-1 text-xs text-slate-600">Đối chiếu {formatDate.format(new Date(pkg.updatedAt))}</p>
             <p class="mt-2 text-sm text-slate-700">SMS đại lý · <strong>{buildSmsSyntax(pkg.code)} gửi {SMS_NUMBER}</strong></p>
+            {reviewedBasis(pkg) && (
+              <a href={'/goi-cuoc/' + pkg.id + '#chi-phi-data'} class="inline-flex min-h-12 items-center text-sm font-semibold text-red-800 underline underline-offset-4">
+                Tính chi phí mỗi GB của {pkg.code}
+              </a>
+            )}
           </div>
           ))}
           </div>

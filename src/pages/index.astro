@@ -6,8 +6,11 @@ import { getVerifiedPackages } from '../data/verified-package';
 import { getCollection } from 'astro:content';
 import { isPrimaryGuide } from '../data/guide-redirects.mjs';
 import { newestPostsFirst } from '../lib/editorial-order';
+import { reviewedBasis } from '../lib/reviewed-cost';
 
 const packages = getVerifiedPackages(loadPackageCatalog());
+const hasCosts = packages.some(p=>reviewedBasis(p));
+const hasEstimate = packages.some(p=>p.category === 'data' && reviewedBasis(p));
 const latestPosts = newestPostsFirst((await getCollection('posts')).filter(isPrimaryGuide)).slice(0, 3).map((entry) => ({
   slug: entry.slug,
   title: entry.data.title ?? entry.body?.match(/^#\s+(.+)$/m)?.[1] ?? entry.slug.replace(/-/g, ' '),
@@ -15,12 +18,12 @@ const latestPosts = newestPostsFirst((await getCollection('posts')).filter(isPri
 }));
 ---
 <BaseLayout
-  title="Gói cước Viettel 4G/5G – Tra cứu data, gọi và combo"
-  description="Chọn gói cước Viettel theo nhu cầu dùng data, gọi điện hoặc mạng xã hội. Xem cách kiểm tra dung lượng, phút gọi, gia hạn và ưu đãi dành cho thuê bao."
+  title="Các gói cước Viettel 4G/5G – Tra giá, data và phút gọi"
+  description="Tra các gói cước Viettel theo số ngày và ngân sách. So sánh GB mỗi ngày, data cả kỳ và phút gọi. Kiểm tra gói đang dùng trước khi đăng ký."
   canonical="/"
 >
   {packages.length ? (
-    <HomeApp packages={packages} latestPosts={latestPosts} client:load />
+    <HomeApp packages={packages} latestPosts={latestPosts} hasCosts={hasCosts} hasEstimate={hasEstimate} client:load />
   ) : (
     <HomeApp packages={packages} latestPosts={latestPosts} />
   )}

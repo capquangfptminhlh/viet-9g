@@ -89,7 +89,9 @@ describe('homepage verified package source', () => {
     const page = fs.readFileSync(path.join(root, 'src/pages/index.astro'), 'utf8');
 
     expect(page).toMatch(/const\s+packages\s*=\s*getVerifiedPackages\s*\(\s*loadPackageCatalog\s*\(\s*\)\s*\)/);
-    expect(page).toMatch(/<HomeApp\s+packages=\{packages\}\s+latestPosts=\{latestPosts\}\s+client:load\s*\/>/);
+    expect(page).toContain('const hasCosts = packages.some(p=>reviewedBasis(p))');
+    expect(page).toContain("const hasEstimate = packages.some(p=>p.category === 'data' && reviewedBasis(p))");
+    expect(page).toMatch(/<HomeApp\s+packages=\{packages\}\s+latestPosts=\{latestPosts\}\s+hasCosts=\{hasCosts\}\s+hasEstimate=\{hasEstimate\}\s+client:load\s*\/>/);
   });
 
   it('uses neutral independent-site defaults for BaseLayout metadata and Open Graph', () => {

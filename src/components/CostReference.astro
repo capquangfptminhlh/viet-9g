@@ -1,0 +1,62 @@
+---
+import { getPackageRoutes } from '../data/package-routes';
+import { costCsv, reviewedBasis, type CostRow } from '../lib/reviewed-cost';
+
+const rows = getPackageRoutes().map(reviewedBasis).filter((x): x is CostRow => x !== null)
+  .sort((a, b) => a.days - b.days || a.price - b.price || a.code.localeCompare(b.code));
+const periods = [...new Set(rows.map(r => r.days))];
+const dates = new Set(rows.map(r => r.checkedVN));
+const file = 'data:text/csv;charset=utf-8,' + encodeURIComponent(costCsv(rows, Astro.site!));
+const fmt = (n: number) => n.toLocaleString('vi-VN', { maximumFractionDigits: 4 });
+const sample = rows.find(r => r.days === 30 && r.daily);
+---
+{rows.length > 0 && (
+  <section id="bang-chi-phi" class="scroll-mt-28 border-t border-slate-200 pt-6" aria-labelledby="tieu-de-chi-phi">
+    <h2 id="tieu-de-chi-phi" class="mb-3 text-xl font-bold text-red-700">Chi phí mỗi ngày và mỗi GB của {rows.length} gói Viettel</h2>
+    <p>TraCuuGoiCuoc.com đối chiếu giá trả trước, số ngày và hạn mức với từng trang gói của Viettel{dates.size === 1 && ' ngày ' + rows[0].checkedVN}. Chọn chu kỳ để so sánh các gói cùng thời hạn. Mở mã gói để xem nguồn và thử mức dùng của bạn.</p>
+    <div class="my-4 rounded-xl bg-slate-50 p-4 text-sm leading-6">
+      <h3 class="font-bold text-slate-900">Cách tính chi phí bình quân</h3>
+      <p class="mt-1">Chia giá gói cho số ngày để tính chi phí một ngày, hoặc chia cho số GB thực dùng để tính chi phí một GB. Kết quả làm tròn đến đồng. Với gói cấp theo ngày, mức dùng hết giả định bạn dùng đủ hạn mức từng ngày. Gói cấp theo kỳ chỉ tính dung lượng một lần. Bảng quy đổi 1 GB bằng 1.000 MB.</p>
+      {sample && <p class="mt-2">Ví dụ, <a class="font-semibold text-red-800 underline" href={sample.path}>{sample.code}</a> có giá {fmt(sample.price)} đồng cho {sample.days} ngày. Dùng đủ {fmt(sample.daily!)} GB mỗi ngày thì cả kỳ dùng {fmt(sample.gb)} GB, bình quân <strong>{fmt(sample.perGB)} đồng/GB</strong>. Nếu chỉ dùng {fmt(sample.gb / 2)} GB trong kỳ, chi phí tăng lên <strong>{fmt(sample.halfPerGB)} đồng/GB</strong> dù giá gói giữ nguyên.</p>}
+      <p class="mt-2">Phép tính dùng toàn bộ giá gói, chưa trừ giá trị phút gọi hoặc dịch vụ đi kèm. Cước phát sinh và khả năng đăng ký phụ thuộc vào điều kiện Viettel áp dụng cho từng thuê bao.</p>
+    </div>
+    <a id="tai-bang-chi-phi" download="chi-phi-goi-viettel.csv" href={file} class="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-4 font-semibold text-white hover:bg-red-800">Tải bảng chi phí (CSV)</a>
+    <p class="my-3 text-sm leading-6 text-slate-600">Tệp có ngày đối chiếu, nguồn Viettel và đường dẫn đến phép tính của từng gói. Khi trích dẫn, hãy ghi rõ ngày đối chiếu và tỷ lệ data sử dụng.</p>
+    {periods.map(days => {
+      const group = rows.filter(r => r.days === days);
+      return (
+        <details class="group border-t border-slate-200">
+          <summary class="min-h-12 cursor-pointer py-3 font-semibold text-slate-900 group-open:text-red-800">{days} ngày · {group.length} gói</summary>
+          <table class="mb-4 w-full table-fixed text-right text-sm leading-5 tabular-nums sm:text-base">
+            <caption class="sr-only">Chi phí bình quân của các gói {days} ngày, đơn vị đồng</caption>
+            <thead class="bg-slate-100 text-slate-700">
+              <tr>
+                <th scope="col" class="w-2/5 py-2 pl-2 text-left">Gói và giá<br />trả trước</th>
+                <th scope="col" class="px-1">Đồng/<wbr/>ngày</th>
+                <th scope="col" class="w-[36%] pr-2">Đồng/GB<br />theo mức dùng</th>
+              </tr>
+            </thead>
+            <tbody>
+              {group.map(r => (
+                <tr data-plan={r.code} class="border-b border-slate-100">
+                  <th scope="row" class="p-2 text-left font-normal">
+                    <a class="inline-flex min-h-12 flex-col justify-center" href={r.path}>
+                      <span class="break-words font-bold text-red-800 underline underline-offset-2">{r.code}</span>
+                      <span>{fmt(r.price)} đ</span>
+                    </a>
+                    <span class="block text-xs text-slate-600 sm:text-sm">{r.quota}{!r.daily && '/kỳ'}</span>
+                  </th>
+                  <td class="px-1 font-semibold">{fmt(r.perDay)}</td>
+                  <td class="pr-2">
+                    <span class="flex flex-wrap items-baseline justify-end gap-x-1 font-semibold sm:gap-x-3"><span class="text-xs font-normal">100%</span>{fmt(r.perGB)}</span>
+                    <span class="flex flex-wrap items-baseline justify-end gap-x-1 text-slate-600 sm:gap-x-3"><span class="text-xs">50%</span>{fmt(r.halfPerGB)}</span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </details>
+      );
+    })}
+  </section>
+)}

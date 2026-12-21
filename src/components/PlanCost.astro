@@ -1,29 +1,50 @@
 ---
 import type { VerifiedPackage } from '../data/verified-package';
-import { prepaidBasis, costAtUsage } from '../lib/plan-cost';
-import { reviewedCatalog } from '../lib/plan-review';
-import review from '../data/plan-source-review.json';
+import { planCitation, reviewedBasis } from '../lib/reviewed-cost';
 
 interface Props { plan:VerifiedPackage }
 const {plan} = Astro.props;
-const basis = reviewedCatalog && review.checks.some(c=>c.verified && c.url===plan.sourceUrl &&
-  c.price===plan.priceVnd && c.days===plan.durationDays && c.quota===plan.dataLimit) ? prepaidBasis(plan) : null;
+const basis = reviewedBasis(plan);
 const fmt=(n:number)=>n.toLocaleString('vi-VN',{maximumFractionDigits:4});
 ---
 {basis && (
   <section id="chi-phi-data" class="mx-auto my-6 max-w-3xl scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 text-left sm:p-6" aria-labelledby="chi-phi-heading">
     <h2 id="chi-phi-heading" class="text-xl font-bold text-slate-900">{plan.code} tính ra bao nhiêu tiền mỗi ngày và mỗi GB?</h2>
-    <p class="mt-2 leading-7 text-slate-700">Giá trả trước {fmt(basis.price)} đồng cho {basis.days} ngày, bình quân <strong>{fmt(basis.perDay)} đồng/ngày</strong>. {basis.daily ? 'Mỗi ngày được cấp '+fmt(basis.daily)+' GB. Dùng hết từng ngày thì cả kỳ sử dụng được '+fmt(basis.gb)+' GB.' : 'Cả kỳ có '+fmt(basis.gb)+' GB dùng chung.'} Nếu dùng hết, chi phí bình quân khoảng <strong>{fmt(costAtUsage(basis.price,basis.gb,100)!.perGB)} đồng/GB</strong>.</p>
+    <p class="mt-2 leading-7 text-slate-700">Giá trả trước {fmt(basis.price)} đồng cho {basis.days} ngày, bình quân <strong>{fmt(basis.perDay)} đồng/ngày</strong>. {basis.daily ? 'Mỗi ngày được cấp '+fmt(basis.daily)+' GB. Dùng hết từng ngày thì cả kỳ sử dụng được '+fmt(basis.gb)+' GB.' : 'Cả kỳ có '+fmt(basis.gb)+' GB dùng chung.'} Nếu dùng hết, chi phí bình quân khoảng <strong>{fmt(basis.perGB)} đồng/GB</strong>.</p>
     <div id="ti-le-data" hidden data-gb={basis.gb} data-price={basis.price} class="mt-4 rounded-xl bg-slate-50 p-4">
       <label for="phan-tram-data" class="flex flex-wrap justify-between gap-1 font-semibold">Tỷ lệ data thực dùng trong kỳ <span id="ty-le"></span></label>
       <input type="range" id="phan-tram-data" class="min-h-11 w-full accent-red-700" min="1" max="100" step="1" value="50" />
       <p id="tien-moi-gb" role="status" class="font-semibold text-teal-800"></p>
     </div>
     <p class="mt-3 text-sm leading-6 text-slate-600">Quy đổi 1 GB bằng 1.000 MB để so sánh. Phép tính lấy toàn bộ tiền gói chia cho lượng data dùng, chưa tách giá trị của phút gọi và dịch vụ kèm theo. Đây là chi phí bình quân, không phải cước phát sinh. <a class="text-red-800 underline" href={plan.sourceUrl}>Xem điều kiện tại Viettel</a>.</p>
+    <div class="mt-4 border-t border-slate-200 pt-4">
+      <h3 class="font-bold text-slate-900">Trích dẫn chi phí gói {plan.code}</h3>
+      <p id="nguon-goi-text" class="mt-2 select-all break-words text-sm leading-6 text-slate-700">{planCitation(basis, Astro.site!)}</p>
+      <div class="mt-3 flex flex-wrap items-center gap-x-5">
+        <button hidden id="sao-chep-nguon" type="button" class="min-h-12 cursor-pointer rounded-lg border border-red-700 px-4 font-semibold text-red-800 hover:bg-red-50">Sao chép trích dẫn</button>
+        <a class="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4" href="/ve-chung-toi#bang-chi-phi">Xem cách tính và tải bảng so sánh</a>
+      </div>
+      <p id="nguon-goi-status" role="status" class="text-sm font-semibold text-teal-800"></p>
+    </div>
   </section>
 )}
 <script>
   import {costAtUsage} from '../lib/plan-cost';
+  const copy = document.querySelector<HTMLButtonElement>('#sao-chep-nguon');
+  const citation = document.getElementById('nguon-goi-text');
+  const feedback = document.getElementById('nguon-goi-status');
+  if (copy && citation && feedback) {
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.textContent!.trim());
+        feedback.textContent = 'Đã sao chép trích dẫn kèm đường dẫn đến trang gói.';
+      } catch {
+        window.getSelection()?.selectAllChildren(citation);
+        feedback.textContent = 'Trình duyệt chặn sao chép tự động. Hãy sao chép đoạn trích dẫn ở trên.';
+      }
+    });
+  }
   const box=document.querySelector<HTMLElement>('#ti-le-data');
   if (box) {
     const range=box.querySelector<HTMLInputElement>('#phan-tram-data')!;

@@ -10,11 +10,13 @@ import Footer from './Footer';
 import PackageModal from './PackageModal';
 
 interface HomeAppProps {
+  hasCosts?: boolean;
+  hasEstimate?: boolean;
   packages: VerifiedPackage[];
   latestPosts: { slug: string; title: string; dateLabel: string }[];
 }
 
-export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
+export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }: HomeAppProps) {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [selectedPkgId, setSelectedPkgId] = useState<string | null>(null);
@@ -45,7 +47,9 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
               Gói cước Viettel 4G/5G: tra cứu data, combo và gói mạng xã hội
             </h1>
             <p className="mt-3 max-w-4xl text-pretty text-sm leading-6 text-slate-600 sm:text-base">
-              Nếu chủ yếu dùng Internet, hãy so sánh dung lượng mỗi ngày của gói data. Nếu thường gọi điện, hãy xem thêm số phút nội mạng và ngoại mạng trong gói combo. Trước khi đăng ký, kiểm tra ưu đãi dành cho số của bạn trên My Viettel.
+              <a className="font-semibold text-red-800 underline underline-offset-4" href="/posts/goi-cuoc-data-la-gi">Gói cước data</a> cho phép bạn dùng Internet di động với dung lượng và thời hạn đã định.
+              {' '}Để chọn gói 4G Viettel, hãy xem bạn cần mạng trong bao nhiêu ngày rồi so số GB được cấp mỗi ngày hoặc cả kỳ.
+              {' '}Nếu thường gọi điện, hãy kiểm tra thêm số phút nội mạng và ngoại mạng của gói combo.
             </p>
             <nav className="mt-5 flex flex-wrap gap-2" aria-label="Nhóm gói cước Viettel chính">
               <a href="/goi-cuoc" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Tất cả gói cước</a>
@@ -55,7 +59,10 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
               <a href="/goi-cuoc/combo" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói combo</a>
               <a href="/goi-cuoc/chu-ky-dai" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 hover:text-red-700">Chu kỳ dài</a>
             </nav>
-            {packages.length > 0 && <a href="#goi-cuoc" className="mt-4 inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white">So sánh {packages.length} gói cước</a>}
+            {packages.length > 0 && <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1">
+              <a href="#goi-cuoc" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white">So sánh {packages.length} gói cước</a>
+              {hasEstimate && <a href="/goi-cuoc/data#tinh-so-ngay" className="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4">Tính tiền data cho số ngày cần dùng</a>}
+            </div>}
             {latestPosts[0] && (
               <div className="mt-5 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm" aria-label="Bài mới nhất">
                 <span className="font-bold text-slate-700">Bài mới nhất{latestPosts[0].dateLabel ? ` · ${latestPosts[0].dateLabel}` : ''}:</span>
@@ -73,6 +80,7 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
             <p className="mt-2 text-sm leading-6 text-slate-600">Số dư tài khoản, dung lượng còn lại và thời hạn gói là ba thông tin khác nhau. Chọn mục bạn cần kiểm tra.</p>
             <div className="mt-4 flex flex-wrap gap-3">
               <a href="/goi-cuoc#chon-theo-nhu-cau" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Chọn gói 4G theo giá, GB và số ngày</a>
+              {hasCosts && <a href="/ve-chung-toi#bang-chi-phi" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tải bảng chi phí theo ngày và GB</a>}
               <a href="/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra gói cước đang dùng</a>
               <a href="/goi-cuoc#ma-can-kiem-tra" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tra cứu mã gói cũ</a>
               <a href="/tin-tuc#hoi-dap" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Hỏi đáp về gói cước và SIM</a>
