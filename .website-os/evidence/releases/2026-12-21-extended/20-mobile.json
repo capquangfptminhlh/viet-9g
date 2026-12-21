@@ -1,0 +1,32 @@
+{
+  "path": "/posts/gmail-android-chi-nhan-thu-khi-mo-ung-dung-4g",
+  "article_sha256": "f1c41710ce097406043c89a47eaa498c128a2269a5143334f3c280bb15b5925f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Gmail chỉ nhận thư khi mở ứng dụng trên 4G Viettel, sửa thế nào?",
+      "src": "/images/guides/gmail-android-chi-nhan-thu-khi-mo-ung-dung-4g.svg",
+      "h1": "Gmail chỉ nhận thư khi mở ứng dụng trên 4G Viettel, sửa thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Gmail chỉ nhận thư khi mở ứng dụng trên 4G Viettel, sửa thế nào?",
+      "src": "/images/guides/gmail-android-chi-nhan-thu-khi-mo-ung-dung-4g.svg",
+      "h1": "Gmail chỉ nhận thư khi mở ứng dụng trên 4G Viettel, sửa thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
