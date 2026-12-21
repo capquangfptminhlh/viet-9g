@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: laptop không thấy Wi-Fi điện thoại
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/laptop-khong-thay-wifi-dien-thoai
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/laptop-khong-thay-wifi-dien-thoai.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/18-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.apple.com/vi-vn/119837
+reason: Đối chiếu khả năng nhận băng tần, tên mạng và chế độ tương thích với thiết bị cần kết nối.
+intent_review: Laptop không thấy tên điểm phát Wi-Fi từ điện thoại trong khi máy khác vẫn thấy thì làm gì?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 8d7da9fb37b7148fc51dd0bbb09e08fc570f3677660a0f5c24a125ec30ec2d5a
+markdown_sha256: 2145b58c61cfb8c73c8cdc47ccfcd1466796a7d33be6c9de8c04b06d9fda269f
+production_publication_status: PENDING_LIVE_CHECK
