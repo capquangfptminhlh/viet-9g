@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: kiểm tra ngày hết hạn gói 4G Viettel
+primary_keyword: tra cứu lịch sử cuộc gọi Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/kiem-tra-ngay-het-han-goi-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/tra-cuu-lich-su-cuoc-goi-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/kiem-tra-ngay-het-han-goi-4g-viettel.svg
+image_path: /images/guides/tra-cuu-lich-su-cuoc-goi-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/10-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/11-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://shop.viettel.vn/tin-tuc/chi-tiet/huong-dan-kiem-tra-ngay-het-han-cua-goi-cuoc-data-viettel/10455428
+- https://098.viettel.vn/tin-tuc/chi-tiet/tra-cuu-lich-su-cuoc-goi-sieu-tien-loi-tren-my-viettel-ban-da-biet/18786624
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-tra-cuu-cuoc-tren-my-viettel-don-gian-nhat/19884476
 - https://www.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
-reason: Xem hạn gói trên ứng dụng hoặc website Viettel khi đã xóa tin nhắn. Đọc đúng ngày của gói chính, gói mua thêm và mốc cấp data trong ngày.
-intent_review: Làm sao kiểm tra ngày hết hạn gói 4G Viettel khi mất tin nhắn?
+reason: Tìm thời lượng và cước của từng cuộc gọi trên SIM Viettel. Đối chiếu với phút nội mạng, ngoại mạng và quy định của gói kèm data đang dùng.
+intent_review: Tra cứu lịch sử cuộc gọi Viettel để kiểm tra cước combo thế nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 0d7682d87f8c3ddd239c935614fead98519c0110a418e57e5c12be3b17a92830
-markdown_sha256: cc76aab41d403a1937aa7201e6492970ce134d206936ac68611f7e0b7f41a865
+article_sha256: 9cb646247355e945bbec6d40d62d9c3d1994535d0d19cff5297e7a83cf6e3777
+markdown_sha256: 95545ee0dec40d99d1cf4cb551e1ead6371fa83818db100f4b2028c60df61017
 production_publication_status: PENDING_LIVE_CHECK
