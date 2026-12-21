@@ -1,0 +1,32 @@
+{
+  "path": "/posts/android-khong-gui-duoc-anh-mms-viettel",
+  "article_sha256": "a51186511dab23b9c88af0ca4cd75b2995cca089a7f823f472f703b9a7049d98",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Android gửi SMS được nhưng gửi ảnh MMS bằng SIM Viettel lại lỗi?",
+      "src": "/images/guides/android-khong-gui-duoc-anh-mms-viettel.svg",
+      "h1": "Android gửi SMS được nhưng gửi ảnh MMS bằng SIM Viettel lại lỗi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Android gửi SMS được nhưng gửi ảnh MMS bằng SIM Viettel lại lỗi?",
+      "src": "/images/guides/android-khong-gui-duoc-anh-mms-viettel.svg",
+      "h1": "Android gửi SMS được nhưng gửi ảnh MMS bằng SIM Viettel lại lỗi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

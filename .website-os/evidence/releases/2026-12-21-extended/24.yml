@@ -1,0 +1,31 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: Android không gửi được ảnh MMS Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/android-khong-gui-duoc-anh-mms-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/android-khong-gui-duoc-anh-mms-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/24-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.google.com/messages/answer/9077245?hl=vi
+reason: Phân biệt tin văn bản với MMS và RCS trên Google Tin nhắn. Kiểm tra kết nối dữ liệu, hỗ trợ của thuê bao và cài đặt trước khi thử gửi ảnh lại.
+intent_review: Android gửi SMS được nhưng gửi ảnh MMS bằng SIM Viettel lại lỗi?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: a51186511dab23b9c88af0ca4cd75b2995cca089a7f823f472f703b9a7049d98
+markdown_sha256: d68db39a114897f4f5125be2ca653e8c66a314ad924f06931090059aabb1f2f8
+production_publication_status: PENDING_LIVE_CHECK
