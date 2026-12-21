@@ -2,6 +2,7 @@
 import { getPackageRoutes } from '../data/package-routes';
 import { loadPackageCatalog } from '../data/package-catalog';
 import { resolveGuideLink } from '../lib/guide-links';
+import { readerCopy } from '../lib/article-reader-copy';
 
 const catalog = loadPackageCatalog();
 const current = new Set(getPackageRoutes(catalog).map(p => p.id.toLowerCase()));
@@ -15,7 +16,7 @@ const localized = raw.replace(
     'đ cho ' + days + ' ngày, với ' + daily.replace('.', ',') + ' GB mỗi ngày. ' +
     'Xem nguồn cuối bài để đối chiếu các quyền lợi đi kèm tại thời điểm đó.</li>',
 );
-const html = localized.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, '').replace(/(<(?:a|img)\b[^>]*?\s(?:href|src)=")([^"]+)"/gi,
+const html = readerCopy(localized).replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, '').replace(/(<(?:a|img)\b[^>]*?\s(?:href|src)=")([^"]+)"/gi,
   (_whole, attr, url) => attr + resolveGuideLink(url, current) + '"');
 ---
 <Fragment set:html={html} />

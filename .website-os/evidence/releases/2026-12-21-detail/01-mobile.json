@@ -1,0 +1,32 @@
+{
+  "path": "/posts/so-sanh-6sd100-va-12sd100-viettel",
+  "article_sha256": "e214c59ea582591b11b4966f520e8e40aaef070ae095a2de547746d1fe50b46b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?",
+      "src": "/images/guides/so-sanh-6sd100-va-12sd100-viettel.svg",
+      "h1": "Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?",
+      "src": "/images/guides/so-sanh-6sd100-va-12sd100-viettel.svg",
+      "h1": "Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

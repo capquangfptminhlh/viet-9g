@@ -3,6 +3,7 @@ import PlanHelp from '../../components/PlanHelp.astro';
 import PackageHub from '../../components/PackageHub';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import PracticalAnswers from '../../components/PracticalAnswers.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPackageHub, getPackageHubPaths, groupPackagesForHub } from '../../data/package-hubs';
 import { getPackageRoutes } from '../../data/package-routes';
@@ -39,6 +40,7 @@ const itemListJsonLd = {
   <main>
     <PackageHub hub={hub} packages={packages} />
     <PlanHelp path={'/goi-cuoc/'+hub.slug} />
+    <PracticalAnswers path={'/goi-cuoc/'+hub.slug} />
   </main>
   <Footer />
 </BaseLayout>

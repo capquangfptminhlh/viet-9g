@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: đăng ký 4G Viettel trả sau cuối tháng
-primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-tra-sau-cuoi-thang
+primary_keyword: so sánh 6SD100 và 12SD100 Viettel
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-6sd100-va-12sd100-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/dang-ky-4g-viettel-tra-sau-cuoi-thang.svg
+image_path: /images/guides/so-sanh-6sd100-va-12sd100-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-gaps/08-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/01-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,13 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
-- https://www.viettel.vn/vx/di-dong/goi-data/SD150
-- https://www.viettel.vn/vx/di-dong/goi-data/SD90
-- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
-reason: Làm rõ mốc ngày 21 cho một số gói trả sau và cách kiểm tra hóa đơn kỳ đầu.
-intent_review: Đăng ký 4G Viettel trả sau cuối tháng tính cước thế nào?
-scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: d1d402b1eccf4faca4c8cd832989ff679a6181591af588c100d5722acaf1cc1d
-markdown_sha256: 14338f928aa3bb168fcaefa9c5c534f5c382646c8d1761657c4dc3b15a1245c3
+- https://www.viettel.vn/vx/di-dong/goi-data/6SD100
+- https://www.viettel.vn/vx/di-dong/goi-data/12SD100
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+reason: So tiền phải trả ngay với chi phí thực tế khi lịch sáu tháng dài hơn 180 ngày.
+intent_review: Chỉ cần 2 GB mỗi ngày trong sáu tháng, chọn 6SD100 hay 12SD100?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: e214c59ea582591b11b4966f520e8e40aaef070ae095a2de547746d1fe50b46b
+markdown_sha256: c42ae6a6f1a6060bab7a8e73814de9b7ce9639c9831fa6e5e68cdded51789b08
 production_publication_status: PENDING_LIVE_CHECK

@@ -1,4 +1,6 @@
 ---
+import { planQuestions } from '../lib/plan-details-qa';
+import practical from '../data/practical-answers.json';
 import followups from '../data/guide-followups.json';
 import sales from '../data/plan-answers.json';
 import { availableAnswer } from '../lib/plan-match';
@@ -7,6 +9,12 @@ import { getPackageRoutes } from '../data/package-routes';
 import answers from '../data/guide-answers.json';
 const active = new Set(getPackageRoutes().map(p=>p.sourceUrl));
 const extra = [
+  ...practical.filter(q=>reviewedCatalog || !q.sources.some(s=>s.includes('/goi-data/')))
+    .map(q=>({label:q.question,href:q.path+'#'+q.id})),
+  ...getPackageRoutes().flatMap(plan=>planQuestions(plan).map(q=>({
+    label:q.question.includes(plan.code) ? q.question : plan.code+' · '+q.question,
+    href:'/goi-cuoc/'+plan.id+'#'+q.id
+  }))),
   ...followups.map(q=>({label:q.question, href:'/posts/'+q.slug+'#'+q.id})),
   ...sales.filter(q=>reviewedCatalog && availableAnswer(q.sources, active)).map(q=>({label:q.question,href:q.path+'#'+q.id})),
 ];
