@@ -1,0 +1,32 @@
+{
+  "path": "/posts/st5k-hay-5g10-mot-ngay",
+  "article_sha256": "9efd45d272d32e0ae16a176aa458b59b03d63ac3084736700a44a0cbcb984603",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "ST5K hay 5G10 khi chỉ cần 4G Viettel đến tối?",
+      "src": "/images/guides/st5k-hay-5g10-mot-ngay.svg",
+      "h1": "ST5K hay 5G10 khi chỉ cần 4G Viettel đến tối?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "ST5K hay 5G10 khi chỉ cần 4G Viettel đến tối?",
+      "src": "/images/guides/st5k-hay-5g10-mot-ngay.svg",
+      "h1": "ST5K hay 5G10 khi chỉ cần 4G Viettel đến tối?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
