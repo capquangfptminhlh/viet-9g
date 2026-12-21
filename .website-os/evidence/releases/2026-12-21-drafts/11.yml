@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: so sánh 5g29 và 5g50 viettel khi đi công tác
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-5g29-5g50-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/so-sanh-5g29-5g50-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/11-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G29
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+reason: Dự toán hai nhóm cuộc gọi của nhân viên đi thị trường và tính điểm hòa vốn khi thiếu phút ngoại mạng.
+intent_review: Đi công tác gọi nhiều nên chọn 5G29 hay 5G50 Viettel?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 2b5c8ccdcb184790f258b1363c2605ef9db14e59ac494616d6423e3d102e554e
+markdown_sha256: fa0f6fbd2d4efe56dd50bead8b27676d99c16605a1619be1de99bb062f6f1d3f
+production_publication_status: PENDING_LIVE_CHECK
