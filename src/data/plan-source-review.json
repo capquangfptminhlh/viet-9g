@@ -706,6 +706,13 @@
         "5G70",
         "5G30"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-100k-mot-thang",
+      "codes": [
+        "SD90",
+        "SD100"
+      ]
     }
   ]
 }

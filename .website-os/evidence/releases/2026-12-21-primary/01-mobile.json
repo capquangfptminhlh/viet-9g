@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-100k-mot-thang",
+  "article_sha256": "8d290e4072c7a122a4f21f0ef6099b061eff33a9d901c5257b58bf881ea353f9",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Có 100k đăng ký 4G Viettel một tháng nên chọn SD90 hay SD100?",
+      "src": "/images/guides/goi-4g-viettel-100k-mot-thang.svg",
+      "h1": "Có 100k đăng ký 4G Viettel một tháng nên chọn SD90 hay SD100?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Có 100k đăng ký 4G Viettel một tháng nên chọn SD90 hay SD100?",
+      "src": "/images/guides/goi-4g-viettel-100k-mot-thang.svg",
+      "h1": "Có 100k đăng ký 4G Viettel một tháng nên chọn SD90 hay SD100?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

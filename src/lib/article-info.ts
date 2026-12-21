@@ -51,6 +51,7 @@ const referenceSites = new Set([
   'digibankm5.vietcombank.com.vn',
   'wiki.teltonika-gps.com',
   'speedtest.vn',
+  'help.netflix.com',
   'support.spotify.com',
   'support.microsoft.com',
   'vr.com.vn',
