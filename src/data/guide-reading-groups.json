@@ -604,5 +604,9 @@
   [
     "cach-kiem-tra-so-dien-thoai-viettel-dang-dung",
     "iphone-chon-sim-gui-tin-dang-ky-viettel"
+  ],
+  [
+    "android-khong-gui-duoc-sms-den-dau-so-dich-vu",
+    "android-tim-sms-xac-nhan-goi-viettel-bi-chan"
   ]
 ]

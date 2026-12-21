@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: không thấy tin nhắn xác nhận gói Viettel trên Android
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/android-tim-sms-xac-nhan-goi-viettel-bi-chan
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/android-tim-sms-xac-nhan-goi-viettel-bi-chan.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/14-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.google.com/messages/answer/7029021?co=GENIE.Platform%3DAndroid&hl=vi
+- https://support.google.com/messages/answer/9077245?hl=vi
+- https://www.viettel.vn/vx/ho-tro/cau-hoi-thuong-gap
+reason: Tìm tin bị lọc trong Google Tin nhắn, phân biệt mất thông báo với chưa nhận SMS và kiểm tra trạng thái gói Viettel trước khi gửi lại.
+intent_review: Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 2fa1c5c53a2f493d1c298bfe33bef10b2249787464ec81288efc039209e5fb6f
+markdown_sha256: 7b95f286f7062553e0f26b78c0f89dda9fd878594becabb6d15967d590d659e8
+production_publication_status: PENDING_LIVE_CHECK

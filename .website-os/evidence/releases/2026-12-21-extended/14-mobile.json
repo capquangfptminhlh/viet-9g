@@ -1,0 +1,32 @@
+{
+  "path": "/posts/android-tim-sms-xac-nhan-goi-viettel-bi-chan",
+  "article_sha256": "2fa1c5c53a2f493d1c298bfe33bef10b2249787464ec81288efc039209e5fb6f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?",
+      "src": "/images/guides/android-tim-sms-xac-nhan-goi-viettel-bi-chan.svg",
+      "h1": "Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?",
+      "src": "/images/guides/android-tim-sms-xac-nhan-goi-viettel-bi-chan.svg",
+      "h1": "Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
