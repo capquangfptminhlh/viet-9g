@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dat-canh-bao-data-theo-ngay-android",
+  "article_sha256": "1713dcdf66292b683a64aeea243e12c0fd6ba7dd9913d0825e3997038a884e2f",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Cách đặt cảnh báo data theo ngày trên Android để vẫn làm việc",
+      "src": "/images/guides/dat-canh-bao-data-theo-ngay-android.svg",
+      "h1": "Cách đặt cảnh báo data theo ngày trên Android để vẫn làm việc",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Cách đặt cảnh báo data theo ngày trên Android để vẫn làm việc",
+      "src": "/images/guides/dat-canh-bao-data-theo-ngay-android.svg",
+      "h1": "Cách đặt cảnh báo data theo ngày trên Android để vẫn làm việc",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
