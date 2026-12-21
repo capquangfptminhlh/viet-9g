@@ -1,0 +1,32 @@
+{
+  "path": "/posts/windows-11-loi-proxy-khi-phat-4g-viettel",
+  "article_sha256": "05fd8bae352f9d7ba7b9f208e9af580ddb7e1039c9a3b596e97a0150d9f1ba72",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?",
+      "src": "/images/guides/windows-11-loi-proxy-khi-phat-4g-viettel.svg",
+      "h1": "Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?",
+      "src": "/images/guides/windows-11-loi-proxy-khi-phat-4g-viettel.svg",
+      "h1": "Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
