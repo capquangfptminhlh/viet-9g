@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: xác thực SIM Viettel công ty cấp cho nhân viên
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/sim-viettel-cong-ty-cap-cho-nhan-vien-xac-thuc.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/07-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469252-1776161794_v1_1776215206_signed.pdf#page=3
+- https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-giay-to-su-dung-de-dang-ky-thong-tin-thue-bao-di-dong-mat-dat-119241227182059844.htm
+reason: Xác định vai trò tổ chức, người trực tiếp sử dụng và bên được quyền yêu cầu thay đổi dịch vụ.
+intent_review: Số công ty cấp cho nhân viên phải xác minh người sử dụng và chủ hợp đồng thế nào?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 3fb674be34dbaa72a465026f83a1afbc78fc055be62d400a941b05b53c8a7d0d
+markdown_sha256: 831aead17ca031cec8b62deac5463b57a62789d448186b9f9c206c5d26793e39
+production_publication_status: PENDING_LIVE_CHECK
