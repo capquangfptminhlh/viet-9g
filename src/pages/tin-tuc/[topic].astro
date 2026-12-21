@@ -1,0 +1,96 @@
+---
+import {getCollection} from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header';
+import Footer from '../../components/Footer';
+import {isPrimaryGuide} from '../../data/guide-redirects.mjs';
+import {newestPostsFirst} from '../../lib/editorial-order';
+import {guideTopics,topicFor,type GuideTopic} from '../../lib/guide-topics';
+import {articleInfo} from '../../lib/article-info';
+
+export async function getStaticPaths() {
+  const posts = newestPostsFirst((await getCollection('posts')).filter(isPrimaryGuide));
+  return guideTopics.map(topic => ({
+    params:{topic:topic.id},
+    props:{
+      topic,
+      guides:posts.filter(post=>topicFor(post.slug).id===topic.id).map(post=>{
+        const {title,summary}=articleInfo(post);
+        return {slug:post.slug,title,summary};
+      })
+    }
+  }));
+}
+
+interface Props {
+  topic:GuideTopic;
+  guides:{slug:string; title:string; summary:string}[];
+}
+const {topic,guides}=Astro.props;
+const highlighted=topic.featured.flatMap(slug=>guides.filter(guide=>guide.slug===slug));
+const remaining=guides.filter(guide=>!topic.featured.includes(guide.slug));
+const path='/tin-tuc/'+topic.id;
+const listing={
+  '@context':'https://schema.org',
+  '@type':'ItemList',
+  name:topic.label,
+  numberOfItems:guides.length,
+  itemListElement:[...highlighted,...remaining].map(({slug,title},index)=>({
+    '@type':'ListItem',position:index+1,name:title,url:new URL('/posts/'+slug,Astro.site).href
+  }))
+};
+---
+<BaseLayout title={topic.label+' | Hướng dẫn Viettel'} description={topic.description} canonical={path} jsonLd={listing}>
+  <Header />
+  <main class="mx-auto min-h-screen max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
+    <nav aria-label="Đường dẫn" class="mb-4 flex flex-wrap items-center gap-x-3 text-sm text-slate-600">
+      <a class="inline-flex min-h-11 items-center hover:underline" href="/">Trang chủ</a>
+      <span aria-hidden="true">/</span>
+      <a class="inline-flex min-h-11 items-center hover:underline" href="/tin-tuc">Tin tức &amp; Hướng dẫn</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page" class="font-semibold text-red-800">{topic.label}</span>
+    </nav>
+    <header class="border-l-4 border-red-600 pl-4 sm:pl-6">
+      <p class="text-xs font-bold tracking-widest text-red-800 uppercase">{guides.length} bài hướng dẫn</p>
+      <h1 class="mt-2 text-3xl font-black tracking-tight text-slate-950">{topic.label}</h1>
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-700">{topic.description}</p>
+    </header>
+    <div class="mt-8 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_17rem]">
+      <div>
+        <section class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+          <h2 class="mb-2 text-xl font-extrabold text-slate-950">{topic.id==='tu-lieu' ? 'Bài tham khảo' : 'Bắt đầu từ đây'}</h2>
+          <ol class="divide-y divide-slate-200">
+            {highlighted.map((guide,i)=>(
+              <li><a href={'/posts/'+guide.slug} class="group flex items-start gap-4 py-4">
+                <span aria-hidden="true" class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-red-50 text-sm font-bold text-red-800">{i+1}</span>
+                <div>
+                  <h3 class="font-bold leading-snug text-slate-900 group-hover:text-red-700 group-hover:underline">{guide.title}</h3>
+                  <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-slate-600">{guide.summary}</p>
+                </div>
+              </a></li>
+            ))}
+          </ol>
+        </section>
+        {remaining.length>0 && <section class="mt-8">
+          <h2 class="mb-2 text-xl font-extrabold text-slate-950">Các bài cùng chủ đề</h2>
+          <ul class="divide-y divide-slate-200">
+            {remaining.map(guide=>(
+              <li><a href={'/posts/'+guide.slug} class="flex min-h-12 items-center justify-between gap-4 py-4 font-semibold text-slate-800 hover:text-red-800 hover:underline">
+                {guide.title}<span class="text-red-700" aria-hidden="true">→</span>
+              </a></li>
+            ))}
+          </ul>
+        </section>}
+      </div>
+      <nav aria-label="Chuyên mục khác" class="rounded-2xl bg-slate-50 px-5 py-4">
+        <h2 class="mb-2 font-bold text-slate-950">Chuyên mục khác</h2>
+        {guideTopics.filter(other=>other.id!==topic.id).map(other=>(
+          <a href={'/tin-tuc/'+other.id} class="flex min-h-11 items-center border-t border-slate-200 text-sm font-medium text-slate-700 hover:underline">{other.label}</a>
+        ))}
+        <a class="mt-3 flex min-h-12 items-center justify-center rounded-lg bg-red-700 px-3 text-center text-sm font-bold text-white hover:bg-red-800" href="/goi-cuoc#chon-theo-nhu-cau">So sánh gói cước</a>
+        <a class="mt-2 flex min-h-12 items-center justify-center text-sm font-bold text-red-800 hover:underline" href="/tin-tuc#bai-viet">Tìm trong tất cả bài viết</a>
+      </nav>
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>
