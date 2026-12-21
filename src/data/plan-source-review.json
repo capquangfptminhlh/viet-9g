@@ -577,6 +577,13 @@
         "SD90",
         "SD100"
       ]
+    },
+    {
+      "slug": "xem-bong-da-90-phut-ton-bao-nhieu-data-4g",
+      "codes": [
+        "SD100",
+        "SD120"
+      ]
     }
   ]
 }

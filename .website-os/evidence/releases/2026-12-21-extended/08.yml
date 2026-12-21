@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: xem bóng đá 90 phút tốn bao nhiêu GB 4G Viettel
+primary_intent: INFORMATIONAL
+canonical_url: https://www.tracuugoicuoc.com/posts/xem-bong-da-90-phut-ton-bao-nhieu-data-4g
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/xem-bong-da-90-phut-ton-bao-nhieu-data-4g.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/08-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD100
+- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+reason: Dự trù giới hạn lưu lượng cho một trận qua nhiều mức tốc độ hình ảnh và thời gian mở ứng dụng.
+intent_review: Xem bóng đá 90 phút bằng 4G Viettel tốn bao nhiêu GB?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 46ce3cc4a694aa80aa6062fdafaf005858ffe4b3a711517155ca64d5d81431df
+markdown_sha256: c716bc1f894ede512d763dcb20b92ebf03038ce29552027a0b558974302454ef
+production_publication_status: PENDING_LIVE_CHECK
