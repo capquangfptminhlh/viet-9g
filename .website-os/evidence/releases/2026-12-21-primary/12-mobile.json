@@ -1,0 +1,32 @@
+{
+  "path": "/posts/nap-nham-so-dien-thoai-viettel",
+  "article_sha256": "ab3d9488af121ed0ee095382f1356781a317f7593597ad89d77d1e48680e0a2e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Nạp nhầm số điện thoại Viettel khi cần mua 4G thì xử lý thế nào?",
+      "src": "/images/guides/nap-nham-so-dien-thoai-viettel.svg",
+      "h1": "Nạp nhầm số điện thoại Viettel khi cần mua 4G thì xử lý thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Nạp nhầm số điện thoại Viettel khi cần mua 4G thì xử lý thế nào?",
+      "src": "/images/guides/nap-nham-so-dien-thoai-viettel.svg",
+      "h1": "Nạp nhầm số điện thoại Viettel khi cần mua 4G thì xử lý thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
