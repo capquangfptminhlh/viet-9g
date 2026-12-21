@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: mua thêm data Viettel giữ gói chính
+primary_keyword: tặng gói data Viettel cho người thân
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/mua-them-data-ngay-giu-goi-chinh-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/tang-goi-data-viettel-cho-nguoi-than
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/mua-them-data-ngay-giu-goi-chinh-viettel.svg
+image_path: /images/guides/tang-goi-data-viettel-cho-nguoi-than.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/16-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/17-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
-- https://098.viettel.vn/tin-tuc/chi-tiet/tra-cuu-cuoc-viettel-tren-my-viettel-%E2%80%93-kiem-tra-nhanh-chi-trong-1-phut/12774960/
-reason: Xác định khả năng mua dung lượng bổ sung, thời hạn dùng và nguy cơ thay thế gói đang có.
-intent_review: Data theo ngày đã hết nhưng cần gửi tài liệu gấp thì có cách mua thêm mà vẫn giữ gói chính không?
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-khach-hang-tang-goi-cuoc-data-4g-viettel-cho-thue-bao-khac-tren-my-viettel/15212144
+reason: Tách tặng gói với nạp tiền hộ và hướng dẫn xác nhận đúng bên chịu cước, gia hạn nếu có.
+intent_review: Muốn mua gói data tặng người thân thì kiểm tra điều kiện của số gửi và số nhận ở đâu?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: f6fcddfe99ce0aaa1950e65bfe83d37c258215c67ef3559e72bfb1a8a5489fd1
-markdown_sha256: dcaea83d6eb991f2bdc57c431c451204cff0c71c64f5d2280b728e5989fedd3e
+article_sha256: 440d39f11b8880158453bc03b677953f48b7d4da69d7822e13b570d5973aaf4a
+markdown_sha256: 95bd960b7321fbfee4f862b8856be5065637f314df8ee9b2e9b5eea30ff49718
 production_publication_status: PENDING_LIVE_CHECK

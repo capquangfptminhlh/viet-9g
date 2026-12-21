@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tang-goi-data-viettel-cho-nguoi-than",
+  "article_sha256": "440d39f11b8880158453bc03b677953f48b7d4da69d7822e13b570d5973aaf4a",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Tặng gói data Viettel cho người thân cần điều kiện gì?",
+      "src": "/images/guides/tang-goi-data-viettel-cho-nguoi-than.svg",
+      "h1": "Tặng gói data Viettel cho người thân cần điều kiện gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Tặng gói data Viettel cho người thân cần điều kiện gì?",
+      "src": "/images/guides/tang-goi-data-viettel-cho-nguoi-than.svg",
+      "h1": "Tặng gói data Viettel cho người thân cần điều kiện gì?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
