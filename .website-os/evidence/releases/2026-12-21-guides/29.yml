@@ -1,0 +1,32 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: điện thoại hết data qua đêm
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/dien-thoai-het-data-qua-dem
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/dien-thoai-het-data-qua-dem.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/29-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://support.google.com/pixelphone/answer/2819524/
+- https://support.apple.com/vi-vn/109323
+reason: Khoanh vùng theo khung giờ nghỉ bằng mức sử dụng nền, ứng dụng sao lưu và nhật ký hệ thống.
+intent_review: Điện thoại để qua đêm không dùng mà sáng ra đã hết data, làm sao tìm ứng dụng dùng nhiều nhất?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 3ea729db782b98f9e4ded0cb07f85222755a3c274ea446085a13e6f87dab9453
+markdown_sha256: 37c6958ea7dac4435e7cd6624e85c601cb012834568c60781ee22c6154e98776
+production_publication_status: PENDING_LIVE_CHECK
