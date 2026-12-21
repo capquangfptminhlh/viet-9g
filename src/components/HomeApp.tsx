@@ -72,6 +72,9 @@ export default function HomeApp({ packages, latestPosts }: HomeAppProps) {
             <h2 id="support-guides-heading" className="text-lg font-black text-slate-950">Hướng dẫn tra cứu và quản lý gói</h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">Số dư tài khoản, dung lượng còn lại và thời hạn gói là ba thông tin khác nhau. Chọn mục bạn cần kiểm tra.</p>
             <div className="mt-4 flex flex-wrap gap-3">
+              <a href="/goi-cuoc#chon-theo-nhu-cau" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Chọn gói 4G theo giá, GB và số ngày</a>
+              <a href="/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra gói cước đang dùng</a>
+              <a href="/goi-cuoc#ma-can-kiem-tra" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tra cứu mã gói cũ</a>
               <a href="/tin-tuc#hoi-dap" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Hỏi đáp về gói cước và SIM</a>
               <a href="/tra-cuu-dia-phuong" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tìm địa phương và kiểm tra mã gói</a>
               <a href="/posts/cach-kiem-tra-tai-khoan-chinh" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Kiểm tra tài khoản Viettel</a>

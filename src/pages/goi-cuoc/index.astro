@@ -1,5 +1,8 @@
 ---
 import { buildSmsSyntax, buildSmsUri, SMS_NUMBER } from '../../config/agent-code';
+import PlanReading from '../../components/PlanReading.astro';
+import PlanHelp from '../../components/PlanHelp.astro';
+import PlanFinder from '../../components/PlanFinder.astro';
 import PlanComparisons from '../../components/PlanComparisons.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -46,6 +49,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
       </nav>
     )}
 
+    {verifiedPackages.length>0 && <PlanFinder plans={verifiedPackages} />}
     <section class="mt-8" aria-labelledby="package-groups">
       <h2 id="package-groups" class="text-2xl font-black text-slate-900">Chọn nhóm gói cước</h2>
       <nav class="mt-4 grid gap-4 sm:grid-cols-2" aria-label="Danh mục gói cước">
@@ -59,6 +63,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
     </section>
 
     <PlanComparisons />
+    <PlanHelp path="/goi-cuoc" />
 
     {verifiedPackages.length > 0 && <section class="mt-12 border-t border-slate-200 pt-8" aria-labelledby="verified-package-pages">
       <h2 id="verified-package-pages" class="text-2xl font-black text-slate-900">Giá và dung lượng các gói Viettel theo thời hạn</h2>
@@ -70,7 +75,9 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
           <h3 id={id} class="scroll-mt-28 text-xl font-bold text-slate-900">{title}</h3>
           <div class="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {plans.map((pkg) => (
-          <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+          <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm"
+            data-find-code={pkg.code} data-price={pkg.priceVnd} data-days={pkg.durationDays} data-daily={pkg.dataPerDay}
+            data-quota={pkg.dataPerDay ?? (pkg.dataAllowance + '/kỳ')}>
             <div class="flex flex-wrap items-center justify-between gap-2">
               <a href={`/goi-cuoc/${pkg.id.toLowerCase()}`} class="inline-flex min-h-12 items-center font-black text-red-700 underline underline-offset-4">{pkg.code}</a>
               <a href={buildSmsUri(pkg.code)} aria-label={`Đăng ký ${pkg.code} qua đại lý, soạn ${buildSmsSyntax(pkg.code)} gửi ${SMS_NUMBER}`}
@@ -104,6 +111,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
         <a href="/tin-tuc" class="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Tin tức & hướng dẫn Viettel</a>
       </div>
     </section>
+    <PlanReading />
   </main>
   <Footer />
 </BaseLayout>

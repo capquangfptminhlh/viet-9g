@@ -1,0 +1,357 @@
+{
+  "catalog": "4ebeae0c92fa02e7511036b4f6012a5c5a2fbd17cf8a8efdd5dcda44cd5a1ced",
+  "checks": [
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/SD90",
+      "checked": "2026-12-21T05:33:38.518037+00:00",
+      "price": 90000,
+      "days": 30,
+      "quota": "1,5 GB/ngày",
+      "ref": "aa5ed32741ef06e9862cc4754a316eb6039a2ae58bca07280fecfc75199a1dbb"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/SD100",
+      "checked": "2026-12-21T05:33:36.241958+00:00",
+      "price": 100000,
+      "days": 30,
+      "quota": "2 GB/ngày",
+      "ref": "634c764a8f30d144cd93bec5a4256035a74a7a69891b9358567ba5519fcfe720"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/SD120",
+      "checked": "2026-12-21T05:33:36.100455+00:00",
+      "price": 120000,
+      "days": 30,
+      "quota": "3 GB/ngày",
+      "ref": "5e2797d68835897b70ac6153d8103c6f6bf6424e5ad3cddf87885ed983fab659"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/SD150",
+      "checked": "2026-12-21T05:33:42.852301+00:00",
+      "price": 150000,
+      "days": 30,
+      "quota": "4 GB/ngày",
+      "ref": "f3b12c79d7aec5f7ff4ae9e9c8d24beaf4609c5ecad9e27475b8b05a0359bb95"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G160",
+      "checked": "2026-12-21T05:33:39.576191+00:00",
+      "price": 160000,
+      "days": 30,
+      "quota": "6 GB/ngày",
+      "ref": "3ff960ca72b9eea82a5bb44191a0a57616243e34efe5f49ba539931869e8cafe"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5GMAX200",
+      "checked": "2026-12-21T05:33:39.593969+00:00",
+      "price": 200000,
+      "days": 30,
+      "quota": "8 GB/ngày",
+      "ref": "cc7e76dcfd4726488079edf2f0b9eb211ece48a0190b3936ce096d6b53a9f0ae"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/C150S",
+      "checked": "2026-12-21T05:33:47.537480+00:00",
+      "price": 150000,
+      "days": 30,
+      "quota": "2 GB/ngày",
+      "ref": "e7f256e9822a030bc0801934efaf1a8cc06579463d34c4ac426aeffbdbb0d55b"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/30N",
+      "checked": "2026-12-21T05:33:42.383672+00:00",
+      "price": 300000,
+      "days": 30,
+      "quota": "5 GB/ngày",
+      "ref": "04be14b0977337acc9762c7db160d42d17c956d5f09971859f289883f05d294a"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/ST120K",
+      "checked": "2026-12-21T05:33:42.617364+00:00",
+      "price": 120000,
+      "days": 30,
+      "quota": "2 GB/ngày",
+      "ref": "80c82f56109504fc50a448ca8a87eb4604deeeef5b8e6e941ec3171fd18f8ebc"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/ST150K",
+      "checked": "2026-12-21T05:33:53.335068+00:00",
+      "price": 150000,
+      "days": 30,
+      "quota": "3 GB/ngày",
+      "ref": "2f7ab48f2df316f86e04bdc6cfd0f07deb882398f3f4f4cae013193e2ae4dd65"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G280B",
+      "checked": "2026-12-21T05:33:44.999491+00:00",
+      "price": 280000,
+      "days": 30,
+      "quota": "10 GB/ngày",
+      "ref": "34482092000e0dbfad8e6b6fd924a99ab448427c08ed646afbe675894cb39df5"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G330B",
+      "checked": "2026-12-21T05:33:45.938864+00:00",
+      "price": 330000,
+      "days": 30,
+      "quota": "12 GB/ngày",
+      "ref": "9d34fa9787ae7729f4652061202f28083af63e24173ac4ec6664bb2ecdc82c40"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G380B",
+      "checked": "2026-12-21T05:33:56.231944+00:00",
+      "price": 380000,
+      "days": 30,
+      "quota": "15 GB/ngày",
+      "ref": "e8189804f04f6ac07aa8718b08dfaa6d9e029f62a400af074db44f18eab75e86"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G480B",
+      "checked": "2026-12-21T05:33:48.171222+00:00",
+      "price": 480000,
+      "days": 30,
+      "quota": "20 GB/ngày",
+      "ref": "c0c5e5840adc6502c727853ecfae94ed93511920cceb453c855c76b5913d927a"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/ST5K",
+      "checked": "2026-12-21T05:33:48.959605+00:00",
+      "price": 5000,
+      "days": 1,
+      "quota": "500 MB",
+      "ref": "81b0962d2d6a8cac29107c63b99b1afb0173c2cee540ca603542a0fc80e94332"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G10",
+      "checked": "2026-12-21T05:34:02.799652+00:00",
+      "price": 10000,
+      "days": 1,
+      "quota": "6 GB",
+      "ref": "c1f58a8f6132fb97b4e9c94a7c8cfdeda471be5d8804fcdf3d51f94677ac9225"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/ST15K",
+      "checked": "2026-12-21T05:33:50.895233+00:00",
+      "price": 15000,
+      "days": 3,
+      "quota": "3 GB",
+      "ref": "cc9a56f47f90d1aa4126ae14268b48ae6e53e53418b33e0b0915d53b3444eb6c"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G20",
+      "checked": "2026-12-21T05:33:51.873518+00:00",
+      "price": 20000,
+      "days": 3,
+      "quota": "6 GB",
+      "ref": "975662fb9c48ff65cc2e0f290f030763aadccbd9a11173f9c330eff5aa42ccaa"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G22",
+      "checked": "2026-12-21T05:34:07.044900+00:00",
+      "price": 22000,
+      "days": 3,
+      "quota": "7 GB",
+      "ref": "d66051f97a3bb0708a76d662eb5a718bc09b037a7d1d29caabb80944576ef165"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G29",
+      "checked": "2026-12-21T05:33:53.578270+00:00",
+      "price": 29000,
+      "days": 3,
+      "quota": "6 GB/ngày",
+      "ref": "e07a1de7c78538ccec63a8e6640f5a629eb8e31ed82a10a628a1919de7d5cc0a"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G30",
+      "checked": "2026-12-21T05:33:54.448828+00:00",
+      "price": 30000,
+      "days": 3,
+      "quota": "7 GB/ngày",
+      "ref": "e9f99fb9b9c0a51e29e8fbdf80a14de129f0d9543414e44a8e309a73de405e45"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/ST30K",
+      "checked": "2026-12-21T05:34:09.655119+00:00",
+      "price": 30000,
+      "days": 7,
+      "quota": "7 GB",
+      "ref": "fb157838eb6ad4b51a03e78996b40becadada020fdc36cb93e52ae7513929639"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G40",
+      "checked": "2026-12-21T05:33:56.310455+00:00",
+      "price": 40000,
+      "days": 7,
+      "quota": "15 GB",
+      "ref": "e99d8f8fbfdf3db779586b417eccd693ccb230fa103e288ab9813a8305f18a3d"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G50",
+      "checked": "2026-12-21T05:33:56.898553+00:00",
+      "price": 50000,
+      "days": 5,
+      "quota": "6 GB/ngày",
+      "ref": "30b7329be7cb26b34e1a1e24acbff414c919b8f109a0283684d23b594017efd9"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5G70",
+      "checked": "2026-12-21T05:34:13.970331+00:00",
+      "price": 70000,
+      "days": 7,
+      "quota": "8 GB/ngày",
+      "ref": "a15d8cebb1b77459d3a65eabb0ae1d17d0ababcb0e3188e8771f9151eaf1acde"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/5GVS80",
+      "checked": "2026-12-21T05:33:59.877339+00:00",
+      "price": 80000,
+      "days": 7,
+      "quota": "8 GB/ngày",
+      "ref": "6d8e373ed105988f09a9d1a31e1ffdf6a80036e9c8f18e3344d4f7fbe9e0be40"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/3T5G160",
+      "checked": "2026-12-21T05:33:59.488932+00:00",
+      "price": 480000,
+      "days": 90,
+      "quota": "6 GB/ngày",
+      "ref": "14ec5b04ecb83326188aa75559e63bf54ac2e27eea163f5d06f183b73d080f6e"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/6SD90",
+      "checked": "2026-12-21T05:34:17.114796+00:00",
+      "price": 540000,
+      "days": 180,
+      "quota": "1,5 GB/ngày",
+      "ref": "f817f913c7f51dc498a3c85ea350748a3d5bac607342279c3a9487bd4daa088d"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/6SD100",
+      "checked": "2026-12-21T05:34:02.583310+00:00",
+      "price": 600000,
+      "days": 180,
+      "quota": "2 GB/ngày",
+      "ref": "c631e2d86e61ab7a98682a4d8598ebba0072ac1622996ba561665d5bf53c5139"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/6SD150",
+      "checked": "2026-12-21T05:34:02.141865+00:00",
+      "price": 900000,
+      "days": 180,
+      "quota": "4 GB/ngày",
+      "ref": "68b76dd0149f1619c0936f65ca5f62992c0ab9d4be2a4c3a679a73fda807a475"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/6T5G150",
+      "checked": "2026-12-21T05:34:20.236059+00:00",
+      "price": 900000,
+      "days": 180,
+      "quota": "6 GB/ngày",
+      "ref": "802ade41b0910fa2e4a6911525bc498267529c37c173acb3255f47ba43594f6c"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12SD90",
+      "checked": "2026-12-21T05:34:05.232605+00:00",
+      "price": 1080000,
+      "days": 360,
+      "quota": "1,5 GB/ngày",
+      "ref": "7235c63de2dd2de2b58c12efd326e52dffa340bf51df0927cdc68b595973ef12"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12SD100",
+      "checked": "2026-12-21T05:34:05.849094+00:00",
+      "price": 1200000,
+      "days": 360,
+      "quota": "2 GB/ngày",
+      "ref": "3f775345d7351034e54ae8ed7a4f9a7dcdf613fcbbd40d44c1b1c67a8b77104f"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12SD120",
+      "checked": "2026-12-21T05:34:24.197982+00:00",
+      "price": 1440000,
+      "days": 360,
+      "quota": "3 GB/ngày",
+      "ref": "1d4405f4c0de887cbd288d1da83622bb1d2dfa844592720f318f833910db1d3e"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12SD150",
+      "checked": "2026-12-21T05:34:07.651348+00:00",
+      "price": 1800000,
+      "days": 360,
+      "quota": "4 GB/ngày",
+      "ref": "33e3c954d9f50863838a1b01f6980ab7f3ab2bbbfbe0a45e515c769fcbc0addd"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12T5G150",
+      "checked": "2026-12-21T05:34:08.762584+00:00",
+      "price": 1800000,
+      "days": 360,
+      "quota": "6 GB/ngày",
+      "ref": "676dcfd14d05a557957644ad9412b2968985875180b5278d9eaa0a50f047380e"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12C150S",
+      "checked": "2026-12-21T05:34:27.031494+00:00",
+      "price": 1350000,
+      "days": 360,
+      "quota": "2 GB/ngày",
+      "ref": "7d111ea83ed19031567549d41b0e32d5ac95d56d6675d6c7e87479639467c66a"
+    },
+    {
+      "verified": true,
+      "url": "https://www.viettel.vn/vx/di-dong/goi-data/12C230P",
+      "checked": "2026-12-21T05:34:10.077877+00:00",
+      "price": 1800000,
+      "days": 360,
+      "quota": "2 GB/ngày",
+      "ref": "05b351c99983f78fdc2d5dc6843c21d4083978cd0c765d98e99d41799f30e9fa"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "goi-4g-viettel-50k-70k-mot-thang",
+      "codes": [
+        "5G50",
+        "5G70",
+        "SD90"
+      ]
+    }
+  ]
+}

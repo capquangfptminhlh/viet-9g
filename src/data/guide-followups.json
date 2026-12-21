@@ -390,5 +390,453 @@
       "https://support.google.com/googleplay/answer/113412?hl=vi",
       "https://lienquan.garena.vn/chi-tiet-ban-cap-nhat-vet-nut-thoi-khong-29-09-2026/"
     ]
+  },
+  {
+    "slug": "dien-thoai-het-data-qua-dem",
+    "key": "Giới hạn data sao lưu Google Photos",
+    "question": "Google Photos tự sao lưu video qua 4G trên Android, làm sao giới hạn dung lượng?",
+    "answer": "Mở Google Photos, chạm ảnh hồ sơ rồi vào Cài đặt Photos. Trong phần Sao lưu, mở mục Mức sử dụng dữ liệu di động. Chọn hạn mức theo ngày và tắt sao lưu video qua mạng di động nếu muốn để dành data cho việc khác. Giới hạn này chỉ áp dụng cho hoạt động sao lưu của Google Photos. Sau buổi quay phim, kết nối Wi-Fi và xem trạng thái sao lưu trước khi dọn bộ nhớ máy.",
+    "sources": [
+      "https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&hl=vi"
+    ],
+    "id": "bo-sung-1"
+  },
+  {
+    "slug": "goi-data-viettel-di-cong-trinh",
+    "key": "Google Drive chờ Wi-Fi khi tải bằng 4G",
+    "question": "Vì sao Google Drive trên Android báo chờ Wi-Fi dù SIM Viettel vẫn vào mạng được?",
+    "answer": "Drive có tùy chọn chỉ chuyển tệp qua Wi-Fi. Mở trình đơn của Drive, chọn Cài đặt rồi xem phần Sử dụng dữ liệu. Nếu đang bật giới hạn này, kiểm tra kích thước tệp và data còn lại trước khi tắt. Hãy thử với một bản vẽ nhỏ, đợi tải xong rồi mở lại từ danh sách tệp. Bật lại giới hạn nếu bạn muốn chờ Wi-Fi mới tải cả thư mục ảnh công trình.",
+    "sources": [
+      "https://support.google.com/drive/answer/2424368?co=GENIE.Platform%3DAndroid&hl=vi"
+    ],
+    "id": "bo-sung-2"
+  },
+  {
+    "slug": "yt150-yt200-viettel-youtube-premium",
+    "key": "Tiết kiệm 4G khi xem YouTube trên Android",
+    "question": "Làm sao giảm chất lượng YouTube khi dùng 4G nhưng vẫn xem rõ khi có Wi-Fi?",
+    "answer": "Trên Android, chạm ảnh hồ sơ trong YouTube, mở Cài đặt và tìm phần ưu tiên chất lượng video. Chọn Tiết kiệm dữ liệu cho mạng di động, rồi đặt chất lượng mong muốn riêng cho Wi-Fi. Nếu một bài giảng có chữ quá nhỏ, bạn có thể tăng chất lượng ngay trong trình phát của video đó. Khi kiểm tra lượng data đã dùng, hãy tính cả thời gian xem ở mức cao hơn.",
+    "sources": [
+      "https://support.google.com/youtube/answer/91449?co=GENIE.Platform%3DAndroid&hl=vi"
+    ],
+    "id": "bo-sung-3"
+  },
+  {
+    "slug": "yt150-yt200-viettel-youtube-premium",
+    "key": "Tắt video tự chạy trên trang chủ YouTube",
+    "question": "Tôi chỉ lướt trang chủ YouTube, sao video vẫn tự chạy dù đã tắt phát tiếp?",
+    "answer": "Video xem trước khi cuộn trang và video tự phát sau khi xem xong dùng hai cài đặt khác nhau. Trên YouTube cho Android, chạm ảnh hồ sơ, mở Cài đặt rồi vào Chung. Tìm “Phát trong các trang danh sách video” và chọn Chỉ Wi-Fi hoặc tắt hẳn. Nếu vẫn thấy video khác chạy sau khi hết một tập, kiểm tra thêm nút tự động phát ngay trên trình phát của thiết bị đó.",
+    "sources": [
+      "https://support.google.com/youtube/answer/7640367?co=GENIE.Platform%3DAndroid&hl=vi",
+      "https://support.google.com/youtube/answer/6327615?co=GENIE.Platform%3DiOS&hl=vi"
+    ],
+    "id": "bo-sung-4"
+  },
+  {
+    "slug": "goi-viettel-hoc-online-theo-so-tiet",
+    "key": "Tiết kiệm data Google Meet trên điện thoại",
+    "question": "Học Google Meet bằng SIM trên Android thì bật tiết kiệm dữ liệu ở đâu?",
+    "answer": "Trước khi vào lớp, mở trình đơn Google Meet, chọn Cài đặt và bật Giới hạn mức sử dụng dữ liệu. Tùy chọn này giúp giảm lưu lượng khi gọi video. Để biết mức tiết kiệm thực tế, thử hai buổi có cùng thời lượng và cùng trạng thái camera, một buổi bật và một buổi tắt. Đọc lượng dữ liệu di động của riêng Meet sau từng buổi rồi dùng kết quả để dự trù cho các tiết tiếp theo.",
+    "sources": [
+      "https://support.google.com/meet/answer/10569613?hl=vi&co=GENIE.Platform%3DAndroid"
+    ],
+    "id": "bo-sung-5"
+  },
+  {
+    "slug": "goi-viettel-cho-tai-xe-giao-hang",
+    "key": "Bản đồ Google Maps ngoại tuyến hết hạn",
+    "question": "Đã tải bản đồ giao hàng từ tháng trước, sao Google Maps lại đòi tải xuống?",
+    "answer": "Bản đồ ngoại tuyến có hạn sử dụng. Trước khi nhận ca, kết nối Wi-Fi rồi mở phần Bản đồ ngoại tuyến trong Google Maps trên Android. Xem từng khu vực hay giao hàng, chọn vùng sắp hết hạn và nhấn Cập nhật. Nếu nhận thông báo cập nhật, bạn cũng có thể mở thẳng từ thông báo đó. Kiểm tra cả vùng tuyến mới đi qua để tránh phải tải thêm bằng SIM giữa đường.",
+    "sources": [
+      "https://support.google.com/maps/answer/6291838?co=GENIE.Platform%3DAndroid&hl=vi"
+    ],
+    "id": "bo-sung-6"
+  },
+  {
+    "slug": "cai-dat-4g-5g-volte-iphone-viettel",
+    "key": "Bật Chế độ dữ liệu thấp cho SIM Viettel",
+    "question": "iPhone dùng hai SIM có thể bật Chế độ dữ liệu thấp riêng cho số Viettel không?",
+    "answer": "Có. Vào Cài đặt, mở Di động và chọn số Viettel. Trên máy dùng 5G, tìm Chế độ dữ liệu trong tùy chọn di động rồi chọn Chế độ dữ liệu thấp. Trên cấu hình LTE, công tắc có thể hiện trực tiếp trong tùy chọn dữ liệu di động. Một số tác vụ tải tự động và cập nhật Ảnh iCloud có thể tạm dừng. Muốn tiết kiệm cả trên Wi-Fi, bạn cần chỉnh riêng mạng Wi-Fi đó.",
+    "sources": [
+      "https://support.apple.com/vi-vn/102433"
+    ],
+    "id": "bo-sung-7"
+  },
+  {
+    "slug": "goi-viettel-goi-video-cho-gia-dinh",
+    "key": "FaceTime dùng nhiều data trên 5G",
+    "question": "Vì sao gọi FaceTime trên 5G lại tốn nhiều data hơn dù thời gian gọi như cũ?",
+    "answer": "Kiểm tra tùy chọn Nhiều dữ liệu trên 5G của đường dây đang dùng. Khi bật, iPhone có thể nâng chất lượng FaceTime và cho phép một số tác vụ nền như sao lưu iCloud. Hãy thử mức Tiêu chuẩn hoặc Chế độ dữ liệu thấp rồi so hai cuộc gọi có thời lượng gần nhau. Đọc riêng dữ liệu của FaceTime để tách phần cuộc gọi khỏi lưu lượng sao lưu hoặc cập nhật máy.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108383",
+      "https://support.apple.com/vi-vn/102433"
+    ],
+    "id": "bo-sung-8"
+  },
+  {
+    "slug": "chieu-phim-len-tv-qua-diem-phat-co-ton-data",
+    "key": "Netflix dùng bao nhiêu GB khi xem bằng 4G",
+    "question": "Một GB xem Netflix trên điện thoại được bao lâu nếu chọn tiết kiệm dữ liệu?",
+    "answer": "Netflix ước tính mỗi GB xem được khoảng 6 giờ ở mức Tiết kiệm dữ liệu và khoảng 4 giờ ở mức Tự động trên ứng dụng di động. Để đổi, mở Netflix của tôi, chọn tên hồ sơ rồi vào Cài đặt ứng dụng. Tìm phần dùng dữ liệu di động khi phát video. Nếu TV tự phát phim qua điểm truy cập của điện thoại, hãy đo lại riêng trên TV vì các ước tính trên dành cho ứng dụng di động.",
+    "sources": [
+      "https://help.netflix.com/vi/node/87"
+    ],
+    "id": "bo-sung-9"
+  },
+  {
+    "slug": "goi-data-viettel-du-lich-trong-nuoc",
+    "key": "Chỉ tải phim Netflix qua Wi-Fi",
+    "question": "Có thể xem Netflix qua SIM nhưng chỉ cho tải phim ngoại tuyến bằng Wi-Fi không?",
+    "answer": "Có. Trong Cài đặt ứng dụng Netflix, bật Chỉ dùng Wi-Fi ở phần Tải xuống. Phần phát video có tùy chọn dữ liệu di động riêng, bạn vẫn có thể chọn mức tiết kiệm để xem trực tuyến. Trước chuyến đi, mở danh sách phim đã tải để kiểm tra từng tập đã hoàn tất. Nếu đang nối vào điểm phát từ điện thoại khác, tải phim vẫn có thể dùng data của SIM phát mạng.",
+    "sources": [
+      "https://help.netflix.com/vi/node/87",
+      "https://help.netflix.com/vi/node/114569"
+    ],
+    "id": "bo-sung-10"
+  },
+  {
+    "slug": "dien-thoai-het-data-qua-dem",
+    "key": "Google Play tự cập nhật qua 4G",
+    "question": "Tôi đã giới hạn data cho Google Play, vì sao ứng dụng vẫn tự cập nhật bằng 4G?",
+    "answer": "Tùy chọn cho phép dùng một lượng dữ liệu hạn chế vẫn để Google Play tải một số bản cập nhật qua SIM. Nếu muốn chờ Wi-Fi, chạm ảnh hồ sơ trong cửa hàng, vào Cài đặt, mở phần ưu tiên về mạng rồi chọn cập nhật ứng dụng tự động chỉ qua Wi-Fi. Kiểm tra lại sau khi xóa dữ liệu của cửa hàng vì thao tác này có thể đặt lại lựa chọn trước đó.",
+    "sources": [
+      "https://support.google.com/googleplay/answer/113412?hl=vi"
+    ],
+    "id": "bo-sung-11"
+  },
+  {
+    "slug": "esim-viettel-co-phat-wifi-hotspot",
+    "key": "Điện thoại Pixel không bật được điểm phát Wi-Fi",
+    "question": "Google Pixel vào được 4G nhưng không bật được điểm phát Wi-Fi thì kiểm tra gì?",
+    "answer": "Trên Pixel, hãy tắt Trình tiết kiệm dữ liệu trước khi chia sẻ mạng qua Wi-Fi. Mở Cài đặt, chọn Mạng và Internet, tìm phần điểm phát sóng và chia sẻ Internet rồi bật điểm phát Wi-Fi. Dùng thiết bị thứ hai kết nối và thử mở một trang web. Khi xong, tắt điểm phát rồi bật lại chế độ tiết kiệm nếu cần. Nếu máy vẫn báo hạn chế chia sẻ, hỏi Viettel về điều kiện áp dụng cho thuê bao.",
+    "sources": [
+      "https://support.google.com/pixelphone/answer/2812516?hl=vi"
+    ],
+    "id": "bo-sung-12"
+  },
+  {
+    "slug": "goi-data-viettel-phat-wifi-cho-laptop",
+    "key": "Bật dữ liệu thấp khi dùng Wi-Fi từ điện thoại khác",
+    "question": "iPad dùng Wi-Fi phát từ SIM Viettel của người khác có thể giảm lưu lượng tải ngầm không?",
+    "answer": "Trên iPad đang nhận mạng, mở Cài đặt, chọn Wi-Fi rồi chạm biểu tượng thông tin cạnh tên điểm phát. Bật Chế độ dữ liệu thấp cho mạng này. Cách làm này giúp hạn chế việc làm mới ứng dụng nền và một số lượt tải tự động trên iPad. Điện thoại phát mạng vẫn dùng SIM để truyền dữ liệu, nên hãy đối chiếu mức sử dụng trên điện thoại sau buổi học hoặc làm việc.",
+    "sources": [
+      "https://support.apple.com/vi-vn/102433",
+      "https://support.apple.com/vi-vn/111785"
+    ],
+    "id": "bo-sung-13"
+  },
+  {
+    "slug": "iphone-dung-2-esim-viettel-cung-luc",
+    "key": "iPhone 12 dùng hai SIM không lên 5G",
+    "question": "iPhone 12 dùng cùng lúc SIM vật lý và eSIM có cần cập nhật iOS để dùng 5G?",
+    "answer": "Apple yêu cầu iOS 14.5 trở lên để dùng 5G với hai SIM trên dòng iPhone 12. Vào Cài đặt, mở Cài đặt chung rồi xem phiên bản trong Giới thiệu. Sau khi cập nhật, chọn đúng đường dây Viettel cho dữ liệu và kiểm tra mục Thoại & dữ liệu của số đó. Bạn vẫn cần thuê bao hỗ trợ 5G và đứng trong vùng có sóng phù hợp.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108383"
+    ],
+    "id": "bo-sung-14"
+  },
+  {
+    "slug": "dung-esim-va-sim-vat-ly-viettel-cung-luc",
+    "key": "iPhone luôn gọi nhầm SIM cho một liên hệ",
+    "question": "Đã đổi số gọi mặc định trên iPhone, sao gọi cho một người vẫn dùng SIM cũ?",
+    "answer": "Với số đã lưu, iPhone thường nhớ đường dây bạn dùng trong cuộc gọi gần nhất tới người đó. Mở thẻ của người cần gọi trong Danh bạ, chạm lựa chọn đường dây bên dưới tên rồi chọn số Viettel muốn dùng. Kiểm tra nhãn hiển thị trước cuộc gọi tiếp theo. Thay đổi này hữu ích khi cần gọi khách hàng bằng số công việc nhưng vẫn muốn giữ số cá nhân làm mặc định cho những số mới.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109317"
+    ],
+    "id": "bo-sung-15"
+  },
+  {
+    "slug": "google-pixel-11-esim-viettel",
+    "key": "Google Pixel chọn SIM trước mỗi cuộc gọi",
+    "question": "Dùng hai SIM trên Google Pixel, có thể để máy hỏi số gọi đi mỗi lần không?",
+    "answer": "Trên Pixel hỗ trợ hai SIM đang hoạt động, mở Cài đặt rồi vào Mạng và Internet, chọn SIM. Trong phần chọn SIM chính cho cuộc gọi, đặt Luôn hỏi. Chọn riêng số Viettel trong phần dữ liệu di động nếu bạn muốn dùng số đó để vào mạng. Tùy chọn hỏi mỗi lần gọi không tự đổi SIM gửi tin nhắn. Hãy kiểm tra mục Tin nhắn văn bản nếu bạn cũng cần đổi số gửi.",
+    "sources": [
+      "https://support.google.com/pixelphone/answer/9449293?hl=vi"
+    ],
+    "id": "bo-sung-16"
+  },
+  {
+    "slug": "esim-viettel-khong-gui-duoc-sms-do-het-tien",
+    "key": "Đổi SIM gửi tin nhắn iPhone trong cuộc trò chuyện",
+    "question": "iPhone hai SIM đang dùng nhầm số trong một đoạn chat, đổi số gửi tiếp thế nào?",
+    "answer": "Trong ứng dụng Tin nhắn, mở cuộc trò chuyện và chạm vào số đang sử dụng ở gần đầu màn hình. Chọn đường dây bạn muốn dùng cho tin tiếp theo nếu máy hiển thị lựa chọn. Khi tạo tin mới, nhập người nhận rồi chạm số gửi hiện tại để đổi. Trước khi gửi nội dung liên quan công việc, kiểm tra lại nhãn đường dây vì người nhận có thể thấy số khác với lần trao đổi trước.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109317"
+    ],
+    "id": "bo-sung-17"
+  },
+  {
+    "slug": "dang-ky-multisim-viettel",
+    "key": "Apple Watch không nhận SMS khi iPhone tắt máy",
+    "question": "Apple Watch có sóng di động mà không nhận SMS khi iPhone hết pin, có phải lỗi MultiSIM?",
+    "answer": "Hãy bật lại iPhone đã ghép đôi và kết nối máy với Internet. Apple yêu cầu iPhone này có nguồn và có mạng để đồng hồ bản di động có thể gửi, nhận SMS hoặc MMS, kể cả khi hai thiết bị ở xa nhau. Trong khi đó, iMessage vẫn có thể hoạt động qua kết nối của đồng hồ. Nếu chỉ một loại tin bị thiếu, ghi rõ đó là SMS hay iMessage khi nhờ hỗ trợ.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108768"
+    ],
+    "id": "bo-sung-18"
+  },
+  {
+    "slug": "dang-ky-multisim-viettel",
+    "key": "Biểu tượng di động Apple Watch màu trắng",
+    "question": "Nút Di động trên Apple Watch màu trắng sau khi đăng ký thì đã có mạng chưa?",
+    "answer": "Nút trắng cho biết gói trên đồng hồ đang hoạt động nhưng đồng hồ đang dùng kết nối qua iPhone hoặc Wi-Fi. Khi đồng hồ kết nối trực tiếp với mạng di động, nút chuyển xanh lục và các vạch cho biết mức sóng. Nếu muốn kiểm tra lúc đi chạy bộ, mở Trung tâm điều khiển trên đồng hồ khi đã ra ngoài tầm kết nối của điện thoại và mạng Wi-Fi quen thuộc.",
+    "sources": [
+      "https://support.apple.com/vi-vn/119601"
+    ],
+    "id": "bo-sung-19"
+  },
+  {
+    "slug": "iphone-dung-2-esim-viettel-cung-luc",
+    "key": "Apple Watch dùng hai số trên iPhone",
+    "question": "iPhone có hai đường dây, Apple Watch GPS + Cellular có kết nối hai mạng di động cùng lúc không?",
+    "answer": "Đồng hồ chỉ kết nối trực tiếp với một gói di động tại một thời điểm. Nếu các đường dây đều đủ điều kiện cho Apple Watch, bạn có thể thiết lập nhiều gói. Trên iPhone, mở ứng dụng Watch, vào Đồng hồ của tôi rồi chọn Di động để xem gói nào đang dùng hoặc chuyển sang gói khác. Hãy kiểm tra khả năng hỗ trợ của từng thuê bao với nhà mạng trước khi thêm.",
+    "sources": [
+      "https://support.apple.com/vi-vn/102359"
+    ],
+    "id": "bo-sung-20"
+  },
+  {
+    "slug": "laptop-khong-thay-wifi-dien-thoai",
+    "key": "Laptop báo sai mật khẩu điểm phát iPhone",
+    "question": "Laptop thấy tên điểm phát iPhone nhưng báo sai mật khẩu dù đã gõ đúng, nên thử gì?",
+    "answer": "Trên iPhone, mở Điểm truy cập cá nhân rồi xem mật khẩu Wi-Fi hiện tại. Apple quy định mật khẩu cần ít nhất tám ký tự thuộc bộ ASCII. Nếu đang dùng chữ có dấu hoặc ký tự đặc biệt ngoài bộ này, đổi sang mật khẩu dài, khó đoán với chữ không dấu, số và dấu câu thông dụng. Giữ nguyên màn hình cài đặt điểm phát trong lúc kết nối lại từ laptop bằng mật khẩu mới.",
+    "sources": [
+      "https://support.apple.com/vi-vn/111785",
+      "https://support.apple.com/vi-vn/119837"
+    ],
+    "id": "bo-sung-21"
+  },
+  {
+    "slug": "esim-viettel-co-phat-wifi-hotspot",
+    "key": "Instant Hotspot tự kết nối iPhone",
+    "question": "Vì sao iPad của người nhà vào được điểm phát iPhone mà không hỏi mật khẩu Wi-Fi?",
+    "answer": "Thiết bị dùng chung Tài khoản Apple hoặc thuộc nhóm Chia sẻ trong gia đình có thể dùng Instant Hotspot. Kiểm tra tài khoản đăng nhập và nhóm gia đình của hai máy trước khi kết luận mật khẩu bị lộ. Khi chỉ cần dùng mạng trên iPhone, hãy ngắt kết nối Wi-Fi trên iPad. Nếu muốn chia sẻ lại, đặt hai thiết bị ở gần và kiểm tra cả Bluetooth lẫn Wi-Fi.",
+    "sources": [
+      "https://support.apple.com/vi-vn/111785"
+    ],
+    "id": "bo-sung-22"
+  },
+  {
+    "slug": "chia-se-mang-viettel-qua-usb-cho-may-tinh",
+    "key": "Chia sẻ mạng Android bằng Bluetooth",
+    "question": "Không mang cáp USB thì có thể chia sẻ mạng 4G từ Android qua Bluetooth không?",
+    "answer": "Có thể nếu cả hai thiết bị hỗ trợ kết nối mạng qua Bluetooth. Ghép đôi điện thoại với máy nhận, chọn dùng mạng Bluetooth trên máy nhận, rồi mở phần Điểm phát sóng trên điện thoại và bật Chia sẻ Internet qua Bluetooth. Nếu máy tính chỉ hiện lựa chọn âm thanh hoặc truyền tệp, hãy kiểm tra khả năng kết nối mạng của máy đó. Ghép đôi thành công mới là bước đầu.",
+    "sources": [
+      "https://support.google.com/android/answer/9059108?hl=vi"
+    ],
+    "id": "bo-sung-23"
+  },
+  {
+    "slug": "reset-cai-dat-mang-iphone-esim-viettel",
+    "key": "Khôi phục cài đặt gốc iPhone có mất eSIM",
+    "question": "Nếu phải xóa toàn bộ nội dung iPhone để cài lại cho chính mình, tôi giữ được eSIM không?",
+    "answer": "Khi xóa toàn bộ nội dung và cài đặt, iPhone có thể cho bạn chọn giữ lại hoặc xóa eSIM. Nếu tiếp tục dùng cùng máy và số, hãy sao lưu dữ liệu trước rồi chọn giữ eSIM khi được hỏi. Nếu không thấy lựa chọn hoặc chưa chắc cách kích hoạt lại, dừng trước khi xác nhận và hỏi Viettel. Việc xóa eSIM có thể khiến bạn phải liên hệ nhà mạng để cấp lại.",
+    "sources": [
+      "https://support.apple.com/vi-vn/108931",
+      "https://support.apple.com/vi-vn/102421"
+    ],
+    "id": "bo-sung-24"
+  },
+  {
+    "slug": "may-tinh-bang-khong-thay-du-lieu-di-dong",
+    "key": "Cài eSIM iPad bằng mã QR trên cùng máy",
+    "question": "Mã QR eSIM gửi vào email trên chính iPad, có cần mượn máy khác để quét không?",
+    "answer": "Với iPad tương thích eSIM chạy iPadOS 17.4 trở lên, bạn có thể nhấn giữ mã QR do nhà mạng gửi trong email hoặc đăng trên trang của nhà mạng. Chọn thêm eSIM, làm theo hướng dẫn và kiểm tra đường dây mới trong Dữ liệu di động. Nếu máy không hiện tùy chọn này, xác minh đúng phiên bản iPad và mã dành cho thiết bị với Viettel. Tránh đăng ảnh mã lên nhóm hỗ trợ công khai.",
+    "sources": [
+      "https://support.apple.com/vi-vn/119592"
+    ],
+    "id": "bo-sung-25"
+  },
+  {
+    "slug": "data-roaming-viettel-iphone-android",
+    "key": "iPhone về Việt Nam vẫn dùng eSIM du lịch",
+    "question": "Sau chuyến đi, iPhone có tự chuyển lại SIM Viettel hay phải chọn thủ công?",
+    "answer": "Trên iOS 26 trở lên, iPhone có thể tự tắt eSIM du lịch và bật lại SIM nội địa khi bạn về nhà, tùy quốc gia hoặc vùng. Nếu không thấy thông báo, vào Cài đặt, chọn Di động rồi kiểm tra số Viettel đã bật chưa. Mở tiếp Dữ liệu di động và chọn lại số Viettel. Khi ở trong nước, tắt Wi-Fi một lát để kiểm tra mạng đang sử dụng.",
+    "sources": [
+      "https://support.apple.com/vi-vn/118227"
+    ],
+    "id": "bo-sung-26"
+  },
+  {
+    "slug": "kiem-tra-data-roaming-viettel",
+    "key": "Đặt lại thống kê roaming trước chuyến đi",
+    "question": "Muốn đếm riêng data chuyển vùng của chuyến đi sắp tới trên iPhone thì làm thế nào?",
+    "answer": "Trước khi khởi hành, mở Cài đặt, vào Di động và lưu lại số liệu kỳ hiện tại nếu còn cần đối chiếu. Chọn Đặt lại số liệu thống kê để có mốc bắt đầu mới trên điện thoại. Khi đến nơi, kiểm tra đúng số đang dùng cho dữ liệu, sau đó theo dõi phần chuyển vùng của từng ứng dụng. Thao tác đặt lại chỉ làm mới bộ đếm trên máy, không làm thay đổi hạn mức Viettel cấp.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109323"
+    ],
+    "id": "bo-sung-27"
+  },
+  {
+    "slug": "dien-thoai-het-data-qua-dem",
+    "key": "iPhone Dịch vụ hệ thống tốn data",
+    "question": "Tổng data trên iPhone cao hơn phần các ứng dụng tôi cộng lại, xem lưu lượng hệ thống ở đâu?",
+    "answer": "Trong Cài đặt, vào Di động hoặc Dữ liệu di động, kéo xuống và mở Dịch vụ hệ thống. Xem mục nào tăng nhiều trong cùng khoảng thời gian bạn theo dõi ứng dụng. iPhone không có công tắc dữ liệu riêng cho từng dịch vụ hệ thống ở đây. Bạn có thể bật Chế độ dữ liệu thấp trên SIM, ghi lại số đầu kỳ và so chênh lệch sau một khoảng sử dụng tương tự.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109323",
+      "https://support.apple.com/vi-vn/102433"
+    ],
+    "id": "bo-sung-28"
+  },
+  {
+    "slug": "goi-viettel-cho-tai-xe-giao-hang",
+    "key": "Cho ứng dụng nhận đơn dùng data nền trên Pixel",
+    "question": "Muốn tiết kiệm 4G mà ứng dụng nhận đơn vẫn chạy nền trên Pixel thì chỉnh ở đâu?",
+    "answer": "Trong Cài đặt, mở Mạng và Internet rồi vào Trình tiết kiệm dữ liệu. Tìm danh sách ứng dụng được dùng dữ liệu không hạn chế và chỉ bật quyền cho ứng dụng nhận đơn cần thiết. Làm vậy cho phép ứng dụng dùng data nền khi chế độ tiết kiệm đang bật. Trước khi nhận ca, kiểm tra thông báo và trạng thái trực tuyến lúc khóa màn hình. Lưu lượng ứng dụng dùng vẫn có thể trừ vào gói của bạn.",
+    "sources": [
+      "https://support.google.com/pixelphone/answer/7055392?hl=en"
+    ],
+    "id": "bo-sung-29"
+  },
+  {
+    "slug": "esim-viettel-khong-gui-duoc-sms-do-loi-he-thong",
+    "key": "iMessage chờ kích hoạt sau đổi eSIM",
+    "question": "Sau khi đổi eSIM Viettel, gọi được nhưng iMessage vẫn chờ kích hoạt thì làm gì?",
+    "answer": "Kiểm tra máy đã có Internet, ngày giờ chính xác và đường dây gửi nhận được SMS quốc tế. Apple dùng SMS để xác minh số và quá trình này có thể mất đến 24 giờ. Nếu biểu tượng chờ vẫn quay cạnh số, tránh tắt bật iMessage liên tục. Khi đã quá thời gian trên, hãy hỏi Viettel về khả năng nhắn tin quốc tế của số đó và liên hệ Apple nếu vẫn chưa kích hoạt được.",
+    "sources": [
+      "https://support.apple.com/vi-vn/119859"
+    ],
+    "id": "bo-sung-30"
+  },
+  {
+    "slug": "sms-tieng-viet-bi-tinh-nhieu-tin",
+    "key": "Tin nhắn xanh lục iPhone là SMS hay RCS",
+    "question": "Bong bóng xanh lục trên iPhone có đủ để kết luận tin đó bị tính cước SMS không?",
+    "answer": "Không. Cả RCS và SMS/MMS đều có thể hiện màu xanh lục trong ứng dụng Tin nhắn. Xem loại tin hiển thị trong cuộc trò chuyện và đối chiếu thời điểm gửi với chi tiết sử dụng của số Viettel. Nếu máy không có mục RCS, kiểm tra phiên bản iOS và hỏi nhà mạng về khả năng hỗ trợ. Chỉ nhìn màu bong bóng rồi nhân số tin với đơn giá SMS có thể cho kết quả sai.",
+    "sources": [
+      "https://support.apple.com/vi-vn/104972"
+    ],
+    "id": "bo-sung-31"
+  },
+  {
+    "slug": "esim-viettel-yeu-song-khong-gui-duoc-sms",
+    "key": "RCS đang chờ gửi khi mất mạng",
+    "question": "Tin RCS trên Android bị treo khi mất Internet, tôi chuyển riêng tin đó sang SMS được không?",
+    "answer": "Nếu vẫn có sóng để nhắn SMS, mở Google Tin nhắn, vào đúng cuộc trò chuyện rồi chạm dấu thời gian của tin chưa chuyển đi. Nếu có lựa chọn chuyển sang SMS/MMS, kiểm tra lại nội dung và đường dây trước khi xác nhận. Kiểu gửi thay thế có thể phát sinh cước và không có mã hóa đầu cuối. Với nội dung riêng tư, cân nhắc chờ Internet trở lại.",
+    "sources": [
+      "https://support.google.com/messages/answer/10253274?hl=vi"
+    ],
+    "id": "bo-sung-32"
+  },
+  {
+    "slug": "doi-iphone-sang-android-khong-nhan-tin-nhan",
+    "key": "Đổi điện thoại Android không nhận RCS",
+    "question": "Ở chiều ngược lại, đổi từ Android sang máy không hỗ trợ RCS rồi mất tin thì làm gì?",
+    "answer": "Nếu còn điện thoại Android cũ, mở Google Tin nhắn, chọn ảnh hồ sơ, vào Cài đặt Tin nhắn rồi tắt Cuộc trò chuyện RCS cho số vừa chuyển. Nếu máy cũ hỏng hoặc thất lạc, xem liên kết hủy kích hoạt trong hướng dẫn của Google. Tránh bật tắt thử nhiều lần vì bạn có thể bị loại khỏi nhóm trò chuyện. Sau đó kiểm tra việc nhận tin qua số đang dùng trên máy mới.",
+    "sources": [
+      "https://support.google.com/messages/answer/7189714?hl=vi"
+    ],
+    "id": "bo-sung-33"
+  },
+  {
+    "slug": "data-roaming-viettel-iphone-android",
+    "key": "Tắt tự tải MMS khi chuyển vùng Android",
+    "question": "Android dùng SIM Viettel ở nước ngoài có thể ngăn tự tải tệp MMS khi chuyển vùng không?",
+    "answer": "Nếu dùng Google Tin nhắn, mở ảnh hồ sơ rồi chọn Cài đặt và Nâng cao. Tìm tùy chọn tự tải MMS khi chuyển vùng và tắt mục đó nếu đang bật. Kiểm tra cả tùy chọn tự tải MMS thông thường để biết hai chế độ đang được đặt ra sao. Cài đặt này chỉ tác động đến MMS trong ứng dụng. Các ứng dụng nhắn tin khác có thể vẫn tải ảnh hoặc video qua mạng di động.",
+    "sources": [
+      "https://support.google.com/messages/answer/6080337?hl=en-GB"
+    ],
+    "id": "bo-sung-34"
+  },
+  {
+    "slug": "gui-video-goc-hay-nen-tiet-kiem-data",
+    "key": "iPhone nhắn chữ được nhưng không gửi được ảnh",
+    "question": "Vì sao iPhone gửi tin chữ được nhưng cứ đính kèm ảnh là báo lỗi?",
+    "answer": "Tin chữ có thể đi bằng SMS, còn ảnh gửi qua iMessage, RCS hoặc MMS cần kết nối dữ liệu phù hợp. Kiểm tra máy còn dung lượng lưu trữ và thử lại qua một mạng ổn định. Nếu dùng MMS, hỏi nhà mạng về giới hạn tệp đính kèm. Trong Cài đặt, mở Ứng dụng rồi chọn Tin nhắn để tìm tùy chọn gửi bản xem trước hoặc ảnh chất lượng thấp nếu không cần bản gốc.",
+    "sources": [
+      "https://support.apple.com/vi-vn/118433"
+    ],
+    "id": "bo-sung-35"
+  },
+  {
+    "slug": "sim-viettel-goi-di-duoc-goi-den-bao-ban",
+    "key": "iPhone yêu cầu người gọi nêu lý do",
+    "question": "Người lạ gọi số Viettel của tôi bị hỏi lý do trước khi iPhone đổ chuông, đổi ở đâu?",
+    "answer": "Trên iPhone có tính năng sàng lọc, vào Cài đặt, mở Ứng dụng rồi chọn Điện thoại. Trong mục Sàng lọc cuộc gọi lạ, chọn Không nếu muốn cuộc gọi từ số chưa lưu đổ chuông trực tiếp. Nếu đang đợi người giao hàng, bạn cũng có thể lưu số của họ trước. Muốn tìm các cuộc gọi nhỡ bị lọc riêng, mở Bộ lọc trong ứng dụng Điện thoại và xem danh sách Cuộc gọi lạ.",
+    "sources": [
+      "https://support.apple.com/vi-vn/111106"
+    ],
+    "id": "bo-sung-36"
+  },
+  {
+    "slug": "sim-viettel-goi-di-duoc-goi-den-bao-ban",
+    "key": "Chặn số ẩn Android vẫn nhận cuộc gọi ngoài danh bạ",
+    "question": "Bật chặn số không xác định trong Điện thoại của Google, tôi còn nhận được cuộc gọi của số chưa lưu không?",
+    "answer": "Có. Trong ứng dụng Điện thoại của Google, tùy chọn Không xác định ở mục Số bị chặn dành cho cuộc gọi ẩn số hoặc không xác định được số. Người có số hiển thị nhưng chưa lưu trong danh bạ vẫn có thể gọi. Nếu riêng một người quen liên tục không gọi được, mở danh sách chặn, đối chiếu số và bỏ chặn nếu bạn đã thêm nhầm.",
+    "sources": [
+      "https://support.google.com/phoneapp/answer/6325463?hl=vi"
+    ],
+    "id": "bo-sung-37"
+  },
+  {
+    "slug": "sim-viettel-goi-di-duoc-goi-den-bao-ban",
+    "key": "Điện thoại Android gắn nhầm nhãn cuộc gọi rác",
+    "question": "Ứng dụng Điện thoại của Google nhận nhầm số khách hàng là cuộc gọi rác, sửa thế nào?",
+    "answer": "Khi đã xác minh đúng người gọi, mở lịch sử trong ứng dụng Điện thoại của Google, chạm cuộc gọi bị gắn nhãn sai rồi chọn Không phải nội dung làm phiền. Nếu bạn từng chặn số này, hãy kiểm tra thêm danh sách Số bị chặn. Một số máy lọc cuộc gọi rác mà không báo cuộc gọi nhỡ, nên kiểm tra lịch sử trước khi báo lỗi đường dây cho Viettel.",
+    "sources": [
+      "https://support.google.com/phoneapp/answer/3459196?hl=vi",
+      "https://support.google.com/phoneapp/answer/6325463?hl=vi"
+    ],
+    "id": "bo-sung-38"
+  },
+  {
+    "slug": "viettel-co-4g-nhung-khong-goi-duoc-sau-tat-2g",
+    "key": "Gọi điện người bên kia không nghe thấy iPhone",
+    "question": "Cuộc gọi đã kết nối nhưng đầu bên kia không nghe thấy tôi, thử micrô iPhone thế nào?",
+    "answer": "Tạm tháo ốp nếu nó che khe micrô rồi ghi một đoạn giọng nói bằng ứng dụng Ghi âm và nghe lại. Nếu lỗi chỉ xuất hiện khi bật loa ngoài, quay hai video ngắn có tiếng nói, lần lượt bằng camera trước và sau. Nếu bản ghi cũng mất tiếng, nên kiểm tra thiết bị. Nếu bản ghi rõ mà nhiều cuộc gọi vẫn mất tiếng, ghi thời gian, địa điểm và chế độ loa để báo hỗ trợ.",
+    "sources": [
+      "https://support.apple.com/vi-vn/101600"
+    ],
+    "id": "bo-sung-39"
+  },
+  {
+    "slug": "goi-viettel-goi-video-cho-gia-dinh",
+    "key": "Tách lời nói iPhone khi gọi điện ngoài đường",
+    "question": "Đầu bên kia nghe tiếng xe át giọng tôi, có cách nào giảm tiếng ồn khi gọi bằng iPhone?",
+    "answer": "Trên iPhone XR, XS trở lên với iOS phù hợp, mở Trung tâm điều khiển trong cuộc gọi. Chọn phần điều khiển của ứng dụng đang gọi rồi tìm Chế độ micrô và chọn Tách lời nói. Apple hỗ trợ tính năng này cho cuộc gọi điện thoại từ iOS 16.4, còn FaceTime từ iOS 15. Hỏi người nghe xem giọng đã rõ hơn chưa. Nếu cuộc gọi bị ngắt hẳn, cần kiểm tra kết nối riêng.",
+    "sources": [
+      "https://support.apple.com/vi-vn/101993"
+    ],
+    "id": "bo-sung-40"
+  },
+  {
+    "slug": "iphone-viettel-khong-thay-cuoc-goi-wifi-calling",
+    "key": "iPhone tự trả lời cuộc gọi và chuyển loa ngoài",
+    "question": "iPhone tự bắt máy hoặc luôn chuyển tiếng cuộc gọi ra loa ngoài, chỉnh ở đâu?",
+    "answer": "Mở Cài đặt, chọn Trợ năng rồi vào Cảm ứng. Tìm mục định tuyến âm thanh cuộc gọi, có tên tiếng Anh là Call Audio Routing. Kiểm tra đích âm thanh nếu máy luôn đưa cuộc gọi ra loa ngoài hoặc tai nghe Bluetooth. Nếu máy nhận cuộc gọi sau vài giây dù bạn chưa chạm màn hình, mở mục tự động trả lời trong cùng phần cài đặt và tắt nếu không cần.",
+    "sources": [
+      "https://support.apple.com/en-vn/guide/iphone/iph29145acf1/ios"
+    ],
+    "id": "bo-sung-41"
+  },
+  {
+    "slug": "doi-esim-viettel-co-mat-danh-ba-khong",
+    "key": "Nhập danh bạ từ SIM Viettel cũ vào iPhone",
+    "question": "Trước khi đổi eSIM, tôi nhập danh bạ từ SIM vật lý cũ vào iPhone ở đâu?",
+    "answer": "Nếu SIM có lưu liên hệ và iPhone có khay SIM tương thích, lắp SIM cũ, vào Cài đặt, chọn Ứng dụng rồi mở Danh bạ. Chọn Nhập danh bạ trên SIM và chọn tài khoản đích nếu được hỏi. Chờ nhập xong, mở Danh bạ và tìm vài người đã lưu từ lâu. Nếu thiếu số, kiểm tra cả tài khoản thư và iCloud trên điện thoại cũ trước khi chuyển máy.",
+    "sources": [
+      "https://support.apple.com/vi-vn/109325"
+    ],
+    "id": "bo-sung-42"
+  },
+  {
+    "slug": "esim-5g-kich-hoat-quet-qr",
+    "key": "Cài eSIM từ mã QR trong email iPhone",
+    "question": "Nếu đã được cấp mã QR nằm trong email trên chính iPhone, tôi có cần in ra không?",
+    "answer": "Trên iPhone dùng iOS 17.4 trở lên, bạn có thể nhấn giữ mã QR nhà mạng gửi trong ứng dụng email hoặc trình duyệt mặc định rồi chọn Thêm eSIM. Đây là cách dùng khi nhà mạng đã cấp mã phù hợp cho lần cài đặt đó. Nếu Viettel yêu cầu kích hoạt trực tiếp trong ứng dụng, hãy làm theo hướng dẫn đang hiện. Không mặc định mã đã dùng trên máy cũ còn hiệu lực.",
+    "sources": [
+      "https://support.apple.com/vi-vn/118669"
+    ],
+    "id": "bo-sung-43"
+  },
+  {
+    "slug": "dien-thoai-bao-khong-co-sim-viettel",
+    "key": "iPhone đang tìm kiếm không có dịch vụ",
+    "question": "iPhone đã nhận SIM nhưng hiện Đang tìm kiếm hoặc Không có dịch vụ, thử gì trước khi thay SIM?",
+    "answer": "Hai thông báo này cho biết máy chưa kết nối được với mạng di động. Bật Chế độ máy bay ít nhất 15 giây, tắt lại rồi chờ máy tìm mạng. Nếu vẫn gặp lỗi, khởi động lại iPhone và kiểm tra đường dây Viettel có đang bật. Với iOS 18 trở lên, bạn có thể dùng ứng dụng Hỗ trợ của Apple phiên bản mới để chạy chẩn đoán thêm khi có Wi-Fi.",
+    "sources": [
+      "https://support.apple.com/vi-vn/120000"
+    ],
+    "id": "bo-sung-44"
   }
 ]

@@ -21,7 +21,7 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
     .slice(0, 3);
 
   return (
-    <main className="mx-auto w-full max-w-3xl space-y-6 px-4 py-10 font-sans">
+    <div className="mx-auto w-full max-w-3xl space-y-6 px-4 py-10 font-sans">
       <article className="space-y-7 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
         <header className="space-y-3 border-b border-gray-100 pb-5">
           <p className="text-sm font-semibold text-red-700">Thông tin gói cước</p>
@@ -106,6 +106,6 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           <p className="mt-2"><a className="font-semibold text-blue-700 underline" href={page.sourceUrl} rel="nofollow noopener noreferrer">Xem thông tin trên trang Viettel</a></p>
         </section>
       </article>
-    </main>
+    </div>
   );
 }

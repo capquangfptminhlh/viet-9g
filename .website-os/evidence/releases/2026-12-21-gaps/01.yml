@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: gói 4G Viettel 50k 70k 1 tháng
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-50k-70k-mot-thang
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-4g-viettel-50k-70k-mot-thang.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-gaps/01-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+- https://www.viettel.vn/vx/di-dong/goi-data/5G70
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
+reason: Đối chiếu ngân sách tối đa mỗi tháng với thời hạn thực tế và chi phí khi lặp kỳ ngắn.
+intent_review: Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: b55f72dc616c4aa7327b2155202e6493be752875cc15bcd5b36cfa2912b75a51
+markdown_sha256: 895ab77932a984b8ded48375e56f87ef7d346cf661f523e01f70cb2d797350a9
+production_publication_status: PENDING_LIVE_CHECK
