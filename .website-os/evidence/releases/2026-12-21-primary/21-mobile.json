@@ -1,0 +1,32 @@
+{
+  "path": "/posts/windows-11-ket-noi-do-luu-luong-4g-viettel",
+  "article_sha256": "6cc9c821f619859c465eeea67540387ee1e750f2f54ec934783170054af2f697",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Windows 11 dùng Wi-Fi phát từ 4G Viettel, bật Metered connection ở đâu?",
+      "src": "/images/guides/windows-11-ket-noi-do-luu-luong-4g-viettel.svg",
+      "h1": "Windows 11 dùng Wi-Fi phát từ 4G Viettel, bật Metered connection ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Windows 11 dùng Wi-Fi phát từ 4G Viettel, bật Metered connection ở đâu?",
+      "src": "/images/guides/windows-11-ket-noi-do-luu-luong-4g-viettel.svg",
+      "h1": "Windows 11 dùng Wi-Fi phát từ 4G Viettel, bật Metered connection ở đâu?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
