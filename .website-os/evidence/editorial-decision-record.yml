@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: chiếu phim lên TV qua điểm phát có tốn data
-primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/chieu-phim-len-tv-qua-diem-phat-co-ton-data
+primary_keyword: gửi video gốc hay video nén qua 4G
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/gui-video-goc-hay-nen-tiet-kiem-data
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/chieu-phim-len-tv-qua-diem-phat-co-ton-data.svg
+image_path: /images/guides/gui-video-goc-hay-nen-tiet-kiem-data.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/31-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/32-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.google.com/googlecast/answer/3006709
-- https://support.apple.com/vi-vn/102661
-reason: Phân biệt phản chiếu màn hình với thiết bị tự tải luồng video và cách nhận biết kết nối đang dùng.
-intent_review: Chiếu phim từ điện thoại lên TV qua điểm phát có dùng thêm data trên thiết bị khác không?
+- https://support.apple.com/vi-vn/127765
+reason: So kích thước trước và sau nén, làm rõ dữ liệu tải lên của người gửi và tải xuống của người nhận.
+intent_review: Gửi video cho người thân dưới dạng tệp gốc hay video nén sẽ khác nhau thế nào về data?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 9bbcdbdba3c01f361e3ee88b01f86d56cc2dc097a7f63d2ce1d64036f7ce22d9
-markdown_sha256: 0c1c028ded0a227ea77d3c89269152498daa6a7da2ab0f2c219a963530932d82
+article_sha256: b8204f997b4f27939fa385608ae03a2073f1ed437f51189a7a6910357c0837f1
+markdown_sha256: eb2b2b8f04473d416b1cb095ef24d6b591e9a2e5b74d9c546ddc2a20eaf2a40c
 production_publication_status: PENDING_LIVE_CHECK
