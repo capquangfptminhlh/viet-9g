@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: Viettel trả sau bị chặn trước hạn
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/viettel-tra-sau-bi-chan-truoc-han
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/viettel-tra-sau-bi-chan-truoc-han.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/24-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/tra-cuu-cuoc-viettel-tren-my-viettel-%E2%80%93-kiem-tra-nhanh-chi-trong-1-phut/12774960/
+- https://www.viettel.vn/chuyentrasau
+- https://mve.viettel.vn/solution/detail?productId=MjkyMA%3D%3D
+reason: Tra ngưỡng cước trên hợp đồng và phân biệt nguyên nhân từ hạn mức với nợ quá hạn hoặc thiếu hồ sơ.
+intent_review: Thuê bao trả sau bị chặn trước hạn thanh toán có phải đã chạm hạn mức sử dụng không?
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 0210b100acaf7b061e2b317d43b2c73a4a3315b501119d49153b010f3d2a39a0
+markdown_sha256: f3b1733ad773e82fa1019cd33543698d549ee7d2f414d1655b18980904ee96d6
+production_publication_status: PENDING_LIVE_CHECK
