@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: gửi video qua 4G Viettel chậm
+primary_keyword: lỗi mạng 4G sau khi đổi ngày giờ
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/gui-video-cham-du-tai-xuong-nhanh-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/loi-mang-4g-sau-khi-doi-ngay-gio
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/gui-video-cham-du-tai-xuong-nhanh-4g-viettel.svg
+image_path: /images/guides/loi-mang-4g-sau-khi-doi-ngay-gio.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/02-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/03-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://speedtest.vn/thong-so-do
-- https://support.apple.com/vi-vn/127765
-reason: Phân biệt tốc độ tải lên với tải xuống và kiểm tra bằng cùng một tệp trên các kết nối khác nhau.
-intent_review: Vì sao tải xuống nhanh nhưng gửi video qua mạng di động lại rất chậm?
+- https://support.google.com/chrome/answer/95669?hl=vi-419
+reason: Tách lỗi đồng hồ máy và cảnh báo kết nối bảo mật khỏi hết data, không hướng dẫn bỏ qua cảnh báo.
+intent_review: Điện thoại báo chưa có Internet sau khi đổi ngày giờ hệ thống, làm sao kiểm tra?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 0d1c5788351bfbbfd6ac05ff9947448cb1d2608ab16e0bf22501eba889f627de
-markdown_sha256: f2f4721b8b35add060dd9ed06bafaa9e945a7849ec428d3317de4b864a0ca293
+article_sha256: 98b28f1a3cecc93a117e441317bc50b43dc04da8b9284747ca3c401a970034b9
+markdown_sha256: 721d387f48f1dc0a50203709148853397fb23b4bf1dbace7e7757b62d9779ce7
 production_publication_status: PENDING_LIVE_CHECK

@@ -1,0 +1,32 @@
+{
+  "path": "/posts/loi-mang-4g-sau-khi-doi-ngay-gio",
+  "article_sha256": "98b28f1a3cecc93a117e441317bc50b43dc04da8b9284747ca3c401a970034b9",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?",
+      "src": "/images/guides/loi-mang-4g-sau-khi-doi-ngay-gio.svg",
+      "h1": "Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?",
+      "src": "/images/guides/loi-mang-4g-sau-khi-doi-ngay-gio.svg",
+      "h1": "Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
