@@ -1,0 +1,32 @@
+{
+  "path": "/posts/google-photos-sao-luu-thu-muc-qua-4g-viettel",
+  "article_sha256": "4570b367058dce36a28e8844e32754b4311a074ea6e2dc50c9a10ac0c977fe2c",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Google Photos tải cả ảnh trong máy lên bằng 4G Viettel, sửa sao?",
+      "src": "/images/guides/google-photos-sao-luu-thu-muc-qua-4g-viettel.svg",
+      "h1": "Google Photos tải cả ảnh trong máy lên bằng 4G Viettel, sửa sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Google Photos tải cả ảnh trong máy lên bằng 4G Viettel, sửa sao?",
+      "src": "/images/guides/google-photos-sao-luu-thu-muc-qua-4g-viettel.svg",
+      "h1": "Google Photos tải cả ảnh trong máy lên bằng 4G Viettel, sửa sao?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
