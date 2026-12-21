@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: điện thoại hết data qua đêm
+primary_keyword: đặt cảnh báo data theo ngày trên Android
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/dien-thoai-het-data-qua-dem
+canonical_url: https://www.tracuugoicuoc.com/posts/dat-canh-bao-data-theo-ngay-android
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/dien-thoai-het-data-qua-dem.svg
+image_path: /images/guides/dat-canh-bao-data-theo-ngay-android.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/29-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/30-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -23,10 +23,9 @@ quality_reviews:
   mobile: PASS
 source_references:
 - https://support.google.com/pixelphone/answer/2819524/
-- https://support.apple.com/vi-vn/109323
-reason: Khoanh vùng theo khung giờ nghỉ bằng mức sử dụng nền, ứng dụng sao lưu và nhật ký hệ thống.
-intent_review: Điện thoại để qua đêm không dùng mà sáng ra đã hết data, làm sao tìm ứng dụng dùng nhiều nhất?
+reason: Tách cảnh báo với tự ngắt mạng, kiểm tra khoảng thời gian đếm có khớp kỳ cấp data của SIM.
+intent_review: Có thể đặt cảnh báo gần hết data theo ngày trên Android mà vẫn giữ kết nối cho công việc không?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 3ea729db782b98f9e4ded0cb07f85222755a3c274ea446085a13e6f87dab9453
-markdown_sha256: 37c6958ea7dac4435e7cd6624e85c601cb012834568c60781ee22c6154e98776
+article_sha256: 1713dcdf66292b683a64aeea243e12c0fd6ba7dd9913d0825e3997038a884e2f
+markdown_sha256: af81948516085d27ea631889be89b80e96f5309f12ae0bc0218b2f14ee5af9fa
 production_publication_status: PENDING_LIVE_CHECK
