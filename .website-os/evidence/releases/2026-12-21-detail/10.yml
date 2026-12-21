@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: gói Viettel 10GB 12GB 15GB 20GB mỗi ngày
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-5g-viettel-10-den-20gb-moi-ngay
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/goi-5g-viettel-10-den-20gb-moi-ngay.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/10-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/5G280B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G330B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G380B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G480B
+reason: So bốn hạn mức data lớn theo dung lượng tệp thực tế, số lần tải lại và số phút gọi ngoại mạng trong 30 ngày.
+intent_review: Chọn gói Viettel từ 10 đến 20 GB/ngày khi cần tải nhiều tệp
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 447dd3613158f4734b456243aef32e9fde7fd0523a8cfe3abb73eecb2f15a25e
+markdown_sha256: 0f39d738670bb08bdc8d8157fccfcc6ff47ebb1e3dc1714b99726fc49dbc0cf6
+production_publication_status: PENDING_LIVE_CHECK

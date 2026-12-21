@@ -475,6 +475,15 @@
         "5G70",
         "5GVS80"
       ]
+    },
+    {
+      "slug": "goi-5g-viettel-10-den-20gb-moi-ngay",
+      "codes": [
+        "5G280B",
+        "5G330B",
+        "5G380B",
+        "5G480B"
+      ]
     }
   ]
 }
