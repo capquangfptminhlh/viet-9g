@@ -42,18 +42,18 @@
 <description>Kiểm tra quyền SMS có tính phí trên Samsung Galaxy, SIM gửi và thông báo lỗi khi tin nhắn tới đầu số dịch vụ bị chặn trên Android.</description>
 </item>
 <item>
-<title>iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?</title>
-<link>https://www.tracuugoicuoc.com/posts/anh-icloud-tam-dung-dong-bo-4g-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/anh-icloud-tam-dung-dong-bo-4g-viettel</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Đọc trạng thái thư viện ảnh trên iPhone để phân biệt giới hạn dữ liệu, pin yếu và đầy iCloud. Chọn cách tiếp tục đồng bộ mà vẫn kiểm soát data.</description>
-</item>
-<item>
 <title>Android không thấy SMS xác nhận gói Viettel, tìm ở đâu?</title>
 <link>https://www.tracuugoicuoc.com/posts/android-tim-sms-xac-nhan-goi-viettel-bi-chan</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/android-tim-sms-xac-nhan-goi-viettel-bi-chan</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Tìm tin bị lọc trong Google Tin nhắn, phân biệt mất thông báo với chưa nhận SMS và kiểm tra trạng thái gói Viettel trước khi gửi lại.</description>
+</item>
+<item>
+<title>iPhone còn 4G Viettel mà Ảnh iCloud tạm dừng đồng bộ, vì sao?</title>
+<link>https://www.tracuugoicuoc.com/posts/anh-icloud-tam-dung-dong-bo-4g-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/anh-icloud-tam-dung-dong-bo-4g-viettel</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Đọc trạng thái thư viện ảnh trên iPhone để phân biệt giới hạn dữ liệu, pin yếu và đầy iCloud. Chọn cách tiếp tục đồng bộ mà vẫn kiểm soát data.</description>
 </item>
 <item>
 <title>Bật 5G Viettel trên Xiaomi, OPPO và Huawei ở đâu?</title>
@@ -70,6 +70,13 @@
 <description>Xem khi nào nên đổi gói 4G, kiểm tra ưu đãi còn lại và số tiền cần có trước khi xác nhận. Ví dụ chuyển từ SD100 sang SD120 trên SIM trả trước.</description>
 </item>
 <item>
+<title>Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/cai-apn-viettel-khi-roaming</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/cai-apn-viettel-khi-roaming</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Kiểm tra v-internet trên iPhone và Android khi dùng data Viettel ở nước ngoài. Xác định lúc nào nên giữ nguyên APN, nhất là khi có eSIM du lịch.</description>
+</item>
+<item>
 <title>Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?</title>
 <link>https://www.tracuugoicuoc.com/posts/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb</guid>
@@ -84,11 +91,11 @@
 <description>Xem phiên bản thông số nhà mạng ngay trong phần Giới thiệu của iPhone. Ghi nhận kết quả trước và sau khi máy đề nghị cập nhật sau đổi SIM.</description>
 </item>
 <item>
-<title>Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi</title>
-<link>https://www.tracuugoicuoc.com/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh</guid>
+<title>Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?</title>
+<link>https://www.tracuugoicuoc.com/posts/ch-play-cap-nhat-ung-dung-qua-4g-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/ch-play-cap-nhat-ung-dung-qua-4g-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Dùng điện thoại Android hoặc iPhone cấp mạng qua USB, chọn cáp truyền dữ liệu và kiểm tra khi máy tính chỉ nhận sạc mà chưa có Internet.</description>
+<description>Đặt Google Play chỉ tự cập nhật khi có Wi-Fi, phân biệt với chế độ dùng ít dữ liệu di động và xử lý riêng trò chơi lớn trên Android dùng SIM Viettel.</description>
 </item>
 <item>
 <title>Chiếu phim từ điện thoại lên TV qua điểm phát có tốn gấp đôi data?</title>
@@ -98,18 +105,11 @@
 <description>Nhận biết thiết bị tải phim khi dùng Google Cast hoặc phản chiếu màn hình và đo dung lượng trên SIM phát Wi-Fi cho TV trong mười phút.</description>
 </item>
 <item>
-<title>Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?</title>
-<link>https://www.tracuugoicuoc.com/posts/ch-play-cap-nhat-ung-dung-qua-4g-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/ch-play-cap-nhat-ung-dung-qua-4g-viettel</guid>
+<title>Cách chia sẻ mạng Viettel qua USB cho máy tính thiếu Wi-Fi</title>
+<link>https://www.tracuugoicuoc.com/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chia-se-mang-viettel-qua-usb-cho-may-tinh</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Đặt Google Play chỉ tự cập nhật khi có Wi-Fi, phân biệt với chế độ dùng ít dữ liệu di động và xử lý riêng trò chơi lớn trên Android dùng SIM Viettel.</description>
-</item>
-<item>
-<title>Khi roaming có sóng nhưng mất mạng, cài APN Viettel thế nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/cai-apn-viettel-khi-roaming</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/cai-apn-viettel-khi-roaming</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Kiểm tra v-internet trên iPhone và Android khi dùng data Viettel ở nước ngoài. Xác định lúc nào nên giữ nguyên APN, nhất là khi có eSIM du lịch.</description>
+<description>Dùng điện thoại Android hoặc iPhone cấp mạng qua USB, chọn cáp truyền dữ liệu và kiểm tra khi máy tính chỉ nhận sạc mà chưa có Internet.</description>
 </item>
 <item>
 <title>Chọn SIM Viettel dùng data và giữ SIM kia nghe gọi thế nào?</title>
@@ -119,18 +119,18 @@
 <description>Cách tách số gọi và số dùng mạng trên iPhone, Samsung hai SIM. Kiểm tra khi cuộc gọi đến số kia làm mất mạng hoặc máy tự đổi SIM dùng data.</description>
 </item>
 <item>
-<title>Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/chon-goi-viettel-theo-gb-moi-ngay</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chon-goi-viettel-theo-gb-moi-ngay</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Tra mức 1 GB, 1,5 GB, 2 GB, 3 GB, 4 GB, 5 GB và 6 GB mỗi ngày. Xem ví dụ một ngày phát Wi-Fi và cách tính phần còn thiếu.</description>
-</item>
-<item>
 <title>Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?</title>
 <link>https://www.tracuugoicuoc.com/posts/chuyen-tien-viettel-i-share</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chuyen-tien-viettel-i-share</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Tính số dư cần có để chuyển 20.000 hoặc 50.000 đồng giữa hai SIM Viettel. Kiểm tra điều kiện của từng SIM và cách xử lý khi bên nhận chưa thấy tiền.</description>
+</item>
+<item>
+<title>Dùng 1 đến 6 GB mỗi ngày nên chọn gói 4G Viettel nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/chon-goi-viettel-theo-gb-moi-ngay</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chon-goi-viettel-theo-gb-moi-ngay</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Tra mức 1 GB, 1,5 GB, 2 GB, 3 GB, 4 GB, 5 GB và 6 GB mỗi ngày. Xem ví dụ một ngày phát Wi-Fi và cách tính phần còn thiếu.</description>
 </item>
 <item>
 <title>Còn nhiều data Viettel mà tài khoản chính vẫn bị trừ tiền?</title>
@@ -147,18 +147,18 @@
 <description>So sánh ST15K, 5G20, 5G22, 5G29 và 5G30 cho ba ngày. Tính theo lượng data từng ngày để chọn hạn mức phù hợp và tránh gia hạn ngoài dự kiến.</description>
 </item>
 <item>
-<title>Đăng ký 4G Viettel một năm cho SIM trả trước nên chọn gói nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>So sáu gói 360 ngày theo data cần dùng tại Việt Nam, quyền lợi CapCut và chi phí trả trước. Phân biệt 12SD150 với 12T5G150 khi cùng giá.</description>
-</item>
-<item>
 <title>Đăng ký 4G Viettel 7 ngày, chọn gói tuần 30K, 40K hay 70K?</title>
 <link>https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-7-ngay</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-7-ngay</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>So sánh gói tuần ST30K, 5G40, 5G70 và 5GVS80. Xem ví dụ một ngày cần 9 GB, cách kiểm tra phần dư và điều kiện gia hạn.</description>
+</item>
+<item>
+<title>Đăng ký 4G Viettel một năm cho SIM trả trước nên chọn gói nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/dang-ky-4g-viettel-mot-nam-cho-sim-tra-truoc</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>So sáu gói 360 ngày theo data cần dùng tại Việt Nam, quyền lợi CapCut và chi phí trả trước. Phân biệt 12SD150 với 12T5G150 khi cùng giá.</description>
 </item>
 <item>
 <title>Đăng ký 4G Viettel trả sau cuối tháng tính cước thế nào?</title>
@@ -182,18 +182,18 @@
 <description>Phân biệt data cấp theo ngày, data dùng chung nhiều ngày và bảo lưu khi gia hạn. Thử tính số GB còn lại với SD100, 5G20 và ST30K.</description>
 </item>
 <item>
-<title>Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Chuẩn bị thẻ lên tàu, bản đồ ga đến và phương án gặp người đón khi 4G chập chờn. Thử mở mọi thứ ngay trên điện thoại trước khi đi.</description>
-</item>
-<item>
 <title>Máy báo “Không có SIM” dù đã lắp SIM Viettel vào khay</title>
 <link>https://www.tracuugoicuoc.com/posts/dien-thoai-bao-khong-co-sim-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/dien-thoai-bao-khong-co-sim-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Kiểm tra khay, cài đặt nhà mạng và thử SIM khác khi iPhone không nhận thẻ. Phân biệt lỗi nhận SIM với mất sóng hoặc chặn chiều gọi.</description>
+</item>
+<item>
+<title>Đi tàu hay mất mạng, lưu vé và bản đồ ngoại tuyến thế nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/di-tau-mat-mang-luu-ve-ban-do-ngoai-tuyen</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Chuẩn bị thẻ lên tàu, bản đồ ga đến và phương án gặp người đón khi 4G chập chờn. Thử mở mọi thứ ngay trên điện thoại trước khi đi.</description>
 </item>
 <item>
 <title>Điện thoại hết data qua đêm, tìm ứng dụng dùng nhiều thế nào?</title>
@@ -315,18 +315,18 @@
 <description>Phân biệt gói giá 50K, 70K với gói có hạn 30 ngày. Xem cách tính tổng tiền nếu phải đăng ký nhiều kỳ và cách tra ưu đãi riêng của SIM.</description>
 </item>
 <item>
-<title>Cần 4G Viettel trong 60 ngày, có nên trả trước cả 90 ngày?</title>
-<link>https://www.tracuugoicuoc.com/posts/goi-4g-viettel-60-ngay</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-4g-viettel-60-ngay</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Lập ngân sách hai tháng khi chờ lắp Wi-Fi tại nhà mới. Tính chi phí nếu đổi hạn mức giữa hai kỳ 30 ngày và đối chiếu với gói 90 ngày.</description>
-</item>
-<item>
 <title>Quầy bán hàng ở hội chợ ba ngày cần gói 4G Viettel nào?</title>
 <link>https://www.tracuugoicuoc.com/posts/goi-4g-viettel-cho-quay-ban-hang-hoi-cho</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-4g-viettel-cho-quay-ban-hang-hoi-cho</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Đo riêng data bán hàng, tải ảnh sản phẩm và đồng bộ máy phụ để chọn giữa ST15K và 5G20 cho một quầy hoạt động trong ba ngày.</description>
+</item>
+<item>
+<title>Cần 4G Viettel trong 60 ngày, có nên trả trước cả 90 ngày?</title>
+<link>https://www.tracuugoicuoc.com/posts/goi-4g-viettel-60-ngay</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-4g-viettel-60-ngay</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Lập ngân sách hai tháng khi chờ lắp Wi-Fi tại nhà mới. Tính chi phí nếu đổi hạn mức giữa hai kỳ 30 ngày và đối chiếu với gói 90 ngày.</description>
 </item>
 <item>
 <title>Công tác 4 ngày nên chọn gói Viettel nào nếu phải gọi khách?</title>
@@ -378,6 +378,13 @@
 <description>Tính tổng cho bốn hoặc năm cuối tuần, kiểm tra mốc tự gia hạn và tìm mức chi phù hợp cho SIM phụ cất đi trong tuần.</description>
 </item>
 <item>
+<title>Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Đo trên điện thoại trong mười phút, dự tính cho một giờ và tách quyền YouTube Premium khỏi lưu lượng 4G được ưu đãi.</description>
+</item>
+<item>
 <title>Google Photos tải cả ảnh trong máy lên bằng 4G Viettel, sửa sao?</title>
 <link>https://www.tracuugoicuoc.com/posts/google-photos-sao-luu-thu-muc-qua-4g-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/google-photos-sao-luu-thu-muc-qua-4g-viettel</guid>
@@ -404,13 +411,6 @@
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/gui-video-cham-du-tai-xuong-nhanh-4g-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Đọc tốc độ tải lên trong i-Speed, tính thời gian gửi video 100 MB hoặc 250 MB và kiểm tra xem ứng dụng đang nén, truyền hay xử lý tệp.</description>
-</item>
-<item>
-<title>Xem YouTube một giờ tốn bao nhiêu data Viettel và nên chọn gói nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-youtube-viettel-xem-video-ton-bao-nhieu-data</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Đo trên điện thoại trong mười phút, dự tính cho một giờ và tách quyền YouTube Premium khỏi lưu lượng 4G được ưu đãi.</description>
 </item>
 <item>
 <title>Gửi video gốc hay video nén qua 4G tiết kiệm bao nhiêu data?</title>
@@ -441,18 +441,18 @@
 <description>Cách đối chiếu mã đơn mua SIM Viettel với giao dịch ngân hàng hoặc ví, hỏi tình trạng hoàn tiền và xử lý khi hai nơi báo khác nhau.</description>
 </item>
 <item>
-<title>iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?</title>
-<link>https://www.tracuugoicuoc.com/posts/iphone-chon-sim-gui-tin-dang-ky-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-chon-sim-gui-tin-dang-ky-viettel</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Kiểm tra số gửi trong Tin nhắn trước khi đăng ký gói Viettel, kể cả khi bản nháp đã có sẵn. Biết cách đối chiếu nếu lỡ gửi bằng SIM khác.</description>
-</item>
-<item>
 <title>Dùng Viettel trên iPhone, chọn 5G tự động hay 5G bật để đỡ hao pin?</title>
 <link>https://www.tracuugoicuoc.com/posts/iphone-5g-tu-dong-hay-bat-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-5g-tu-dong-hay-bat-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>So sánh ba lựa chọn mạng trên iPhone, thử mức tiêu hao pin trên cùng hành trình và phân biệt cài đặt ưu tiên sóng với chế độ dùng nhiều dữ liệu.</description>
+</item>
+<item>
+<title>iPhone hai SIM, làm sao chọn đúng số gửi tin đăng ký 4G Viettel?</title>
+<link>https://www.tracuugoicuoc.com/posts/iphone-chon-sim-gui-tin-dang-ky-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-chon-sim-gui-tin-dang-ky-viettel</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Kiểm tra số gửi trong Tin nhắn trước khi đăng ký gói Viettel, kể cả khi bản nháp đã có sẵn. Biết cách đối chiếu nếu lỡ gửi bằng SIM khác.</description>
 </item>
 <item>
 <title>iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?</title>
@@ -483,13 +483,6 @@
 <description>Ngắt chia sẻ Internet sau khi cho mượn mạng, đổi mật khẩu Wi-Fi trên iPhone và kiểm tra các kết nối qua gia đình, Bluetooth hoặc dây USB.</description>
 </item>
 <item>
-<title>iPhone nhập khẩu không nhận SIM Viettel, kiểm tra khóa mạng ở đâu?</title>
-<link>https://www.tracuugoicuoc.com/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Xem mục Khóa mạng trên iPhone mua lại, phân biệt máy bị giới hạn nhà mạng với lỗi nhận SIM và tìm đúng nơi xử lý trước khi đổi sang eSIM.</description>
-</item>
-<item>
 <title>Bật Chế độ dữ liệu thấp cho SIM Viettel trên iPhone thế nào?</title>
 <link>https://www.tracuugoicuoc.com/posts/iphone-viettel-che-do-du-lieu-thap</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-viettel-che-do-du-lieu-thap</guid>
@@ -497,11 +490,11 @@
 <description>Cách bật Chế độ dữ liệu thấp trên iPhone 4G, 5G và hai SIM. Xem ứng dụng nào giảm dùng mạng và xử lý khi ảnh iCloud tạm dừng đồng bộ.</description>
 </item>
 <item>
-<title>Làm sao kiểm tra ngày hết hạn gói 4G Viettel khi mất tin nhắn?</title>
-<link>https://www.tracuugoicuoc.com/posts/kiem-tra-ngay-het-han-goi-4g-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/kiem-tra-ngay-het-han-goi-4g-viettel</guid>
+<title>iPhone nhập khẩu không nhận SIM Viettel, kiểm tra khóa mạng ở đâu?</title>
+<link>https://www.tracuugoicuoc.com/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Xem hạn gói trên ứng dụng hoặc website Viettel khi đã xóa tin nhắn. Đọc đúng ngày của gói chính, gói mua thêm và mốc cấp data trong ngày.</description>
+<description>Xem mục Khóa mạng trên iPhone mua lại, phân biệt máy bị giới hạn nhà mạng với lỗi nhận SIM và tìm đúng nơi xử lý trước khi đổi sang eSIM.</description>
 </item>
 <item>
 <title>Gói Viettel kèm TV360 xem được kênh, phim và trận đấu nào?</title>
@@ -509,6 +502,13 @@
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/kiem-tra-kenh-phim-tv360-theo-goi-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Kiểm tra quyền xem trên đúng tài khoản TV360 trước khi mua thêm gói. Đối chiếu mô tả của 5G29, 5GVS80, 5G160 và SD100 với nội dung muốn xem.</description>
+</item>
+<item>
+<title>Làm sao kiểm tra ngày hết hạn gói 4G Viettel khi mất tin nhắn?</title>
+<link>https://www.tracuugoicuoc.com/posts/kiem-tra-ngay-het-han-goi-4g-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/kiem-tra-ngay-het-han-goi-4g-viettel</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Xem hạn gói trên ứng dụng hoặc website Viettel khi đã xóa tin nhắn. Đọc đúng ngày của gói chính, gói mua thêm và mốc cấp data trong ngày.</description>
 </item>
 <item>
 <title>Ở gần biên giới, cách biết SIM Viettel có bắt mạng nước ngoài</title>
@@ -532,6 +532,13 @@
 <description>Kiểm tra danh sách Wi-Fi trên laptop, tên điểm phát iPhone và chế độ tương thích. Phân biệt lỗi không tìm thấy mạng với lỗi kết nối Internet.</description>
 </item>
 <item>
+<title>Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?</title>
+<link>https://www.tracuugoicuoc.com/posts/loi-mang-4g-sau-khi-doi-ngay-gio</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/loi-mang-4g-sau-khi-doi-ngay-gio</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Sửa ngày, năm và múi giờ khi Chrome báo đồng hồ chạy sai dù máy vẫn có sóng 4G. Nhận biết lỗi chứng chỉ chỉ xảy ra trên một trang.</description>
+</item>
+<item>
 <title>Máy tính bảng có khe SIM nhưng thiếu mục dữ liệu di động</title>
 <link>https://www.tracuugoicuoc.com/posts/may-tinh-bang-khong-thay-du-lieu-di-dong</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/may-tinh-bang-khong-thay-du-lieu-di-dong</guid>
@@ -544,13 +551,6 @@
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/mua-sim-data-viettel-12-chu-ky</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Đối chiếu số thuê bao, loại SIM, thời hạn 360 ngày, mức cấp data và tổng tiền trước khi đặt mua. Biết cần lưu gì để kiểm tra khi nhận và kích hoạt SIM.</description>
-</item>
-<item>
-<title>Đổi ngày giờ xong mất mạng 4G, vì sao Chrome báo lỗi?</title>
-<link>https://www.tracuugoicuoc.com/posts/loi-mang-4g-sau-khi-doi-ngay-gio</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/loi-mang-4g-sau-khi-doi-ngay-gio</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Sửa ngày, năm và múi giờ khi Chrome báo đồng hồ chạy sai dù máy vẫn có sóng 4G. Nhận biết lỗi chứng chỉ chỉ xảy ra trên một trang.</description>
 </item>
 <item>
 <title>Hết data trong ngày, mua thêm thế nào để giữ gói Viettel?</title>
@@ -602,13 +602,6 @@
 <description>Thiết lập Điểm truy cập tự động giữa hai thiết bị Samsung, kiểm tra quyền của nhóm gia đình và tách lỗi phát mạng khỏi lỗi kết nối tự động.</description>
 </item>
 <item>
-<title>SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/sd120-hay-st120k-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/sd120-hay-st120k-viettel</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>So hạn mức từng ngày, quyền lợi lưu trữ, cách xử lý khi hết data và kỳ cước đầu của hai gói có số 120 trong tên.</description>
-</item>
-<item>
 <title>Nên mua SIM data Viettel 1 năm hay theo tháng cho máy tính bảng?</title>
 <link>https://www.tracuugoicuoc.com/posts/sim-data-viettel-1-nam-hay-theo-thang</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/sim-data-viettel-1-nam-hay-theo-thang</guid>
@@ -621,6 +614,13 @@
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/sim-dinh-vi-xe-ton-bao-nhieu-data</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Cách tính data cho SIM định vị theo thời gian xe chạy và đỗ, phân biệt số điểm GPS với số lần gửi rồi kiểm tra bằng mức dùng thực tế.</description>
+</item>
+<item>
+<title>SD120 và ST120K cùng giá 120.000 đồng, chọn gói nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/sd120-hay-st120k-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/sd120-hay-st120k-viettel</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>So hạn mức từng ngày, quyền lợi lưu trữ, cách xử lý khi hết data và kỳ cước đầu của hai gói có số 120 trong tên.</description>
 </item>
 <item>
 <title>Lắp SIM Viettel vào bộ phát Wi-Fi di động cần kiểm tra gì?</title>
@@ -651,6 +651,13 @@
 <description>Xem cách kiểm tra SIM Viettel cũ trước khi nạp tiền, hỏi nhà mạng về khả năng mở lại số và xử lý tài khoản liên kết khi số đã thu hồi.</description>
 </item>
 <item>
+<title>Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?</title>
+<link>https://www.tracuugoicuoc.com/posts/sms-tieng-viet-bi-tinh-nhieu-tin</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/sms-tieng-viet-bi-tinh-nhieu-tin</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Một đoạn SMS có thể được chia thành nhiều phần. Xem cách kiểm tra bộ đếm ký tự, loại tin đã gửi và khoản cước Viettel thực tế.</description>
+</item>
+<item>
 <title>12C150S hay 12C230P khi đã có tài khoản CapCut?</title>
 <link>https://www.tracuugoicuoc.com/posts/so-sanh-12c150s-12c230p-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/so-sanh-12c150s-12c230p-viettel</guid>
@@ -663,13 +670,6 @@
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/so-sanh-3t5g160-6t5g150-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Đặt hai gói 6 GB mỗi ngày lên lịch công tác 90, 100 và 180 ngày. Tính cả phương án mua gói ngắn cho những ngày phát sinh.</description>
-</item>
-<item>
-<title>Vì sao gửi một SMS tiếng Việt lại bị tính thành nhiều tin?</title>
-<link>https://www.tracuugoicuoc.com/posts/sms-tieng-viet-bi-tinh-nhieu-tin</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/sms-tieng-viet-bi-tinh-nhieu-tin</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Một đoạn SMS có thể được chia thành nhiều phần. Xem cách kiểm tra bộ đếm ký tự, loại tin đã gửi và khoản cước Viettel thực tế.</description>
 </item>
 <item>
 <title>Đi công tác gọi nhiều nên chọn 5G29 hay 5G50 Viettel?</title>
@@ -714,18 +714,18 @@
 <description>Cùng hạn mức 3 GB mỗi ngày, SD120 và ST150K chênh 30.000 đồng mỗi kỳ trả trước. So quyền xem TV360 và tính chi phí khi dùng đều đặn.</description>
 </item>
 <item>
-<title>SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?</title>
-<link>https://www.tracuugoicuoc.com/posts/so-sanh-sd90-sd120-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/so-sanh-sd90-sd120-viettel</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>So sánh SD90 và SD120 theo hạn mức ngày, chi phí 30 ngày trả trước và số hôm cần nhiều data. Xem cách quyết định từ lịch sử dùng mạng.</description>
-</item>
-<item>
 <title>Cùng giá 135K, SD135 và 5G135 từng khác nhau ở điểm nào?</title>
 <link>https://www.tracuugoicuoc.com/posts/so-sanh-sd135-va-5g135-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/so-sanh-sd135-va-5g135-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Đọc đúng mã trên thông báo gia hạn, phân biệt data truy cập với kho lưu trữ và tìm lựa chọn trong ngân sách 135.000 đồng khi SIM thiếu cả hai mã.</description>
+</item>
+<item>
+<title>SD90 hay SD120 Viettel, khi nào đáng trả thêm 30.000 đồng?</title>
+<link>https://www.tracuugoicuoc.com/posts/so-sanh-sd90-sd120-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/so-sanh-sd90-sd120-viettel</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>So sánh SD90 và SD120 theo hạn mức ngày, chi phí 30 ngày trả trước và số hôm cần nhiều data. Xem cách quyết định từ lịch sử dùng mạng.</description>
 </item>
 <item>
 <title>ST5K hay 5G10 khi chỉ cần 4G Viettel đến tối?</title>
@@ -812,18 +812,18 @@
 <description>Phân biệt hạn mức sử dụng, cước tạm tính và nợ kỳ trước. Xem thông tin cần đối chiếu với Viettel khi thuê bao bị chặn trước ngày thanh toán.</description>
 </item>
 <item>
-<title>Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?</title>
-<link>https://www.tracuugoicuoc.com/posts/windows-11-loi-proxy-khi-phat-4g-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/windows-11-loi-proxy-khi-phat-4g-viettel</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-<description>Kiểm tra trường hợp chỉ laptop Windows lỗi proxy khi dùng 4G từ điện thoại. Tách lỗi máy cá nhân khỏi cấu hình mạng do công ty quản lý.</description>
-</item>
-<item>
 <title>Windows 11 dùng Wi-Fi phát từ 4G Viettel, bật Metered connection ở đâu?</title>
 <link>https://www.tracuugoicuoc.com/posts/windows-11-ket-noi-do-luu-luong-4g-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/windows-11-ket-noi-do-luu-luong-4g-viettel</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <description>Đặt mạng Wi-Fi từ điện thoại thành kết nối tính theo lưu lượng trên Windows 11. Kiểm tra Windows Update và xử lý tùy chọn bị mờ trên máy công ty.</description>
+</item>
+<item>
+<title>Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?</title>
+<link>https://www.tracuugoicuoc.com/posts/windows-11-loi-proxy-khi-phat-4g-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/windows-11-loi-proxy-khi-phat-4g-viettel</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>Kiểm tra trường hợp chỉ laptop Windows lỗi proxy khi dùng 4G từ điện thoại. Tách lỗi máy cá nhân khỏi cấu hình mạng do công ty quản lý.</description>
 </item>
 <item>
 <title>Xem bóng đá 90 phút bằng 4G Viettel tốn bao nhiêu GB?</title>
@@ -861,18 +861,18 @@
 <description>So sánh số tiền trả trước, chi phí mỗi 30 ngày và hạn mức data của SD90, 6SD90, 12SD90 khi muốn duy trì một SIM Viettel lâu dài.</description>
 </item>
 <item>
-<title>Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh</guid>
-<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-<description>Kiểm tra độ trễ trong trận và lượng data đã dùng trước khi đổi gói Viettel. Có ví dụ tách dữ liệu chơi game, cập nhật và trò chuyện thoại.</description>
-</item>
-<item>
 <title>Có Wi-Fi ở nhà và văn phòng, đi làm nên chọn gói Viettel nào?</title>
 <link>https://www.tracuugoicuoc.com/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chon-goi-viettel-di-lam-co-wifi-o-nha-va-van-phong</guid>
 <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
 <description>So tiền mua data theo ngày và theo tháng dựa trên số buổi đến văn phòng, thời gian di chuyển và dung lượng di động thực tế ngoài Wi-Fi.</description>
+</item>
+<item>
+<title>Chơi game bằng 4G, 5G Viettel bị nhảy ping nên đổi gói nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/chon-goi-viettel-choi-game-ping-khong-on-dinh</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+<description>Kiểm tra độ trễ trong trận và lượng data đã dùng trước khi đổi gói Viettel. Có ví dụ tách dữ liệu chơi game, cập nhật và trò chuyện thoại.</description>
 </item>
 <item>
 <title>Khách quốc tế đến Việt Nam nên dùng eSIM Viettel hay roaming?</title>
@@ -896,6 +896,13 @@
 <description>Tính dung lượng theo số điểm khảo sát, số ảnh gốc, bản vẽ tải về và video nghiệm thu để chọn gói Viettel cho đợt đi công trình.</description>
 </item>
 <item>
+<title>Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?</title>
+<link>https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-lich-trong-nuoc</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-lich-trong-nuoc</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+<description>Chọn gói Viettel theo lịch đi 3, 5 hoặc 7 ngày, so sánh dung lượng cả kỳ với hạn mức ngày khi dùng bản đồ và gửi ảnh du lịch.</description>
+</item>
+<item>
 <title>Mất mạng ở nhà, chọn gói data Viettel dự phòng nào?</title>
 <link>https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-phong-khi-mat-mang</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-phong-khi-mat-mang</guid>
@@ -910,13 +917,6 @@
 <description>Đo data một buổi làm việc trên laptop, cộng phần điện thoại và tệp đồng bộ để chọn giữa gói Viettel 3 GB hoặc 6 GB mỗi ngày.</description>
 </item>
 <item>
-<title>Đi du lịch trong nước 3–7 ngày nên dùng gói Viettel nào?</title>
-<link>https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-lich-trong-nuoc</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-data-viettel-du-lich-trong-nuoc</guid>
-<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-<description>Chọn gói Viettel theo lịch đi 3, 5 hoặc 7 ngày, so sánh dung lượng cả kỳ với hạn mức ngày khi dùng bản đồ và gửi ảnh du lịch.</description>
-</item>
-<item>
 <title>Tài xế giao hàng chọn gói Viettel thế nào cho đủ data và phút gọi?</title>
 <link>https://www.tracuugoicuoc.com/posts/goi-viettel-cho-tai-xe-giao-hang</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-viettel-cho-tai-xe-giao-hang</guid>
@@ -924,18 +924,18 @@
 <description>Tách data dẫn đường, ảnh giao hàng và phút gọi khách trong từng ca để so sánh gói Viettel 5G29 và 5G50 khi chạy đơn ngắn ngày.</description>
 </item>
 <item>
-<title>Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?</title>
-<link>https://www.tracuugoicuoc.com/posts/goi-viettel-goi-video-cho-gia-dinh</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-viettel-goi-video-cho-gia-dinh</guid>
-<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-<description>Đo một cuộc gọi video trên điện thoại, tính cả ngày gọi nhóm và xem khi nào nên chọn mức 1,5 GB hoặc 2 GB mỗi ngày của Viettel.</description>
-</item>
-<item>
 <title>Học online bằng 4G Viettel cần bao nhiêu GB cho một buổi?</title>
 <link>https://www.tracuugoicuoc.com/posts/goi-viettel-hoc-online-theo-so-tiet</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-viettel-hoc-online-theo-so-tiet</guid>
 <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
 <description>Tính data theo số tiết học trực tuyến, thời gian bật camera và dung lượng bài nộp để chọn gói Viettel khi học hoặc ôn thi tại nhà.</description>
+</item>
+<item>
+<title>Gọi video cho gia đình mỗi tối cần bao nhiêu data Viettel?</title>
+<link>https://www.tracuugoicuoc.com/posts/goi-viettel-goi-video-cho-gia-dinh</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/goi-viettel-goi-video-cho-gia-dinh</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+<description>Đo một cuộc gọi video trên điện thoại, tính cả ngày gọi nhóm và xem khi nào nên chọn mức 1,5 GB hoặc 2 GB mỗi ngày của Viettel.</description>
 </item>
 <item>
 <title>Livestream bán hàng bằng Viettel cần bao nhiêu GB mỗi ca?</title>
@@ -1484,6 +1484,13 @@
 <description>SIM Viettel bị chặn do chưa xác thực thông tin: phân biệt chặn 1 chiều, 2 chiều, đổi máy; cách xử lý trên My Viettel/Tammi và khi đang ở nước ngoài.</description>
 </item>
 <item>
+<title>Đăng ký MXH120 không được? Cách kiểm tra điều kiện và cú pháp đúng</title>
+<link>https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh120-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh120-viettel</guid>
+<pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
+<description>Nếu đăng ký MXH120 Viettel không thành công, hãy kiểm tra đúng mã gói, thuê bao đủ điều kiện và cú pháp MXH120 GB gửi 290 trước khi thử lại.</description>
+</item>
+<item>
 <title>Đăng ký MXH100 không được? Checklist kiểm tra trước khi thử lại</title>
 <link>https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh100-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh100-viettel</guid>
@@ -1496,13 +1503,6 @@
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh150-viettel</guid>
 <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
 <description>Nếu đăng ký MXH150 Viettel không thành công, kiểm tra mã gói, cú pháp MXH150 GB gửi 290, điều kiện thuê bao và SMS phản hồi trước khi thử lại.</description>
-</item>
-<item>
-<title>Đăng ký MXH120 không được? Cách kiểm tra điều kiện và cú pháp đúng</title>
-<link>https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh120-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-mxh120-viettel</guid>
-<pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
-<description>Nếu đăng ký MXH120 Viettel không thành công, hãy kiểm tra đúng mã gói, thuê bao đủ điều kiện và cú pháp MXH120 GB gửi 290 trước khi thử lại.</description>
 </item>
 <item>
 <title>Đăng ký SD120 không được? Kiểm tra cú pháp, điều kiện và SMS phản hồi</title>
@@ -1519,18 +1519,18 @@
 <description>Hướng dẫn xử lý khi đăng ký SD90 Viettel thất bại: kiểm tra mã gói, cú pháp SD90 GB gửi 290, điều kiện thuê bao và SMS phản hồi.</description>
 </item>
 <item>
-<title>Đăng ký V120B không được? Kiểm tra điều kiện và SMS phản hồi</title>
-<link>https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v120b-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v120b-viettel</guid>
-<pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
-<description>Hướng dẫn xử lý khi đăng ký V120B Viettel không thành công: kiểm tra V120B GB gửi 290, điều kiện thuê bao, trạng thái SIM và SMS phản hồi.</description>
-</item>
-<item>
 <title>Đăng ký V90B không được? Cách kiểm tra cú pháp và điều kiện</title>
 <link>https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v90b-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v90b-viettel</guid>
 <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
 <description>Nếu đăng ký V90B Viettel không thành công, kiểm tra V90B GB gửi 290, điều kiện thuê bao, trạng thái SIM và SMS phản hồi trước khi thử lại.</description>
+</item>
+<item>
+<title>Đăng ký V120B không được? Kiểm tra điều kiện và SMS phản hồi</title>
+<link>https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v120b-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/%C4%91%C4%83ng-k%C3%BD-v120b-viettel</guid>
+<pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
+<description>Hướng dẫn xử lý khi đăng ký V120B Viettel không thành công: kiểm tra V120B GB gửi 290, điều kiện thuê bao, trạng thái SIM và SMS phản hồi.</description>
 </item>
 <item>
 <title>Hủy MXH120 Viettel qua 191</title>
@@ -1688,16 +1688,16 @@
 <description>Tìm hiểu cách dùng MultiSIM Viettel với Apple Watch, các điều kiện về thiết bị và cách kiểm tra hỗ trợ trước khi đăng ký.</description>
 </item>
 <item>
-<title>Đổi điểm Viettel++ sang data 2026: tỷ lệ và cách đổi</title>
-<link>https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data</guid>
-<description>Đổi điểm Viettel++ sang data 2026: tỷ lệ và cách đổi. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
-</item>
-<item>
 <title>Điều kiện kích hoạt eSIM 5G Viettel</title>
 <link>https://www.tracuugoicuoc.com/posts/dieu-kien-kich-hoat-esim-5g-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/dieu-kien-kich-hoat-esim-5g-viettel</guid>
 <description>Điều kiện kích hoạt eSIM 5G Viettel. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+</item>
+<item>
+<title>Đổi điểm Viettel++ sang data 2026: tỷ lệ và cách đổi</title>
+<link>https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/doi-diem-viettel-plus-sang-data</guid>
+<description>Đổi điểm Viettel++ sang data 2026: tỷ lệ và cách đổi. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>Đổi eSIM Viettel có mất danh bạ không? Cách giữ liên hệ trước khi chuyển đổi</title>
@@ -1724,28 +1724,28 @@
 <description>Dùng eSIM và SIM vật lý Viettel cùng lúc được không. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>eSIM Viettel bị khóa chiều nạp thẻ: cách xử lý</title>
-<link>https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-chieu-nap-the</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-chieu-nap-the</guid>
-<description>eSIM Viettel bị khóa chiều nạp thẻ: cách xử lý. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
-</item>
-<item>
 <title>eSIM Viettel bị khóa một chiều không gửi được SMS</title>
 <link>https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-mot-chieu-khong-gui-duoc-sms</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-mot-chieu-khong-gui-duoc-sms</guid>
 <description>eSIM Viettel bị khóa một chiều không gửi được SMS. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>eSIM Viettel bị khóa PUK: cách xử lý đúng</title>
-<link>https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-puk-cach-xu-ly</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-puk-cach-xu-ly</guid>
-<description>eSIM Viettel bị khóa PUK: cách xử lý đúng. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+<title>eSIM Viettel bị khóa chiều nạp thẻ: cách xử lý</title>
+<link>https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-chieu-nap-the</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-chieu-nap-the</guid>
+<description>eSIM Viettel bị khóa chiều nạp thẻ: cách xử lý. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>eSIM Viettel bị khóa PIN: nguyên nhân và cách xử lý</title>
 <link>https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-pin-cach-xu-ly</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-pin-cach-xu-ly</guid>
 <description>eSIM Viettel bị khóa PIN: nguyên nhân và cách xử lý. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+</item>
+<item>
+<title>eSIM Viettel bị khóa PUK: cách xử lý đúng</title>
+<link>https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-puk-cach-xu-ly</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-bi-khoa-puk-cach-xu-ly</guid>
+<description>eSIM Viettel bị khóa PUK: cách xử lý đúng. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>eSIM Viettel có dùng được 4G không?</title>
@@ -1760,16 +1760,16 @@
 <description>eSIM Viettel không gửi được SMS do hết tiền: cách kiểm tra. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>eSIM Viettel không gửi được SMS do lỗi hệ thống: cần làm gì?</title>
-<link>https://www.tracuugoicuoc.com/posts/esim-viettel-khong-gui-duoc-sms-do-loi-he-thong</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-khong-gui-duoc-sms-do-loi-he-thong</guid>
-<description>eSIM Viettel không gửi được SMS do lỗi hệ thống: cần làm gì. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
-</item>
-<item>
 <title>eSIM Viettel sai trung tâm tin nhắn: cách xử lý</title>
 <link>https://www.tracuugoicuoc.com/posts/esim-viettel-sai-trung-tam-tin-nhan</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-sai-trung-tam-tin-nhan</guid>
 <description>eSIM Viettel sai trung tâm tin nhắn: cách xử lý. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+</item>
+<item>
+<title>eSIM Viettel không gửi được SMS do lỗi hệ thống: cần làm gì?</title>
+<link>https://www.tracuugoicuoc.com/posts/esim-viettel-khong-gui-duoc-sms-do-loi-he-thong</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/esim-viettel-khong-gui-duoc-sms-do-loi-he-thong</guid>
+<description>eSIM Viettel không gửi được SMS do lỗi hệ thống: cần làm gì. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>Cách chọn gói 4G Viettel cho học sinh, sinh viên</title>
@@ -1796,16 +1796,16 @@
 <description>Cách kiểm tra gói 5G135N Viettel trước khi đăng ký để chơi Liên Quân. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>iPhone Handoff có dùng với Viettel không? Khác gì eSIM/5G trên iPhone 18 Pro?</title>
-<link>https://www.tracuugoicuoc.com/posts/iphone-handoff-viettel-cung-so</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-handoff-viettel-cung-so</guid>
-<description>iPhone Handoff có dùng với Viettel không? Khác gì eSIM/5G trên iPhone 18 Pro. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
-</item>
-<item>
 <title>iPhone hai SIM vật lý có dùng eSIM Viettel không?</title>
 <link>https://www.tracuugoicuoc.com/posts/iphone-hai-sim-vat-ly-co-dung-esim-viettel-khong</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-hai-sim-vat-ly-co-dung-esim-viettel-khong</guid>
 <description>iPhone hai SIM vật lý có dùng eSIM Viettel không. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+</item>
+<item>
+<title>iPhone Handoff có dùng với Viettel không? Khác gì eSIM/5G trên iPhone 18 Pro?</title>
+<link>https://www.tracuugoicuoc.com/posts/iphone-handoff-viettel-cung-so</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/iphone-handoff-viettel-cung-so</guid>
+<description>iPhone Handoff có dùng với Viettel không? Khác gì eSIM/5G trên iPhone 18 Pro. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>Android có hỗ trợ eSIM Viettel không? Cách kiểm tra và cài đặt 2026</title>
@@ -1820,6 +1820,12 @@
 <description>iPhone nào hỗ trợ eSIM Viettel? iPhone 18 Pro, EID, 5G và Carrier Lock 2026. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
+<title>Điện thoại Viettel không hiện 5G: kiểm tra cài đặt, thiết bị và vùng phủ</title>
+<link>https://www.tracuugoicuoc.com/posts/loi-khong-dang-ky-duoc-mang-5g-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/loi-khong-dang-ky-duoc-mang-5g-viettel</guid>
+<description>Điện thoại Viettel không hiện 5G: kiểm tra cài đặt, thiết bị và vùng phủ. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+</item>
+<item>
 <title>Mất SIM Viettel làm lại thế nào? Cách khóa chiều đi và cấp lại SIM</title>
 <link>https://www.tracuugoicuoc.com/posts/mat-sim-viettel-lam-lai-cap-lai-sim</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/mat-sim-viettel-lam-lai-cap-lai-sim</guid>
@@ -1832,10 +1838,10 @@
 <description>Mua SIM Viettel online: cách chọn số và đăng ký chính chủ. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>Điện thoại Viettel không hiện 5G: kiểm tra cài đặt, thiết bị và vùng phủ</title>
-<link>https://www.tracuugoicuoc.com/posts/loi-khong-dang-ky-duoc-mang-5g-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/loi-khong-dang-ky-duoc-mang-5g-viettel</guid>
-<description>Điện thoại Viettel không hiện 5G: kiểm tra cài đặt, thiết bị và vùng phủ. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+<title>Nạp tiền Viettel trả trước online: cách nạp bằng số điện thoại</title>
+<link>https://www.tracuugoicuoc.com/posts/nap-tien-viettel-tra-truoc-online</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/nap-tien-viettel-tra-truoc-online</guid>
+<description>Nạp tiền Viettel trả trước online: cách nạp bằng số điện thoại. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>Nạp thẻ cào Viettel bằng mã thẻ: cách làm và lưu ý tránh nhầm luồng</title>
@@ -1844,28 +1850,22 @@
 <description>Nạp thẻ cào Viettel bằng mã thẻ: cách làm và lưu ý tránh nhầm luồng. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>Nạp tiền Viettel trả trước online: cách nạp bằng số điện thoại</title>
-<link>https://www.tracuugoicuoc.com/posts/nap-tien-viettel-tra-truoc-online</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/nap-tien-viettel-tra-truoc-online</guid>
-<description>Nạp tiền Viettel trả trước online: cách nạp bằng số điện thoại. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
-</item>
-<item>
 <title>Quên mật khẩu tài khoản Viettel: cách đặt lại bằng OTP</title>
 <link>https://www.tracuugoicuoc.com/posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp</guid>
 <description>Quên mật khẩu tài khoản Viettel: cách đặt lại bằng OTP. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
-<title>Samsung eSIM/5G Simple Setup có dùng với Viettel không? Vì sao vẫn cần QR?</title>
-<link>https://www.tracuugoicuoc.com/posts/samsung-esim-simple-setup-viettel</link>
-<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/samsung-esim-simple-setup-viettel</guid>
-<description>Samsung eSIM/5G Simple Setup có dùng với Viettel không? Vì sao vẫn cần QR. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
-</item>
-<item>
 <title>Reset mạng iPhone có xóa eSIM Viettel, ảnh hưởng 5G không?</title>
 <link>https://www.tracuugoicuoc.com/posts/reset-cai-dat-mang-iphone-esim-viettel</link>
 <guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/reset-cai-dat-mang-iphone-esim-viettel</guid>
 <description>Reset mạng iPhone có xóa eSIM Viettel, ảnh hưởng 5G không. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
+</item>
+<item>
+<title>Samsung eSIM/5G Simple Setup có dùng với Viettel không? Vì sao vẫn cần QR?</title>
+<link>https://www.tracuugoicuoc.com/posts/samsung-esim-simple-setup-viettel</link>
+<guid isPermaLink="true">https://www.tracuugoicuoc.com/posts/samsung-esim-simple-setup-viettel</guid>
+<description>Samsung eSIM/5G Simple Setup có dùng với Viettel không? Vì sao vẫn cần QR. Xem hướng dẫn, các bước kiểm tra và lưu ý khi sử dụng dịch vụ trên thuê bao Viettel.</description>
 </item>
 <item>
 <title>5G135 và 5G150 Viettel khác nhau thế nào theo bảng giá tháng 4/2025?</title>
