@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: điểm truy cập tự động Samsung chia sẻ 4G Viettel
+primary_keyword: Windows 11 lỗi proxy khi dùng điểm phát Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh
+canonical_url: https://www.tracuugoicuoc.com/posts/windows-11-loi-proxy-khi-phat-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/samsung-galaxy-tu-dong-chia-se-4g-cho-gia-dinh.svg
+image_path: /images/guides/windows-11-loi-proxy-khi-phat-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/21-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/22-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.samsung.com/vn/support/mobile-devices/use-a-mobile-hotspot-on-your-galaxy-phone-or-tablet/
-reason: Thiết lập Điểm truy cập tự động giữa hai thiết bị Samsung, kiểm tra quyền của nhóm gia đình và tách lỗi phát mạng khỏi lỗi kết nối tự động.
-intent_review: Máy tính bảng Galaxy tự nối 4G Viettel từ điện thoại bằng cách nào?
+- https://support.microsoft.com/vi-vn/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
+reason: Kiểm tra trường hợp chỉ laptop Windows lỗi proxy khi dùng 4G từ điện thoại. Tách lỗi máy cá nhân khỏi cấu hình mạng do công ty quản lý.
+intent_review: Windows 11 báo lỗi proxy khi nối điểm phát 4G Viettel, làm gì?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: e92d4be868cb01d03eb335addc7c5ac01baded614e292a365d7fd094168cff71
-markdown_sha256: 155cf3bba5515dfbf2ec54d4ae40d6ca101dfa8b52003e0a21e51dcf5cee047f
+article_sha256: 05fd8bae352f9d7ba7b9f208e9af580ddb7e1039c9a3b596e97a0150d9f1ba72
+markdown_sha256: 0e365553e621c760ce8266aa102f357fd06f3c459998566b68a6616b0ca29261
 production_publication_status: PENDING_LIVE_CHECK
