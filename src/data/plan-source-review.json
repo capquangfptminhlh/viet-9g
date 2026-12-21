@@ -721,6 +721,14 @@
         "ST150K",
         "C150S"
       ]
+    },
+    {
+      "slug": "goi-4g-viettel-kem-sms-noi-mang",
+      "codes": [
+        "5G29",
+        "5G50",
+        "30N"
+      ]
     }
   ]
 }
