@@ -620,5 +620,9 @@
   [
     "esim-viettel-bi-khoa-pin-cach-xu-ly",
     "iphone-nhap-khau-khoa-mang-khong-nhan-sim-viettel"
+  ],
+  [
+    "esim-viettel-co-phat-wifi-hotspot",
+    "iphone-dung-wifi-van-hao-data-viettel"
   ]
 ]

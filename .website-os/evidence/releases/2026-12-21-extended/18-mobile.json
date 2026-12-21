@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-dung-wifi-van-hao-data-viettel",
+  "article_sha256": "a09ec6b6a6574813454c52174f821e7ec20d3f856aeb0c75d35e6be9ba47a56b",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?",
+      "src": "/images/guides/iphone-dung-wifi-van-hao-data-viettel.svg",
+      "h1": "iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?",
+      "src": "/images/guides/iphone-dung-wifi-van-hao-data-viettel.svg",
+      "h1": "iPhone đã nối Wi-Fi, vì sao dung lượng 4G Viettel vẫn giảm?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
