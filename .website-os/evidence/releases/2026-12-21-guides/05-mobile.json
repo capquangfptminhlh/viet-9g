@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dien-thoai-bao-khong-co-sim-viettel",
+  "article_sha256": "d12f7f425eb175876f259fc5d9a7fefdcf36a2e3b978681876cca221e66123b1",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Máy báo “Không có SIM” dù đã lắp SIM Viettel vào khay",
+      "src": "/images/guides/dien-thoai-bao-khong-co-sim-viettel.svg",
+      "h1": "Máy báo “Không có SIM” dù đã lắp SIM Viettel vào khay",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Máy báo “Không có SIM” dù đã lắp SIM Viettel vào khay",
+      "src": "/images/guides/dien-thoai-bao-khong-co-sim-viettel.svg",
+      "h1": "Máy báo “Không có SIM” dù đã lắp SIM Viettel vào khay",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
