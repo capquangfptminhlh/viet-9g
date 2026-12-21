@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sim-viettel-lau-khong-dung-con-giu-so-khong",
+  "article_sha256": "c06a7e1f4cfb8feee252a5a7df45b4401924aaa12d18e4769ccdf57f0529518d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "SIM Viettel lâu không dùng còn giữ được số cũ không?",
+      "src": "/images/guides/sim-viettel-lau-khong-dung-con-giu-so-khong.svg",
+      "h1": "SIM Viettel lâu không dùng còn giữ được số cũ không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "SIM Viettel lâu không dùng còn giữ được số cũ không?",
+      "src": "/images/guides/sim-viettel-lau-khong-dung-con-giu-so-khong.svg",
+      "h1": "SIM Viettel lâu không dùng còn giữ được số cũ không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
