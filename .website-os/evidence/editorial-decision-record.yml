@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: so sánh 5G70 và 5GVS80
+primary_keyword: gói Viettel 10GB 12GB 15GB 20GB mỗi ngày
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/5g70-hay-5gvs80-xem-bong-da
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-5g-viettel-10-den-20gb-moi-ngay
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/5g70-hay-5gvs80-xem-bong-da.svg
+image_path: /images/guides/goi-5g-viettel-10-den-20gb-moi-ngay.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/09-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-detail/10-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,13 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G70
-- https://www.viettel.vn/vx/di-dong/goi-data/5GVS80
-reason: Tách quyền xem trận đấu trên TV360 khỏi lượng mạng di động tiêu thụ và tính chi phí cho hai trận ở hai tuần khác nhau.
-intent_review: 5G70 và 5GVS80 đều có 8 GB/ngày, xem bóng đá nên chọn gì?
+- https://www.viettel.vn/vx/di-dong/goi-data/5G280B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G330B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G380B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G480B
+reason: So bốn hạn mức data lớn theo dung lượng tệp thực tế, số lần tải lại và số phút gọi ngoại mạng trong 30 ngày.
+intent_review: Chọn gói Viettel từ 10 đến 20 GB/ngày khi cần tải nhiều tệp
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 7af99aa1d810f245e67f17f4d9163e5ec309a406ea441f11c4970987dd8e4e81
-markdown_sha256: e10a312d6174780cb33136c85770b4cae18cf7f5a1dad0d9bb2a192bece3723f
+article_sha256: 447dd3613158f4734b456243aef32e9fde7fd0523a8cfe3abb73eecb2f15a25e
+markdown_sha256: 0f39d738670bb08bdc8d8157fccfcc6ff47ebb1e3dc1714b99726fc49dbc0cf6
 production_publication_status: PENDING_LIVE_CHECK
