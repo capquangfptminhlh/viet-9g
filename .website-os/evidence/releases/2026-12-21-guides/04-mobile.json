@@ -1,0 +1,32 @@
+{
+  "path": "/posts/may-tinh-bang-khong-thay-du-lieu-di-dong",
+  "article_sha256": "41cbbd3aca8ae927c6d0efccbe0de8c85032c4d0b167147897c6a779d06e045e",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Máy tính bảng có khe SIM nhưng thiếu mục dữ liệu di động",
+      "src": "/images/guides/may-tinh-bang-khong-thay-du-lieu-di-dong.svg",
+      "h1": "Máy tính bảng có khe SIM nhưng thiếu mục dữ liệu di động",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Máy tính bảng có khe SIM nhưng thiếu mục dữ liệu di động",
+      "src": "/images/guides/may-tinh-bang-khong-thay-du-lieu-di-dong.svg",
+      "h1": "Máy tính bảng có khe SIM nhưng thiếu mục dữ liệu di động",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
