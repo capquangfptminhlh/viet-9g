@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: chuyển tiền Viettel bằng I-Share
+primary_keyword: kích hoạt YouTube Premium từ gói TV360 VIP YouTube
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/chuyen-tien-viettel-i-share
+canonical_url: https://www.tracuugoicuoc.com/posts/tv360-vip-youtube-kich-hoat-premium
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/chuyen-tien-viettel-i-share.svg
+image_path: /images/guides/tv360-vip-youtube-kich-hoat-premium.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/05-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-drafts/06-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,11 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://hub.vietteltelecom.vn/vx/di-dong/dich-vu-vas/QXJ0aWNs15eb903ec9c21c
-reason: Tính số dư cần có để chuyển 20.000 hoặc 50.000 đồng giữa hai SIM Viettel. Kiểm tra điều kiện của từng SIM và cách xử lý khi bên nhận chưa thấy tiền.
-intent_review: Chuyển tiền Viettel bằng I-Share mất bao nhiêu phí?
+- https://www.vietteltelecom.vn/tin-tuc/chi-tiet/ra-mat-goi-tv360-vip-youtube-tich-hop-youtube-premium-tiet-kiem-len-toi-20-tien-phong-giai-tri-da-nen-tang/10962484
+- https://support.google.com/youtube/answer/10217125?hl=vi
+reason: Dùng đúng số mua gói để mở liên kết từ TV360, chọn email nhận YouTube Premium và kiểm tra trạng thái thành viên trước khi thanh toán thêm.
+intent_review: Mua TV360 VIP YouTube rồi kích hoạt Premium thế nào?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: a1edb28fdaa98a5c3a34c63b1f45639f639209fd1f980670a0e08ed120b42609
-markdown_sha256: ec4415221d6102d822410bdc45f32edb94b61697ebba8f5038bdb8ce105a1dc3
+article_sha256: c5de4f036c6865bdb2e1b2d40afcac58f802330261493e3cbd1effa89bf3e058
+markdown_sha256: 05e1cb67a832113731ad342407426c981b5ddf43819cb288011aaaa4e98508fa
 production_publication_status: PENDING_LIVE_CHECK
