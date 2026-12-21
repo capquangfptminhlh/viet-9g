@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: so sánh MXH100 MXH120 MXH150 Viettel
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/so-sanh-mxh100-mxh120-mxh150-viettel
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/so-sanh-mxh100-mxh120-mxh150-viettel.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-gaps/05-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
+- https://098.viettel.vn/tin-tuc/chi-tiet/bung-no-trai-nghiem-facebook-tiktok-messenger-voi-goi-cuoc-mxh120-cua-viettel/12122652
+- https://098.viettel.vn/tin-tuc/chi-tiet/cap-nhat-2025-cach-dang-ky-goi-cuoc-tra-truoc-viettel-gia-re-moi-nhat/17031500
+reason: Phân biệt ba mã MXH dựa trên thông tin thuê bao và phạm vi ưu đãi, không niêm yết lại số liệu lịch sử.
+intent_review: So sánh MXH100, MXH120 và MXH150 trên chính SIM Viettel
+scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: a92a69a8ad9d443114a576629c854ec5d7de6d9147f13588c0b951ea2cf8ad7f
+markdown_sha256: dc0b31207fe2e1c8241ef7eb9fd5d9b9b68ef9d6441a422ed58aad8c940cbc05
+production_publication_status: PENDING_LIVE_CHECK
