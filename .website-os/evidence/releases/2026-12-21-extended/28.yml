@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-21'
+primary_keyword: giá 1 GB 4G Viettel thực dùng
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/gia-moi-gb-4g-viettel-thuc-dung
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/gia-moi-gb-4g-viettel-thuc-dung.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/28-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+- https://www.viettel.vn/vx/di-dong/goi-data/SD120
+- https://www.viettel.vn/vx/di-dong/goi-data/SD150
+reason: So tiền trả cho mỗi GB có thể dùng và mỗi GB thực dùng trên cùng 30 ngày, kèm cách tính cả tiền mua thêm và quyền lợi thoại.
+intent_review: Tính giá 1 GB 4G Viettel thế nào nếu tháng nào cũng dư data?
+scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 2984c557c008f10dc73da410585c2a7e40ffef3087993b100b27bbdfdac78094
+markdown_sha256: 4d995c28b570468974ee66a88fe3e61636e9e55ebdca6dd38ad60b510a11a08f
+production_publication_status: PENDING_LIVE_CHECK

@@ -682,6 +682,14 @@
         "SD90",
         "SD100"
       ]
+    },
+    {
+      "slug": "gia-moi-gb-4g-viettel-thuc-dung",
+      "codes": [
+        "SD90",
+        "SD120",
+        "SD150"
+      ]
     }
   ]
 }

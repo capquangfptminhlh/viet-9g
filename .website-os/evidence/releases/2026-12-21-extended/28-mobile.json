@@ -1,0 +1,32 @@
+{
+  "path": "/posts/gia-moi-gb-4g-viettel-thuc-dung",
+  "article_sha256": "2984c557c008f10dc73da410585c2a7e40ffef3087993b100b27bbdfdac78094",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Tính giá 1 GB 4G Viettel thế nào nếu tháng nào cũng dư data?",
+      "src": "/images/guides/gia-moi-gb-4g-viettel-thuc-dung.svg",
+      "h1": "Tính giá 1 GB 4G Viettel thế nào nếu tháng nào cũng dư data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Tính giá 1 GB 4G Viettel thế nào nếu tháng nào cũng dư data?",
+      "src": "/images/guides/gia-moi-gb-4g-viettel-thuc-dung.svg",
+      "h1": "Tính giá 1 GB 4G Viettel thế nào nếu tháng nào cũng dư data?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
