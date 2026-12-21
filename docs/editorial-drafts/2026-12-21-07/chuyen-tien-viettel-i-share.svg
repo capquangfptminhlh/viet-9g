@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">Chuyển số dư giữa hai SIM Viettel</title><desc id="d">Ví dụ chuyển 30 nghìn đồng bằng I-Share, phí tính theo tỷ lệ 15 phần trăm là 4.500 đồng. Kiểm tra điều kiện trước khi chuyển.</desc>
+<rect width="1200" height="630" rx="28" fill="#f1f5f4"/><rect x="0" y="0" width="1200" height="166" fill="#123a35"/>
+<g font-family="Arial, sans-serif"><text x="64" y="72" font-size="44" font-weight="bold" fill="#fff">Chuyển tiền giữa 2 SIM Viettel</text><text x="64" y="128" font-size="30" fill="#cde8e1">I-Share · Ví dụ dự trù chi phí</text>
+<rect x="64" y="201" width="340" height="240" rx="24" fill="#fff" stroke="#adc6bf" stroke-width="3"/><rect x="796" y="201" width="340" height="240" rx="24" fill="#fff" stroke="#adc6bf" stroke-width="3"/>
+<g fill="#123a35" font-weight="bold" text-anchor="middle"><text x="234" y="266" font-size="32">SIM gửi</text><text x="966" y="266" font-size="32">SIM nhận</text><text x="234" y="337" font-size="46">34.500đ</text><text x="966" y="337" font-size="46">30.000đ</text></g>
+<g fill="#475569" font-size="25" text-anchor="middle"><text x="234" y="388">Dự trù cần có</text><text x="966" y="388">Số tiền chuyển</text></g>
+<path d="M440 320H743m-29-26 29 26-29 26" fill="none" stroke="#167768" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><text x="600" y="271" font-size="26" font-weight="bold" text-anchor="middle" fill="#123a35">Phí 15%</text><text x="600" y="388" font-size="29" font-weight="bold" text-anchor="middle" fill="#123a35">4.500đ</text>
+<rect x="64" y="474" width="1072" height="100" rx="16" fill="#d9e8e3"/><text x="600" y="516" font-size="30" font-weight="bold" text-anchor="middle" fill="#123a35">Kiểm tra đúng SIM, phí và điều kiện</text><text x="600" y="552" font-size="23" text-anchor="middle" fill="#123a35">Minh họa · Nguồn Viettel Telecom · 21/12/2026</text></g></svg>
