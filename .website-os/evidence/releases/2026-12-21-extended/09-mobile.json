@@ -1,0 +1,32 @@
+{
+  "path": "/posts/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb",
+  "article_sha256": "518313279d66f05add0a5e338e964e12ad926fc05e3ea51aa40dde2f2871e368",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?",
+      "src": "/images/guides/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb.svg",
+      "h1": "Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?",
+      "src": "/images/guides/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb.svg",
+      "h1": "Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

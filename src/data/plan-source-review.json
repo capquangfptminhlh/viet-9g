@@ -584,6 +584,13 @@
         "SD100",
         "SD120"
       ]
+    },
+    {
+      "slug": "camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb",
+      "codes": [
+        "5G280B",
+        "5G330B"
+      ]
     }
   ]
 }

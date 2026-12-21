@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: xem bóng đá 90 phút tốn bao nhiêu GB 4G Viettel
+primary_keyword: camera 4G Viettel ghi hình liên tục lên đám mây tốn bao nhiêu data
 primary_intent: INFORMATIONAL
-canonical_url: https://www.tracuugoicuoc.com/posts/xem-bong-da-90-phut-ton-bao-nhieu-data-4g
+canonical_url: https://www.tracuugoicuoc.com/posts/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/xem-bong-da-90-phut-ton-bao-nhieu-data-4g.svg
+image_path: /images/guides/camera-4g-tai-lien-tuc-len-dam-may-ton-bao-nhieu-gb.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/08-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-extended/09-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,11 +22,12 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/SD100
-- https://www.viettel.vn/vx/di-dong/goi-data/SD120
-reason: Dự trù giới hạn lưu lượng cho một trận qua nhiều mức tốc độ hình ảnh và thời gian mở ứng dụng.
-intent_review: Xem bóng đá 90 phút bằng 4G Viettel tốn bao nhiêu GB?
+- https://www.viettel.vn/vx/di-dong/goi-data/5G280B
+- https://www.viettel.vn/vx/di-dong/goi-data/5G330B
+- https://support.reolink.com/articles/360008997773-How-Much-Data-Do-Reolink-4G-Cameras-Need-in-Normal-Usage/?slug=sim-card
+reason: Tính lưu lượng tải liên tục theo thời gian truyền thực tế, tách khỏi cách tính theo số clip có chuyển động.
+intent_review: Camera 4G gửi video lên đám mây 24/24 tốn bao nhiêu GB?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 46ce3cc4a694aa80aa6062fdafaf005858ffe4b3a711517155ca64d5d81431df
-markdown_sha256: c716bc1f894ede512d763dcb20b92ebf03038ce29552027a0b558974302454ef
+article_sha256: 518313279d66f05add0a5e338e964e12ad926fc05e3ea51aa40dde2f2871e368
+markdown_sha256: 46156140e750d3e51a57b750f42662379b6c3550ffc8c19eb6ced4265fe5b8dc
 production_publication_status: PENDING_LIVE_CHECK
