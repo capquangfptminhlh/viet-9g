@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dang-ky-4g-viettel-7-ngay",
+  "article_sha256": "ddbb72968ab260144f6877d2942dad73d628f626af635816133911a44801c203",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel 7 ngày, chọn gói tuần 30K, 40K hay 70K?",
+      "src": "/images/guides/dang-ky-4g-viettel-7-ngay.svg",
+      "h1": "Đăng ký 4G Viettel 7 ngày, chọn gói tuần 30K, 40K hay 70K?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel 7 ngày, chọn gói tuần 30K, 40K hay 70K?",
+      "src": "/images/guides/dang-ky-4g-viettel-7-ngay.svg",
+      "h1": "Đăng ký 4G Viettel 7 ngày, chọn gói tuần 30K, 40K hay 70K?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

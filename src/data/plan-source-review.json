@@ -362,6 +362,15 @@
         "5G29",
         "5G30"
       ]
+    },
+    {
+      "slug": "dang-ky-4g-viettel-7-ngay",
+      "codes": [
+        "ST30K",
+        "5G40",
+        "5G70",
+        "5GVS80"
+      ]
     }
   ]
 }
