@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: lỗi mạng 4G sau khi đổi ngày giờ
+primary_keyword: máy tính bảng không thấy dữ liệu di động
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/loi-mang-4g-sau-khi-doi-ngay-gio
+canonical_url: https://www.tracuugoicuoc.com/posts/may-tinh-bang-khong-thay-du-lieu-di-dong
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/loi-mang-4g-sau-khi-doi-ngay-gio.svg
+image_path: /images/guides/may-tinh-bang-khong-thay-du-lieu-di-dong.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/03-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-guides/04-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.google.com/chrome/answer/95669?hl=vi-419
-reason: Tách lỗi đồng hồ máy và cảnh báo kết nối bảo mật khỏi hết data, không hướng dẫn bỏ qua cảnh báo.
-intent_review: Điện thoại báo chưa có Internet sau khi đổi ngày giờ hệ thống, làm sao kiểm tra?
+- https://support.apple.com/vi-vn/104990
+reason: Tra bản Wi-Fi hoặc di động, khả năng hỗ trợ SIM và thiết lập mạng dành cho máy tính bảng.
+intent_review: Lắp SIM Viettel vào máy tính bảng có khe SIM nhưng không thấy tùy chọn dữ liệu thì kiểm tra gì?
 scope_note: Bài hướng dẫn mới theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 98b28f1a3cecc93a117e441317bc50b43dc04da8b9284747ca3c401a970034b9
-markdown_sha256: 721d387f48f1dc0a50203709148853397fb23b4bf1dbace7e7757b62d9779ce7
+article_sha256: 41cbbd3aca8ae927c6d0efccbe0de8c85032c4d0b167147897c6a779d06e045e
+markdown_sha256: 324283687df42e7e78d6c67585556b6c9ed6442ed8cfb780a45d153b74b7ff7c
 production_publication_status: PENDING_LIVE_CHECK
