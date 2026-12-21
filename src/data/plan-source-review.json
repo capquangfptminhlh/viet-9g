@@ -401,6 +401,14 @@
         "30N",
         "5G160"
       ]
+    },
+    {
+      "slug": "dang-ky-4g-viettel-tra-sau-cuoi-thang",
+      "codes": [
+        "SD120",
+        "SD150",
+        "SD90"
+      ]
     }
   ]
 }

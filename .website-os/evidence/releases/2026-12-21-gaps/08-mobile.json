@@ -1,0 +1,32 @@
+{
+  "path": "/posts/dang-ky-4g-viettel-tra-sau-cuoi-thang",
+  "article_sha256": "d1d402b1eccf4faca4c8cd832989ff679a6181591af588c100d5722acaf1cc1d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel trả sau cuối tháng tính cước thế nào?",
+      "src": "/images/guides/dang-ky-4g-viettel-tra-sau-cuoi-thang.svg",
+      "h1": "Đăng ký 4G Viettel trả sau cuối tháng tính cước thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Đăng ký 4G Viettel trả sau cuối tháng tính cước thế nào?",
+      "src": "/images/guides/dang-ky-4g-viettel-tra-sau-cuoi-thang.svg",
+      "h1": "Đăng ký 4G Viettel trả sau cuối tháng tính cước thế nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
