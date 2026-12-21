@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-21'
-primary_keyword: tắt tự cập nhật ứng dụng bằng 4G Viettel trên CH Play
+primary_keyword: Netflix không bật được tiết kiệm dữ liệu khi dùng 4G Viettel
 primary_intent: SUPPORT
-canonical_url: https://www.tracuugoicuoc.com/posts/ch-play-cap-nhat-ung-dung-qua-4g-viettel
+canonical_url: https://www.tracuugoicuoc.com/posts/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/ch-play-cap-nhat-ung-dung-qua-4g-viettel.svg
+image_path: /images/guides/netflix-khong-doi-duoc-che-do-tiet-kiem-data-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/16-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-21-primary/17-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,10 +22,10 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://support.google.com/googleplay/answer/113412?hl=vi
-reason: Đặt Google Play chỉ tự cập nhật khi có Wi-Fi, phân biệt với chế độ dùng ít dữ liệu di động và xử lý riêng trò chơi lớn trên Android dùng SIM Viettel.
-intent_review: Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?
+- https://help.netflix.com/vi/node/87
+reason: Gỡ vướng khi Netflix không cho đổi mức dùng data trên điện thoại. Ước tính số MB cho hai tập phim và kiểm tra cài đặt trước khi dùng 4G Viettel.
+intent_review: Vì sao nút tiết kiệm dữ liệu Netflix bị mờ khi dùng 4G Viettel?
 scope_note: Đợt biên tập theo yêu cầu ngày 21/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: 2b8169623b5056a9c7942bd2a236bfca397a20eace414c5df84fbd5f37787b8a
-markdown_sha256: 97a32aedfce733d43c71cfce38692f46d8c130f198c03743bc161caa224067a4
+article_sha256: 146a8f549f29625adfc47067e1fb66ed13e773dba525081f5efc6a6999c1759e
+markdown_sha256: 88f4134bb2289a3ffb742043ac59ec5a0d2a33bdd69a49d12812e9959022a345
 production_publication_status: PENDING_LIVE_CHECK
