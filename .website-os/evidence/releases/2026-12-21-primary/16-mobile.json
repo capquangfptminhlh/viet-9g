@@ -1,0 +1,32 @@
+{
+  "path": "/posts/ch-play-cap-nhat-ung-dung-qua-4g-viettel",
+  "article_sha256": "2b8169623b5056a9c7942bd2a236bfca397a20eace414c5df84fbd5f37787b8a",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?",
+      "src": "/images/guides/ch-play-cap-nhat-ung-dung-qua-4g-viettel.svg",
+      "h1": "Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?",
+      "src": "/images/guides/ch-play-cap-nhat-ung-dung-qua-4g-viettel.svg",
+      "h1": "Làm sao để CH Play chỉ cập nhật ứng dụng qua Wi-Fi?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
