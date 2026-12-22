@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import '../index.css';
 import { topicFor } from '../lib/guide-topics';
+import revisions from '../../data/page-revisions.json';
+import { latestRevision } from '../lib/page-revision.mjs';
 
 type JsonLd = Record<string, unknown>;
 type PageType = 'website' | 'article';
@@ -85,7 +87,12 @@ const rawDescription = descriptionProp
     : `${cleanPageName}. Nội dung tham khảo trên TraCuuGoiCuoc.com, ưu tiên dữ kiện có nguồn và điều kiện áp dụng được công bố rõ ràng.`);
 const description = normalizeMetaDescription(rawDescription);
 const publishedTime = publishedTimeProp ?? postMeta?.date?.toISOString();
-const modifiedTime = modifiedTimeProp ?? publishedTime;
+// A sourced addition to the page can postdate its article or plan data.
+// Do not change the article's publication date or the catalog review date.
+const revisionPath = decodeURIComponent(canonicalUrl.pathname);
+const modifiedTime = latestRevision(
+  publishedTime, modifiedTimeProp, (revisions as Record<string, string>)[revisionPath]
+);
 
 const GA_ID = import.meta.env.PUBLIC_GA_ID;
 const organizationId = `${siteOrigin}/#organization`;
