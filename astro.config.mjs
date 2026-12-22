@@ -4,11 +4,12 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import rehypeNormalizeInternalLinks from './src/markdown/rehype-normalize-internal-links.mjs';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { sitemapEntry } from './src/lib/page-revision.mjs';
 
-// Record significant editorial changes only. Builds and crawls are not edits.
-const revisions = new Map(Object.entries(JSON.parse(
-  readFileSync(new URL('./data/page-revisions.json', import.meta.url), 'utf8')
-)));
+// Read the same dates visitors and crawlers receive, including for new articles.
+let outputDir;
 
 // https://astro.build/config
 export default defineConfig({
@@ -20,11 +21,17 @@ export default defineConfig({
   },
   integrations: [
     react(),
+    {
+      name: 'rendered-page-dates',
+      hooks: { 'astro:build:done': ({ dir }) => { outputDir = fileURLToPath(dir); } }
+    },
     sitemap({
       filter: (page) => new URL(page).pathname !== '/404',
       serialize(item) {
-        const lastmod = revisions.get(decodeURIComponent(new URL(item.url).pathname));
-        return lastmod ? { ...item, lastmod } : item;
+        const path = decodeURIComponent(new URL(item.url).pathname);
+        if (path.includes('\\') || path.split('/').includes('..')) throw new Error('Invalid sitemap path');
+        const page = readFileSync(join(outputDir, path.slice(1), 'index.html'), 'utf8');
+        return sitemapEntry(item, page);
       },
     })
   ],
