@@ -6,8 +6,8 @@ interface Props { plans: VerifiedPackage[] }
 const rows = Astro.props.plans.flatMap(plan => {
   const reviewed = reviewedBasis(plan);
   if (!reviewed) return [];
-  const {code, days, quota, price, path} = reviewed;
-  return [{ code, days, quota, price, path }];
+  const {code, days, quota, price, path, daily, gb} = reviewed;
+  return [{ code, days, quota, price, path, daily, gb }];
 });
 const price = (n:number) => n.toLocaleString('vi-VN') + 'đ';
 const month = comparePeriods(rows,30,70000);
@@ -33,15 +33,20 @@ const one = day.find(p=>p.days === 1 && p.price === 5000);
       {one && <p class="mt-3 leading-7">Chỉ dùng hôm nay với 5K? <a href={one.path}>{one.code}</a> có {one.quota}.
         Hãy xem <a href="/posts/st5k-hay-5g10-mot-ngay">giờ hết hạn của gói một ngày</a> nếu bạn cần mạng qua nửa đêm.</p>}
       <form id="du-toan" data-plans={JSON.stringify(rows)} hidden class="mt-5 rounded-xl bg-slate-50 p-4">
-        <div class="grid gap-3 sm:grid-cols-2">
+        <div class="grid gap-3 md:grid-cols-3">
           <label>Số ngày cần mạng
             <input id="so-ngay-dung" type="number" min="1" max="365" step="1" inputmode="numeric" required value="30" />
           </label>
           <label>Ngân sách cả đợt (đồng)
             <input id="tien-du-kien" type="number" min="0" max="999999999" step="1" inputmode="numeric" required value="70000" />
           </label>
+          <label>Data cần mỗi ngày (MB)
+            <input id="mb-moi-ngay" type="number" min="0" max="100000" step="1" inputmode="numeric" placeholder="Ví dụ 1500" aria-describedby="cach-tinh-mb" />
+          </label>
         </div>
+        <p class="mt-2 text-sm leading-6 text-slate-600" id="cach-tinh-mb">Để trống nếu chỉ so giá. 1 GB tính bằng 1.000 MB. Với gói cấp data cả kỳ, máy tính giả định bạn dùng đều mỗi ngày.</p>
         <p role="status" id="tong-du-toan" class="mt-4 font-bold text-slate-900"></p>
+        <a id="goi-y-ngan-sach" class="inline-flex min-h-12 items-center text-sm" hidden href="/posts/goi-4g-viettel-50k-70k-mot-thang">Cách kiểm tra ưu đãi 50K hoặc 70K cho một tháng</a>
         <ol id="ket-qua-du-toan" class="mt-2 grid gap-2"></ol>
       </form>
       <p class="mt-4 text-sm leading-6 text-slate-600">Cách tính cho mỗi mã là làm tròn lên số kỳ cần mua, rồi nhân với giá một kỳ. Ví dụ giả định bạn bắt đầu từ đầu ngày, đủ điều kiện mua liên tiếp và giá giữ nguyên. Chưa tính phí ngoài gói. Hãy kiểm tra giờ hết hạn, gia hạn và ưu đãi trong ứng dụng Viettel trước khi mua.</p>
@@ -50,6 +55,7 @@ const one = day.find(p=>p.days === 1 && p.price === 5000);
   </section>
 )}
 <style>
+  #du-toan [hidden] {display:none}
   #tinh-so-ngay :global(a) {color:#991b1b;text-decoration:underline;text-underline-offset:3px;font-weight:600}
   label {font-size:.9rem;font-weight:600;min-width:0}
   input {display:block;min-height:48px;width:100%;margin-top:6px;padding:8px 12px;font-size:1rem;background:white;border:1px solid #64748b;border-radius:8px}
@@ -60,27 +66,41 @@ const one = day.find(p=>p.days === 1 && p.price === 5000);
   #ket-qua-du-toan :global(small) {font-size:.875rem;color:#475569;font-weight:500}
 </style>
 <script>
-  import {comparePeriods, type PeriodPlan} from '../lib/period-cost';
+  import {comparePeriods, supportsUsage, type UsagePlan} from '../lib/period-cost';
   const form=document.querySelector<HTMLFormElement>('#du-toan');
   if (form) {
-    const plans:PeriodPlan[]=JSON.parse(form.dataset.plans!);
+    const plans:UsagePlan[]=JSON.parse(form.dataset.plans!);
     const days=form.querySelector<HTMLInputElement>('#so-ngay-dung')!;
     const budget=form.querySelector<HTMLInputElement>('#tien-du-kien')!;
+    const usage=form.querySelector<HTMLInputElement>('#mb-moi-ngay')!;
+    const guide=form.querySelector<HTMLAnchorElement>('#goi-y-ngan-sach')!;
     const summary=form.querySelector('#tong-du-toan')!;
     const list=form.querySelector('#ket-qua-du-toan')!;
     const money=(n:number)=>n.toLocaleString('vi-VN')+'đ';
     function refresh() {
       list.replaceChildren();
+      guide.hidden=true;
       if (!days.validity.valid || !budget.validity.valid) {
         summary.textContent='Nhập số ngày nguyên từ 1 đến 365 và ngân sách nguyên từ 0 đến 999.999.999 đồng.';
         return;
       }
-      const results=comparePeriods(plans,days.valueAsNumber,budget.valueAsNumber);
+      if (!usage.validity.valid) {
+        summary.textContent='Nhập số MB nguyên từ 0 đến 100.000, hoặc để trống để so giá.';
+        return;
+      }
+      const mb=usage.value==='' ? 0 : usage.valueAsNumber;
+      const eligible=plans.filter(p=>supportsUsage(p,days.valueAsNumber,mb));
+      const results=comparePeriods(eligible,days.valueAsNumber,budget.valueAsNumber);
+      if (!results.length) {
+        summary.textContent='Chưa có gói data đã đối chiếu nào đáp ứng mức dùng này. Kiểm tra thêm các gói dành riêng cho SIM trên My Viettel.';
+        return;
+      }
       const within=results.filter(p=>p.balance>=0);
       const shortlist=(within.length ? within : results).slice(0,3);
-      summary.textContent=within.length
+      guide.hidden=within.length>0 || days.valueAsNumber!==30 || budget.valueAsNumber<50000 || budget.valueAsNumber>70000;
+      summary.textContent=(mb ? results.length+' gói đủ dung lượng theo mức đã nhập. ' : '') + (within.length
         ? within.length+' trong '+results.length+' gói nằm trong ngân sách. Hiển thị '+shortlist.length+' phương án ít tốn tiền nhất.'
-        : 'Chưa có gói trong ngân sách. Cần thêm ít nhất '+money(-results[0].balance)+'.';
+        : 'Chưa có gói trong ngân sách. Cần thêm ít nhất '+money(-results[0].balance)+'.');
       for (const p of shortlist) {
         const li=document.createElement('li'), a=document.createElement('a');
         a.href=p.path;

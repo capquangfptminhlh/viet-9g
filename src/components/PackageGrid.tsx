@@ -1,8 +1,10 @@
-import React, { useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import { Zap, MonitorPlay, Phone, Crown, LayoutGrid } from 'lucide-react';
 import type { VerifiedPackage } from '../data/verified-package';
 import PackageCard from './PackageCard';
 import { getVerifiedDataDisplay } from './package-display';
+import { guideSearch, plainText } from '../lib/guide-search';
+import { searchPackages } from '../lib/package-search';
 
 interface PackageGridProps {
   packages: VerifiedPackage[];
@@ -19,11 +21,31 @@ export default function PackageGrid({
   onSelectPackage,
   onOpenDetails,
   searchQuery,
+  onSearchReset,
   selectedCategory,
   onCategoryChange
 }: PackageGridProps) {
   const [filterType, setFilterType] = useState<string>('all');
   const [sortBy, setSortBy] = useState<string>('popular');
+  const [findGuide, setFindGuide] = useState<ReturnType<typeof guideSearch>>();
+  const hasQuery = Boolean(searchQuery.trim());
+  const filtered = hasQuery || selectedCategory !== 'all' || filterType !== 'all';
+  const loadGuides = plainText(searchQuery).length >= 2 && !findGuide;
+  useEffect(() => {
+    if (!loadGuides) return;
+    let active = true;
+    import('../data/guide-search-index.json').then(({ default: rows }) => {
+      if (active) setFindGuide(() => guideSearch(rows));
+    }).catch(() => { /* The catalog filter stays available offline. */ });
+    return () => { active = false; };
+  }, [loadGuides]);
+  const guides = useMemo(() => findGuide?.(searchQuery) ?? [], [findGuide, searchQuery]);
+  function reset() {
+    setFilterType('all');
+    setSortBy('popular');
+    onCategoryChange('all');
+    onSearchReset();
+  }
 
   const categories = [
     { label: 'Tất cả gói', value: 'all', icon: LayoutGrid, iconColor: 'text-red-500' },
@@ -35,7 +57,7 @@ export default function PackageGrid({
   ];
 
   const filteredPackages = useMemo(() => {
-    let result = [...packages];
+    let result = searchPackages(packages, searchQuery);
 
     // 1. Category
     if (selectedCategory !== 'all') {
@@ -46,25 +68,14 @@ export default function PackageGrid({
       }
     }
 
-    // 2. Search
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase().trim();
-      result = result.filter(
-        (p) =>
-          p.name.toLowerCase().includes(q) ||
-          p.description.toLowerCase().includes(q) ||
-          p.dataLimit.toLowerCase().includes(q)
-      );
-    }
-
-    // 3. Additional Filter (Lọc)
+    // Additional price filter
     if (filterType !== 'all') {
       if (filterType === 'under100') result = result.filter((p) => p.price < 100000);
       else if (filterType === '100to150') result = result.filter((p) => p.price >= 100000 && p.price <= 150000);
       else if (filterType === 'over150') result = result.filter((p) => p.price > 150000);
     }
 
-    // 4. Sorting (Sắp xếp)
+    // Sorting
     if (sortBy === 'price_asc') {
       result.sort((a, b) => a.price - b.price);
     } else if (sortBy === 'price_desc') {
@@ -156,7 +167,33 @@ export default function PackageGrid({
 
       </div>
 
-      {/* Grid of Results */}
+      <div id="package-search-results" className="scroll-mt-20 rounded-xl focus-visible:outline-teal-700">
+      {filtered && (
+        <div className="mb-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
+          <div className="flex flex-wrap items-center justify-between gap-x-4">
+            <p role="status" className="min-w-0 break-words font-semibold text-slate-900">
+              {filteredPackages.length} gói phù hợp{hasQuery && <> với “{searchQuery.trim()}”</>}
+            </p>
+            <div className="flex flex-wrap gap-x-4 text-sm font-semibold text-red-800">
+              {hasQuery && <button type="button" className="min-h-12 underline underline-offset-4"
+                onClick={() => {
+                  const input = document.querySelector<HTMLInputElement>('#package-query');
+                  input?.focus();
+                  input?.select();
+                }}>Sửa tìm kiếm</button>}
+              <button type="button" onClick={reset} className="min-h-12 underline underline-offset-4">
+                Xóa tìm kiếm và bộ lọc
+              </button>
+            </div>
+          </div>
+          {guides.length > 0 && (
+            <nav id="package-guide-links" aria-label="Gợi ý tra cứu" className="border-t border-slate-100 pt-3">
+              <h3 className="text-sm font-bold text-slate-600">Gợi ý tra cứu</h3>
+              {guides.map(g => <a href={g.path} key={g.path} className="flex min-h-12 items-center py-2 font-semibold text-red-800 underline underline-offset-4">{g.label}</a>)}
+            </nav>
+          )}
+        </div>
+      )}
       {filteredPackages.length > 0 ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-2">
           {filteredPackages.map((pkg) => (
@@ -168,11 +205,13 @@ export default function PackageGrid({
             />
           ))}
         </div>
-      ) : (
-        <div className="py-12 text-center bg-white rounded-xl border border-dashed border-gray-300 space-y-3">
-          <p className="text-sm text-gray-500">Không tìm thấy gói cước phù hợp với bộ lọc.</p>
+      ) : !guides.length && (
+        <div className="rounded-xl border border-dashed border-gray-300 bg-white p-6 text-center">
+          <p className="text-sm text-slate-700">Thử nhập mã gói, giá một kỳ hoặc số ngày cần dùng.</p>
+          <a href="/goi-cuoc#chon-theo-nhu-cau" className="inline-flex min-h-12 items-center text-sm font-semibold text-red-800 underline">Chọn theo giá, thời hạn và dung lượng</a>
         </div>
       )}
+      </div>
 
     </section>
   );

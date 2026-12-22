@@ -4,6 +4,7 @@ import { BookOpen, Globe, Search, ShieldCheck } from 'lucide-react';
 interface HeaderProps {
   searchQuery?: string;
   onSearchChange?: (query: string) => void;
+  onSearchSubmit?: () => void;
   onCategorySelect?: (category: string) => void;
   selectedCategory?: string;
 }
@@ -17,7 +18,7 @@ const categories = [
   ['chu-ky-dai', 'Chu kỳ dài'],
 ] as const;
 
-export default function Header({ searchQuery = '', onSearchChange }: HeaderProps) {
+export default function Header({ searchQuery = '', onSearchChange, onSearchSubmit }: HeaderProps) {
   return (
     <header className="w-full border-b border-gray-100 bg-white font-sans">
       <div className="bg-[#e60000] text-xs text-white">
@@ -31,10 +32,15 @@ export default function Header({ searchQuery = '', onSearchChange }: HeaderProps
           <div className="text-2xl font-black italic tracking-tight text-[#e60000]">TRACUU<span className="ml-1 rounded bg-[#e60000] px-1.5 py-0.5 text-[10px] not-italic text-white">goicuoc.com</span></div>
           <p className="mt-1 text-[10px] font-medium text-gray-500">Trang thông tin gói cước độc lập</p>
         </a>
-        {onSearchChange && <label className="relative order-3 w-full md:order-none md:flex-1">
-          <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
-          <input value={searchQuery} onChange={(event) => onSearchChange(event.target.value)} aria-label="Tìm gói cước" placeholder="Tìm gói cước" className="w-full rounded-full border border-gray-200 py-2.5 pl-10 pr-4 text-sm outline-none focus:border-[#e60000]" />
-        </label>}
+        {onSearchChange && <form role="search" className="order-3 flex w-full min-w-0 items-center gap-2 md:order-none md:flex-1"
+          onSubmit={(event) => { event.preventDefault(); onSearchSubmit?.(); }}>
+          <input id="package-query" type="search" enterKeyHint="search" value={searchQuery} onChange={(event) => onSearchChange(event.target.value)}
+            aria-label="Tìm gói cước" aria-controls="goi-cuoc" placeholder="Mã gói, giá hoặc câu hỏi"
+            className="min-h-12 min-w-0 flex-1 rounded-full border border-gray-300 px-4 text-base focus:border-red-700 focus:outline-red-700" />
+          <button type="submit" className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-full bg-red-700 px-4 text-sm font-bold text-white hover:bg-red-800">
+            <Search className="h-4 w-4" aria-hidden="true" />Tìm
+          </button>
+        </form>}
         <a href="/tin-tuc" className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-red-100 bg-red-50 px-4 text-sm font-bold text-[#e60000] transition-colors hover:bg-red-100">
           <BookOpen className="h-4 w-4" />
           Hướng dẫn
