@@ -1,7 +1,9 @@
 import React from 'react';
 import type { VerifiedPackage } from '../data/verified-package';
-import { getPackagePageModel } from '../data/package-page';
+import { getPackagePageModel, packageSummary } from '../data/package-page';
 import { getPackageRoutes } from '../data/package-routes';
+import { planComparison } from '../lib/related-plans';
+import type { CostRow } from '../lib/reviewed-cost';
 import { buildSmsSyntax, buildSmsUri, REGISTRATION_CHANNEL } from '../config/agent-code';
 
 interface DynamicPostPageProps {
@@ -12,13 +14,14 @@ function formatDate(value: string): string {
   return new Intl.DateTimeFormat('vi-VN', { dateStyle: 'long', timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date(value));
 }
 
+const price = (amount: number) => amount.toLocaleString('vi-VN') + 'đ';
+const allowance = (row: CostRow) => row.daily ? row.quota : row.quota + ' cả kỳ';
+
 export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
   const page = getPackagePageModel(pkg);
   const affiliateSyntax = buildSmsSyntax(pkg.code);
   const affiliateSmsUri = buildSmsUri(pkg.code);
-  const relatedPackages = getPackageRoutes()
-    .filter((item) => item.id !== pkg.id && item.category === pkg.category)
-    .slice(0, 3);
+  const comparison = planComparison(pkg, getPackageRoutes());
 
   return (
     <div className="mx-auto w-full max-w-3xl space-y-6 px-4 py-10 font-sans">
@@ -26,9 +29,8 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
         <header className="space-y-3 border-b border-gray-100 pb-5">
           <p className="text-sm font-semibold text-red-700">Thông tin gói cước</p>
           <h1 className="text-3xl font-black tracking-tight text-gray-900">{page.title}</h1>
-          <p className="text-sm leading-6 text-gray-700">
-            Thông số dưới đây được đối chiếu với nguồn Viettel. Khả năng đăng ký của từng thuê bao có thể thay đổi tại thời điểm thực hiện.
-          </p>
+          <p data-plan-summary="" className="text-base leading-7 text-gray-900">{packageSummary(pkg).lead}</p>
+          <p className="text-sm leading-6 text-gray-700">Mở My Viettel để kiểm tra gói có áp dụng cho số của bạn trước khi đăng ký.</p>
           <p className="text-xs text-gray-500">Đối chiếu ngày {formatDate(page.updatedAt)}</p>
         </header>
 
@@ -80,26 +82,43 @@ export default function DynamicPostPage({ pkg }: DynamicPostPageProps) {
           </p>
         </section>
 
-        {relatedPackages.length > 0 ? (
-          <section aria-labelledby="goi-lien-quan" className="space-y-3 border-t border-gray-100 pt-5">
-            <h2 id="goi-lien-quan" className="text-xl font-extrabold text-gray-900">Gói Viettel cùng nhóm để so sánh</h2>
-            <div className="grid gap-3 sm:grid-cols-3">
-              {relatedPackages.map((item) => (
-                <a
-                  key={item.id}
-                  href={`/goi-cuoc/${item.id.toLowerCase()}`}
-                  className="rounded-xl border border-gray-200 p-4 text-sm font-bold text-gray-900 transition-colors hover:border-red-300 hover:text-red-700"
-                >
-                  {item.code}
-                  <span className="mt-1 block text-xs font-medium text-gray-500">
-                    {item.priceVnd.toLocaleString('vi-VN')}đ · {item.dataAllowance ?? item.dataPerDay}
-                  </span>
-                </a>
-              ))}
-            </div>
-            <a className="inline-flex text-sm font-bold text-red-700 underline" href="/goi-cuoc">Xem toàn bộ gói cước Viettel</a>
-          </section>
-        ) : null}
+        <section aria-labelledby="goi-lien-quan" className="space-y-3 border-t border-gray-100 pt-5">
+          <h2 id="goi-lien-quan" className="text-xl font-extrabold text-gray-900">
+            {comparison?.alternatives.length
+              ? `So sánh ${pkg.code} với gói cùng kỳ ${comparison.current.days} ngày`
+              : 'Xem các gói Viettel khác'}
+          </h2>
+          {comparison && comparison.alternatives.length > 0 && (
+            <>
+              <p className="text-sm leading-6 text-gray-700">
+                Giá trả trước của {pkg.code} là {price(comparison.current.price)} với {allowance(comparison.current)}.
+                {' '}Mức chênh lệch dưới đây tính cho cả kỳ so với {pkg.code}.
+              </p>
+              <div className="grid gap-3 sm:auto-cols-fr sm:grid-flow-col">
+                {comparison.alternatives.map(item => (
+                  <a key={item.code} href={item.path} data-related-plan
+                    className="block min-h-12 rounded-xl border border-gray-200 p-3 text-sm leading-6 text-gray-900 hover:border-red-300">
+                    <strong className="text-red-800 underline underline-offset-4">{item.code}</strong>
+                    <span className="block">{price(item.price)} · {allowance(item)}</span>
+                    <span className="block font-semibold">
+                      {item.difference === 0 ? 'Cùng giá' :
+                        (item.difference > 0 ? 'Cao hơn ' : 'Thấp hơn ') + price(Math.abs(item.difference))}
+                    </span>
+                    <span className="block text-xs text-gray-600">Đối chiếu {item.checkedVN}</span>
+                  </a>
+                ))}
+              </div>
+            </>
+          )}
+          <nav aria-label="Xem thêm gói cước" className="flex flex-wrap gap-x-5 text-sm font-bold text-red-700 underline underline-offset-4">
+            {comparison?.hub && (
+              <a className="inline-flex min-h-12 items-center" href={`/goi-cuoc/${comparison.hub.slug}`}>
+                {comparison.hub.slug === 'data' ? 'So sánh các gói 4G Viettel' : comparison.hub.title}
+              </a>
+            )}
+            <a className="inline-flex min-h-12 items-center" href="/goi-cuoc">Xem toàn bộ gói cước Viettel</a>
+          </nav>
+        </section>
 
         <section className="border-t border-gray-100 pt-5 text-sm leading-6 text-gray-700">
           <h2 className="text-xl font-extrabold text-gray-900">Nguồn tham khảo</h2>

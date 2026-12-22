@@ -1,5 +1,20 @@
 import type { VerifiedPackage } from './verified-package';
 
+/** Take optional conditions only from the currently valid facts for this offer. */
+export function packageSummary(pkg: VerifiedPackage) {
+  const price = pkg.priceVnd.toLocaleString('vi-VN') + 'đ';
+  const quota = pkg.dataAllowance ?? pkg.dataPerDay!;
+  const cutoff = pkg.durationDays === 1 && pkg.benefits.includes('Chỉ dùng đến 24 giờ của ngày đăng ký.');
+  const billing = pkg.eligibility.find(text => text.startsWith('Chu kỳ ' + pkg.durationDays + ' ngày áp dụng cho thuê bao trả trước.'));
+  const term = cutoff ? 'trong ngày' : pkg.durationDays + ' ngày';
+  const title = 'Gói ' + pkg.code + ' Viettel – ' + price + ', ' + quota + ' ' + (cutoff ? term : 'trong ' + term + (billing ? ' trả trước' : ''));
+  const lead = 'Gói ' + pkg.code + ' Viettel có giá ' + price + ', ' +
+    (cutoff ? 'cấp ' + quota + ' đến 24 giờ của ngày đăng ký.' :
+    'cấp ' + quota + (billing ? '. ' + billing : (pkg.dataAllowance ? ' cho cả kỳ ' : ' trong ') + term + '.'));
+  const next = 'Kiểm tra điều kiện trên My Viettel trước khi đăng ký.';
+  return {title, lead, description: lead.length <= 103 ? lead + ' ' + next : lead};
+}
+
 export interface PackagePageFact {
   label: string;
   value: string;

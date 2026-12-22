@@ -1,5 +1,19 @@
 export type PeriodPlan = { price: number; days: number; quota: string; code: string; path: string };
 
+export type UsagePlan = PeriodPlan & { gb: number; daily: number | null };
+
+// A daily cap cannot be borrowed from a later day. For a shared allowance,
+// the longest period actually used must cover all the days used in it.
+export function supportsUsage(plan: UsagePlan, days: number, mbPerDay: number) {
+  if (!Number.isSafeInteger(days) || days < 1 || days > 365 ||
+      !Number.isSafeInteger(mbPerDay) || mbPerDay < 0 ||
+      !Number.isSafeInteger(plan.days) || plan.days < 1 ||
+      !Number.isFinite(plan.gb) || plan.gb <= 0 ||
+      (plan.daily !== null && (!Number.isFinite(plan.daily) || plan.daily <= 0))) return false;
+  const used = Math.min(days, plan.days);
+  return (plan.daily === null || mbPerDay <= plan.daily * 1000) && mbPerDay * used <= plan.gb * 1000;
+}
+
 /** Compare whole prepaid periods, including any unused days in the final period. */
 export function periodCost(plan: PeriodPlan, daysNeeded: number, budget: number) {
   if (!Number.isSafeInteger(daysNeeded) || daysNeeded < 1 || daysNeeded > 365 ||

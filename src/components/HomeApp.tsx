@@ -32,14 +32,16 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
     setSelectedPkgId(pkg.id);
     setModalTab('details');
   };
-  const scrollToPackages = () => document.getElementById('goi-cuoc')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  const handleSearchChange = (query: string) => {
-    setSearchQuery(query);
-    if (query) scrollToPackages();
+  const scrollToPackages = () => {
+    const target = document.getElementById(searchQuery.trim() ? 'package-search-results' : 'goi-cuoc');
+    if (!target) return;
+    target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start' });
   };
   return (
     <div className="flex min-h-screen flex-col bg-gray-50 font-sans">
-      <Header searchQuery={searchQuery} onSearchChange={packages.length ? handleSearchChange : undefined} />
+      <Header searchQuery={searchQuery} onSearchChange={packages.length ? setSearchQuery : undefined} onSearchSubmit={scrollToPackages} />
       <main className="flex-1">
         <section className="border-b border-slate-200 bg-white" aria-labelledby="home-primary-heading">
           <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
@@ -54,7 +56,7 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
             </p>
             <nav className="mt-5 flex flex-wrap gap-2" aria-label="Nhóm gói cước Viettel chính">
               <a href="/goi-cuoc" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Tất cả gói cước</a>
-              <a href="/goi-cuoc/data" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói data</a>
+              <a href="/goi-cuoc/data" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói data 4G Viettel</a>
               <a href="/goi-cuoc/5g" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói 5G</a>
               <a href="/goi-cuoc/mang-xa-hoi" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói mạng xã hội</a>
               <a href="/goi-cuoc/combo" className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-bold text-slate-800 transition hover:border-red-200 hover:text-red-700">Gói combo</a>
@@ -63,6 +65,7 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
             {packages.length > 0 && <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1">
               <a href="#goi-cuoc" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 font-bold text-white">So sánh {packages.length} gói cước</a>
               {hasEstimate && <a href="/goi-cuoc/data#tinh-so-ngay" className="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4">Tính tiền data cho số ngày cần dùng</a>}
+              <a href="/posts/goi-4g-viettel-50k-70k-mot-thang" className="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4">50K hoặc 70K có đủ dùng 4G một tháng?</a>
             </div>}
             {hasCosts && packages.length > 0 && (
               <nav className="mt-3 flex flex-wrap items-center gap-x-5 rounded-xl bg-slate-50 px-4 text-sm font-semibold text-red-800" aria-label="Chọn nhanh gói cước">
@@ -112,7 +115,7 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
         </section>
         {packages.length > 0 ? <>
         <PackageGrid packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} searchQuery={searchQuery} onSearchReset={() => setSearchQuery('')} selectedCategory={selectedCategory} onCategoryChange={setSelectedCategory} />
-        <HeroCarousel packages={packages.slice(0,6)} onSelectPackage={selectPackage} />
+        {!searchQuery.trim() && <HeroCarousel packages={packages.slice(0,6)} onSelectPackage={selectPackage} />}
         <SmartRecommender packages={packages} onSelectPackage={selectPackage} onOpenDetails={openDetails} />
         <SimLookup packages={packages} onSelectPackage={selectPackage} />
         </> : (
