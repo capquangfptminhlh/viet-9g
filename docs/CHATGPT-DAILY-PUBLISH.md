@@ -49,6 +49,10 @@ Trong `research.md` ghi đúng một dòng `Canonical đề xuất: /posts/<slug
 
 CI dựng riêng bản nháp bằng Astro trong thư mục tạm, đóng gói Cloudflare và đo hai kích thước màn hình. Đọc dòng `DRAFT_QA_PASS` trong bước kiểm tra phát hành, đối chiếu SHA và URL với PR. Bằng chứng bài cũ ở bước kế tiếp chỉ kiểm tra hồi quy. Nếu lỗi, sửa ngay trên cùng nhánh. Kết quả này không cấp quyền xuất bản. Sau khi đủ nguồn và duyệt, dùng đúng nội dung và SVG đã thử, cập nhật ngày và kiểm tra lại trong PR phát hành riêng từ main theo mục 4.
 
+Tải artifact `draft-review-<SHA>` ứng với đúng PR head. Kiểm tra SHA-256 của ZIP theo GitHub rồi đối chiếu `review.json` với Markdown, SVG, HTML, listing, mẫu, sitemap và RSS. Trường `baseline` là kiểm tra đọc riêng trên website đang chạy. Nếu kết quả là HOLD, xác minh lại các URL báo lỗi hoặc đã trùng trước khi xét phát hành. Trạng thái VERIFIED ở đây chỉ xác nhận bài mẫu, ảnh mẫu, robots, sitemap và RSS tại thời điểm quan sát.
+
+Khi có bảng K0 đề xuất dưới `review/` của lượt, đối chiếu với cả hai bảng hiện hành và kiểm tra xung đột. Chỉ ghép các dòng đề xuất vào bản sao kiểm tra của hai CSV. Đặt nội dung ZIP đã kiểm tra vào `.website-os/out/draft-review/` của bản sao, dùng hồ sơ riêng dưới `review/` thay cho hồ sơ cũ trong bản sao. Chạy engine K0 và editorial trên bản sao, không coi đề xuất là phê duyệt hoặc coi kết quả bản nháp là xác nhận production.
+
 Chạy kiểm tra theo [workflow chất lượng](../.github/workflows/quality.yml) trên đúng phiên bản. Nếu chỉ có kết nối GitHub, sử dụng kết quả và bằng chứng thực từ Actions, ghi rõ bước nào chưa chạy được.
 
 ```sh

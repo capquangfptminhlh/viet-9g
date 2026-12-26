@@ -12,7 +12,7 @@ listing_file: .website-os/out/draft-review/listing.html
 sitemap_file: .website-os/out/draft-review/sitemap.xml
 image_path: /images/guides/tammi-khong-nhan-otp-dang-nhap-viettel.svg
 mobile_evidence_ref: .website-os/out/draft-review/review.json
-existing_site_live: HOLD
+existing_site_live: VERIFIED
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
 quality_reviews:
@@ -36,3 +36,9 @@ illustration_sha256: a38c3955016b50676dd447b657105a0d9fdc99a14bdec44a5005ff10b3c
 prior_preview_sha: b6c0c688978ee5b8171e11161448312e7df84787
 scope_note: Hồ sơ nháp độc lập. Hai CSV chỉ là đề xuất cho bản dựng tạm. Phải đối chiếu lại main, kết quả mới nhất, ngày phát
   hành và phê duyệt trước khi áp dụng. Không sao chép trạng thái duyệt giữa các phiên bản.
+existing_site_evidence:
+  template_url: https://www.tracuugoicuoc.com/posts/cach-do-toc-do-4g-5g-viettel
+  homepage: https://www.tracuugoicuoc.com/
+  observed_date: '2026-12-27'
+  scope: Đã mở được nội dung trang chủ và bài mẫu công khai. Đối chiếu tiếp trường baseline trong review.json. Không xác nhận
+    đã triển khai bài nháp hay SHA production.

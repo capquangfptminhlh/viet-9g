@@ -7,6 +7,7 @@ import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
+import { observeLiveBaseline } from './draft-live-baseline.mjs';
 import { draftDirectory, stageDraft } from './draft-candidate.mjs';
 
 const arg = process.argv[2];
@@ -85,7 +86,9 @@ try {
     records.push({width,hero,thumbnail,ctaHeight:height});
     await page.close();
   }
-  const evidence = {head:process.env.PR_HEAD_SHA,canonical,markdown:hash(arg+'/article.md'),html:hash(html),
+  const baseline = await observeLiveBaseline(canonical);
+  console.log('LIVE_BASELINE', JSON.stringify(baseline));
+  const evidence = {baseline,head:process.env.PR_HEAD_SHA,canonical,markdown:hash(arg+'/article.md'),html:hash(html),
     svg:hash(www+image),internalLinks:links.length,records,publication:'HOLD'};
   // Keep a portable, allowlisted copy of the actual candidate, never a deploy bundle.
   const out = join(root, '.website-os/out/draft-review');
