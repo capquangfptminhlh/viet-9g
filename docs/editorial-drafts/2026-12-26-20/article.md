@@ -2,6 +2,7 @@
 title: "Cách kiểm tra SIM Viettel và mạng 4G/5G bằng Samsung Members"
 description: "Dùng hai bài chẩn đoán SIM và mạng di động trên Galaxy, đọc kết quả riêng và biết khi nào cần hỏi Viettel hoặc Samsung."
 date: 2026-12-26
+illustration: /images/guides/kiem-tra-sim-viettel-samsung-members.svg
 ---
 
 Nếu Galaxy vẫn nhận SIM Viettel nhưng dữ liệu di động hay mất kết nối, hãy thử hai mục chẩn đoán riêng trong Samsung Members: SIM và Mạng di động. Đây là cách thu thập thêm dấu hiệu trước khi đổi SIM, mua gói mới hay đặt lại mạng. Kết quả của ứng dụng không phải phép đo vùng phủ Viettel và không xác nhận gói cước còn dung lượng.

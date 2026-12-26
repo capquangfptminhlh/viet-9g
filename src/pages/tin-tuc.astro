@@ -100,7 +100,7 @@ const formattedPosts = posts.map((post) => {
     {formattedPosts.map(item => (
       <article data-topic={item.topic} class="overflow-hidden rounded-2xl border border-slate-200 bg-white transition-colors hover:border-red-400">
         <a href={`/posts/${item.slug}`} class="block min-h-[48px] group">
-          <img src={item.image} alt="" loading="lazy" width="1280" height="720" class="aspect-video w-full bg-slate-100 object-cover" />
+          <img src={item.image} alt="" loading="lazy" width="1280" height="720" class="aspect-video w-full bg-slate-100 object-contain" />
           <div class="px-5 pt-5">
             <h3 class="text-lg font-bold leading-snug text-slate-950 group-hover:text-red-700">{item.title}</h3>
             <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">{item.excerpt}</p>
