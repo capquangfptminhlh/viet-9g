@@ -2,6 +2,7 @@
 title: "Gói 6M10_100M Viettel: 100 MB mỗi 30 ngày có đủ dùng không?"
 description: "So ngân sách 180 ngày và hạn mức từng kỳ của 6M10_100M với SD90; tính từ lượng data thực tế trước khi chọn gói cho SIM ít dùng mạng."
 date: 2026-12-26
+illustration: /images/guides/goi-6m10-100m-viettel-data-it.svg
 ---
 
 Nếu SIM của bạn chỉ truyền một lượng dữ liệu nhỏ, gói 6M10_100M đáng để kiểm tra trước khi mua gói data hằng tháng. Theo thông tin được hiển thị trong kết quả tra cứu từ Viettel ngày 26/12/2026, gói có giá 60.000 đồng cho 180 ngày, với 100 MB và 10 SMS nội mạng mỗi 30 ngày. Đây không phải gói dành cho việc xem video thường xuyên. Cần xác nhận lại quyền đăng ký và điều kiện sử dụng trên đúng thuê bao.
