@@ -73,10 +73,20 @@ jobs:
           if-no-files-found: warn
 
       - name: Gate any newly generated or modified article on editorial evidence
+        id: article
         env:
           PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: node scripts/verify-article-release.mjs
+
+      - name: Archive the isolated draft for editorial review only
+        if: steps.article.outputs.draft == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: draft-review-${{ github.event.pull_request.head.sha }}
+          path: .website-os/out/draft-review/
+          if-no-files-found: error
+          retention-days: 7
 
       - name: Prepare provenance from built editorial artifacts
         run: node scripts/prepare-editorial-evidence.mjs
