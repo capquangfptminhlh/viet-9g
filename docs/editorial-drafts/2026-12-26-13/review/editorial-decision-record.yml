@@ -1,0 +1,36 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: HOLD
+production_publication_status: HOLD
+observation_date: '2026-12-27'
+primary_keyword: 6M10_100M Viettel có đủ dùng không
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-6m10-100m-viettel-data-it
+article_file: .website-os/out/draft-review/article.html
+template_file: .website-os/out/draft-review/template.html
+listing_file: .website-os/out/draft-review/listing.html
+sitemap_file: .website-os/out/draft-review/sitemap.xml
+image_path: /images/guides/goi-6m10-100m-viettel-data-it.svg
+mobile_evidence_ref: .website-os/out/draft-review/review.json
+existing_site_live: HOLD
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+quality_reviews:
+  keyword_intent: HOLD
+  factual_sources: HOLD
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+reason: So chi phí và lượng dùng với SD90 cho SIM phụ. Bài định vị chỉ ước tính dữ liệu từ tần suất gửi tọa độ. Chờ xác minh
+  chi tiết quyền đăng ký và giới hạn.
+reviewed_neighbor: /posts/sim-dinh-vi-xe-ton-bao-nhieu-data
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/6M10_100M
+- https://www.viettel.vn/vx/di-dong/goi-data-1
+- https://www.viettel.vn/vx/di-dong/goi-data/SD90
+markdown_sha256: 8c4446d9da5fe3a9d44731ecb3e7e3a187c0b8f6c8af69446cb522baebab3213
+illustration_sha256: 0292fe88e73edda0dd389067df161291a3db06bef5247ea06c0ca8064753ef9c
+prior_preview_sha: cc2d174aa211048391fdf18b3a6450ae462cc8d9
+scope_note: Hồ sơ nháp độc lập. Hai CSV chỉ là đề xuất cho bản dựng tạm. Phải đối chiếu lại main, kết quả mới nhất, ngày phát
+  hành và phê duyệt trước khi áp dụng. Không sao chép trạng thái duyệt giữa các phiên bản.
