@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { appendFileSync, mkdtempSync, readFileSync, rmSync, symlinkSync } from 'node:fs';
+import { appendFileSync, copyFileSync, mkdirSync, writeFileSync, mkdtempSync, readFileSync, rmSync, symlinkSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -87,6 +87,28 @@ try {
   }
   const evidence = {head:process.env.PR_HEAD_SHA,canonical,markdown:hash(arg+'/article.md'),html:hash(html),
     svg:hash(www+image),internalLinks:links.length,records,publication:'HOLD'};
+  // Keep a portable, allowlisted copy of the actual candidate, never a deploy bundle.
+  const out = join(root, '.website-os/out/draft-review');
+  mkdirSync(join(out,'images/guides'), {recursive:true});
+  const files = {
+    'article.html': html,
+    'template.html': www + '/posts/cach-do-toc-do-4g-5g-viettel.html',
+    'listing.html': www + '/tin-tuc.html',
+    'sitemap.xml': www + '/sitemap-0.xml',
+    'rss.xml': www + '/rss.xml',
+    [image.slice(1)]: www + image,
+  };
+  const hashes = {};
+  for (const [name, source] of Object.entries(files)) {
+    const dest = join(out,name);
+    copyFileSync(source,dest);
+    hashes[name] = hash(dest);
+    assert.equal(hashes[name],hash(source));
+  }
+  writeFileSync(join(out,'review.json'),JSON.stringify({
+    ...evidence, hashes, observed_at:new Date().toISOString(), scope:'DRAFT_ONLY',
+  },null,2)+'\n');
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT,'draft=true\n');
   console.log('DRAFT_QA_PASS', JSON.stringify(evidence));
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,
     '\n### Draft preview only · publication HOLD\n\n    '+JSON.stringify(evidence)+'\n\nK0 ownership, editorial approval, central checks and live deployment remain separate.\n');

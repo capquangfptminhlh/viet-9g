@@ -1,0 +1,38 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: HOLD
+production_publication_status: HOLD
+observation_date: '2026-12-27'
+primary_keyword: Viettel Tammi không nhận mã OTP đăng nhập
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/tammi-khong-nhan-otp-dang-nhap-viettel
+article_file: .website-os/out/draft-review/article.html
+template_file: .website-os/out/draft-review/template.html
+listing_file: .website-os/out/draft-review/listing.html
+sitemap_file: .website-os/out/draft-review/sitemap.xml
+image_path: /images/guides/tammi-khong-nhan-otp-dang-nhap-viettel.svg
+mobile_evidence_ref: .website-os/out/draft-review/review.json
+existing_site_live: HOLD
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+reason: Chẩn đoán nhận mã khi đăng nhập Tammi tại Việt Nam. Trang đặt lại mật khẩu xử lý trường hợp quên mật khẩu và trang
+  DRE xử lý roaming.
+reviewed_neighbor: /posts/quen-mat-khau-tai-khoan-viettel-lay-lai-bang-otp
+source_references:
+- https://098.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+- https://viettel.vn/tammi/app
+- https://support.apple.com/vi-vn/118433
+- https://support.google.com/messages/answer/9077245?hl=vi
+- https://098.viettel.vn/ho-tro-khach-hang
+markdown_sha256: 1e440d7daeecd8a46560376e2344ad2d986d49035e6074202314c730363179e1
+illustration_sha256: a38c3955016b50676dd447b657105a0d9fdc99a14bdec44a5005ff10b3c5bc8c
+prior_preview_sha: b6c0c688978ee5b8171e11161448312e7df84787
+scope_note: Hồ sơ nháp độc lập. Hai CSV chỉ là đề xuất cho bản dựng tạm. Phải đối chiếu lại main, kết quả mới nhất, ngày phát
+  hành và phê duyệt trước khi áp dụng. Không sao chép trạng thái duyệt giữa các phiên bản.

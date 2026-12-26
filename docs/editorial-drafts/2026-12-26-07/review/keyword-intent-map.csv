@@ -1,0 +1,2 @@
+keyword,query_pattern,primary_intent,cluster_id,target_url,status
+Viettel Tammi không nhận mã OTP đăng nhập,Viettel Tammi không nhận mã OTP đăng nhập | Tammi chưa gửi mã xác thực | nhận SMS thường nhưng thiếu OTP trên SIM trong nước,SUPPORT,guide-tammi-khong-nhan-otp-dang-nhap-viettel,https://www.tracuugoicuoc.com/posts/tammi-khong-nhan-otp-dang-nhap-viettel,PROPOSED
