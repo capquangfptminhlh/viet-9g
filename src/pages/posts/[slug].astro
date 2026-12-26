@@ -1,4 +1,5 @@
 ---
+import UsageExample from '../../components/UsageExample.astro';
 import { topicFor } from '../../lib/guide-topics';
 import { hasCurrentReview } from '../../lib/plan-review';
 import { guidePlanOptions } from '../../lib/guide-plan-options';
@@ -259,6 +260,7 @@ const heroImage = entry.data.illustration ?? getPostImage(entry.slug, displayTit
           )}
           <PracticalAnswers path={'/posts/'+entry.slug} />
         </article>
+        <UsageExample path={'/posts/'+entry.slug} />
         {options && (
           <aside aria-labelledby="doi-chieu-goi" class="mt-8 rounded-2xl border border-slate-200 bg-white p-5">
             <h2 id="doi-chieu-goi" class="text-lg font-bold text-slate-900">{options.heading}</h2>

@@ -54,6 +54,7 @@ function DataGuide({ rows }: { rows: CostRow[] }) {
         </section>
       )}
       <nav aria-label="So sánh gói data" className="mt-2 flex flex-wrap gap-x-5 text-sm font-semibold text-red-800 underline underline-offset-4">
+        <a href="#dang-ky-4g" className="inline-flex min-h-12 items-center">Cách đăng ký qua SMS</a>
         <a href="#bang-goi-data" className="inline-flex min-h-12 items-center">Xem bảng giá</a>
         <a href="/goi-cuoc#theo-data" className="inline-flex min-h-12 items-center">Chọn theo GB</a>
         <a href="#tinh-so-ngay" className="inline-flex min-h-12 items-center">Tính tổng tiền cho số ngày cần dùng</a>
@@ -72,7 +73,7 @@ export default function PackageHub({ hub, packages, hasLegacyAnswer }: Props) {
       </nav>
       <h1 className="text-2xl font-black text-slate-900 sm:text-3xl">{hub.title}</h1>
       {rows.length > 0 && <DataGuide rows={rows} />}
-      {(!isData || packages.length > 0) && <h2 className="mt-6 text-xl font-bold">{hub.question}</h2>}
+      {(!isData || packages.length > 0) && <h2 id={isData ? 'dang-ky-4g' : undefined} className="mt-6 scroll-mt-28 text-xl font-bold">{hub.question}</h2>}
       {!isData && <p className="mt-2 max-w-3xl leading-7 text-slate-700">{hub.description}</p>}
       {hasLegacyAnswer && <p className="mt-4 max-w-3xl rounded-xl bg-slate-50 p-4 leading-7">
         Bạn tìm <a href="#giai-dap-3009" className="font-semibold text-red-800 underline underline-offset-4">gói V200B Viettel</a>?
@@ -125,6 +126,20 @@ export default function PackageHub({ hub, packages, hasLegacyAnswer }: Props) {
           </tbody>
         </table>
       </div>
+      )}
+      {rows.length > 0 && (
+        <section className="mt-6 grid gap-4 sm:grid-cols-2" aria-label="Kiểm tra giới hạn trước khi mua">
+          <div className="rounded-xl bg-slate-50 p-4">
+            <h2 className="font-bold">Bạn cần mạng qua nửa đêm?</h2>
+            <p className="mt-2 text-sm leading-6">Nếu gói kết thúc vào cuối ngày đăng ký, mua lúc 22 giờ chỉ còn khoảng hai giờ cho kỳ đầu. Xem giờ hết hạn và điều kiện gia hạn trước khi đi.</p>
+            <a href="/posts/cách-đăng-ký-4g-viettel-1-ngày-siêu-tốc-giá-rẻ" className="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4">So sánh gói 4G một ngày</a>
+          </div>
+          <div className="rounded-xl bg-slate-50 p-4">
+            <h2 className="font-bold">Bạn hay mở liên kết ngoài ứng dụng?</h2>
+            <p className="mt-2 text-sm leading-6">Một trang web mở từ mạng xã hội có thể dùng phần data chung. Khi so gói, hãy tách phần đó khỏi lưu lượng được miễn riêng cho ứng dụng.</p>
+            <a href="/posts/gói-cước-4g-viettel-không-giới-hạn-dung-lượng" className="inline-flex min-h-12 items-center font-semibold text-red-800 underline underline-offset-4">Kiểm tra phạm vi data không giới hạn</a>
+          </div>
+        </section>
       )}
       <h2 className="mt-9 text-xl font-bold">Hướng dẫn liên quan</h2>
       <ul className="mt-3">

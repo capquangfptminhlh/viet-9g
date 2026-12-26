@@ -90,19 +90,37 @@ export default function HomeApp({ packages, latestPosts, hasCosts, hasEstimate }
         <section className="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8" aria-labelledby="support-guides-heading">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
             <h2 id="support-guides-heading" className="text-lg font-black text-slate-950">Hướng dẫn tra cứu và quản lý gói</h2>
-            <p className="mt-2 text-sm leading-6 text-slate-600">Số dư tài khoản, dung lượng còn lại và thời hạn gói là ba thông tin khác nhau. Chọn mục bạn cần kiểm tra.</p>
-            <div className="mt-4 flex flex-wrap gap-3">
-              <a href="/goi-cuoc#chon-theo-nhu-cau" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Chọn gói 4G theo giá, GB và số ngày</a>
-              {hasCosts && <a href="/ve-chung-toi#bang-chi-phi" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tải bảng chi phí theo ngày và GB</a>}
-              <a href="/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra gói cước đang dùng</a>
-              <a href="/goi-cuoc#ma-can-kiem-tra" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tra cứu mã gói cũ</a>
-              <a href="/tin-tuc#hoi-dap" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Hỏi đáp về gói cước và SIM</a>
-              <a href="/tra-cuu-dia-phuong" className="inline-flex min-h-12 items-center text-sm font-bold text-red-700 underline underline-offset-4">Tìm địa phương và kiểm tra mã gói</a>
-              <a href="/posts/cach-kiem-tra-tai-khoan-chinh" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Kiểm tra tài khoản Viettel</a>
-              <a href="/posts/cach-huy-goi-mxh120" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Cách hủy gói MXH120</a>
-              <a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra dung lượng data</a>
-              <a href="/posts/kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195" className="text-sm font-bold text-red-700 underline underline-offset-4">Kiểm tra phút gọi</a>
-              <a href="/tin-tuc" className="text-sm font-bold text-red-700 underline decoration-red-200 underline-offset-4 hover:decoration-red-500">Xem tất cả hướng dẫn</a>
+            <div className="mt-4 grid gap-4 md:grid-cols-3">
+              <div className="rounded-xl bg-slate-50 px-4 py-3">
+                <h3 className="font-bold text-slate-900">Chọn gói trước khi mua</h3>
+                <ul className="mt-1 divide-y divide-slate-200 text-sm font-semibold text-red-800">
+                  <li><a href="/posts/cách-đăng-ký-4g-viettel-1-ngày-siêu-tốc-giá-rẻ" className="flex min-h-12 items-center py-2 hover:underline">Gói 4G một ngày hết hạn lúc nào?</a></li>
+                  <li><a href="/posts/gói-cước-4g-viettel-không-giới-hạn-dung-lượng" className="flex min-h-12 items-center py-2 hover:underline">Gói không giới hạn áp dụng cho ứng dụng nào?</a></li>
+                  <li><a href="/goi-cuoc#chon-theo-nhu-cau" className="flex min-h-12 items-center py-2 hover:underline">Chọn gói 4G theo giá, GB và số ngày</a></li>
+                  {hasEstimate && <li><a href="/goi-cuoc/data#dang-ky-4g" className="flex min-h-12 items-center py-2 hover:underline">Cách đăng ký 4G Viettel qua tin nhắn</a></li>}
+                  {hasCosts && <li><a href="/ve-chung-toi#bang-chi-phi" className="flex min-h-12 items-center py-2 hover:underline">Tải bảng chi phí theo ngày và GB</a></li>}
+                </ul>
+              </div>
+              <div className="rounded-xl bg-slate-50 px-4 py-3">
+                <h3 className="font-bold text-slate-900">Kiểm tra SIM đang dùng</h3>
+                <ul className="mt-1 divide-y divide-slate-200 text-sm font-semibold text-red-800">
+                  <li><a href="/posts/tra-cuu-goi-cuoc-viettel-theo-so-dien-thoai" className="flex min-h-12 items-center py-2 hover:underline">Kiểm tra gói cước đang dùng</a></li>
+                  <li><a href="/posts/cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại" className="flex min-h-12 items-center py-2 hover:underline">Kiểm tra dung lượng data</a></li>
+                  <li><a href="/posts/cach-kiem-tra-tai-khoan-chinh" className="flex min-h-12 items-center py-2 hover:underline">Kiểm tra tài khoản Viettel</a></li>
+                  <li><a href="/posts/kiem-tra-phut-goi-khuyen-mai-viettel-ktll-195" className="flex min-h-12 items-center py-2 hover:underline">Kiểm tra phút gọi</a></li>
+                  <li><a href="/tra-cuu-dia-phuong" className="flex min-h-12 items-center py-2 hover:underline">Tìm địa phương và kiểm tra mã gói</a></li>
+                </ul>
+              </div>
+              <div className="rounded-xl bg-slate-50 px-4 py-3">
+                <h3 className="font-bold text-slate-900">Hủy gói và tra cứu thêm</h3>
+                <ul className="mt-1 divide-y divide-slate-200 text-sm font-semibold text-red-800">
+                  <li><a href="/posts/cach-huy-gia-han-4g-viettel" className="flex min-h-12 items-center py-2 hover:underline">Hủy ngay hay chỉ dừng gia hạn 4G?</a></li>
+                  <li><a href="/posts/cach-huy-goi-mxh120" className="flex min-h-12 items-center py-2 hover:underline">Cách hủy gói MXH120</a></li>
+                  <li><a href="/goi-cuoc#ma-can-kiem-tra" className="flex min-h-12 items-center py-2 hover:underline">Tra cứu mã gói cũ</a></li>
+                  <li><a href="/tin-tuc#hoi-dap" className="flex min-h-12 items-center py-2 hover:underline">Hỏi đáp về gói cước và SIM</a></li>
+                  <li><a href="/tin-tuc" className="flex min-h-12 items-center py-2 hover:underline">Xem tất cả hướng dẫn</a></li>
+                </ul>
+              </div>
             </div>
             <div className="mt-2 flex flex-wrap gap-x-5 border-t border-slate-200 text-sm font-semibold text-slate-800">
               <a href="/tin-tuc/dang-ky" className="inline-flex min-h-12 items-center hover:underline">Hướng dẫn đăng ký</a>
