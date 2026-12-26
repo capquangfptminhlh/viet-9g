@@ -14,11 +14,12 @@ import { getPackageRoutes } from '../../data/package-routes';
 import { reviewedBasis } from '../../lib/reviewed-cost';
 import { oldPeriodAnchors, planSections } from '../../lib/plan-navigation';
 
-const title = 'Gói cước Viettel 4G/5G: Data, Combo, Mạng Xã Hội';
+const title = 'So sánh gói cước Viettel 4G/5G theo giá, data và số ngày';
 const description = 'Tra cứu giá gói cước Viettel 4G, 5G theo số ngày sử dụng. So sánh data mỗi ngày, dung lượng cả kỳ và chi phí trước khi đăng ký.';
 const verifiedPackages = getPackageRoutes().sort((a, b) =>
   a.durationDays - b.durationDays || a.priceVnd - b.priceVnd || a.code.localeCompare(b.code, 'vi')
 );
+const hasData = verifiedPackages.some(p => p.category === 'data' && reviewedBasis(p));
 const sections = planSections(verifiedPackages);
 const oldAnchors = oldPeriodAnchors(verifiedPackages);
 const currency = new Intl.NumberFormat('vi-VN');
@@ -33,7 +34,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
   }}>
   <Header />
   <main class="mx-auto max-w-5xl px-4 py-12">
-    <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-red-600">Danh mục tra cứu</p>
+    <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-red-600">Bảng giá trả trước</p>
     <h1 class="mt-2 text-3xl font-black text-slate-900">{title}</h1>
     <p class="mt-3 max-w-3xl leading-7 text-slate-600">{description}</p>
     {sections.length > 0 && (
@@ -55,7 +56,7 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
     {verifiedPackages.length>0 && <PlanFinder plans={verifiedPackages} />}
     {verifiedPackages.length>0 && <DataEstimator plans={verifiedPackages} />}
     <section class="mt-8" aria-labelledby="package-groups">
-      <h2 id="package-groups" class="text-2xl font-black text-slate-900">Chọn nhóm gói cước</h2>
+      <h2 id="package-groups" class="text-2xl font-black text-slate-900">Gói cước Viettel 4G/5G: Data, Combo, Mạng Xã Hội</h2>
       <nav class="mt-4 grid gap-4 sm:grid-cols-2" aria-label="Danh mục gói cước">
         {packageHubs.map((hub) => (
           <a href={`/goi-cuoc/${hub.slug}`} class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-red-300 hover:shadow">
@@ -66,6 +67,13 @@ const formatDate = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Min
       </nav>
     </section>
 
+    {hasData && (
+      <nav class="mt-6 grid gap-2 sm:grid-cols-3" aria-label="Tình huống chọn gói data">
+        <a class="flex min-h-12 items-center rounded-xl bg-teal-50 p-4 font-semibold text-teal-900 hover:underline" href="/posts/cách-đăng-ký-4g-viettel-1-ngày-siêu-tốc-giá-rẻ">Dùng một ngày, cần kiểm tra giờ nào?</a>
+        <a class="flex min-h-12 items-center rounded-xl bg-teal-50 p-4 font-semibold text-teal-900 hover:underline" href="/posts/goi-4g-viettel-50k-70k-mot-thang">50K hoặc 70K có dùng đủ 30 ngày?</a>
+        <a class="flex min-h-12 items-center rounded-xl bg-teal-50 p-4 font-semibold text-teal-900 hover:underline" href="/goi-cuoc/data#tinh-so-ngay">Tính chi phí khi có một ngày dùng nhiều data</a>
+      </nav>
+    )}
     <PlanComparisons />
     <PlanHelp path="/goi-cuoc" />
 

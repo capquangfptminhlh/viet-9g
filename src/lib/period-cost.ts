@@ -2,16 +2,18 @@ export type PeriodPlan = { price: number; days: number; quota: string; code: str
 
 export type UsagePlan = PeriodPlan & { gb: number; daily: number | null };
 
-// A daily cap cannot be borrowed from a later day. For a shared allowance,
-// the longest period actually used must cover all the days used in it.
-export function supportsUsage(plan: UsagePlan, days: number, mbPerDay: number) {
+// One peak day replaces a normal day. Its date is unknown, so check the
+// longest used period with that peak in it, including when the final period is shorter.
+export function supportsUsage(plan: UsagePlan, days: number, mbPerDay: number, peakMB = mbPerDay) {
   if (!Number.isSafeInteger(days) || days < 1 || days > 365 ||
       !Number.isSafeInteger(mbPerDay) || mbPerDay < 0 ||
+      !Number.isSafeInteger(peakMB) || peakMB < mbPerDay || peakMB > 100000 ||
       !Number.isSafeInteger(plan.days) || plan.days < 1 ||
       !Number.isFinite(plan.gb) || plan.gb <= 0 ||
       (plan.daily !== null && (!Number.isFinite(plan.daily) || plan.daily <= 0))) return false;
   const used = Math.min(days, plan.days);
-  return (plan.daily === null || mbPerDay <= plan.daily * 1000) && mbPerDay * used <= plan.gb * 1000;
+  const periodMB = mbPerDay * (used - 1) + peakMB;
+  return (plan.daily === null || peakMB <= plan.daily * 1000) && periodMB <= plan.gb * 1000;
 }
 
 /** Compare whole prepaid periods, including any unused days in the final period. */

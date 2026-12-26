@@ -1,4 +1,5 @@
 ---
+import UsageExample from '../../components/UsageExample.astro';
 import PlanReading from '../../components/PlanReading.astro';
 import PlanCost from '../../components/PlanCost.astro';
 import PlanDetailsQA from '../../components/PlanDetailsQA.astro';
@@ -30,6 +31,7 @@ const { title, description } = packageSummary(pkg);
   <Header />
   <main>
     <DynamicPostPage pkg={pkg} />
+    <UsageExample path={'/goi-cuoc/'+pkg.id} />
     <PlanHelp path={'/goi-cuoc/'+pkg.id} pkg={pkg} />
     <PlanCost plan={pkg} />
     <PlanDetailsQA code={pkg.code} />
