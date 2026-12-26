@@ -12,7 +12,17 @@ if (!base || !head) {
   console.log('No pull-request content diff to inspect; not a publication approval.');
   process.exit(0);
 }
-const changed = execFileSync('git', ['diff', '--name-only', '-z', '--diff-filter=AM', base, head, '--', 'src/content/posts'], { encoding: 'utf8' })
+const drafts = execFileSync('git', ['diff', '--name-only', '-z', '--diff-filter=AM', '--no-renames', base, head, '--', 'docs/editorial-drafts'], {encoding:'utf8'}).split("\0").filter(Boolean);
+if (drafts.length) {
+  const { draftDirectory } = await import('./draft-candidate.mjs');
+  const dir = draftDirectory(drafts);
+  const posts = execFileSync('git', ['diff', '--name-only', '-z', base, head, '--', 'src/content/posts']);
+  assert.equal(posts.length, 0, 'Separate draft QA from publication changes');
+  execFileSync(process.execPath, ['scripts/preview-draft.mjs', dir], {stdio:'inherit'});
+  console.log('DRAFT_ONLY — publication HOLD. Existing site evidence does not approve this draft.');
+  process.exit(0);
+}
+const changed = execFileSync('git', ['diff', '--name-only', '-z', '--diff-filter=AM', '--no-renames', base, head, '--', 'src/content/posts'], { encoding: 'utf8' })
   .split("\0").filter(x => x.endsWith('.md'));
 if (changed.length === 0) {
   console.log('PASS: source maintenance without new or modified article; no publication claim.');
