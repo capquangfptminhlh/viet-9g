@@ -12,7 +12,7 @@ listing_file: .website-os/out/draft-review/listing.html
 sitemap_file: .website-os/out/draft-review/sitemap.xml
 image_path: /images/guides/kiem-tra-sim-viettel-samsung-members.svg
 mobile_evidence_ref: .website-os/out/draft-review/review.json
-existing_site_live: HOLD
+existing_site_live: VERIFIED
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
 quality_reviews:
@@ -34,3 +34,9 @@ illustration_sha256: 381df67b96dac955bca030b95242c898a2f11c1746222bcb9c8ebc78216
 prior_preview_sha: 2c3e05064fd280c55258b7895c1560d721ad10eb
 scope_note: Hồ sơ nháp độc lập. Hai CSV chỉ là đề xuất cho bản dựng tạm. Phải đối chiếu lại main, kết quả mới nhất, ngày phát
   hành và phê duyệt trước khi áp dụng. Không sao chép trạng thái duyệt giữa các phiên bản.
+existing_site_evidence:
+  template_url: https://www.tracuugoicuoc.com/posts/cach-do-toc-do-4g-5g-viettel
+  homepage: https://www.tracuugoicuoc.com/
+  observed_date: '2026-12-27'
+  scope: Đã mở được nội dung trang chủ và bài mẫu công khai. Đối chiếu tiếp trường baseline trong review.json. Không xác nhận
+    đã triển khai bài nháp hay SHA production.
