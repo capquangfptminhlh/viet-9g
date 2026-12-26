@@ -12,7 +12,7 @@ listing_file: .website-os/out/draft-review/listing.html
 sitemap_file: .website-os/out/draft-review/sitemap.xml
 image_path: /images/guides/goi-6m10-100m-viettel-data-it.svg
 mobile_evidence_ref: .website-os/out/draft-review/review.json
-existing_site_live: HOLD
+existing_site_live: VERIFIED
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
 quality_reviews:
@@ -34,3 +34,9 @@ illustration_sha256: 0292fe88e73edda0dd389067df161291a3db06bef5247ea06c0ca806475
 prior_preview_sha: cc2d174aa211048391fdf18b3a6450ae462cc8d9
 scope_note: Hồ sơ nháp độc lập. Hai CSV chỉ là đề xuất cho bản dựng tạm. Phải đối chiếu lại main, kết quả mới nhất, ngày phát
   hành và phê duyệt trước khi áp dụng. Không sao chép trạng thái duyệt giữa các phiên bản.
+existing_site_evidence:
+  template_url: https://www.tracuugoicuoc.com/posts/cach-do-toc-do-4g-5g-viettel
+  homepage: https://www.tracuugoicuoc.com/
+  observed_date: '2026-12-27'
+  scope: Đã mở được nội dung trang chủ và bài mẫu công khai. Đối chiếu tiếp trường baseline trong review.json. Không xác nhận
+    đã triển khai bài nháp hay SHA production.
