@@ -1,7 +1,8 @@
 ---
-title: Viettel Tammi không nhận mã OTP đăng nhập: kiểm tra gì trước?
+title: "Viettel Tammi không nhận mã OTP đăng nhập: kiểm tra gì trước?"
 description: Phân biệt lỗi nhận SMS trên SIM Viettel với lỗi đăng nhập Tammi, kiểm tra đúng số điện thoại và biết khi nào nên liên hệ tổng đài 198.
 date: 2026-12-26
+illustration: /images/guides/tammi-khong-nhan-otp-dang-nhap-viettel.svg
 ---
 
 Nếu Viettel Tammi không gửi được mã OTP đăng nhập hoặc bạn chưa thấy mã trong hộp thư, trước tiên hãy đối chiếu số điện thoại đã nhập và kiểm tra xem SIM đó có nhận được tin nhắn SMS bình thường không. Không cần mua thêm gói 4G chỉ để thử khắc phục lỗi này. Kết nối Internet để mở ứng dụng và khả năng nhận tin xác thực của SIM là hai việc cần kiểm tra riêng.
