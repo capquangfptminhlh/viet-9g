@@ -1,0 +1,12 @@
+# Hồ sơ lượt 2026-12-26-20 — HOLD, chỉ bản nháp
+Quan sát: 26/12/2026 20:00 ICT (lượt dự kiến; kiểm tra bắt đầu sau mốc). Main e4bb75b0f47aa32de971fc0e2a021f57e5b3ed84. Website OS main 6d0b7c7c4d8458746f552704ce8d6fe517d9c847, manifest 1.4.0. Đã tải các tài liệu theo manifest, SEO Alpha/lab, nhưng chưa xác nhận hoàn tất toàn văn, attestation mới, verifier/engine chưa chạy. Không tự nhận PASS.
+
+Canonical đề xuất: https://www.tracuugoicuoc.com/posts/kiem-tra-sim-viettel-samsung-members — chưa cấp ownership. Intent: dùng công cụ chẩn đoán SIM/mạng di động Galaxy, không phải cài APN, bật 5G, sửa SIM vật lý hay đo tốc độ. Truy vấn kiểm tra: Samsung Members Viettel; Samsung Members chẩn đoán SIM; Samsung Galaxy 4G/5G. Không thấy trùng trực tiếp trong hai bảng keyword-intent-map, url-ownership-map (lọc Samsung/Galaxy/chẩn đoán) và tìm trên /tin-tuc. Có nguy cơ gần với hướng dẫn không nhận SIM, APN và không hiện 5G; đã liên kết sang các owner đó. K0 riêng HOLD vì chưa xác minh sitemap/RSS trực tiếp, chưa có quyết định ownership và kiểm thử. GSC Wizard payment_required; Browser không có originating context. Không có dữ liệu 28/28, index, crawl hoặc volume mới.
+
+Nguồn chính thức đọc 26/12/2026:
+- https://www.samsung.com/vn/support/mobile-devices/troubleshoot-mobile-data-connection-issues-samsung-galaxy-device/ (cập nhật 14/12/2026): Samsung Members > Hỗ trợ > Bắt đầu > Tạm dừng > Mạng di động; liên hệ nhà mạng về vùng phủ. Không chứng minh lỗi của một thuê bao cụ thể.
+- https://www.samsung.com/vn/support/mobile-devices/sim-card-not-detected-samsung-galaxy-device/ (31/08/2026): chẩn đoán SIM riêng; trạng thái nhận diện SIM; menu tùy máy.
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648 (17/09/2026): chuyển sang Tammi 01/10, quản lý lưu lượng và 198 hỗ trợ. Không có giá/gói/CTA mới.
+- Google Search Status Dashboard 26/12: core update active, bắt đầu 16/12 PST. Không suy luận nguyên nhân thay đổi hạng.
+
+Ảnh SVG nguyên gốc, không dùng ảnh hãng. Chỉ lưu ngoài production. QA SVG/XML, build, mobile 390x844 và 1280, article release, liên kết ngược, CI, canonical, Cloudflare chưa xác minh. #149 vẫn mở nhưng bài tương ứng hiện có trên website; không gộp nhánh thử nghiệm. So sánh SD90/100/120/150 giữ HOLD; không phát hành. Sitemap và RSS không đọc được bằng web; curl môi trường cục bộ không phân giải DNS. Không có số URL live mới được xác minh.
