@@ -1,0 +1,2 @@
+primary_intent,entity_name,target_url,canonical_owner,indexability,status,cluster_id,ownership_reason
+SUPPORT,kiểm tra SIM Viettel bằng Samsung Members,https://www.tracuugoicuoc.com/posts/kiem-tra-sim-viettel-samsung-members,YES,INDEXABLE,PROPOSED,guide-kiem-tra-sim-viettel-samsung-members,Chạy hai phép chẩn đoán có sẵn trên Galaxy. Trang báo không có SIM tập trung vào khay SIM và nhận diện thẻ. Giữ hướng dẫn APN và kiểm tra sóng 5G tại URL riêng.

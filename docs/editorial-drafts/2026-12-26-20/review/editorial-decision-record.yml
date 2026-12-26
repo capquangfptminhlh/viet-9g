@@ -1,0 +1,36 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: HOLD
+production_publication_status: HOLD
+observation_date: '2026-12-27'
+primary_keyword: kiểm tra SIM Viettel bằng Samsung Members
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/kiem-tra-sim-viettel-samsung-members
+article_file: .website-os/out/draft-review/article.html
+template_file: .website-os/out/draft-review/template.html
+listing_file: .website-os/out/draft-review/listing.html
+sitemap_file: .website-os/out/draft-review/sitemap.xml
+image_path: /images/guides/kiem-tra-sim-viettel-samsung-members.svg
+mobile_evidence_ref: .website-os/out/draft-review/review.json
+existing_site_live: HOLD
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+reason: Chạy hai phép chẩn đoán có sẵn trên Galaxy. Trang báo không có SIM tập trung vào khay SIM và nhận diện thẻ. Giữ hướng
+  dẫn APN và kiểm tra sóng 5G tại URL riêng.
+reviewed_neighbor: /posts/dien-thoai-bao-khong-co-sim-viettel
+source_references:
+- https://www.samsung.com/vn/support/mobile-devices/troubleshoot-mobile-data-connection-issues-samsung-galaxy-device/
+- https://www.samsung.com/vn/support/mobile-devices/sim-card-not-detected-samsung-galaxy-device/
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+markdown_sha256: 08c30a91659377fc9a35479cb906dd79a22716c1317582a9282851e67f394aa3
+illustration_sha256: 381df67b96dac955bca030b95242c898a2f11c1746222bcb9c8ebc7821682e31
+prior_preview_sha: 2c3e05064fd280c55258b7895c1560d721ad10eb
+scope_note: Hồ sơ nháp độc lập. Hai CSV chỉ là đề xuất cho bản dựng tạm. Phải đối chiếu lại main, kết quả mới nhất, ngày phát
+  hành và phê duyệt trước khi áp dụng. Không sao chép trạng thái duyệt giữa các phiên bản.
