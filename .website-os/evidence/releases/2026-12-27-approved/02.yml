@@ -1,0 +1,33 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-27'
+primary_keyword: kiểm tra SIM Viettel bằng Samsung Members
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/kiem-tra-sim-viettel-samsung-members
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/kiem-tra-sim-viettel-samsung-members.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-27-approved/02-mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.samsung.com/vn/support/mobile-devices/troubleshoot-mobile-data-connection-issues-samsung-galaxy-device/
+- https://www.samsung.com/vn/support/mobile-devices/sim-card-not-detected-samsung-galaxy-device/
+- https://www.vietteltelecom.vn/index.php/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Tách chẩn đoán thẻ SIM và mạng di động trên Galaxy để xác định bước xử lý tiếp theo.
+intent_review: Cách kiểm tra SIM Viettel và mạng 4G/5G bằng Samsung Members
+scope_note: Chủ trang duyệt cả bài và ảnh ngày 27/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 650761c2afdd2aa5f900b12dc077168064f6099db801353328c680fdc4995a5d
+markdown_sha256: e71b122414862632de940aaf389da6c38ec430c3de561e05c5d2e8cddab6a84e
+production_publication_status: PENDING_LIVE_CHECK

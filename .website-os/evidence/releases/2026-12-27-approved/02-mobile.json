@@ -1,0 +1,32 @@
+{
+  "path": "/posts/kiem-tra-sim-viettel-samsung-members",
+  "article_sha256": "650761c2afdd2aa5f900b12dc077168064f6099db801353328c680fdc4995a5d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1200,
+      "alt": "Cách kiểm tra SIM Viettel và mạng 4G/5G bằng Samsung Members",
+      "src": "/images/guides/kiem-tra-sim-viettel-samsung-members.svg",
+      "h1": "Cách kiểm tra SIM Viettel và mạng 4G/5G bằng Samsung Members",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1200,
+      "alt": "Cách kiểm tra SIM Viettel và mạng 4G/5G bằng Samsung Members",
+      "src": "/images/guides/kiem-tra-sim-viettel-samsung-members.svg",
+      "h1": "Cách kiểm tra SIM Viettel và mạng 4G/5G bằng Samsung Members",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
