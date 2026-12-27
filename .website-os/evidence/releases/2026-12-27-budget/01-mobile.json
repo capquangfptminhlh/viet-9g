@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-4g-viettel-50k-70k-mot-thang",
+  "article_sha256": "8f10c90912843a22d83c1be936bb392a8a20569154c7885db1c774f48231da0d",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1280,
+      "alt": "Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?",
+      "src": "/images/guides/goi-4g-viettel-50k-70k-mot-thang.svg",
+      "h1": "Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1280,
+      "alt": "Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?",
+      "src": "/images/guides/goi-4g-viettel-50k-70k-mot-thang.svg",
+      "h1": "Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

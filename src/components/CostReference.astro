@@ -17,7 +17,7 @@ const sample = rows.find(r => r.days === 30 && r.daily);
     <div class="my-4 rounded-xl bg-slate-50 p-4 text-sm leading-6">
       <h3 class="font-bold text-slate-900">Cách tính chi phí bình quân</h3>
       <p class="mt-1">Chia giá gói cho số ngày để tính chi phí một ngày, hoặc chia cho số GB thực dùng để tính chi phí một GB. Kết quả làm tròn đến đồng. Với gói cấp theo ngày, mức dùng hết giả định bạn dùng đủ hạn mức từng ngày. Gói cấp theo kỳ chỉ tính dung lượng một lần. Bảng quy đổi 1 GB bằng 1.000 MB.</p>
-      {sample && <p class="mt-2">Ví dụ, <a class="font-semibold text-red-800 underline" href={sample.path}>{sample.code}</a> có giá {fmt(sample.price)} đồng cho {sample.days} ngày. Dùng đủ {fmt(sample.daily!)} GB mỗi ngày thì cả kỳ dùng {fmt(sample.gb)} GB, bình quân <strong>{fmt(sample.perGB)} đồng/GB</strong>. Nếu chỉ dùng {fmt(sample.gb / 2)} GB trong kỳ, chi phí tăng lên <strong>{fmt(sample.halfPerGB)} đồng/GB</strong> dù giá gói giữ nguyên.</p>}
+      {sample && <p class="mt-2">Ví dụ, <a class="font-semibold text-red-800 underline" href={sample.path}>{sample.code}</a> có giá trả trước {fmt(sample.price)} đồng cho {sample.days} ngày. Dùng đủ {fmt(sample.daily!)} GB mỗi ngày thì cả kỳ dùng {fmt(sample.gb)} GB, bình quân <strong>{fmt(sample.perGB)} đồng/GB</strong>. Nếu chỉ dùng {fmt(sample.gb / 2)} GB trong kỳ, chi phí tăng lên <strong>{fmt(sample.halfPerGB)} đồng/GB</strong> dù giá gói giữ nguyên.</p>}
       <p class="mt-2">Phép tính dùng toàn bộ giá gói, chưa trừ giá trị phút gọi hoặc dịch vụ đi kèm. Cước phát sinh và khả năng đăng ký phụ thuộc vào điều kiện Viettel áp dụng cho từng thuê bao.</p>
     </div>
     <a id="tai-bang-chi-phi" download="chi-phi-goi-viettel.csv" href={file} class="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-4 font-semibold text-white hover:bg-red-800">Tải bảng chi phí (CSV)</a>
@@ -45,6 +45,7 @@ const sample = rows.find(r => r.days === 30 && r.daily);
                       <span>{fmt(r.price)} đ</span>
                     </a>
                     <span class="block text-xs text-slate-600 sm:text-sm">{r.quota}{!r.daily && '/kỳ'}</span>
+                    {r.cycleNote && <span class="mt-1 block text-xs text-slate-700 sm:text-sm">{r.cycleNote}</span>}
                   </th>
                   <td class="px-1 font-semibold">{fmt(r.perDay)}</td>
                   <td class="pr-2">

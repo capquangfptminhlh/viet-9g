@@ -19,11 +19,16 @@ export const packageHubs: readonly PackageHub[] = [
     description: 'So sánh giá và dung lượng gói 4G Viettel 1 ngày, 1 tuần và 1 tháng (30 ngày). Tính chi phí theo số ngày cần dùng và kiểm tra điều kiện trước khi đăng ký.',
     question: 'Cách đăng ký 4G Viettel qua tin nhắn',
     checks: [
-      'Mở My Viettel bằng số cần dùng. Kiểm tra gói đang có, data còn lại và những gói số này được đăng ký.',
-      'Chọn mã gói trong bảng. Đối chiếu giá, giờ hết hạn và điều kiện gia hạn. Xem hạn mức tính theo ngày hay dùng chung cả kỳ.',
-      'Nếu có nút soạn tin qua đại lý, kiểm tra SIM gửi và nội dung mẫu trước khi gửi. Chờ Viettel xác nhận kích hoạt rồi mới dùng data.',
+      'Mở Viettel Tammi, vào mục My Viettel và chọn đúng số cần dùng. Kiểm tra gói đang có, data còn lại và các gói thuê bao được phép đăng ký.',
+      'Bấm mã gói trong bảng để mở trang chi tiết. Đối chiếu giá, dung lượng, giờ hết hạn và cách gia hạn với thông tin Viettel hiển thị cho số của bạn.',
+      'Nếu chọn đăng ký qua đại lý, bấm nút soạn tin trên trang chi tiết. Kiểm tra SIM gửi, mã gói và đầu số trước khi gửi.',
+      'Chờ Viettel xác nhận kích hoạt đúng gói rồi mới dùng data. Nếu chưa có xác nhận, kiểm tra gói đang hoạt động trong My Viettel trước khi gửi lại.',
     ],
-    guides: [["cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại", "Kiểm tra data còn lại"], ["kiem-tra-toc-do-mang-my-viettel", "Đo tốc độ mạng bằng My Viettel"]],
+    guides: [
+      ['my-viettel-1-10-2026-chuyen-sang-tammi', 'Tìm mục My Viettel trong Viettel Tammi'],
+      ['cú-pháp-kiểm-tra-dung-lượng-data-4g-viettel-còn-lại', 'Kiểm tra data còn lại'],
+      ['kiem-tra-toc-do-mang-my-viettel', 'Đo tốc độ mạng bằng My Viettel'],
+    ],
     matches: (pkg) => pkg.category === 'data',
   },
   {

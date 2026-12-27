@@ -1,3 +1,4 @@
+import { buildSmsSyntax, REGISTRATION_CHANNEL } from '../config/agent-code';
 import type { PackageHub as PackageHubDefinition } from '../data/package-hubs';
 import type { VerifiedPackage } from '../data/verified-package';
 import { reviewedBasis, type CostRow } from '../lib/reviewed-cost';
@@ -33,21 +34,22 @@ function DataGuide({ rows }: { rows: CostRow[] }) {
         <section className="mt-5" aria-labelledby="chon-ky">
           <h2 id="chon-ky" className="text-xl font-bold">Bạn cần dùng mạng bao lâu?</h2>
           <p className="mt-2 text-sm leading-6 text-slate-700">
-            Mỗi kỳ dưới đây có một ví dụ cho SIM trả trước. Chọn mã để xem điều kiện hoặc chọn thời hạn để so sánh các gói cùng kỳ.
+            Chọn thời hạn để so sánh các gói trả trước hoặc mở mã gói để xem điều kiện. Nếu có ngày cần dùng nhiều, hãy phân biệt hạn mức mỗi ngày với dung lượng dùng chung cả kỳ.
           </p>
           <ul className="mt-3 grid gap-2 md:grid-cols-3">
             {choices.map(({ label, plan }) => (
-              <li key={plan.days} className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2">
+              <li key={plan.days} className="grid grid-cols-[auto_minmax(0,1fr)] content-start items-center gap-x-2 rounded-xl border border-slate-200 bg-white px-3 py-2">
                 <a href={'/goi-cuoc#ky-' + plan.days + '-ngay'} className="flex min-h-12 min-w-20 flex-col justify-center text-sm font-bold text-teal-900">
                   <span className="underline underline-offset-4">{label}</span>
                   {plan.days > 1 && <span className="mt-1 font-normal text-slate-600">{plan.days} ngày</span>}
                 </a>
-                <a href={plan.path} className="flex min-h-12 flex-col justify-center text-right text-sm leading-6">
+                <a href={plan.path} className="flex min-h-12 flex-col justify-center justify-self-end text-right text-sm leading-6">
                   <span className="font-bold text-slate-900">
                     <span className="text-red-800 underline underline-offset-4">{plan.code}</span> · {vnd.format(plan.price)}
                   </span>
                   <span className="text-slate-700">{plan.quota}{!plan.daily && ' cả kỳ'}</span>
                 </a>
+                {plan.cycleNote && <p className="col-span-2 mt-1 text-sm leading-5 text-slate-700">{plan.cycleNote}</p>}
               </li>
             ))}
           </ul>
@@ -66,6 +68,7 @@ function DataGuide({ rows }: { rows: CostRow[] }) {
 export default function PackageHub({ hub, packages, hasLegacyAnswer }: Props) {
   const isData = hub.slug === 'data';
   const rows = isData ? packages.map(reviewedBasis).filter((row): row is CostRow => row !== null) : [];
+  const smsExample = rows.find(row => row.code === 'SD90');
   return (
     <section className="mx-auto max-w-5xl px-4 py-6 sm:py-10">
       <nav aria-label="Đường dẫn" className="mb-5 flex flex-wrap gap-3 text-sm font-semibold text-red-700">
@@ -82,6 +85,13 @@ export default function PackageHub({ hub, packages, hasLegacyAnswer }: Props) {
       {(!isData || packages.length > 0) && <ol className="mt-4 mb-2 list-decimal space-y-2 pl-6 leading-7 marker:font-bold marker:text-red-700">
         {hub.checks.map(item => <li key={item}>{item}</li>)}
       </ol>}
+      {smsExample && (
+        <p className="mt-3 rounded-xl bg-slate-50 p-3 text-sm leading-6 text-slate-700">
+          Ví dụ, trên <a href={smsExample.path} className="font-semibold text-red-800 underline underline-offset-4">trang {smsExample.code}</a>,
+          nút “Đăng ký {smsExample.code}” soạn sẵn <strong>{buildSmsSyntax(smsExample.code)}</strong> gửi <strong>{REGISTRATION_CHANNEL.smsNumber}</strong>.
+          {' '}{REGISTRATION_CHANNEL.agentCode} là mã đại lý của website.
+        </p>
+      )}
       {rows.length > 0 && <nav aria-label="Chọn và quản lý gói data" className="flex flex-wrap gap-x-5 font-semibold text-red-800 underline underline-offset-4">
         <a href="#giai-dap-2463" className="inline-flex min-h-12 items-center">Đăng ký 4G Viettel lần đầu</a>
         <a href="/posts/cach-huy-gia-han-4g-viettel" className="inline-flex min-h-12 items-center">Cách hủy gia hạn gói 4G</a>
