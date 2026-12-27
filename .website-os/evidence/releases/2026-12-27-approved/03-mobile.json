@@ -1,0 +1,32 @@
+{
+  "path": "/posts/goi-6m10-100m-viettel-data-it",
+  "article_sha256": "c25a78a6c4affcaaeaddf9c743a07f0e0babd735502cb0da087cc72b0a82a8b0",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1200,
+      "alt": "Gói 6M10_100M Viettel: 100 MB mỗi 30 ngày có đủ dùng không?",
+      "src": "/images/guides/goi-6m10-100m-viettel-data-it.svg",
+      "h1": "Gói 6M10_100M Viettel: 100 MB mỗi 30 ngày có đủ dùng không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1200,
+      "alt": "Gói 6M10_100M Viettel: 100 MB mỗi 30 ngày có đủ dùng không?",
+      "src": "/images/guides/goi-6m10-100m-viettel-data-it.svg",
+      "h1": "Gói 6M10_100M Viettel: 100 MB mỗi 30 ngày có đủ dùng không?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
