@@ -1,6 +1,7 @@
 // Run from the root of the Astro project after its checks and build.
 import { guideRedirects } from '../src/data/guide-redirects.mjs';
 import assert from 'node:assert/strict';
+import { selectSitemap } from './select-sitemap.mjs';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve, sep } from 'node:path';
 
@@ -47,12 +48,22 @@ for (const {source, destination, permanent} of conf.redirects) {
     rules.set(path, destination + ' 308');
   }
 }
-const slugs = [...readFileSync('dist/sitemap-0.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m => new URL(m[1]));
+const sitemap = readFileSync('dist/sitemap-0.xml', 'utf8');
+const slugs = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => new URL(m[1]));
 for (const url of slugs) {
   assert.equal(url.origin, 'https://www.tracuugoicuoc.com');
   const path = url.pathname;
   assert(!rules.has(path), 'Redirect conflicts with sitemap ' + path);
   assert(files.has(path === '/' ? 'index.html' : decodeURIComponent(path.slice(1)) + '.html'), 'Missing URL ' + path);
+}
+// A stable reporting group in Search Console. New pages stay in the primary sitemap.
+const group = 'sitemap-20261227';
+assert(!files.has(group + '.xml'), 'Sitemap name collision');
+const paths = readFileSync(join('data', group + '.txt'), 'utf8').trim().split(/\r?\n/);
+const selected = selectSitemap(sitemap, paths);
+if (selected) {
+  writeFileSync(join(website, group + '.xml'), selected);
+  files.add(group + '.xml');
 }
 writeFileSync(join(website, '_redirects'), [...rules].map(([a,b]) => a + ' ' + b + '\n').join(''));
 writeFileSync(join(website, '_headers'), 'https://:project.pages.dev/*\n  X-Robots-Tag: noindex\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n');
