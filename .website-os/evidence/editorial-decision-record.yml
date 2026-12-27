@@ -2,18 +2,18 @@ version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
 observation_date: '2026-12-27'
-primary_keyword: 6M10_100M Viettel có đủ dùng không
+primary_keyword: gói 4G Viettel 50k 70k 1 tháng
 primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/goi-6m10-100m-viettel-data-it
+canonical_url: https://www.tracuugoicuoc.com/posts/goi-4g-viettel-50k-70k-mot-thang
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/goi-6m10-100m-viettel-data-it.svg
+image_path: /images/guides/goi-4g-viettel-50k-70k-mot-thang.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-27-approved/03-mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-27-budget/01-mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,13 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/6M10_100M
-- https://www.viettel.vn/vx/di-dong/goi-data-1
+- https://www.viettel.vn/vx/di-dong/goi-data/5G50
+- https://www.viettel.vn/vx/di-dong/goi-data/5G70
 - https://www.viettel.vn/vx/di-dong/goi-data/SD90
-reason: So chi phí 180 ngày và hạn mức 100 MB mỗi kỳ với nhu cầu thực tế của SIM ít dùng data.
-intent_review: 'Gói 6M10_100M Viettel: 100 MB mỗi 30 ngày có đủ dùng không?'
-scope_note: Chủ trang duyệt cả bài và ảnh ngày 27/12/2026, dùng mẫu bài viết hiện có. Kiểm tra tên miền sau khi phát hành.
-article_sha256: c25a78a6c4affcaaeaddf9c743a07f0e0babd735502cb0da087cc72b0a82a8b0
-markdown_sha256: 0e3879280c45f495705ca4161dbf01d350a6813fd50545adf4385be49206f869
+- https://098.viettel.vn/tin-tuc/chi-tiet/huong-dan-cach-kiem-tra-goi-cuoc-viettel-co-the-dang-ky-sieu-nhanh-chong/10883672
+reason: Phân biệt tiền phải trả cho gói 5 hoặc 7 ngày với lựa chọn ít data cho SIM phụ theo chu kỳ 30 ngày.
+intent_review: Có gói 4G Viettel 50K hoặc 70K dùng trọn một tháng không?
+scope_note: Cập nhật bài ngân sách trên mẫu hiện hữu theo yêu cầu ngày 27/12/2026. Kiểm tra bổ sung gói 6M10_100M tại https://www.viettel.vn/vx/di-dong/goi-data/6M10_100M. Kiểm tra tên miền sau khi phát hành.
+article_sha256: 8f10c90912843a22d83c1be936bb392a8a20569154c7885db1c774f48231da0d
+markdown_sha256: ab882d989301e04c510ffd894bf41c381b10b084978ffcb6749da5f59ea12f98
 production_publication_status: PENDING_LIVE_CHECK

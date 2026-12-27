@@ -28,6 +28,37 @@ describe('Cost table and citations', () => {
     ]) expect(reviewedBasis({ ...sd90, ...change })).toBeNull();
   });
 
+  it('keeps the expiry or billing condition with a quote even outside its page', () => {
+    const st5k = reviewedBasis(offers.find(x => x.code === 'ST5K')!)!;
+    const monthly = reviewedBasis(sd90)!;
+    const dayText = planCitation(st5k, site);
+    const monthText = planCitation(monthly, site);
+    expect(dayText).toContain('5.000 đồng, gồm 500 MB');
+    expect(dayText).toContain('24 giờ của ngày đăng ký');
+    expect(dayText).toContain('22 giờ thì còn khoảng 2 giờ');
+    expect(monthText).toContain('90.000 đồng, gồm 1,5 GB/ngày');
+    expect(monthText).toContain('30 ngày áp dụng cho thuê bao trả trước');
+    expect(monthText).toContain('Thuê bao trả sau tính theo tháng');
+    expect(monthText).not.toContain('24 giờ');
+    for (const row of [st5k, monthly]) {
+      const citation = planCitation(row, site);
+      expect(citation).toContain(row.checkedVN);
+      expect(citation).toContain(row.source);
+      expect(citation).toContain(row.cycleNote!);
+    }
+  });
+
+  it('does not infer a condition from a plan code, duration or a different offer', () => {
+    const st5k = offers.find(x => x.code === 'ST5K')!;
+    const noExpiry = reviewedBasis({ ...st5k, benefits: [] })!;
+    const noBilling = reviewedBasis({ ...sd90, eligibility: [] })!;
+    const other = reviewedBasis(offers.find(x => x.code === 'SD100')!)!;
+    for (const row of [noExpiry, noBilling, other]) {
+      expect(row.cycleNote).toBeUndefined();
+      expect(planCitation(row, site)).not.toMatch(/24 giờ|trả sau/);
+    }
+  });
+
   it('exports rounded full and half-use costs for both daily and shared allowances', () => {
     expect(costCsv([], site)).toBe('');
     const daily = reviewedBasis(sd90)!;
@@ -40,6 +71,10 @@ describe('Cost table and citations', () => {
     expect(lines[2]).toContain('"500 MB","5000","10000","20000"');
     expect(lines[2]).toContain(shared.source);
     expect(lines[2]).toContain(site.origin + shared.path);
+    expect(lines[0]).toContain('"Điều kiện thời hạn","Nguồn Viettel"');
+    for (const [i, row] of [daily, shared].entries()) {
+      expect(lines[i+1].endsWith(`"${row.cycleNote}","${row.source}","${site.origin + row.path}"`)).toBe(true);
+    }
     expect(csv).not.toMatch(/sms:/i);
   });
 });
