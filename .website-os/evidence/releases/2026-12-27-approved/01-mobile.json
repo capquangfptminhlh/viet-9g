@@ -1,0 +1,32 @@
+{
+  "path": "/posts/tammi-khong-nhan-otp-dang-nhap-viettel",
+  "article_sha256": "405e669c2f722c9f099a182083ce97f86e9afd32b23b47d1b3c9d424d4da2077",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1200,
+      "alt": "Viettel Tammi không nhận mã OTP đăng nhập: kiểm tra gì trước?",
+      "src": "/images/guides/tammi-khong-nhan-otp-dang-nhap-viettel.svg",
+      "h1": "Viettel Tammi không nhận mã OTP đăng nhập: kiểm tra gì trước?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1200,
+      "alt": "Viettel Tammi không nhận mã OTP đăng nhập: kiểm tra gì trước?",
+      "src": "/images/guides/tammi-khong-nhan-otp-dang-nhap-viettel.svg",
+      "h1": "Viettel Tammi không nhận mã OTP đăng nhập: kiểm tra gì trước?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

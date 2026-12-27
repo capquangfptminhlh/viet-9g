@@ -1,5 +1,5 @@
 {
-  "/": "2026-12-26",
+  "/": "2026-12-27",
   "/chinh-sach-bao-mat": "2026-12-21",
   "/dieu-khoan-su-dung": "2026-12-21",
   "/goi-cuoc": "2026-12-26",
@@ -237,7 +237,7 @@
   "/posts/mua-sim-data-viettel-12-chu-ky": "2026-12-21",
   "/posts/mua-sim-viettel-online-chon-so": "2026-12-21",
   "/posts/mua-them-data-ngay-giu-goi-chinh-viettel": "2026-12-21",
-  "/posts/my-viettel-1-10-2026-chuyen-sang-tammi": "2026-09-23",
+  "/posts/my-viettel-1-10-2026-chuyen-sang-tammi": "2026-12-27",
   "/posts/nap-nham-so-dien-thoai-viettel": "2026-12-21",
   "/posts/nap-the-cao-viettel-bang-ma-the": "2026-12-21",
   "/posts/nap-tien-viettel-tra-truoc-online": "2026-12-21",
@@ -325,7 +325,7 @@
   "/posts/đăng-ký-sd90-viettel": "2026-12-26",
   "/posts/đăng-ký-v120b-viettel": "2026-12-21",
   "/posts/đăng-ký-v90b-viettel": "2026-12-21",
-  "/tin-tuc": "2026-12-21",
+  "/tin-tuc": "2026-12-27",
   "/tin-tuc/chon-goi": "2026-12-21",
   "/tin-tuc/dang-ky": "2026-12-21",
   "/tin-tuc/dich-vu": "2026-12-21",
@@ -335,8 +335,9 @@
   "/tin-tuc/kiem-tra": "2026-12-21",
   "/tin-tuc/quoc-te": "2026-12-21",
   "/tin-tuc/sim": "2026-12-21",
-  "/tin-tuc/tai-khoan": "2026-12-21",
+  "/tin-tuc/tai-khoan": "2026-12-27",
   "/tin-tuc/tu-lieu": "2026-12-21",
   "/tra-cuu-dia-phuong": "2026-12-20",
-  "/ve-chung-toi": "2026-12-21"
+  "/ve-chung-toi": "2026-12-21",
+  "/posts/tammi-khong-nhan-otp-dang-nhap-viettel": "2026-12-27"
 }
