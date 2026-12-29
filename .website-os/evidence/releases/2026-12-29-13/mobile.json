@@ -1,0 +1,32 @@
+{
+  "path": "/posts/mi7d-hay-st5k-viettel-mua-them-data",
+  "article_sha256": "f51c1146c18201ef978488982a37e6874ba1fc1973de11fe6d03236f442824de",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 1200,
+      "alt": "MI7D hay ST5K Viettel khi cần thêm 600 MB trong ngày?",
+      "src": "/images/guides/mi7d-hay-st5k-viettel-mua-them-data.svg",
+      "h1": "MI7D hay ST5K Viettel khi cần thêm 600 MB trong ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 1200,
+      "alt": "MI7D hay ST5K Viettel khi cần thêm 600 MB trong ngày?",
+      "src": "/images/guides/mi7d-hay-st5k-viettel-mua-them-data.svg",
+      "h1": "MI7D hay ST5K Viettel khi cần thêm 600 MB trong ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}

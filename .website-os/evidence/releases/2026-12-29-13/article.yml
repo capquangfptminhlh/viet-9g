@@ -1,0 +1,34 @@
+version: 1
+scope: ARTICLE_MAINTENANCE
+decision: PASS
+observation_date: '2026-12-29'
+primary_keyword: MI7D hay ST5K Viettel
+primary_intent: COMPARISON
+canonical_url: https://www.tracuugoicuoc.com/posts/mi7d-hay-st5k-viettel-mua-them-data
+article_file: .website-os/out/editorial-artifact/article.html
+template_file: .website-os/out/editorial-artifact/template.html
+listing_file: .website-os/out/editorial-artifact/listing.html
+sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
+image_path: /images/guides/mi7d-hay-st5k-viettel-mua-them-data.svg
+existing_site_live: PASS
+existing_template_mobile_verified: true
+new_layout_or_interaction: false
+mobile_evidence_ref: .website-os/evidence/releases/2026-12-29-13/mobile.json
+quality_reviews:
+  keyword_intent: PASS
+  factual_sources: PASS
+  original_value: PASS
+  cannibalization: PASS
+  internal_links: PASS
+  mobile: PASS
+source_references:
+- https://www.viettel.vn/vx/di-dong/goi-data/MI7D
+- https://www.viettel.vn/vx/di-dong/goi-data/ST5K
+- https://www.viettel.vn/vx/di-dong/goi-data/ST7K
+reason: So sánh một lượt mua cho nhu cầu 600 MB và thứ tự trừ MI7D. Kiểm tra trực tiếp ba trang Viettel bằng Chromium ngày 29/12/2026.
+intent_review: Khác hướng dẫn giữ gói chính và bài ST5K với 5G10. Không có MI7D trong hai bản đồ trước khi thêm bài. K0 cụm mới và toàn trang đạt.
+scope_note: 'Chủ trang ủy quyền thường trực ngày 27/12/2026 cho bài thường dùng mẫu sẵn có. Lượt 2026-12-29-13 từ #355 tại e01af10669a11f3ee3970eb1f37fef4fb3cb7624. Không thử nghiệm.'
+article_sha256: f51c1146c18201ef978488982a37e6874ba1fc1973de11fe6d03236f442824de
+markdown_sha256: cff0c2c8b3cef6b73cd11b16555385424fe61f362c8f1740b421f8bb62b0a1b2
+image_sha256: 2397452e4098de705d1ab4f4a1964e8271cba0ea403287bbd2b9dce14097e744
+production_publication_status: PENDING_LIVE_CHECK
