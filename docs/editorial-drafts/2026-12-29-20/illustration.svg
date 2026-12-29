@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="760" viewBox="0 0 800 760" role="img" aria-labelledby="t d">
+<title id="t">Ba bước kiểm tra điểm phát Wi-Fi trên Pixel</title><desc id="d">Kiểm tra mạng di động trên Pixel, tắt Trình tiết kiệm dữ liệu và bật điểm phát Wi-Fi để thử một thiết bị.</desc>
+<rect width="800" height="760" rx="32" fill="#f1f5f9"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="40" y="56" font-size="36" font-weight="700">Pixel không bật được hotspot?</text>
+<text x="40" y="94" font-size="26" fill="#475569">Kiểm tra trước khi mua thêm 4G</text>
+<g transform="translate(40 126)"><rect width="720" height="148" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><circle cx="62" cy="74" r="34" fill="#be123c"/><text x="62" y="86" font-size="36" fill="#fff" text-anchor="middle" font-weight="700">1</text><text x="120" y="60" font-size="34" font-weight="700">Thử mạng trên Pixel</text><text x="120" y="102" font-size="27">Tắt Wi-Fi, mở trang web nhẹ.</text></g>
+<path d="M400 278v25m-10-10 10 10 10-10" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(40 312)"><rect width="720" height="148" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><circle cx="62" cy="74" r="34" fill="#be123c"/><text x="62" y="86" font-size="36" fill="#fff" text-anchor="middle" font-weight="700">2</text><text x="120" y="56" font-size="32" font-weight="700">Tắt tiết kiệm dữ liệu</text><text x="120" y="101" font-size="27">Cài đặt → Mạng và Internet</text><rect x="608" y="31" width="82" height="42" rx="21" fill="#94a3b8"/><circle cx="629" cy="52" r="16" fill="#fff"/></g>
+<path d="M400 464v25m-10-10 10 10 10-10" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(40 498)"><rect width="720" height="148" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><circle cx="62" cy="74" r="34" fill="#be123c"/><text x="62" y="86" font-size="36" fill="#fff" text-anchor="middle" font-weight="700">3</text><text x="120" y="56" font-size="32" font-weight="700">Bật điểm phát Wi-Fi</text><text x="120" y="101" font-size="27">Kết nối một máy để thử.</text><rect x="608" y="31" width="82" height="42" rx="21" fill="#15803d"/><circle cx="669" cy="52" r="16" fill="#fff"/></g>
+<text x="40" y="700" font-size="26" fill="#475569">Dùng xong: tắt hotspot, bật lại Data Saver.</text>
+<text x="40" y="736" font-size="21" fill="#475569">Sơ đồ minh họa • TraCuuGoiCuoc.com</text></g></svg>
