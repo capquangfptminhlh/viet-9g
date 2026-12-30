@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">SD30S hay ST30K với 30.000 đồng cho 7 ngày?</title>
+<desc id="d">SD30S đủ cho 1,5 GB mỗi ngày. ST30K đủ cho một ngày dùng 3 GB và sáu ngày dùng 0,5 GB mỗi ngày.</desc>
+<rect width="800" height="450" fill="#eef5f7"/>
+<g font-family="Arial, sans-serif" fill="#142e41" text-anchor="middle">
+<text x="400" y="62" font-size="46" font-weight="700">30.000đ / 7 ngày</text>
+<rect x="20" y="90" width="370" height="334" rx="22" fill="#fff"/>
+<rect x="410" y="90" width="370" height="334" rx="22" fill="#fff"/>
+<g font-size="47" font-weight="700">
+<text x="205" y="153" fill="#00695f">SD30S</text>
+<text x="595" y="153" fill="#a12a34">ST30K</text>
+</g>
+<g font-size="40" font-weight="700">
+<text x="205" y="213">2 GB/ngày</text>
+<text x="595" y="213">7 GB/cả kỳ</text>
+</g>
+<path d="M52 246H358 M442 246H748" stroke="#bed3dc" stroke-width="3"/>
+<g font-size="35">
+<text x="205" y="302">Dùng đều</text>
+<text x="205" y="349">1,5 GB mỗi ngày</text>
+<text x="595" y="302">Một ngày 3 GB</text>
+<text x="595" y="349">6 ngày × 0,5 GB</text>
+</g>
+<g font-size="35" font-weight="700">
+<text x="205" y="399" fill="#00695f">Tổng 10,5 GB</text>
+<text x="595" y="399" fill="#a12a34">Tổng 6 GB</text>
+</g></g></svg>
