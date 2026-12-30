@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="760" viewBox="0 0 1080 760" role="img" aria-labelledby="t d"><title id="t">So sánh SD30S và ST30K cùng giá 30.000 đồng</title><desc id="d">Hai lịch dùng data trong bảy ngày: một ngày 3 GB và sáu ngày 0,5 GB, hoặc mỗi ngày 1,5 GB. ST30K đủ lịch đầu; SD30S đủ lịch sau.</desc><rect width="1080" height="760" rx="32" fill="#f2f6f8"/><g font-family="Arial, sans-serif" fill="#172b3a"><text x="48" y="66" font-size="44" font-weight="700">30.000đ / 7 ngày: chọn gói nào?</text><text x="48" y="114" font-size="32" fill="#475569">So hạn mức từng ngày và cả kỳ</text><rect x="48" y="147" width="480" height="160" rx="22" fill="#fff"/><rect x="552" y="147" width="480" height="160" rx="22" fill="#fff"/><text x="76" y="198" font-size="38" font-weight="700" fill="#087b72">SD30S</text><text x="76" y="248" font-size="40" font-weight="700">2 GB/ngày</text><text x="76" y="285" font-size="30">Không tự gia hạn</text><text x="580" y="198" font-size="38" font-weight="700" fill="#a12a34">ST30K</text><text x="580" y="248" font-size="40" font-weight="700">7 GB/cả kỳ</text><text x="580" y="285" font-size="30">Có gia hạn*</text><rect x="48" y="328" width="984" height="166" rx="22" fill="#fff"/><text x="76" y="374" font-size="34" font-weight="700">A · Một ngày 3 GB + 6 ngày 0,5 GB</text><text x="76" y="420" font-size="34">Tổng 6 GB</text><text x="76" y="466" font-size="32" fill="#a12a34">SD30S thiếu 1 GB ngày bận</text><text x="590" y="466" font-size="32" fill="#087b72" font-weight="700">ST30K đủ cả kỳ</text><rect x="48" y="511" width="984" height="166" rx="22" fill="#fff"/><text x="76" y="557" font-size="34" font-weight="700">B · Mỗi ngày 1,5 GB × 7 ngày</text><text x="76" y="603" font-size="34">Tổng 10,5 GB</text><text x="76" y="649" font-size="32" fill="#087b72" font-weight="700">SD30S đủ mỗi ngày</text><text x="590" y="649" font-size="32" fill="#a12a34">ST30K thiếu 3,5 GB</text><text x="48" y="718" font-size="27" fill="#475569">*Gói ST30K mua thường. Kiểm tra điều kiện trên SIM.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="890" viewBox="0 0 800 890" role="img" aria-labelledby="t d">
+<title id="t">SD30S hay ST30K cùng giá 30.000 đồng</title>
+<desc id="d">Hai lịch dùng data trong bảy ngày: một ngày 3 GB và sáu ngày 0,5 GB, hoặc mỗi ngày 1,5 GB. ST30K đủ lịch đầu; SD30S đủ lịch sau.</desc>
+<rect width="800" height="890" rx="24" fill="#f2f6f8"/>
+<g font-family="Arial, sans-serif" fill="#172b3a">
+<text x="32" y="63" font-size="42" font-weight="700">30.000đ / 7 ngày</text>
+<text x="32" y="107" font-size="32" fill="#475569">Chọn theo ngày dùng nhiều nhất</text>
+<rect x="32" y="137" width="356" height="151" rx="18" fill="#fff"/>
+<rect x="412" y="137" width="356" height="151" rx="18" fill="#fff"/>
+<text x="55" y="184" font-size="35" font-weight="700" fill="#087b72">SD30S</text>
+<text x="55" y="230" font-size="38" font-weight="700">2 GB/ngày</text>
+<text x="55" y="266" font-size="27">Không tự gia hạn</text>
+<text x="435" y="184" font-size="35" font-weight="700" fill="#a12a34">ST30K</text>
+<text x="435" y="230" font-size="38" font-weight="700">7 GB/cả kỳ</text>
+<text x="435" y="266" font-size="27">Có gia hạn*</text>
+<rect x="32" y="310" width="736" height="242" rx="18" fill="#fff"/>
+<text x="55" y="357" font-size="35" font-weight="700">A. Dùng nhiều một ngày</text>
+<text x="55" y="403" font-size="34">3 GB + 6 × 0,5 GB = 6 GB</text>
+<text x="55" y="459" font-size="33" font-weight="700" fill="#a12a34">SD30S: thiếu 1 GB ngày bận</text>
+<text x="55" y="512" font-size="33" font-weight="700" fill="#087b72">ST30K: đủ, dư 1 GB cả kỳ</text>
+<rect x="32" y="574" width="736" height="242" rx="18" fill="#fff"/>
+<text x="55" y="621" font-size="35" font-weight="700">B. Dùng đều mỗi ngày</text>
+<text x="55" y="667" font-size="34">1,5 GB × 7 ngày = 10,5 GB</text>
+<text x="55" y="723" font-size="33" font-weight="700" fill="#087b72">SD30S: đủ mỗi ngày</text>
+<text x="55" y="776" font-size="33" font-weight="700" fill="#a12a34">ST30K: thiếu 3,5 GB cả kỳ</text>
+<text x="32" y="850" font-size="26" fill="#475569">*ST30K mua thường. Kiểm tra trên SIM.</text>
+</g></svg>
