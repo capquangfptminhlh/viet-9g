@@ -1,0 +1,32 @@
+{
+  "path": "/posts/sd30s-hay-st30k-viettel",
+  "article_sha256": "64a379a917105fa0d092dee9f8b3039e8f02ad6c824bffbdae12c708630e075a",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 800,
+      "alt": "SD30S hay ST30K Viettel: cùng 30.000đ một tuần, chọn gói nào?",
+      "src": "/images/guides/sd30s-hay-st30k-viettel.svg",
+      "h1": "SD30S hay ST30K Viettel: cùng 30.000đ một tuần, chọn gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 800,
+      "alt": "SD30S hay ST30K Viettel: cùng 30.000đ một tuần, chọn gói nào?",
+      "src": "/images/guides/sd30s-hay-st30k-viettel.svg",
+      "h1": "SD30S hay ST30K Viettel: cùng 30.000đ một tuần, chọn gói nào?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
