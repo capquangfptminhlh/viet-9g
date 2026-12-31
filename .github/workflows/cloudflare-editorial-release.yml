@@ -1,0 +1,217 @@
+name: Cloudflare Pages editorial release (hosted)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/posts/**'
+      - '.github/workflows/cloudflare-editorial-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tcgc-cloudflare-production
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'capquangfptminhlh/viet-9g' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Resolve exact release scope
+        id: scope
+        env:
+          BASE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo 'publish=false' >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" != push ]]; then
+            echo 'Manual dispatch: credential preflight only, never a production deployment.'
+            exit 0
+          fi
+          [[ "$BASE" =~ ^[a-f0-9]{40}$ ]] && git cat-file -e "$BASE^{commit}"
+          mapfile -t posts < <(git diff --name-only --diff-filter=AM "$BASE" "$GITHUB_SHA" -- src/content/posts/ | grep -E '\.md$' || :)
+          if [[ "${#posts[@]}" == 0 ]]; then
+            echo 'No article change; credential preflight only.'
+            exit 0
+          fi
+          [[ "${#posts[@]}" == 1 ]] || { echo 'HOLD: expected exactly one reviewed article'; exit 1; }
+          [[ "${posts[0]}" =~ ^src/content/posts/[a-z0-9-]+\.md$ ]]
+          [[ -z "$(git diff --name-only --diff-filter=D "$BASE" "$GITHUB_SHA" -- src/content/posts/)" ]]
+          slug="$(basename "${posts[0]}" .md)"
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          echo 'publish=true' >> "$GITHUB_OUTPUT"
+      - name: Require configured deployment and central read credentials
+        env:
+          CENTRAL_TOKEN: ${{ secrets.SEO_ALPHA_CENTRAL_READ_TOKEN || secrets.WEBSITE_OS_TOKEN }}
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          missing=0
+          for v in CENTRAL_TOKEN CF_TOKEN CF_ACCOUNT; do
+            if [[ -z "${!v:-}" ]]; then echo "::error::HOLD: $v is not configured in Actions secrets"; missing=1; fi
+          done
+          [[ "$missing" == 0 ]]
+          curl --silent --show-error --fail --max-time 30 \
+            -H "Authorization: Bearer $CF_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/viettel-4g-web" \
+            | jq -e '.success == true and .result.name == "viettel-4g-web" and .result.production_branch == "main"' >/dev/null
+          echo 'Cloudflare project and production branch verified.'
+      - name: Checkout private central governance
+        uses: actions/checkout@v4
+        with:
+          repository: capquangfptminhlh/seo-web
+          ref: main
+          token: ${{ secrets.SEO_ALPHA_CENTRAL_READ_TOKEN || secrets.WEBSITE_OS_TOKEN }}
+          path: .website-os-governance
+          persist-credentials: false
+      - name: Report preflight only
+        if: steps.scope.outputs.publish != 'true'
+        run: echo 'Credential preflight passed; no production upload attempted.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/setup-node@v4
+        if: steps.scope.outputs.publish == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        if: steps.scope.outputs.publish == 'true'
+        with:
+          python-version: '3.12'
+      - name: Verify fresh central attestation
+        if: steps.scope.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          python .website-os-governance/scripts/verify-seo-alpha-contract.py --central-root .website-os-governance --project-root .
+          python -m pip install -r .website-os-governance/engine/requirements.txt
+      - name: Build and re-run every project release gate
+        if: steps.scope.outputs.publish == 'true'
+        env:
+          PR_BASE_SHA: ${{ github.event.before }}
+          PR_HEAD_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          npm ci
+          npm test
+          npm run k0:check
+          npm run build
+          node scripts/verify-latest-editorial-links.mjs
+          node scripts/verify-editorial-html.mjs
+          node scripts/verify-mobile-cta-source.mjs
+          node scripts/verify-article-release.mjs
+          node scripts/prepare-editorial-evidence.mjs
+          python .website-os-governance/engine/website_os_engine.py --project-root . --governance-root .website-os-governance --gate editorial
+          node scripts/prepare-pages.mjs "$RUNNER_TEMP/pages"
+      - name: Measure mobile and desktop against the exact built article
+        if: steps.scope.outputs.publish == 'true'
+        env:
+          SLUG: ${{ steps.scope.outputs.slug }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --global --no-audit --no-fund playwright@1.55.0
+          playwright install chromium
+          npm run preview -- --host 127.0.0.1 --port 4321 > "$RUNNER_TEMP/preview.log" 2>&1 &
+          for i in {1..30}; do if curl -fsS -o /dev/null http://127.0.0.1:4321/tin-tuc; then break; fi; sleep 1; done
+          curl -fsS -o /dev/null "http://127.0.0.1:4321/posts/$SLUG"
+          PLAYWRIGHT_MODULE_PATH="$(npm root -g)/playwright" node scripts/verify-mobile-runtime.mjs
+          NODE_PATH="$(npm root -g)" node <<'JS'
+          const { chromium } = require('playwright');
+          const assert = require('node:assert/strict');
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const width of [390,1280]) {
+                const page = await browser.newPage({viewport:{width,height:844}});
+                await page.goto('http://127.0.0.1:4321/posts/'+process.env.SLUG);
+                await page.evaluate(() => document.fonts.ready);
+                const result = await page.evaluate(() => ({
+                  width: document.documentElement.scrollWidth,
+                  h1: document.querySelectorAll('h1').length,
+                  image: [...document.images].some(i => i.currentSrc.includes('/images/guides/') && i.complete && i.naturalWidth > 0 && i.alt),
+                }));
+                assert(result.width <= width + 1 && result.h1 === 1 && result.image, JSON.stringify(result));
+                console.log('Exact article layout:', width, result);
+                await page.close();
+              }
+            } finally { await browser.close(); }
+          })().catch(e => {console.error(e); process.exitCode=1;});
+          JS
+      - name: Guard against older or unrelated production versions
+        if: steps.scope.outputs.publish == 'true'
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$GITHUB_SHA" ]]
+          current="$(curl -fsS --max-time 30 -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/viettel-4g-web" | jq -er '.result.canonical_deployment.deployment_trigger.metadata.commit_hash')"
+          [[ "$current" =~ ^[a-f0-9]{40}$ ]]
+          git merge-base --is-ancestor "$current" "$GITHUB_SHA" || { echo 'HOLD: cannot prove deployed revision is an ancestor'; exit 1; }
+      - name: Upload isolated preview
+        if: steps.scope.outputs.publish == 'true'
+        id: preview
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy ${{ runner.temp }}/pages/www --project-name=viettel-4g-web --branch=seo-check-${{ github.run_id }} --commit-hash=${{ github.sha }}
+      - name: Verify preview article, image and robots header
+        if: steps.scope.outputs.publish == 'true'
+        env:
+          PREVIEW: ${{ steps.preview.outputs.deployment-url }}
+          SLUG: ${{ steps.scope.outputs.slug }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          preview="${PREVIEW%% *}"
+          [[ "$preview" =~ ^https://[a-z0-9-]+\.viettel-4g-web\.pages\.dev/?$ ]]
+          curl -fsS --retry 5 --retry-all-errors --max-time 30 -D "$RUNNER_TEMP/headers" "${preview%/}/posts/$SLUG" -o "$RUNNER_TEMP/preview.html"
+          grep -qi '^x-robots-tag:.*noindex' "$RUNNER_TEMP/headers"
+          grep -Fq "https://www.tracuugoicuoc.com/posts/$SLUG" "$RUNNER_TEMP/preview.html"
+          image="$(sed -n 's/^image_path: //p' .website-os/evidence/editorial-decision-record.yml)"
+          [[ "$image" =~ ^/images/[a-z0-9/-]+\.(svg|webp|png|jpg|jpeg|avif)$ ]]
+          curl -fsS --retry 5 --retry-all-errors "${preview%/}$image" -o "$RUNNER_TEMP/preview-media"
+          cmp "$RUNNER_TEMP/preview-media" "$RUNNER_TEMP/pages/www$image"
+          [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$GITHUB_SHA" ]]
+      - name: Upload production static assets only
+        if: steps.scope.outputs.publish == 'true'
+        id: deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy ${{ runner.temp }}/pages/www --project-name=viettel-4g-web --branch=main --commit-hash=${{ github.sha }}
+      - name: Verify exact production deployment and public URLs
+        if: steps.scope.outputs.publish == 'true'
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DEPLOYMENT: ${{ steps.deploy.outputs.pages-deployment-id }}
+          SLUG: ${{ steps.scope.outputs.slug }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$DEPLOYMENT" =~ ^[a-zA-Z0-9-]+$ ]]
+          curl -fsS --max-time 30 -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/viettel-4g-web/deployments/$DEPLOYMENT" | jq -e --arg sha "$GITHUB_SHA" '.success and .result.environment == "production" and .result.deployment_trigger.metadata.commit_hash == $sha' >/dev/null
+          origin=https://www.tracuugoicuoc.com
+          image="$(sed -n 's/^image_path: //p' .website-os/evidence/editorial-decision-record.yml)"
+          for path in "/posts/$SLUG" "$image" /tin-tuc /sitemap-index.xml /sitemap-0.xml /rss.xml; do
+            curl -fsS --retry 6 --retry-all-errors --max-time 30 "$origin$path" -o "$RUNNER_TEMP/live-$(basename "$path")"
+          done
+          grep -Fq "$origin/posts/$SLUG" "$RUNNER_TEMP/live-$SLUG"
+          cmp "$RUNNER_TEMP/live-$(basename "$image")" "$RUNNER_TEMP/pages/www$image"
+          grep -Fq "/posts/$SLUG" "$RUNNER_TEMP/live-tin-tuc"
+          grep -Fq "$origin/posts/$SLUG" "$RUNNER_TEMP/live-sitemap-0.xml"
+          grep -Fq "$origin/posts/$SLUG" "$RUNNER_TEMP/live-rss.xml"
+          printf 'VERIFIED — %s/posts/%s\nSHA: %s\nCloudflare deployment ID: %s\n' "$origin" "$SLUG" "$GITHUB_SHA" "$DEPLOYMENT" >> "$GITHUB_STEP_SUMMARY"
