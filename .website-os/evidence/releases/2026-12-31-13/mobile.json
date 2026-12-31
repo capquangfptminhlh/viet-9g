@@ -1,0 +1,32 @@
+{
+  "path": "/posts/5g30-hay-sd30s-viettel",
+  "article_sha256": "ea33f8013e3360c344f1eb3ba5ce9fc98d481b81ae7662b4f198cceb455bd1bd",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 800,
+      "alt": "5G30 hay SD30S Viettel: cùng 30.000đ, chọn 3 ngày hay 7 ngày?",
+      "src": "/images/guides/5g30-hay-sd30s-viettel.svg",
+      "h1": "5G30 hay SD30S Viettel: cùng 30.000đ, chọn 3 ngày hay 7 ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 800,
+      "alt": "5G30 hay SD30S Viettel: cùng 30.000đ, chọn 3 ngày hay 7 ngày?",
+      "src": "/images/guides/5g30-hay-sd30s-viettel.svg",
+      "h1": "5G30 hay SD30S Viettel: cùng 30.000đ, chọn 3 ngày hay 7 ngày?",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
