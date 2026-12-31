@@ -32,14 +32,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          echo 'publish=false' >> "$GITHUB_OUTPUT"
           if [[ "$GITHUB_EVENT_NAME" != push ]]; then
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
             echo 'Manual dispatch: credential preflight only, never a production deployment.'
             exit 0
           fi
           [[ "$BASE" =~ ^[a-f0-9]{40}$ ]] && git cat-file -e "$BASE^{commit}"
-          mapfile -t posts < <(git diff --name-only --diff-filter=AM "$BASE" "$GITHUB_SHA" -- src/content/posts/ | grep -E '\.md$' || :)
+          changed="$(git diff --name-only --diff-filter=AM "$BASE" "$GITHUB_SHA" -- src/content/posts/)"
+          posts=()
+          while IFS= read -r path; do if [[ "$path" == *.md ]]; then posts+=("$path"); fi; done <<< "$changed"
           if [[ "${#posts[@]}" == 0 ]]; then
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
             echo 'No article change; credential preflight only.'
             exit 0
           fi
@@ -47,6 +50,19 @@ jobs:
           [[ "${posts[0]}" =~ ^src/content/posts/[a-z0-9-]+\.md$ ]]
           [[ -z "$(git diff --name-only --diff-filter=D "$BASE" "$GITHUB_SHA" -- src/content/posts/)" ]]
           slug="$(basename "${posts[0]}" .md)"
+          today="$(TZ=Asia/Ho_Chi_Minh date +%F)"
+          article_date="$(sed -n 's/^date: //p' "${posts[0]}" | head -n 1)"
+          [[ "$article_date" == "$today" ]] || { echo 'HOLD: article date differs from current Vietnam date'; exit 1; }
+          count="$(python - "$today" <<'PY'
+          import pathlib, sys
+          def date_of(p):
+              front = p.read_text(encoding='utf-8').split('---', 2)
+              if len(front) < 3: return None
+              return next((s.split(':', 1)[1].strip().strip(chr(34)).strip(chr(39)) for s in front[1].splitlines() if s.startswith('date:')), None)
+          print(sum(date_of(p) == sys.argv[1] for p in pathlib.Path('src/content/posts').glob('*.md')))
+          PY
+          )"
+          [[ "$count" -le 3 ]] || { echo 'HOLD: more than three article dates today'; exit 1; }
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
           echo 'publish=true' >> "$GITHUB_OUTPUT"
       - name: Require configured deployment and central read credentials
@@ -184,6 +200,18 @@ jobs:
           curl -fsS --retry 5 --retry-all-errors "${preview%/}$image" -o "$RUNNER_TEMP/preview-media"
           cmp "$RUNNER_TEMP/preview-media" "$RUNNER_TEMP/pages/www$image"
           [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$GITHUB_SHA" ]]
+      - name: Recheck production after preview
+        if: steps.scope.outputs.publish == 'true'
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$GITHUB_SHA" ]]
+          current="$(curl -fsS --max-time 30 -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/viettel-4g-web" | jq -er '.result.canonical_deployment.deployment_trigger.metadata.commit_hash')"
+          [[ "$current" =~ ^[a-f0-9]{40}$ ]]
+          git merge-base --is-ancestor "$current" "$GITHUB_SHA"
       - name: Upload production static assets only
         if: steps.scope.outputs.publish == 'true'
         id: deploy
