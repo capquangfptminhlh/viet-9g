@@ -1,19 +1,19 @@
 version: 1
 scope: ARTICLE_MAINTENANCE
 decision: PASS
-observation_date: '2026-12-31'
-primary_keyword: 5G30 hay SD30S Viettel
-primary_intent: COMPARISON
-canonical_url: https://www.tracuugoicuoc.com/posts/5g30-hay-sd30s-viettel
+observation_date: '2027-01-01'
+primary_keyword: iPhone tự cập nhật ứng dụng qua 4G Viettel
+primary_intent: SUPPORT
+canonical_url: https://www.tracuugoicuoc.com/posts/iphone-app-store-cap-nhat-qua-4g-viettel
 article_file: .website-os/out/editorial-artifact/article.html
 template_file: .website-os/out/editorial-artifact/template.html
 listing_file: .website-os/out/editorial-artifact/listing.html
 sitemap_file: .website-os/out/editorial-artifact/sitemap.xml
-image_path: /images/guides/5g30-hay-sd30s-viettel.svg
+image_path: /images/guides/iphone-app-store-cap-nhat-qua-4g-viettel.svg
 existing_site_live: PASS
 existing_template_mobile_verified: true
 new_layout_or_interaction: false
-mobile_evidence_ref: .website-os/evidence/releases/2026-12-31-13/mobile.json
+mobile_evidence_ref: .website-os/evidence/releases/2027-01-01-16/mobile.json
 quality_reviews:
   keyword_intent: PASS
   factual_sources: PASS
@@ -22,12 +22,14 @@ quality_reviews:
   internal_links: PASS
   mobile: PASS
 source_references:
-- https://www.viettel.vn/vx/di-dong/goi-data/5G30
-- https://www.viettel.vn/vx/di-dong/goi-data/SD30S
-reason: Đọc trực tiếp hai trang Viettel bằng Chromium ngày 31/12/2026. Đối chiếu giá, chu kỳ, hạn mức và gia hạn. Kiểm tra hai lịch dùng 16,5 GB trong ba ngày và 8,4 GB trong bảy ngày.
-intent_review: So sánh 5G30 với SD30S theo thời hạn ba hoặc bảy ngày. Khác nhu cầu chọn hai gói tuần SD30S và ST30K hoặc đăng ký 5G30. K0 cụm và toàn trang đạt.
-scope_note: 'Chủ trang ủy quyền thường trực ngày 27/12/2026 cho bài thường dùng mẫu sẵn có. Lượt 2026-12-31-13 từ #364 tại 56c5f96badff65987444f8e648c61226bb20b9cf. Không thử nghiệm.'
-article_sha256: ea33f8013e3360c344f1eb3ba5ce9fc98d481b81ae7662b4f198cceb455bd1bd
-markdown_sha256: f6c9b095728840bfe31393675420e135649239b669c79f0df83696ee6d4a27fb
-image_sha256: 820783071c66cb225d575d837ec60be14947d66438fd814789d9b7113dab6890
+- https://support.apple.com/vi-vn/guide/iphone/iph3dfd91de/27/ios/27
+- https://support.apple.com/vi-vn/102629
+- https://support.apple.com/vi-vn/109323
+- https://098.viettel.vn/tin-tuc/chi-tiet/tam-biet-my-viettel-bat-dau-hanh-trinh-moi-cung-viettel-tammi/12026648
+reason: Đối chiếu hướng dẫn Apple về quyền dữ liệu từng ứng dụng và cập nhật App Store. Kiểm tra Tammi và ví dụ 500 − 180 = 320 MB, 450 − 320 = 130 MB.
+intent_review: Giới hạn riêng App Store trên iPhone. Khác chế độ dữ liệu thấp toàn SIM, Wi-Fi Assist và cập nhật CH Play. K0 đạt.
+scope_note: 'Chủ trang yêu cầu đăng một bài qua GitHub để kiểm tra đồng bộ. Biên tập lại bản nháp #362 trên mẫu có sẵn. Không tải trực tiếp lên Cloudflare.'
+article_sha256: 3951c852d9b22a11b3d417961cebf14be96a6bc1eb6ab5ebd5ba02498f02ad52
+markdown_sha256: 1f5f7da24305f72bf4821b2f83e3c4dd06342c2752fd1071eb0c363956cdbcd0
+image_sha256: e7e89e1f091b5477b65f283059930637fc72ec9973012ce7eff043267df01a56
 production_publication_status: PENDING_LIVE_CHECK

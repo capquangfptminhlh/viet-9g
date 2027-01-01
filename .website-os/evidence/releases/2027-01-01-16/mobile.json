@@ -1,0 +1,32 @@
+{
+  "path": "/posts/iphone-app-store-cap-nhat-qua-4g-viettel",
+  "article_sha256": "3951c852d9b22a11b3d417961cebf14be96a6bc1eb6ab5ebd5ba02498f02ad52",
+  "runs": [
+    {
+      "width": 390,
+      "doc": 390,
+      "hero": 720,
+      "alt": "iPhone tự cập nhật ứng dụng qua 4G Viettel: cách chỉ dùng Wi-Fi",
+      "src": "/images/guides/iphone-app-store-cap-nhat-qua-4g-viettel.svg",
+      "h1": "iPhone tự cập nhật ứng dụng qua 4G Viettel: cách chỉ dùng Wi-Fi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "width": 1280,
+      "doc": 1280,
+      "hero": 720,
+      "alt": "iPhone tự cập nhật ứng dụng qua 4G Viettel: cách chỉ dùng Wi-Fi",
+      "src": "/images/guides/iphone-app-store-cap-nhat-qua-4g-viettel.svg",
+      "h1": "iPhone tự cập nhật ứng dụng qua 4G Viettel: cách chỉ dùng Wi-Fi",
+      "buttons": [
+        48,
+        48,
+        48
+      ]
+    }
+  ]
+}
