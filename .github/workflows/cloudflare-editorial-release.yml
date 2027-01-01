@@ -7,6 +7,11 @@ on:
       - 'src/content/posts/**'
       - '.github/workflows/cloudflare-editorial-release.yml'
   workflow_dispatch:
+    inputs:
+      retry_latest:
+        description: Recheck and publish the latest article on main (leave off for credential checks only)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -18,6 +23,7 @@ concurrency:
 jobs:
   release:
     if: github.repository == 'capquangfptminhlh/viet-9g' && github.ref == 'refs/heads/main'
+    environment: tcgc-pages-main
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -28,14 +34,23 @@ jobs:
       - name: Resolve exact release scope
         id: scope
         env:
+          RETRY_LATEST: ${{ inputs.retry_latest }}
           BASE: ${{ github.event.before }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$GITHUB_EVENT_NAME" != push ]]; then
-            echo 'publish=false' >> "$GITHUB_OUTPUT"
-            echo 'Manual dispatch: credential preflight only, never a production deployment.'
-            exit 0
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            if [[ "$RETRY_LATEST" != true ]]; then
+              echo 'publish=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            # Only retry a reviewed main article. Refuse to bundle later unrelated edits.
+            release="$(git log --first-parent -1 --format=%H -- src/content/posts/)"
+            [[ "$release" =~ ^[a-f0-9]{40}$ ]]
+            git diff --quiet "$release" "$GITHUB_SHA" -- . ':(exclude).github/workflows/cloudflare-editorial-release.yml' || {
+              echo '::error::Changes since the latest article require a new review'; exit 1;
+            }
+            BASE="$(git rev-parse "$release^1")"
           fi
           [[ "$BASE" =~ ^[a-f0-9]{40}$ ]] && git cat-file -e "$BASE^{commit}"
           changed="$(git diff --name-only --diff-filter=AM "$BASE" "$GITHUB_SHA" -- src/content/posts/)"
@@ -63,34 +78,34 @@ jobs:
           PY
           )"
           [[ "$count" -le 3 ]] || { echo 'HOLD: more than three article dates today'; exit 1; }
+          echo "base=$BASE" >> "$GITHUB_OUTPUT"
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
           echo 'publish=true' >> "$GITHUB_OUTPUT"
-      - name: Require configured deployment and central read credentials
-        env:
-          CENTRAL_TOKEN: ${{ secrets.SEO_ALPHA_CENTRAL_READ_TOKEN || secrets.WEBSITE_OS_TOKEN }}
-          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          missing=0
-          for v in CENTRAL_TOKEN CF_TOKEN CF_ACCOUNT; do
-            if [[ -z "${!v:-}" ]]; then echo "::error::HOLD: $v is not configured in Actions secrets"; missing=1; fi
-          done
-          [[ "$missing" == 0 ]]
-          curl --silent --show-error --fail --max-time 30 \
-            -H "Authorization: Bearer $CF_TOKEN" \
-            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/viettel-4g-web" \
-            | jq -e '.success == true and .result.name == "viettel-4g-web" and .result.production_branch == "main"' >/dev/null
-          echo 'Cloudflare project and production branch verified.'
       - name: Checkout private central governance
         uses: actions/checkout@v4
         with:
           repository: capquangfptminhlh/seo-web
           ref: main
-          token: ${{ secrets.SEO_ALPHA_CENTRAL_READ_TOKEN || secrets.WEBSITE_OS_TOKEN }}
+          ssh-key: ${{ secrets.SEO_WEB_READ_KEY }}
           path: .website-os-governance
           persist-credentials: false
+      - name: Verify Cloudflare Pages credentials and production branch
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          missing=0
+          for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+            if [[ -z "${!v:-}" ]]; then echo "::error::HOLD: $v is not configured in Actions secrets"; missing=1; fi
+          done
+          [[ "$missing" == 0 ]]
+          curl --silent --show-error --fail --max-time 30 \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/viettel-4g-web" \
+            | jq -e '.success == true and .result.name == "viettel-4g-web" and .result.production_branch == "main"' >/dev/null
+          echo 'Cloudflare project and production branch verified.'
       - name: Report preflight only
         if: steps.scope.outputs.publish != 'true'
         run: echo 'Credential preflight passed; no production upload attempted.' >> "$GITHUB_STEP_SUMMARY"
@@ -112,7 +127,7 @@ jobs:
       - name: Build and re-run every project release gate
         if: steps.scope.outputs.publish == 'true'
         env:
-          PR_BASE_SHA: ${{ github.event.before }}
+          PR_BASE_SHA: ${{ steps.scope.outputs.base }}
           PR_HEAD_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
