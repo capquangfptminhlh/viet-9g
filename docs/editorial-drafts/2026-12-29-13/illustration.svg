@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">So sánh ST5K, MI7D và ST7K khi cần 600 MB</title><desc id="desc">ST5K 5.000 đồng thiếu 100 MB; MI7D 7.000 đồng dư 100 MB; ST7K 7.000 đồng dư 400 MB theo ví dụ 600 MB.</desc>
+<rect width="1200" height="800" rx="32" fill="#f8fafc"/>
+<g font-family="Arial, DejaVu Sans, sans-serif" fill="#172554">
+<text x="64" y="84" font-size="34" font-weight="700" fill="#b91c1c">TRA CỨU GÓI CƯỚC</text>
+<text x="64" y="154" font-size="54" font-weight="700">Cần thêm 600 MB hôm nay?</text>
+<text x="64" y="211" font-size="34">So một lượt mua, đến 24h ngày đăng ký</text>
+<rect x="64" y="259" width="1072" height="137" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="64" y="414" width="1072" height="137" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="64" y="569" width="1072" height="137" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<g font-size="39" font-weight="700"><text x="96" y="312">ST5K</text><text x="96" y="467">MI7D</text><text x="96" y="622">ST7K</text></g>
+<g font-size="35"><text x="96" y="365">5.000đ</text><text x="96" y="520">7.000đ</text><text x="96" y="675">7.000đ</text></g>
+<g fill="#e2e8f0"><rect x="324" y="286" width="510" height="38" rx="12"/><rect x="324" y="441" width="510" height="38" rx="12"/><rect x="324" y="596" width="510" height="38" rx="12"/></g>
+<rect x="324" y="286" width="255" height="38" rx="12" fill="#b91c1c"/>
+<rect x="324" y="441" width="357" height="38" rx="12" fill="#0f766e"/>
+<rect x="324" y="596" width="510" height="38" rx="12" fill="#0f766e"/>
+<g stroke="#172554" stroke-width="5" stroke-dasharray="8 6"><path d="M630 276v58"/><path d="M630 431v58"/><path d="M630 586v58"/></g>
+<g font-size="35" font-weight="700"><text x="324" y="372">500 MB</text><text x="324" y="527">700 MB</text><text x="324" y="682">1.000 MB</text></g>
+<g font-size="35" font-weight="700" text-anchor="end"><text x="1100" y="312" fill="#b91c1c">Thiếu 100 MB</text><text x="1100" y="467" fill="#0f766e">Dư 100 MB</text><text x="1100" y="622" fill="#0f766e">Dư 400 MB</text></g>
+<text x="64" y="763" font-size="30">Ví dụ giả định · Kiểm tra điều kiện trên đúng SIM</text>
+</g></svg>

@@ -1,0 +1,18 @@
+# Hồ sơ nguồn — 2026-12-29-13
+
+- Canonical đề xuất: https://www.tracuugoicuoc.com/posts/mi7d-hay-st5k-viettel-mua-them-data
+- Intent COMPARISON: chọn một lần mua bổ sung khoảng 600 MB, so MI7D với ST5K và ST7K, xét thứ tự trừ khi có gói chính. Từ khóa phụ: MI7D hay ST5K, MI7D 700MB, MI7D trừ data trước, ST7K 7K 1GB.
+- SERP quan sát ngày 29/12/2026: truy vấn MI7D ST5K Viettel so sánh 700MB 500MB trả về danh mục chính thức Viettel và trang so sánh gói MI7D (viettelstore.com.vn/goi-cuoc/mi7d/). Không có bằng chứng thứ hạng hay lượng tìm kiếm. Truy vấn site:tracuugoicuoc.com MI7D không trả trang tương ứng trong kết quả đã xem.
+- Đã đọc hai bảng intent/ownership tại main 9bdbcf95fee55901107e1a3d9f5249b8b95c272f: không có MI7D; ST5K/5G10 có bài riêng, ST5K có trang gói; bài mua thêm data giữ gói chính hướng dẫn chung, không có MI7D hoặc thứ tự trừ. Sitemap chính đọc HTTP 200 ngày 29/12, không thấy MI7D; RSS mới nhất 27/12, có ba bài từ #350–352; không thấy bài lượt này. Không tái tạo các bản nháp đã xuất bản. PR tìm theo mã lượt không có kết quả.
+- Trang liên quan: /goi-cuoc/data, /goi-cuoc/st5k-1-ngay, /posts/mua-them-data-ngay-giu-goi-chinh-viettel, /posts/st5k-hay-5g10-mot-ngay. Đề xuất liên kết vào bài mới từ bài mua thêm data sau khi kiểm tra, không thay CTA.
+- Nguồn chính thức truy xuất nội dung trực tiếp ngày 29/12/2026:
+  - https://www.viettel.vn/vx/di-dong/goi-data/MI7D — HTTP 200; 7.000đ/lần, 700 MB đến 24h, dùng cùng gói MI khác, trừ MI7D trước gói chính. Trang chi tiết nêu dừng truy cập khi hết, danh mục mô tả khác; không kết luận tự chuyển miễn phí. Gia hạn và điều kiện cụ thể chưa rõ, kiểm tra thuê bao.
+  - https://www.viettel.vn/vx/di-dong/goi-data/ST5K — HTTP 200; 5.000đ, 500 MB đến 24h, gia hạn ngày, bảo lưu khi gia hạn thành công; ưu đãi mua 2 tặng 500 MB theo mô tả. Không giả định thuê bao đủ điều kiện.
+  - https://www.viettel.vn/vx/di-dong/goi-data/ST7K — HTTP 200; 7.000đ, 1 GB đến 24h, gia hạn ngày. Không suy ra khả năng dùng kèm.
+  - https://www.viettel.vn/vx/di-dong/goi-data-1 — kết quả tìm kiếm danh mục công khai ghi MI7D 700MB và mô tả khi hết data; trang web cần JS ở lần mở trực tiếp.
+- Phép tính: 450+150=600 MB; 500-600=-100, 700-600=100, 1000-600=400; 7000-5000=2000. Ví dụ giả định. Không gửi SMS hay thử giao dịch.
+- Hình SVG tĩnh nguyên gốc, 1200x800, không tài nguyên ngoài; mô tả alt: So sánh số tiền, data còn thiếu hoặc dư của ST5K, MI7D và ST7K khi cần 600 MB. Kiểm tra hiển thị trên 390/1280, ảnh trang tin và thẻ chia sẻ trong PR xuất bản; chưa chạy tại bản nháp.
+- GSC Wizard từ chối payment_required; kết nối browser trực tiếp thiếu originating browser context. GSC 28 ngày và 90 ngày UNKNOWN, không suy ra index/rank.
+- Google Search Status Dashboard: https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X — December update kết thúc 18/12; January 2027 update chỉ được công bố trước 16/12, chưa thấy thông báo bắt đầu rollout tại https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp. Không kết luận nhân quả SEO; đây là bài thường, không thử nghiệm.
+- Central manifest 1.4.0 tại seo-web@6d0b7c7c4d8458746f552704ce8d6fe517d9c847; truy xuất danh sách bắt buộc, lab README và engine policy trong lượt. Main local đọc AGENTS, skill, daily publish cùng SHA 9bdbcf95fee55901107e1a3d9f5249b8b95c272f, anti-mock, ORIGINAL_REQUEST, K0, mẫu bài và workflow. Chưa chạy verifier/engine trên checkout thực; Codex kiểm tra và lập attestation mới, không sao chép PASS cũ.
+- Phạm vi ARTICLE_MAINTENANCE; không thay template, CTA, CI, DNS. Handoff bài/ảnh/nguồn; K0 máy, build, mobile, CI phát hành và live chưa xác minh. Không ghi PASS giả.
