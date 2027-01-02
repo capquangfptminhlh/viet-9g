@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Galaxy có Wi-Fi nhưng ứng dụng vẫn dùng data?</title>
+<desc id="d">Một ứng dụng dùng 4G: kiểm tra mạng được phép. Nhiều ứng dụng đổi mạng khi Wi-Fi yếu: kiểm tra Wi-Fi thông minh. Ví dụ bộ đếm tăng từ 320 lên 350 MB, chênh 30 MB.</desc>
+<rect width="800" height="450" rx="24" fill="#f1f5f9"/>
+<g font-family="Arial, sans-serif">
+<text x="400" y="49" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Galaxy: Wi-Fi hay 4G?</text>
+<rect x="25" y="75" width="365" height="215" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="410" y="75" width="365" height="215" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="207" cy="120" r="23" fill="#dbeafe"/><rect x="196" y="105" width="22" height="30" rx="5" fill="none" stroke="#1d4ed8" stroke-width="3"/><path d="M201 127h12" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="592" cy="120" r="23" fill="#ccfbf1"/><path d="M577 115q15-14 30 0m-25 7q10-9 20 0m-14 6q4-4 8 0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/><circle cx="592" cy="133" r="2.5" fill="#0f766e"/>
+<g text-anchor="middle" fill="#0f172a">
+<text x="207" y="170" font-size="29" font-weight="700">Một ứng dụng</text>
+<text x="207" y="208" font-size="27">Mạng được phép</text>
+<text x="207" y="241" font-size="26">cho ứng dụng</text>
+<text x="592" y="170" font-size="29" font-weight="700">Nhiều ứng dụng</text>
+<text x="592" y="208" font-size="27">Wi-Fi thông minh</text>
+<text x="592" y="241" font-size="26">khi Wi-Fi yếu</text>
+</g>
+<rect x="25" y="308" width="750" height="118" rx="18" fill="#e0f2fe"/>
+<text x="400" y="343" text-anchor="middle" font-size="26" font-weight="700" fill="#075985">Ví dụ: đo data của ứng dụng</text>
+<text x="400" y="390" text-anchor="middle" font-size="36" font-weight="700" fill="#0f172a">350 − 320 = 30 MB</text>
+</g></svg>
