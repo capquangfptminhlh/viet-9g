@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Bật chế độ dữ liệu thấp cho SIM Viettel</title><desc id="desc">Chọn đúng SIM, bật chế độ dữ liệu thấp rồi kiểm tra dung lượng thực còn tại Viettel Tammi.</desc>
+<rect width="960" height="540" fill="#12283a"/>
+<g font-family="Arial,sans-serif">
+<text x="480" y="75" text-anchor="middle" font-size="39" font-weight="700" fill="#fff">Hạn chế hao data trên iPhone</text>
+<text x="480" y="120" text-anchor="middle" font-size="26" fill="#c7dce4">Không làm tăng dung lượng gói cước</text>
+<g fill="#fff"><rect x="40" y="170" width="272" height="275" rx="22"/><rect x="344" y="170" width="272" height="275" rx="22"/><rect x="648" y="170" width="272" height="275" rx="22"/></g>
+<g fill="#006b66"><circle cx="176" cy="222" r="31"/><circle cx="480" cy="222" r="31"/><circle cx="784" cy="222" r="31"/></g>
+<g fill="#fff" font-size="33" text-anchor="middle" font-weight="bold"><text x="176" y="234">1</text><text x="480" y="234">2</text><text x="784" y="234">3</text></g>
+<g fill="#12283a" font-size="31" font-weight="700" text-anchor="middle"><text x="176" y="302">Chọn SIM</text><text x="176" y="344">Viettel</text><text x="480" y="302">Bật dữ liệu</text><text x="480" y="344">thấp</text><text x="784" y="302">Kiểm tra</text><text x="784" y="344">GB còn lại</text></g>
+<g fill="#405766" font-size="23" text-anchor="middle"><text x="176" y="401">Cài đặt di động</text><text x="480" y="401">Chế độ dữ liệu</text><text x="784" y="401">Viettel Tammi</text></g>
+<text x="480" y="503" font-size="23" text-anchor="middle" fill="#c7dce4">Minh họa gốc • Apple và Viettel • 20/12/2026</text>
+</g></svg>
